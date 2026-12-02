@@ -74,7 +74,7 @@ const relatedPages = [
   { title: "Business Loan Settlement Guide", href: "/business-loan-settlement" },
   { title: "Loan Settlement for Traders & Wholesalers", href: "/loan-settlement-for-traders-and-wholesalers" },
   { title: "How to Improve CIBIL Score Post-Settlement", href: "/how-to-improve-cibil-score-after-loan-settlement" },
-  { title: "What is Loan Settlement?", href: "/what-is-loan-settlement" },
+  { title: "What is Loan Settlement?", href: "/loan-settlement" },
   { title: "Documents Needed for Loan Settlement NOC", href: "/documents-needed-for-loan-settlement-noc" },
 ];
 

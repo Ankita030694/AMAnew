@@ -252,7 +252,7 @@ export default function NegotiateLoanSettlementPage() {
                     <li><strong>Audit Finances:</strong> Know exactly what you owe and what you can pay.</li>
                     <li><strong>Communicate Early:</strong> Proactively contact the bank before your account is classified as NPA.</li>
                     <li><strong>Get It In Writing:</strong> Never make a payment based on verbal promises.</li>
-                    <li><strong>Seek Expert Help:</strong> Utilize professional lawyers for <Link href="/what-is-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> understanding.</li>
+                    <li><strong>Seek Expert Help:</strong> Utilize professional lawyers for <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> understanding.</li>
                   </ul>
                 </div>
 

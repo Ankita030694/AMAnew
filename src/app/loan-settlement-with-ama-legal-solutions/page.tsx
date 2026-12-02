@@ -263,7 +263,7 @@ export default function LoanSettlementWithAMALegalSolutionsPage() {
                     An OTS represents a formal agreement where the lender accepts a single, mutually agreed-upon lump-sum payment-which is significantly lower than the cumulative outstanding amount-to close the account. Although banks regularly present settlement options, negotiating them without legal expertise can leave borrowers exposed to unfavorable conditions, hidden penalty clauses, or verbal assurances that the bank later refutes.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700 text-justify">
-                    Understanding the parameters of <Link href="/what-is-loan-settlement" className="text-[#D2A02A] font-medium hover:underline">what is loan settlement</Link> and how it differs from complete loan repayment is key. Lenders do not grant concessions arbitrarily, so borrowers must present a well-documented case of genuine financial distress.
+                    Understanding the parameters of <Link href="/loan-settlement" className="text-[#D2A02A] font-medium hover:underline">what is loan settlement</Link> and how it differs from complete loan repayment is key. Lenders do not grant concessions arbitrarily, so borrowers must present a well-documented case of genuine financial distress.
                   </p>
                 </section>
 

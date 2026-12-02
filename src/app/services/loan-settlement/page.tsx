@@ -236,7 +236,7 @@ export const metadata = {
 export default function LoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
-    { id: "what-is-settlement", title: "What is Loan Settlement?" },
+    { id: "what-is-settlement", title: "Loan Settlement in Brief" },
     { id: "when-to-consider", title: "When to Consider?" },
     { id: "pros-and-cons", title: "Pros & Cons" },
     { id: "comparison", title: "Settlement vs Others" },
@@ -284,7 +284,7 @@ export default function LoanSettlementPage() {
           ></div>
           <div className="relative z-20 container mx-auto px-4 py-12 md:py-32 text-center">
             <h1 className="text-2xl md:text-6xl font-bold mb-4 md:mb-6 leading-tight mt-10">
-              Regain Your Financial Freedom with <span className="text-[#D2A02A]">Loan Settlement</span>
+              <span className="text-[#D2A02A]">Loan Settlement</span> Services in India
             </h1>
             <p className="text-sm md:text-2xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
               Expert legal representation to negotiate with banks, reduce your debt burden by up to 50%, and stop harassment. Legally. Ethically. Effectively.
@@ -371,7 +371,7 @@ export default function LoanSettlementPage() {
 
                 {/* What is Loan Settlement */}
                 <section id="what-is-settlement" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">What is Loan Settlement?</h2>
+                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Loan Settlement in Brief</h2>
                   <div className="bg-blue-50 border-l-4 border-blue-500 p-4 md:p-6 mb-4 md:mb-8 rounded-r-lg">
                     <p className="text-sm md:text-lg text-blue-900 italic">
                       "Loan settlement is a mutual agreement between a lender and a borrower to close a loan account for an amount less than the total outstanding dues."
@@ -382,6 +382,9 @@ export default function LoanSettlementPage() {
                   </p>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
                     Banks and Non-Banking Financial Companies (NBFCs) are business entities. When a loan turns into a Non-Performing Asset (NPA), it costs them money to maintain it on their books and pursue legal recovery. If they are convinced that a borrower genuinely cannot pay the full amount, they often prefer to recover a portion of the money immediately rather than spending years in litigation with uncertain results. This is where <strong>NPA settlement</strong> strategies become crucial.
+                  </p>
+                  <p className="text-lg leading-relaxed mb-6 text-gray-700">
+                    New to the topic? Read our complete guide to <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>: meaning, step-by-step process, RBI rules and CIBIL impact.
                   </p>
                 </section>
 

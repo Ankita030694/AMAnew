@@ -617,7 +617,7 @@ export default function LoanSettlementFormatPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/services/loan-settlement/what-is-loan-settlement" className="hover:text-[#D2A02A] transition-colors flex items-center group">
+                    <Link href="/loan-settlement" className="hover:text-[#D2A02A] transition-colors flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#D2A02A] rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity"></span>
                       Settlement Deep Dive
                     </Link>

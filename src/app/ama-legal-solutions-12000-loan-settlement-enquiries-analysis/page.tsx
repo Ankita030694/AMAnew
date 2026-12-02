@@ -329,7 +329,7 @@ export default function AnalysisPage() {
                     </div>
 
                     <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                      It is crucial to understand that these percentages are calculated based on the *principal outstanding*, not the artificially inflated amount demanded by the bank after months of applying penal interest and late fees. Our legal strategy consistently involves stripping away these illegal additions before even beginning the percentage negotiation. For a step-by-step explanation of how this negotiation is structured, borrowers should read <Link href="/how-does-loan-settlement-process-work-in-india" className="text-[#D2A02A] hover:underline font-semibold">how does loan settlement process work in india</Link>, which outlines the procedural realities of achieving these data-backed percentages.
+                      It is crucial to understand that these percentages are calculated based on the *principal outstanding*, not the artificially inflated amount demanded by the bank after months of applying penal interest and late fees. Our legal strategy consistently involves stripping away these illegal additions before even beginning the percentage negotiation. For a step-by-step explanation of how this negotiation is structured, borrowers should read <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how does loan settlement process work in india</Link>, which outlines the procedural realities of achieving these data-backed percentages.
                     </p>
                   </section>
 

@@ -283,7 +283,7 @@ export default function SettleLoansPage() {
                     The settlement typically results in a bank-approved One-Time Settlement (OTS) agreement. Under an OTS, the lender agrees to waive accumulated interest, penal charges, and even a portion of the principal amount in exchange for a single, lump-sum payment. Once this agreed amount is paid, the account is closed.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700 text-justify">
-                    It is important to evaluate the exact framework of <Link href="/what-is-loan-settlement" className="text-[#D2A02A] font-medium hover:underline">what is loan settlement</Link> and how it differs from foreclosure or regular repayment. Concessions are not offered automatically; the borrower must produce valid evidence of genuine hardship to establish that full repayment is impossible.
+                    It is important to evaluate the exact framework of <Link href="/loan-settlement" className="text-[#D2A02A] font-medium hover:underline">what is loan settlement</Link> and how it differs from foreclosure or regular repayment. Concessions are not offered automatically; the borrower must produce valid evidence of genuine hardship to establish that full repayment is impossible.
                   </p>
                 </section>
 

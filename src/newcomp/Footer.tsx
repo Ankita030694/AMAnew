@@ -83,7 +83,7 @@ const Footer = () => {
       links: [
         { name: "How to Trust AMA's Law Associates", href: "/how-to-trust-amas-law-associates", hiddenLink: true },
         { name: "Bank Arbitration Settlement Guide", href: "/bank-arbitration-settlement", hiddenLink: true },
-        { name: 'Loan Settlement Guide', href: '/loan-settlement' },
+        { name: 'Loan Settlement', href: '/loan-settlement' },
         { name: 'Personal Loan Settlement', href: '/personal-loan-settlement' },
         { name: 'Credit Card Settlement', href: '/credit-card-settlement' },
         { name: 'Business Loan Settlement', href: '/business-loan-settlement' },

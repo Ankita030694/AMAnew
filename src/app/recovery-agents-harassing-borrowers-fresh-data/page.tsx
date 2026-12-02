@@ -294,7 +294,7 @@ export default function RecoveryAgentsHarassingBorrowersFreshDataPage() {
                     </p>
 
                     <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                      It is crucial to differentiate between legal debt collection and criminal extortion. While lenders have a legitimate right to pursue outstanding dues, this right is strictly bounded by the Fair Practices Code formulated by the Reserve Bank of India. The moment an agent resorts to abusive language, physical threats, or contacting unauthorized third parties, they cross the line into criminal territory. Understanding <Link href="/what-is-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> legally versus yielding to extortion is the first critical step toward regaining financial freedom.
+                      It is crucial to differentiate between legal debt collection and criminal extortion. While lenders have a legitimate right to pursue outstanding dues, this right is strictly bounded by the Fair Practices Code formulated by the Reserve Bank of India. The moment an agent resorts to abusive language, physical threats, or contacting unauthorized third parties, they cross the line into criminal territory. Understanding <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> legally versus yielding to extortion is the first critical step toward regaining financial freedom.
                     </p>
 
                     <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">

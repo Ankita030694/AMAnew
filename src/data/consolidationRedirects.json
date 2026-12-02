@@ -412,5 +412,59 @@
     "destination": "/services/loan-settlement/axis-bank",
     "permanent": true,
     "group": "axis"
+  },
+  {
+    "source": "/blog/loan-settlement-process",
+    "destination": "/loan-settlement",
+    "permanent": true,
+    "group": "head-loan-settlement"
+  },
+  {
+    "source": "/blog/what-is-loan-settlement-comprehensive-guide-to-freedom",
+    "destination": "/loan-settlement",
+    "permanent": true,
+    "group": "head-loan-settlement"
+  },
+  {
+    "source": "/blog/loan-settlement-kya-hota-hai",
+    "destination": "/loan-settlement",
+    "permanent": true,
+    "group": "head-loan-settlement"
+  },
+  {
+    "source": "/articles/how-to-settle-loans-in-india-2025",
+    "destination": "/loan-settlement",
+    "permanent": true,
+    "group": "head-loan-settlement"
+  },
+  {
+    "source": "/what-is-loan-settlement",
+    "destination": "/loan-settlement",
+    "permanent": true,
+    "group": "head-loan-settlement"
+  },
+  {
+    "source": "/services/loan-settlement/what-is-loan-settlement",
+    "destination": "/loan-settlement",
+    "permanent": true,
+    "group": "head-loan-settlement"
+  },
+  {
+    "source": "/how-does-loan-settlement-process-work-in-india",
+    "destination": "/loan-settlement",
+    "permanent": true,
+    "group": "head-loan-settlement"
+  },
+  {
+    "source": "/loan-settlement-in-india",
+    "destination": "/loan-settlement",
+    "permanent": true,
+    "group": "head-loan-settlement"
+  },
+  {
+    "source": "/settlement-of-loan",
+    "destination": "/loan-settlement",
+    "permanent": true,
+    "group": "head-loan-settlement"
   }
 ]

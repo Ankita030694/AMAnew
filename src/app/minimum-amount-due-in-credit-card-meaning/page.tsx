@@ -1184,7 +1184,7 @@ export default function MinimumAmountDuePage() {
                       <span>→</span> Impact of Settlement on CIBIL
                     </Link>
                     <Link
-                      href="/what-is-loan-settlement"
+                      href="/loan-settlement"
                       className="text-[#D2A02A] hover:underline flex items-center gap-2"
                     >
                       <span>→</span> What is Loan Settlement?

@@ -242,7 +242,7 @@ export default function CreditCardForSettlementFeesPage() {
                   </p>
 
                   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    Understanding exactly <Link href="/what-is-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> entails recognizing that it requires accessible capital. The bank agrees to a haircut because they prioritize immediate cash recovery over prolonged legal battles. If you cannot produce that cash without incurring more toxic debt, the strategy is fundamentally flawed from its inception. You must build a dedicated reserve fund, entirely detached from revolving credit facilities, to empower your negotiating position.
+                    Understanding exactly <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> entails recognizing that it requires accessible capital. The bank agrees to a haircut because they prioritize immediate cash recovery over prolonged legal battles. If you cannot produce that cash without incurring more toxic debt, the strategy is fundamentally flawed from its inception. You must build a dedicated reserve fund, entirely detached from revolving credit facilities, to empower your negotiating position.
                   </p>
                 </section>
 

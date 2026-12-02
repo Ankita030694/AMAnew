@@ -267,7 +267,7 @@ export default function HowIsLoanSettlementDonePage() {
                     </p>
                   </div>
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700">
-                    To learn more about the basic definitions, you can read our page on <Link href="/what-is-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> to help build your core knowledge.
+                    To learn more about the basic definitions, you can read our page on <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> to help build your core knowledge.
                   </p>
                 </section>
 

@@ -573,7 +573,7 @@ export default function CanBanksRefuseSettlement() {
                 <h3 className="text-lg font-bold text-gray-900 mb-4">Related Debt Resources</h3>
                 <ul className="space-y-3 text-sm">
                   <li>
-                    <Link href="/loan-settlement-in-india" className="text-gray-600 hover:text-[#D2A02A] flex items-center">
+                    <Link href="/loan-settlement" className="text-gray-600 hover:text-[#D2A02A] flex items-center">
                       <span className="mr-2">›</span> The Loan Settlement Process
                     </Link>
                   </li>

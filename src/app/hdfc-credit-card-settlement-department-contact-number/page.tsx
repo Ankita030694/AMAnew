@@ -326,7 +326,7 @@ export default function HDFCCreditCardSettlementPage() {
                 <section id="ots-process" className="scroll-mt-32">
                   <h2 className="text-xl md:text-4xl font-bold text-gray-900 mb-4 md:mb-6 uppercase">The One-Time Settlement (OTS) Process for HDFC Credit Cards</h2>
                   <p className="text-sm md:text-lg leading-relaxed mb-6 text-gray-700">
-                    A One-Time Settlement (OTS) is an agreement where HDFC Bank agrees to accept a lump-sum payment that is lower than your total outstanding balance, writing off the remaining debt. It is important to note that the bank treats settlements as a last resort, reserved for cases of genuine insolvency, disability, or prolonged job loss. To understand the basic mechanisms, you may explore <Link href="/what-is-loan-settlement" className="text-[#D2A02A] font-semibold hover:underline">what a loan settlement actually means</Link> on our portal.
+                    A One-Time Settlement (OTS) is an agreement where HDFC Bank agrees to accept a lump-sum payment that is lower than your total outstanding balance, writing off the remaining debt. It is important to note that the bank treats settlements as a last resort, reserved for cases of genuine insolvency, disability, or prolonged job loss. To understand the basic mechanisms, you may explore <Link href="/loan-settlement" className="text-[#D2A02A] font-semibold hover:underline">what a loan settlement actually means</Link> on our portal.
                   </p>
 
                   <div className="space-y-6">

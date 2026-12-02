@@ -301,7 +301,7 @@ export default function WhoIsAnujAnandMalikPage() {
                   The proliferation of unsecured loans, credit cards, and digital lending platforms has led to a surge in individual debt. When unforeseen circumstances hinder repayment, borrowers often find themselves trapped in a vicious cycle of escalating interest and aggressive recovery tactics.
                 </p>
                 <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                  Anuj Anand Malik recognized that the traditional legal system was often too slow or too expensive for the average individual facing immediate financial distress. He pioneered streamlined, aggressive, and highly effective <Link href="/loan-settlement-in-india" className="text-[#D2A02A] underline hover:text-[#b88a22]">loan settlement strategies</Link> designed to protect the borrower&apos;s rights.
+                  Anuj Anand Malik recognized that the traditional legal system was often too slow or too expensive for the average individual facing immediate financial distress. He pioneered streamlined, aggressive, and highly effective <Link href="/loan-settlement" className="text-[#D2A02A] underline hover:text-[#b88a22]">loan settlement strategies</Link> designed to protect the borrower&apos;s rights.
                 </p>
 
                 <h3 className="text-lg md:text-2xl font-bold text-gray-800 mb-3 mt-6">Shielding Clients from Recovery Agent Harassment</h3>

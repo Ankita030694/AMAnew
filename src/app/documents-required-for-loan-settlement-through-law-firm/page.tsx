@@ -230,7 +230,7 @@ export default function DocumentsForLoanSettlementPage() {
                     It is also important to recognize that the legal landscape surrounding debt recovery in India is constantly evolving. The Reserve Bank of India frequently issues new circulars and guidelines aimed at protecting consumers from predatory lending practices. A competent law firm stays abreast of these regulatory changes and leverages them to strengthen your case. For example, if a recent RBI guideline mandates specific procedures for issuing recall notices and your bank has failed to comply, your lawyer can use this violation to challenge the validity of the notice.
                   </p>
                   <p className="mb-4">
-                    To understand the full spectrum of debt resolution, it is highly recommended to read <Link href="/what-is-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> before proceeding with your documentation gathering.
+                    To understand the full spectrum of debt resolution, it is highly recommended to read <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> before proceeding with your documentation gathering.
                   </p>
                 </section>
 

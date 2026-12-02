@@ -263,7 +263,7 @@ export default function SettleLoansWithAMALegalSolutionsPage() {
                     An OTS is a formal agreement where the lender accepts a single, reduced payment-often significantly lower than the total outstanding dues-to close the account permanently. While banks present this as a final resort, executing it without legal representation can leave borrowers vulnerable to lopsided terms, hidden charges, or unrecognized verbal agreements. A professional debt resolution company ensures that negotiations are documented, binding, and compliant with standard legal frameworks.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700 text-justify">
-                    Understanding the core concepts behind <Link href="/what-is-loan-settlement" className="text-[#D2A02A] font-medium hover:underline">what is loan settlement</Link> and how it differs from foreclosure is essential. Lenders are unlikely to accept arbitrary numbers, and borrowers need to know their financial limits.
+                    Understanding the core concepts behind <Link href="/loan-settlement" className="text-[#D2A02A] font-medium hover:underline">what is loan settlement</Link> and how it differs from foreclosure is essential. Lenders are unlikely to accept arbitrary numbers, and borrowers need to know their financial limits.
                   </p>
                 </section>
 

@@ -284,7 +284,7 @@ export default function LoanSettlementRecoveryAgentComplaintPage() {
                     Agents are not allowed to call borrowers before 8:00 AM or after 7:00 PM. They cannot use abusive language, make threats, or resort to intimidation tactics. Furthermore, they are forbidden from contacting the borrower at inappropriate places, such as their workplace, or discussing the debt with neighbors, relatives, or employers. Any deviation from these rules is a direct violation of the RBI Fair Practices Code, making the bank legally culpable for the actions of their agents.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    If you are exploring <Link href="/what-is-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link>, you must know that you have the right to negotiate without fear of extortion or public humiliation.
+                    If you are exploring <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link>, you must know that you have the right to negotiate without fear of extortion or public humiliation.
                   </p>
 
                   <h3 className="text-lg md:text-2xl font-bold text-gray-800 mb-3 mt-6">Red Flags of Fake and Unregulated Recovery Agents</h3>
@@ -470,7 +470,7 @@ export default function LoanSettlementRecoveryAgentComplaintPage() {
                     
                   </li>
                   <li>
-                    <Link href="/what-is-loan-settlement" className="text-sm text-gray-700 hover:text-[#D2A02A] transition-colors flex items-center">
+                    <Link href="/loan-settlement" className="text-sm text-gray-700 hover:text-[#D2A02A] transition-colors flex items-center">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#D2A02A] mr-2"></span>
                       The Loan Settlement Process
                     </Link>

@@ -388,7 +388,7 @@ export default function DebtTrapPage() {
                     Banks agree to settlements to recover at least a portion of their funds, especially when the account is on the verge of becoming a severe non-performing asset. To grasp the implications of defaults, you must review our comprehensive guide on <Link href="/understanding-non-performing-assets-npa-what-happens-next-your-complete-guide" className="text-[#D2A02A] hover:underline font-semibold">understanding non performing assets npa what happens next your complete guide</Link>.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    It is vital to understand <Link href="/what-is-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> before proceeding. A settlement will negatively impact your credit score, as the account will not be marked as 'Closed' but rather 'Settled'. However, it completely halts all legal actions, stops the compounding interest, and provides immediate relief from unbearable financial pressure.
+                    It is vital to understand <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">what is loan settlement</Link> before proceeding. A settlement will negatively impact your credit score, as the account will not be marked as 'Closed' but rather 'Settled'. However, it completely halts all legal actions, stops the compounding interest, and provides immediate relief from unbearable financial pressure.
                   </p>
 
                   <h3 id="way-6" className="text-lg md:text-2xl font-bold text-gray-800 mb-3 mt-6">6. Refinance Existing High-Interest Debt</h3>
