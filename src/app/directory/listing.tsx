@@ -302,7 +302,7 @@ const directoryLinks = [
   { name: 'Recommendations For Loan Settlement Negotiation Services That Handle Overdue Credit Card Debts In India', href: '/recommendations-for-loan-settlement-negotiation-services-that-handle-overdue-credit-card-debts-in-india' },
   { name: 'How To Choose A Reliable Loan Settlement Agency Near Me', href: '/how-to-choose-a-reliable-loan-settlement-agency-near-me' },
   { name: 'What Is A Debt Settlement Company And How Do They Operate In India', href: '/what-is-a-debt-settlement-company-and-how-do-they-operate-in-india' },
-  { name: 'Best Loan Settlement Agencies In India', href: '/best-loan-settlement-agencies-in-india' },
+  { name: 'Loan Settlement Agency in India', href: '/best-loan-settlement-agencies-in-india' },
   { name: 'Can A Recovery Agent Legally Enter My House Without My Consent', href: '/can-a-recovery-agent-legally-enter-my-house-without-my-consent' },
   { name: 'Where Can I Report Illegal Actions By A Collection Agency', href: '/where-can-i-report-illegal-actions-by-a-collection-agency' },
   { name: 'Rbi Guidelines For Recovery Agents Pdf 2026', href: '/rbi-guidelines-for-recovery-agents-pdf-2026' },

@@ -384,7 +384,7 @@ export default function LoanSettlementPage() {
                     Banks and Non-Banking Financial Companies (NBFCs) are business entities. When a loan turns into a Non-Performing Asset (NPA), it costs them money to maintain it on their books and pursue legal recovery. If they are convinced that a borrower genuinely cannot pay the full amount, they often prefer to recover a portion of the money immediately rather than spending years in litigation with uncertain results. This is where <strong>NPA settlement</strong> strategies become crucial.
                   </p>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    New to the topic? Read our complete guide to <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>: meaning, step-by-step process, RBI rules and CIBIL impact.
+                    New to the topic? Read our complete guide to <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>: meaning, step-by-step process, RBI rules and CIBIL impact. Comparing providers? See how AMA works as an advocate-led <Link href="/best-loan-settlement-agencies-in-india" className="text-[#D2A02A] hover:underline font-semibold">loan settlement agency</Link> and how other agencies in India compare.
                   </p>
                 </section>
 
