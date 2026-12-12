@@ -75,7 +75,7 @@ export default function AdminLayout({
   const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
 
   return (
-    <div className="min-h-screen bg-[#F8F5EC] flex flex-col lg:flex-row overflow-x-clip">
+    <div data-clarity-mask="true" className="min-h-screen bg-[#F8F5EC] flex flex-col lg:flex-row overflow-x-clip">
       <head>
         <meta name="robots" content="noindex, nofollow" />
       </head>

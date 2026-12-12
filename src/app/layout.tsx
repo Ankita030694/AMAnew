@@ -7,6 +7,7 @@ import ConditionalLayout from "@/newcomp/ConditionalLayout";
 import { Toaster } from "react-hot-toast";
 import Script from 'next/script';
 import NextTopLoader from 'nextjs-toploader';
+import ClarityScript from '@/components/ClarityScript';
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -231,6 +232,7 @@ export default function RootLayout({
             </>
           );
         })()}
+        <ClarityScript />
         <Analytics />
       </body>
     </html>
