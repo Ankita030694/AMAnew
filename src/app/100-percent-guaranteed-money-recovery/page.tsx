@@ -108,7 +108,7 @@ const reviewSchema = {
       "streetAddress": "Block G, Sushant Lok 2, Sector 57",
       "addressLocality": "Gurugram",
       "addressRegion": "Haryana",
-      "postalCode": "122003",
+      "postalCode": "122011",
       "addressCountry": "IN"
     }
   },

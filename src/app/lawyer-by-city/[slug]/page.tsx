@@ -12,6 +12,11 @@ import { getCityProfile } from "@/lib/cityContentEngine";
 // Content comes only from data files in the repo, so pages stay cached until the next deploy.
 export const dynamicParams = true;
 
+// The firm's head office city. The URL keeps the older name "gurgaon"; the page uses the official name and mentions both.
+const HEAD_OFFICE_SLUG = "gurgaon";
+const displayName = (slug: string, name: string) => (slug === HEAD_OFFICE_SLUG ? "Gurugram" : name);
+const seoName = (slug: string, name: string) => (slug === HEAD_OFFICE_SLUG ? "Gurugram (Gurgaon)" : name);
+
 // Generate top static params at build time for fast builds, remaining generated on-demand
 export async function generateStaticParams() {
   return locationData.slice(0, 200).map((loc) => ({
@@ -25,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const location = getLocationBySlug(slug);
   if (!location) return { title: "Not Found" };
 
-  const { title, description } = getCitySEO(location.name, slug, "Loan Settlement");
+  const { title, description } = getCitySEO(seoName(slug, location.name), slug, "Loan Settlement");
 
   return {
     title,
@@ -70,8 +75,8 @@ export default async function LawyerBySlugPage({ params }: { params: Promise<{ s
     notFound();
   }
 
-  const locationName = location.name;
-  const seo = getCitySEO(location.name, slug, "Loan Settlement");
+  const locationName = displayName(slug, location.name);
+  const seo = getCitySEO(seoName(slug, location.name), slug, "Loan Settlement");
   const pageTitle = seo.h1;
   const cityProfile = getCityProfile(slug, locationName);
 
@@ -134,8 +139,8 @@ export default async function LawyerBySlugPage({ params }: { params: Promise<{ s
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "1250"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": cityProfile.testimonials.map(t => ({
       "@type": "Review",
@@ -236,6 +241,11 @@ export default async function LawyerBySlugPage({ params }: { params: Promise<{ s
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700">
                     AMA Legal Solutions is not an unregulated settlement agency. We are an established law firm with extensive experience representing borrowers before banking institutions and tribunals. We insulate our clients in {locationName} from unlawful collection intimidation while securing sustainable, legally verified One-Time Settlements (OTS). If you are comparing providers, see how we work as an advocate-led <Link href="/best-loan-settlement-agencies-in-india" className="text-[#D2A02A] font-semibold hover:underline">loan settlement agency</Link>.
                   </p>
+                  {slug === HEAD_OFFICE_SLUG && (
+                    <p className="text-sm md:text-lg leading-relaxed mt-3 md:mt-6 text-gray-700">
+                      Gurugram, still widely called Gurgaon, is where our head office is located: 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122011. The office is open every day from 10 AM to 7:30 PM, and clients from across Gurugram can meet our advocates in person.
+                    </p>
+                  )}
                   {["bangalore", "hyderabad", "kolkata", "mumbai", "pune", "gurugram", "noida", "ghaziabad", "jaipur", "kanpur", "surat", "delhi"].includes(location.slug) && (
                     <div className="mt-4 p-4 bg-[#FAF8F5] border border-[#D2A02A]/40 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                       <p className="text-sm text-gray-800 m-0">

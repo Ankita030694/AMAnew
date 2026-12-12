@@ -119,8 +119,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1250"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -602,7 +602,7 @@ export default function RecoveryAgentHarassmentGuide() {
                         <div className="flex text-[#D2A02A]">
                             {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
                         </div>
-                        <span className="font-black text-gray-900 text-sm">4.9/5</span>
+                        <span className="font-black text-gray-900 text-sm">4.6/5</span>
                     </div>
                     <p className="text-xs text-gray-700 italic leading-relaxed">
                         "AMA Legal Solutions stopped recovery agent threats within 24 hours of filing a Cyber police complaint. Best decision."

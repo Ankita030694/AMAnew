@@ -143,8 +143,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "840"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -283,7 +283,7 @@ export default function RecallNoticePage() {
                       <span key={s}>★</span>
                     ))}
                   </div>
-                  <p className="text-sm font-semibold">Rated 4.9/5 based on 840+ client reviews</p>
+                  <p className="text-sm font-semibold">Rated 4.6/5 based on 166 Google reviews</p>
                 </div>
                 <div className="text-right hidden sm:block">
                   <p className="text-xs text-gray-500 uppercase tracking-widest">Expertise</p>

@@ -401,7 +401,7 @@ export default function LoanSettlementAgencyPage() {
                   </ul>
                   <div className="bg-[#FAF8F5] border border-[#D2A02A]/40 rounded-xl p-4 md:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
                     <p className="text-sm md:text-base text-gray-800 m-0">
-                      <strong>Office:</strong> 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram 122001. Monday to Saturday, 10 am to 6 pm. Clients across India are served by phone, WhatsApp and the app.
+                      <strong>Office:</strong> 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram 122011. Monday to Sunday, 10 am to 7:30 pm. Clients across India are served by phone, WhatsApp and the app.
                     </p>
                     <Link href="/contact" className="shrink-0 inline-flex items-center justify-center px-5 py-3 rounded-lg bg-[#D2A02A] text-white font-semibold text-sm md:text-base hover:bg-[#b88a22] transition-colors">
                       Talk to an Advocate

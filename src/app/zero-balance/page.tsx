@@ -170,7 +170,7 @@ export default function ZeroBalanceGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Banking Legal Advisory Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2150" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

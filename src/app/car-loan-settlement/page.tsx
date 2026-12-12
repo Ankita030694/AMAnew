@@ -101,8 +101,8 @@ const reviewSchema = {
   "name": "Car Loan Settlement Legal Service",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

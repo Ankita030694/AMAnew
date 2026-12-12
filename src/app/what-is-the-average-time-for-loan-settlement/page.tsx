@@ -104,8 +104,8 @@ export default function AverageTimeForLoanSettlement() {
     "name": "Average Time for Loan Settlement Guide",
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "1845"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

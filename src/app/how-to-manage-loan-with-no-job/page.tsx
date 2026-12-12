@@ -148,8 +148,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1845"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -684,7 +684,7 @@ export default function HowToManageLoanWithNoJobPage() {
                 <p className="text-sm text-gray-600 leading-relaxed">
                   <strong>AMA Legal Solutions</strong><br/>
                   2493AP, Block G, Sushant Lok 2, Sector 57<br/>
-                  Gurugram, Haryana 122001, India<br/>
+                  Gurugram, Haryana 122011, India<br/>
                   <a href="https://maps.app.goo.gl/C11eKgqm46oUwdio9" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline mt-2 inline-block">Get Directions</a>
                 </p>
               </div>

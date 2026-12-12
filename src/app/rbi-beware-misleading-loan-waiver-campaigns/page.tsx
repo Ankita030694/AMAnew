@@ -64,7 +64,7 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "description": "Expert legal advisory to protect against misleading loan waiver campaigns and secure genuine settlements.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1850" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
   "review": [
     { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Arjun Patel" }, "reviewBody": "I was almost tricked by a fake loan waiver agency. AMA Legal Solutions warned me it was a scam and helped me negotiate a genuine settlement." },
     { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Neha Sharma" }, "reviewBody": "AMA Legal stepped in, stopped the harassment, and handled my case legally and professionally." },

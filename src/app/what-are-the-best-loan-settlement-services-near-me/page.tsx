@@ -170,7 +170,7 @@ export default function BestLoanSettlementServices() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "AMA Loan Settlement Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2150" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",
@@ -687,7 +687,7 @@ export default function BestLoanSettlementServices() {
               <a href="tel:+918700343611" className="text-xl font-bold text-[#30261C] hover:text-[#D29E0D] transition-colors">
                 +91 8700343611
               </a>
-              <p className="text-[10px] text-gray-400 mt-2 italic">Available 10 AM - 7 PM</p>
+              <p className="text-[10px] text-gray-400 mt-2 italic">Available 10 AM - 7:30 PM</p>
             </div>
           </div>
         </aside>

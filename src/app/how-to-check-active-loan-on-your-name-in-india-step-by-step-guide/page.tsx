@@ -125,8 +125,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2450"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -625,7 +625,7 @@ export default function CheckActiveLoanPage() {
                      ))}
                   </div>
                   <div className="mt-12 bg-[#1a202c] p-8 rounded-3xl text-center text-white shadow-xl">
-                    <div className="text-4xl font-black text-[#D2A02A] mb-4">4.9/5</div>
+                    <div className="text-4xl font-black text-[#D2A02A] mb-4">4.6/5</div>
                     <p className="text-xl font-bold mb-2">Google's Trusted Rating</p>
                     <p className="opacity-70">Based on 4,500+ successful legal consultations across India. Our Sector 57 office is your shield against debt fraud.</p>
                   </div>

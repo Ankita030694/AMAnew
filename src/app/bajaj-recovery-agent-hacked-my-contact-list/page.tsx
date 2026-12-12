@@ -166,7 +166,7 @@ export default function BajajContactHackingGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Data Privacy Legal Protection",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1450" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

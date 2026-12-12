@@ -139,10 +139,10 @@ const jsonLdGraph = {
       brand: { "@type": "Brand", name: "AMA Legal Solutions" },
       aggregateRating: {
         "@type": "AggregateRating",
-        ratingValue: "4.9",
+        ratingValue: "4.6",
         bestRating: "5",
         worstRating: "1",
-        reviewCount: "1380",
+        reviewCount: "166",
       },
       review: [
         {
@@ -184,7 +184,7 @@ const jsonLdGraph = {
         streetAddress: "2493AP, Block G, Sushant Lok 2, Sector 57",
         addressLocality: "Gurugram",
         addressRegion: "Haryana",
-        postalCode: "122001",
+        postalCode: "122011",
         addressCountry: "IN",
       },
       sameAs: [
@@ -483,7 +483,7 @@ export default function SettleLoansAfterFailedDebtConsolidationClient() {
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.9/5 Advocate Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6/5 Advocate Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
                   Over 10,000+ Borrowers Defended
@@ -1383,7 +1383,7 @@ export default function SettleLoansAfterFailedDebtConsolidationClient() {
                 </p>
                 <div className="flex items-center gap-2 mb-1">
                   <Stars />
-                  <span className="font-extrabold text-gray-900 text-sm">4.9 / 5.0</span>
+                  <span className="font-extrabold text-gray-900 text-sm">4.6 / 5.0</span>
                 </div>
                 <p className="text-[11px] text-gray-500 mb-4">
                   Based on 1,380 verified borrower reviews across India

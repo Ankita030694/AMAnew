@@ -205,7 +205,7 @@ export default function AssetRecoveryGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Asset Recovery Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1780" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

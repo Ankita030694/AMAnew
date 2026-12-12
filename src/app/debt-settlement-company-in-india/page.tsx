@@ -128,8 +128,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1540"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -701,7 +701,7 @@ export default function DebtSettlementCompanyPage() {
                   >
                     Call Now
                   </a>
-                  <p className="text-center text-sm text-gray-500 font-medium">Available 10 AM - 7 PM</p>
+                  <p className="text-center text-sm text-gray-500 font-medium">Available 10 AM - 7:30 PM</p>
                 </div>
 
                 {/* Why Us Card */}

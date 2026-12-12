@@ -126,8 +126,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -182,10 +182,10 @@ const organizationSchema = {
     "priceRange": "Rs Rs",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Noida Sector 18",
-      "addressLocality": "Noida",
-      "addressRegion": "Uttar Pradesh",
-      "postalCode": "201301",
+      "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+      "addressLocality": "Gurugram",
+      "addressRegion": "Haryana",
+      "postalCode": "122011",
       "addressCountry": "IN"
     }
 };
@@ -762,7 +762,7 @@ export default function HowToSendNoticePage() {
                     </div>
                     <div className="flex justify-between items-end">
                         <div>
-                            <span className="block text-3xl font-black text-gray-900 tracking-tighter">4.9/5</span>
+                            <span className="block text-3xl font-black text-gray-900 tracking-tighter">4.6/5</span>
                             <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">User Rating</span>
                         </div>
                         <div className="flex gap-1 mb-2">

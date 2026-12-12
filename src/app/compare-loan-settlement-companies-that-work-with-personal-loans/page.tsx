@@ -125,8 +125,8 @@ const reviewSchema = {
   "name": "Loan Settlement Consultation",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2150"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   }
 };
 

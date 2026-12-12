@@ -127,8 +127,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "245"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -237,7 +237,7 @@ export default function RBIRecoveryGuidelinesPage() {
                     <span key={i} className="text-lg">{star}</span>
                   ))}
                 </div>
-                <span className="text-white font-bold text-sm">4.9/5 Rated</span>
+                <span className="text-white font-bold text-sm">4.6/5 Rated</span>
               </div>
               <div className="text-gray-400 text-sm font-medium">
                 (245 Verified Reviews)

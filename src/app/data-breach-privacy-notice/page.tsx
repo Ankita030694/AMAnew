@@ -205,7 +205,7 @@ export default function DataBreachGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Data Privacy Legal Consultation",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1250" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

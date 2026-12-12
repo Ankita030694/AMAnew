@@ -199,18 +199,25 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "LegalService",
-  "name": "AMA Legal Solutions Chennai",
+  "name": "AMA Legal Solutions",
   "image": "https://www.amalegalsolutions.com/city6.svg",
   "description": "Leading law firm in Chennai providing expert legal services in Madras High Court Litigation, Corporate Law, and Real Estate.",
-  "address": { "@type": "PostalAddress", "addressLocality": "Chennai", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
-  "geo": { "@type": "GeoCoordinates", "latitude": "13.0827", "longitude": "80.2707" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+    "addressLocality": "Gurugram",
+    "addressRegion": "Haryana",
+    "postalCode": "122011",
+    "addressCountry": "IN"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": "28.4256874", "longitude": "77.0872075" },
   "url": "https://www.amalegalsolutions.com/locations/chennai",
   "telephone": "+918700343611",
   "priceRange": "$$",
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "20:00" }
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:00", "closes": "19:30" }
   ],
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "195" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
   // Embedding Services directly into the LegalService schema as 'hasOfferCatalog' is typically for Product, but 'areaServed' or 'knowsAbout' works well.
   // Ideally, creating separate Service nodes linked via 'provider' is better for rich results.
 };
@@ -228,8 +235,10 @@ const serviceSchemas = servicesData.map(service => ({
     "description": "Leading law firm in Chennai providing expert legal services.",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Chennai",
-      "addressRegion": "Tamil Nadu",
+      "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+      "addressLocality": "Gurugram",
+      "addressRegion": "Haryana",
+      "postalCode": "122011",
       "addressCountry": "IN"
     },
     "telephone": "+918700343611",
@@ -268,7 +277,7 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/city6.svg",
   "description": "Top-rated legal services in Chennai by AMA Legal Solutions.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "195" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
   "review": [
     { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Karthik Subramanian" }, "reviewBody": "Their expertise in SaaS contracts is unmatched. They drafted our MSA and DPA perfectly for US clients." },
     { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Meera Venkatesh" }, "reviewBody": "We faced a serious issue with CMDA regarding our apartment complex. AMA lawyers handled the writ petition brilliantly." },

@@ -126,8 +126,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1250"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -184,7 +184,7 @@ const organizationSchema = {
       "@type": "PostalAddress",
       "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
       "addressLocality": "Gurugram",
-      "postalCode": "122001",
+      "postalCode": "122011",
       "addressCountry": "IN"
     }
 };

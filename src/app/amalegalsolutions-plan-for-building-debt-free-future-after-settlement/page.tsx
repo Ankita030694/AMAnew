@@ -117,8 +117,8 @@ const reviewSchema = {
   "name": "Amalegalsolutions Plan for Building Debt Free Future After Settlement",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2450"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -496,7 +496,7 @@ export default function DebtFreeFuturePage() {
                       ))}
                    </div>
                    <div className="mt-12 bg-slate-50 p-10 rounded-[2.5rem] text-center border border-gray-100 italic shadow-sm">
-                      <p className="text-[#D2A02A] text-4xl font-black mb-2">4.9/5 Average rating</p>
+                      <p className="text-[#D2A02A] text-4xl font-black mb-2">4.6/5 Average rating</p>
                       <p className="text-xl opacity-70">Based on 1,950+ successful financial reset plans handled in Sector 57 by Anuj Anand Malik.</p>
                    </div>
                 </section>

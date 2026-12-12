@@ -161,7 +161,7 @@ export default function BajajReferenceCallingGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Legal Protection Against Reference Calling Harassment",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1850" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

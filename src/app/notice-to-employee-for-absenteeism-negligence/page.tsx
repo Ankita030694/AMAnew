@@ -160,7 +160,7 @@ export default function AbsenteeismNegligenceGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Workforce Discipline Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1620" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

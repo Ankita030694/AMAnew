@@ -147,8 +147,8 @@ const reviewSchema = {
   "name": "40L Debt Resolution Strategy",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3150"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": reviews.map(r => ({
     "@type": "Review",

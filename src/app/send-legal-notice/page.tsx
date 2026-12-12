@@ -104,7 +104,7 @@ const organizationSchema = {
     "@type": "PostalAddress",
     "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
     "addressLocality": "Gurugram",
-    "postalCode": "122001",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "geo": {
@@ -115,10 +115,10 @@ const organizationSchema = {
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
     "dayOfWeek": [
-      "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"
+      "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
     ],
     "opens": "10:00",
-    "closes": "18:00"
+    "closes": "19:30"
   },
   "sameAs": [
     "https://www.facebook.com/amalegalsolutions/",
@@ -205,10 +205,10 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
+    "ratingValue": "4.6",
     "bestRating": "5",
     "worstRating": "1",
-    "reviewCount": "1540"
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -825,7 +825,7 @@ export default function LegalNoticePage() {
                     </div>
                     <div className="flex justify-between items-center">
                       <span className="text-gray-500 font-medium">Client Satisfaction</span>
-                      <span className="font-black text-green-600">4.9/5</span>
+                      <span className="font-black text-green-600">4.6/5</span>
                     </div>
                   </div>
                 </div>

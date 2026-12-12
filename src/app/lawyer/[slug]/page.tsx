@@ -317,7 +317,7 @@ export default async function LawyerSlugPage({ params }: { params: Promise<{ slu
     "@context": "https://schema.org",
     "@type": "Product",
     "name": `Legal Consultation: ${capitalizedKeyword}`,
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2450" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
   const breadcrumbSchema = {
     "@context": "https://schema.org",

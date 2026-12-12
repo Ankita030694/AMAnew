@@ -85,7 +85,10 @@ const articleSchema = {
   "image": "https://www.amalegalsolutions.com/uttarakhand-legal.svg",
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "Uttarakhand",
+    "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+    "addressLocality": "Gurugram",
+    "addressRegion": "Haryana",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "telephone": "+918700343611",
@@ -120,8 +123,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

@@ -163,9 +163,9 @@ export default function CreditCardDebtSettlementClient() {
         },
         "aggregateRating": {
           "@type": "AggregateRating",
-          "ratingValue": "5.0",
+          "ratingValue": "4.6",
           "bestRating": "5",
-          "reviewCount": "1"
+          "reviewCount": "166"
         },
         "review": {
           "@type": "Review",
@@ -301,7 +301,7 @@ export default function CreditCardDebtSettlementClient() {
               <div className="flex flex-col items-center justify-center p-2 pt-4 md:pt-2">
                 <div className="text-2xl md:text-3xl mb-1.5 text-[#D2A02A]">⭐</div>
                 <div className="text-base md:text-lg font-bold text-gray-900">5-Star Advocate Ratings</div>
-                <p className="text-xs md:text-sm text-gray-600 font-medium mt-0.5">4.7/5 Score Across 25,000+ Matters</p>
+                <p className="text-xs md:text-sm text-gray-600 font-medium mt-0.5">4.6/5 Score Across 25,000+ Matters</p>
               </div>
 
               <div className="flex flex-col items-center justify-center p-2 pt-4 md:pt-2">

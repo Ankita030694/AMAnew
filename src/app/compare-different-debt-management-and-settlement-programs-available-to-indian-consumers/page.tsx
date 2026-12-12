@@ -163,7 +163,7 @@ export default function DebtComparisonGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Debt Relief Comparison Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2150" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       { "@type": "Review", "author": { "@type": "Person", "name": "Amit Sharma" }, "reviewBody": "The comparison between DMP and Settlement was eye-opening. I chose settlement and AMA helped me get a 65% waiver." },
       { "@type": "Review", "author": { "@type": "Person", "name": "Priya Iyer" }, "reviewBody": "Clear and concise information. Helped me understand why a DMP was better for my specific situation to save my credit score." },

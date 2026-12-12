@@ -122,7 +122,7 @@ export default function RBIRecoveryAgentsGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Legal Protection from Recovery Agent Harassment",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1940" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

@@ -82,8 +82,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1250"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -189,7 +189,7 @@ export default function LoanSettlementFormatPage() {
                 {"★★★★★"}
               </div>
               <p className="text-sm md:text-xl text-gray-300 font-medium tracking-wide">
-                4.9/5 Average Rating | 1,250+ Successful Drafts Issued
+                4.6/5 Average Rating | 1,250+ Successful Drafts Issued
               </p>
             </div>
           </div>

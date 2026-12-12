@@ -90,8 +90,8 @@ export default function RWALawyerPage() {
     "description": "Expert legal services for Resident Welfare Associations in Delhi NCR.",
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "2"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

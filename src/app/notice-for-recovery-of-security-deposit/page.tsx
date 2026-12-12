@@ -160,8 +160,8 @@ export default function SecurityDepositRecoveryGuide() {
     "name": "Security Deposit Recovery Legal Service",
     "aggregateRating": { 
       "@type": "AggregateRating", 
-      "ratingValue": "4.9", 
-      "reviewCount": "1240" 
+      "ratingValue": "4.6", 
+      "reviewCount": "166" 
     },
     "review": [
       {

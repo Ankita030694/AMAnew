@@ -160,7 +160,7 @@ export default function BreachOfContractGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Contractual Dispute Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1920" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

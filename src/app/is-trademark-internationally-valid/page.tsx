@@ -325,7 +325,7 @@ export default function InternationalTrademarkPage() {
     "name": "International Trademark Services",
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
+      "ratingValue": "4.6",
       "reviewCount": reviews.length + 835
     },
     "review": reviews.map(rev => ({
@@ -521,7 +521,7 @@ export default function InternationalTrademarkPage() {
                   <a href="tel:+918700343611" className="block w-full bg-[#D2A02A] text-white text-center py-4 rounded-xl font-bold text-lg hover:bg-[#b88a22] transition-colors shadow-md mb-4">
                     Call Now
                   </a>
-                  <p className="text-center text-xs text-gray-500 font-medium tracking-tight">Available 10 AM - 7 PM IST</p>
+                  <p className="text-center text-xs text-gray-500 font-medium tracking-tight">Available 10 AM - 7:30 PM IST</p>
                 </div>
 
                 {/* Related Links */}

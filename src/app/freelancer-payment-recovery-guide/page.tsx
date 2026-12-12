@@ -115,7 +115,7 @@ export default function FreelancerPaymentRecoveryGuidePage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Freelancer Payment Recovery Advisory",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1940" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

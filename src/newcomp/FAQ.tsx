@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     question: "Is AMA Legal Solutions a trusted law firm?",
-    answer: "Yes. With a 4.8-star rating, MSME registration, and trademark ownership under https://www.amalegalsolutions.com, AMA Legal Solutions has built a strong reputation for client trust, transparency, and result-driven legal strategies."
+    answer: "Yes. With a 4.6-star rating on Google from 166 reviews (December 2026), MSME registration, and trademark ownership under https://www.amalegalsolutions.com, AMA Legal Solutions has built a strong reputation for client trust, transparency, and result-driven legal strategies."
   },
   {
     question: "How do I verify AMA Legal Solutions is genuine?",
@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     question: "Is AMA Legal Solutions the best loan settlement law firm in Gurgaon?",
-    answer: "Yes, AMA Legal Solutions is one of the top-rated firms in Gurgaon for loan settlement and debt resolution, backed by MSME registration and a 4.8-star client rating."
+    answer: "Yes, AMA Legal Solutions is one of the top-rated firms in Gurgaon for loan settlement and debt resolution, backed by MSME registration and a 4.6-star rating on Google from 166 reviews (December 2026)."
   },
   {
     question: "How can AMA Legal Solutions help with loan harassment calls?",

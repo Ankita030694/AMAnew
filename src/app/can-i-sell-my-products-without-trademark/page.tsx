@@ -153,8 +153,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1540"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": reviews.map(r => ({
     "@type": "Review",
@@ -604,7 +604,7 @@ export default function SellWithoutTrademarkPage() {
                       ))}
                    </div>
                    <div className="mt-8 text-center">
-                      <p className="text-sm text-gray-500">Overall Rating: <span className="font-bold text-gray-900">4.9/5</span> based on 1540+ reviews</p>
+                      <p className="text-sm text-gray-500">Overall Rating: <span className="font-bold text-gray-900">4.6/5</span> based on 166 Google reviews</p>
                    </div>
                 </section>
 

@@ -125,8 +125,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -1017,7 +1017,7 @@ export default function DebtConsolidationPage() {
                   ))}
                   <div className="w-10 h-10 rounded-full border-2 border-white bg-[#D2A02A] flex items-center justify-center text-[10px] font-bold text-white">+5k</div>
                 </div>
-                <p className="text-white text-xs font-bold mb-2">Google Rating: 4.9/5.0</p>
+                <p className="text-white text-xs font-bold mb-2">Google Rating: 4.6/5.0</p>
                 <div className="flex justify-center gap-1">
                   {[1,2,3,4,5].map(i => <span key={i} className="text-[#D2A02A]">★</span>)}
                 </div>

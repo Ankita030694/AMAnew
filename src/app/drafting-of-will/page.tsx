@@ -118,8 +118,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -582,7 +582,7 @@ export default function DraftingOfWillPage() {
                   <div className="mt-8 text-center">
                     <p className="text-sm text-gray-500 flex items-center justify-center gap-2">
                       <span className="flex text-[#D2A02A]">★★★★★</span>
-                      Average 4.9/5 based on 850+ reviews
+                      Average 4.6/5 based on 166 Google reviews
                     </p>
                   </div>
                 </section>

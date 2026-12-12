@@ -265,8 +265,8 @@ export default function StudentAndGraduateLoanSettlement() {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "420"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

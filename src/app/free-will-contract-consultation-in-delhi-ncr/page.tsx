@@ -124,8 +124,8 @@ const aggregateRatingSchema = {
   "image": "https://www.amalegalsolutions.com/anujbhiya.png",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "5",
-    "reviewCount": "3"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": reviews.map(review => ({
     "@type": "Review",

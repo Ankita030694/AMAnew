@@ -161,7 +161,7 @@ export default function ChequeBounceGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Cheque Bounce Legal Recovery Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2450" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

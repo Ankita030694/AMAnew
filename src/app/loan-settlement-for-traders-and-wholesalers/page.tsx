@@ -251,8 +251,8 @@ export default function TradersWholesalersLoanSettlement() {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "210"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

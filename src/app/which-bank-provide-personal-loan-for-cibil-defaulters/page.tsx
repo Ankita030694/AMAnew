@@ -120,8 +120,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "2450"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -767,7 +767,7 @@ export default function CibilDefaulterLoanPage() {
                             <span key={star} className="text-[#D2A02A] text-xl">★</span>
                         ))}
                     </div>
-                    <p className="text-2xl font-black text-gray-900 mb-1">4.9/5</p>
+                    <p className="text-2xl font-black text-gray-900 mb-1">4.6/5</p>
                     <p className="text-[10px] text-gray-400 font-light italic leading-tight">Based on 1.8k verified customer reviews across India.</p>
               </div>
             </div>

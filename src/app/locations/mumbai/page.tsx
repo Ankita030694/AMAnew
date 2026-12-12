@@ -51,7 +51,7 @@ const faqs = [
   },
   {
     question: "Do you provide online legal consultation?",
-    answer: "Yes, we understand the fast-paced life of Mumbai where traffic can be a major hurdle. We offer high-definition video consultations via Zoom or Google Meet for clients who cannot visit our offices physically, ensuring you get timely legal advice from the comfort of your home or office."
+    answer: "Yes, we understand the fast-paced life of Mumbai where traffic can be a major hurdle. We offer high-definition video consultations via Zoom or Google Meet for clients who cannot visit our Gurugram office, ensuring you get timely legal advice from the comfort of your home or office."
   }
 ];
 
@@ -85,7 +85,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "LegalService",
-  "name": "AMA Legal Solutions Mumbai",
+  "name": "AMA Legal Solutions",
   "founder": {
     "@type": "Person",
     "name": "Anuj Anand Malik",
@@ -95,14 +95,16 @@ const articleSchema = {
   "description": "Leading law firm in Mumbai providing expert legal services in Corporate Law, Media Law, Real Estate, and Litigation.",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
+    "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+    "addressLocality": "Gurugram",
+    "addressRegion": "Haryana",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": "19.0760",
-    "longitude": "72.8777"
+    "latitude": "28.4256874",
+    "longitude": "77.0872075"
   },
   "url": "https://www.amalegalsolutions.com/locations/mumbai",
   "telephone": "+918700343611",
@@ -116,16 +118,17 @@ const articleSchema = {
         "Wednesday",
         "Thursday",
         "Friday",
-        "Saturday"
+        "Saturday",
+        "Sunday"
       ],
-      "opens": "09:00",
-      "closes": "20:00"
+      "opens": "10:00",
+      "closes": "19:30"
     }
   ],
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "450"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   }
 };
 
@@ -156,8 +159,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "450"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

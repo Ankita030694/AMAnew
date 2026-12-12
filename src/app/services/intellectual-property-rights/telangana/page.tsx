@@ -747,7 +747,7 @@ const TelanganaIPRPage = () => {
                         ))}
                       </div>
                       <span className="ml-2 text-gray-600 font-medium">
-                        4.9/5 based on client reviews
+                        4.6/5 based on client reviews
                       </span>
                     </div>
                     <blockquote className="text-xl text-gray-700 italic mb-6">

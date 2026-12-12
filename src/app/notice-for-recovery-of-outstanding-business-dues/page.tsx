@@ -216,7 +216,7 @@ export default function BusinessDuesRecovery() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Business Debt Recovery Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2150" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

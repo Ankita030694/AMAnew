@@ -131,8 +131,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2150"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -250,7 +250,7 @@ export default function HomeLoanEligibilityPage() {
                 {"★★★★★"}
               </div>
               <p className="text-sm md:text-lg text-gray-300 font-medium tracking-wide bg-white/5 px-4 py-1 rounded-full backdrop-blur-sm border border-white/10">
-                4.9/5 based on 2,150+ verified legal case reviews
+                4.6/5 based on 2,150+ verified legal case reviews
               </p>
             </div>
           </div>

@@ -166,10 +166,10 @@ const jsonLdGraph = {
       brand: { "@type": "Brand", name: "AMA Legal Solutions" },
       aggregateRating: {
         "@type": "AggregateRating",
-        ratingValue: "4.9",
+        ratingValue: "4.6",
         bestRating: "5",
         worstRating: "1",
-        reviewCount: "1480",
+        reviewCount: "166",
       },
       review: clientReviews.map((r) => ({
         "@type": "Review",
@@ -199,7 +199,7 @@ const jsonLdGraph = {
         streetAddress: "2493AP, Block G, Sushant Lok 2, Sector 57",
         addressLocality: "Gurugram",
         addressRegion: "Haryana",
-        postalCode: "122001",
+        postalCode: "122011",
         addressCountry: "IN",
       },
       sameAs: [
@@ -1243,8 +1243,8 @@ export default function SettleLoansRepaymentCapacityClient() {
                     </div>
                     <div className="flex items-center gap-2 bg-white px-4 py-2 rounded-xl border border-gray-200 shadow-sm">
                       <Stars count={5} />
-                      <span className="font-extrabold text-gray-900 text-sm">4.9 / 5.0</span>
-                      <span className="text-xs text-gray-500">(1,480+ Reviews)</span>
+                      <span className="font-extrabold text-gray-900 text-sm">4.6 / 5.0</span>
+                      <span className="text-xs text-gray-500">(166 Google Reviews)</span>
                     </div>
                   </div>
 

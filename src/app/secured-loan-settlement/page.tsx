@@ -148,8 +148,8 @@ export default function SecuredLoanSettlementPage() {
     "name": "Secured Loan Settlement Services",
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "2150"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     }
   };
 
@@ -174,8 +174,8 @@ export default function SecuredLoanSettlementPage() {
                   </svg>
                 ))}
               </div>
-              <span className="text-xs md:text-sm font-bold tracking-wider">4.9/5 RATING</span>
-              <span className="text-gray-300 text-[10px] md:text-xs">Based on 2,150+ Reviews</span>
+              <span className="text-xs md:text-sm font-bold tracking-wider">4.6/5 RATING</span>
+              <span className="text-gray-300 text-[10px] md:text-xs">Based on 166 Google Reviews</span>
             </div>
 
             <h1 className="text-3xl md:text-6xl font-bold mb-6 leading-tight mt-10">

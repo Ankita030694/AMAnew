@@ -125,8 +125,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -545,7 +545,7 @@ export default function TrademarkClass35Page() {
                    </div>
                    <div className="mt-12 text-center">
                      <div className="inline-flex items-center gap-3 bg-[#D2A02A]/10 px-8 py-3 rounded-full border border-[#D2A02A]/20">
-                        <span className="text-[#D2A02A] font-bold text-xl">4.9/5</span>
+                        <span className="text-[#D2A02A] font-bold text-xl">4.6/5</span>
                         <span className="text-gray-500">Based on 1,850+ Trademark Registrations</span>
                      </div>
                    </div>

@@ -153,8 +153,8 @@ const reviewSchema = {
   "name": "Debt Resolution Services in India",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1950"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -661,7 +661,7 @@ export default function DebtResolutionPage() {
                         </svg>
                       ))}
                    </div>
-                   <p className="text-3xl font-extrabold text-gray-900 mb-2">4.9 / 5.0</p>
+                   <p className="text-3xl font-extrabold text-gray-900 mb-2">4.6 / 5.0</p>
                    <p className="text-sm font-bold text-gray-500 uppercase tracking-widest mb-4">Market Leading Rating</p>
                    <p className="text-gray-600 text-sm leading-relaxed italic mb-6">"Ranked #1 for legal debt settlement expertise in India based on client satisfaction surveys 2024."</p>
                    <div className="h-1 w-12 bg-[#D2A02A] mx-auto rounded-full"></div>
@@ -680,7 +680,7 @@ export default function DebtResolutionPage() {
                   >
                     Call Lawyer Now
                   </a>
-                  <p className="text-center text-xs text-gray-500 font-medium">Confidential & Legal. Mon-Sat (10:00-19:00)</p>
+                  <p className="text-center text-xs text-gray-500 font-medium">Confidential & Legal. Mon-Sun (10:00-19:30)</p>
                 </div>
 
                 {/* Related Links */}

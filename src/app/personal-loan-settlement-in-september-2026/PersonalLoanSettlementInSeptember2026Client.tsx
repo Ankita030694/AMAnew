@@ -156,10 +156,10 @@ const jsonLdGraph = {
       brand: { "@type": "Brand", name: "AMA Legal Solutions" },
       aggregateRating: {
         "@type": "AggregateRating",
-        ratingValue: "4.9",
+        ratingValue: "4.6",
         bestRating: "5",
         worstRating: "1",
-        reviewCount: "1420",
+        reviewCount: "166",
       },
       review: clientReviews.map((rev) => ({
         "@type": "Review",
@@ -186,7 +186,7 @@ const jsonLdGraph = {
         streetAddress: "2493AP, Block G, Sushant Lok 2, Sector 57",
         addressLocality: "Gurugram",
         addressRegion: "Haryana",
-        postalCode: "122001",
+        postalCode: "122011",
         addressCountry: "IN",
       },
       sameAs: [
@@ -1269,7 +1269,7 @@ export default function PersonalLoanSettlementInSeptember2026Client() {
                   <span className="font-extrabold text-gray-900 text-sm">5.0 / 5.0</span>
                 </div>
                 <p className="text-[11px] text-gray-500 mb-4">
-                  Based on 1,420 verified client reviews across India
+                  Based on 166 Google reviews across India
                 </p>
 
                 <div className="space-y-4">

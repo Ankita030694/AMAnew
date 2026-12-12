@@ -77,8 +77,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "215"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -582,7 +582,7 @@ export default function LoanSettlementMadadPage() {
                 <h3 className="text-lg font-bold mb-4">Why Choose AMA Legal?</h3>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-center">✓ 15,000+ Cases Handled</li>
-                  <li className="flex items-center">✓ 4.9/5 Average Rating</li>
+                  <li className="flex items-center">✓ 4.6/5 Average Rating</li>
                   <li className="flex items-center">✓ Stop Harassment Instantly</li>
                   <li className="flex items-center">✓ Legally Binding Settlements</li>
                 </ul>

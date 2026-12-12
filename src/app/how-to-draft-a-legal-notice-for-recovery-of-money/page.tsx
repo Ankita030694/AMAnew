@@ -114,7 +114,7 @@ export default function HowToDraftALegalNoticePage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Legal Notice Recovery Consultation Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2180" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

@@ -119,8 +119,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2150"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -235,7 +235,7 @@ export default function OTSPage() {
           <div className="relative z-20 container mx-auto px-4 py-20 md:py-36 text-center">
             <div className="flex items-center justify-center gap-2 mb-4 bg-white/10 backdrop-blur-sm w-fit mx-auto px-4 py-1.5 rounded-full border border-white/20">
               <div className="flex text-[#D2A02A] text-sm">★★★★★</div>
-              <span className="text-xs font-bold tracking-widest uppercase text-white/90">4.9/5 Rating (2,150+ Reviews)</span>
+              <span className="text-xs font-bold tracking-widest uppercase text-white/90">4.6/5 Rating (166 Google Reviews)</span>
             </div>
             <h1 className="text-3xl md:text-7xl font-bold mb-6 leading-tight mt-10 tracking-tight">
               What is <span className="text-[#D2A02A]">One Time Settlement (OTS)</span>?
@@ -732,7 +732,7 @@ export default function OTSPage() {
                       <div className="flex text-[#D2A02A] text-4xl">
                         {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
                       </div>
-                      <span className="text-4xl font-black text-gray-900">4.9/5</span>
+                      <span className="text-4xl font-black text-gray-900">4.6/5</span>
                     </div>
                     <p className="text-gray-500 font-medium uppercase tracking-[0.2em] text-sm">Verified Rating Based on 2,150+ OTS Cases</p>
                   </div>

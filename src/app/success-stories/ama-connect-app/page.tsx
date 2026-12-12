@@ -75,7 +75,7 @@ export default function AppSuccessPage() {
                 <h2 className="text-2xl md:text-4xl font-bold mb-4">A Multi-Award Winning Experience</h2>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-4 md:mt-8">
                     <div className="text-center">
-                        <div className="text-3xl md:text-5xl font-bold text-[#D2A02A]">4.8/5</div>
+                        <div className="text-3xl md:text-5xl font-bold text-[#D2A02A]">4.6/5</div>
                         <div className="text-xs md:text-sm uppercase tracking-widest opacity-70 mt-2">App Rating</div>
                     </div>
                     <div className="text-center">

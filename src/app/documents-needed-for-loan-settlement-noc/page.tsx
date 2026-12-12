@@ -139,8 +139,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "5200"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -539,7 +539,7 @@ export default function LoanSettlementDocsPage() {
                         <p className="text-xs text-gray-500 uppercase tracking-widest mt-1">Verified Documentation Success Stories</p>
                       </div>
                       <div className="bg-[#D2A02A] text-white px-4 py-2 rounded-lg flex items-center gap-2">
-                        <span className="font-bold text-lg">4.9/5</span>
+                        <span className="font-bold text-lg">4.6/5</span>
                         <div className="flex">
                           {[1, 2, 3, 4, 5].map((s) => (
                             <svg key={s} className="w-4 h-4 fill-current" viewBox="0 0 20 20">
@@ -547,7 +547,7 @@ export default function LoanSettlementDocsPage() {
                             </svg>
                           ))}
                         </div>
-                        <span className="text-[10px] uppercase font-bold">(5000+ Reviews)</span>
+                        <span className="text-[10px] uppercase font-bold">(166 Google Reviews)</span>
                       </div>
                    </div>
 

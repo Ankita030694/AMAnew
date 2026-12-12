@@ -116,8 +116,8 @@ const reviewSchema = {
   "name": "Debt Restructuring & Settlement Services",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "840"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -606,7 +606,7 @@ export default function DebtSpecialistPage() {
                         </svg>
                       ))}
                    </div>
-                   <p className="text-3xl font-extrabold text-gray-900 mb-2">4.9 / 5.0</p>
+                   <p className="text-3xl font-extrabold text-gray-900 mb-2">4.6 / 5.0</p>
                    <p className="text-sm font-bold text-gray-500 uppercase tracking-widest mb-4">Official Rating</p>
                    <p className="text-gray-600 text-sm leading-relaxed italic mb-6">"Verified reviews from 840+ clients for expert debt restructuring."</p>
                    <div className="h-1 w-12 bg-[#D2A02A] mx-auto rounded-full"></div>

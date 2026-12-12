@@ -126,8 +126,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1240"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -182,10 +182,10 @@ const organizationSchema = {
     "priceRange": "Rs Rs",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Mohali Phase 7",
-      "addressLocality": "Mohali",
-      "addressRegion": "Punjab",
-      "postalCode": "160062",
+      "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+      "addressLocality": "Gurugram",
+      "addressRegion": "Haryana",
+      "postalCode": "122011",
       "addressCountry": "IN"
     }
 };

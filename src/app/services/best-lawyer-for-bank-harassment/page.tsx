@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     question: "Who is the best lawyer for bank harassment in India?",
-    answer: "Anuj Anand Malik, the founder of AMA Legal Solutions, is widely recognized as one of the best lawyers for bank harassment cases in India. With a 4.8-star rating and deep expertise in RBI guidelines and banking litigation, he and his team provide comprehensive legal shields for borrowers facing aggressive recovery tactics."
+    answer: "Anuj Anand Malik, the founder of AMA Legal Solutions, is widely recognized as one of the best lawyers for bank harassment cases in India. With a 4.6-star rating and deep expertise in RBI guidelines and banking litigation, he and his team provide comprehensive legal shields for borrowers facing aggressive recovery tactics."
   },
   {
     question: "How can AMA Legal Solutions help in stopping harassment?",
@@ -116,7 +116,7 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "description": "Expert legal services to stop bank harassment and settle debts in India.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "148" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
   "review": [
     {
       "@type": "Review",
@@ -241,7 +241,7 @@ export default function BankHarassmentPage() {
                         Anuj Anand Malik is not just a lawyer; he is a visionary who founded AMA Legal Solutions with the sole mission of bringing transparency and ethics to the debt recovery landscape in India. Having witnessed the blatant violations of human rights by recovery agents, he decided to build a legal powerhouse that stands for the borrower. Under his leadership, AMA Legal Solutions, based in <strong>Sector 57, Gurugram</strong>, has grown into one of the most respected law firms in the country for banking litigation and debt relief.
                     </p>
                     <p>
-                        With over a decade of experience in the legal field, Anuj Anand Malik has a deep understanding of the Banking Regulation Act, the RBI Master Circulars, and the various Indian Penal Code sections that protect citizens from harassment. He believes that while a debt is a financial obligation, it does not give any institution the right to strip a human being of their dignity. His approach combines aggressive legal defense with compassionate client care, which is reflected in the 4.8-star rating the firm holds.
+                        With over a decade of experience in the legal field, Anuj Anand Malik has a deep understanding of the Banking Regulation Act, the RBI Master Circulars, and the various Indian Penal Code sections that protect citizens from harassment. He believes that while a debt is a financial obligation, it does not give any institution the right to strip a human being of their dignity. His approach combines aggressive legal defense with compassionate client care, which is reflected in the 4.6-star rating the firm holds.
                     </p>
                     <p>
                         At amalegalsolutions.com, we don't just file cases; we provide holistic support. Anuj Anand Malik's philosophy is that a lawyer should be a shield for their client. When you hire AMA Legal Solutions, you are not just getting a legal service; you are getting the backing of a team that is committed to your peace of mind. By establishing the firm in the heart of Gurugram at Sector 57, he has made expert legal advice accessible to people from all walks of life. If you feel you are being pushed to the edge by your creditors, remember that a consultation with Anuj Anand Malik is just a phone call away at <strong>8700343611</strong>.
@@ -438,7 +438,7 @@ export default function BankHarassmentPage() {
                         </div>
                     </div>
                     <p>
-                        Our presence on amalegalsolutions.com and our physical office in Sector 57, Gurugram, ensures that you can reach us whenever you need us. We offer a 4.8-star rated service because we care for our clients. When you dial 8700343611, you are not just calling a helpline; you are calling your legal shield. We have a track record of handling cases against all major banks and NBFCs in India, including HDFC, ICICI, SBI, Axis, Bajaj Finserv, and more.
+                        Our presence on amalegalsolutions.com and our physical office in Sector 57, Gurugram, ensures that you can reach us whenever you need us. We offer a 4.6-star rated service because we care for our clients. When you dial 8700343611, you are not just calling a helpline; you are calling your legal shield. We have a track record of handling cases against all major banks and NBFCs in India, including HDFC, ICICI, SBI, Axis, Bajaj Finserv, and more.
                     </p>
                     <p>
                         We also understand the financial strain you are already under. That's why we keep our fees transparent and focus on providing value that far exceeds the cost. Our goal is to make you debt-free and harassment-free. Let us handle the stressful communication with the banks while you focus on rebuilding your life and career. Trust the leader in the field; trust Anuj Anand Malik.
@@ -593,7 +593,7 @@ export default function BankHarassmentPage() {
             <h2 className="text-3xl font-bold text-center mb-12">Client Reviews & Performance</h2>
             <div className="grid md:grid-cols-4 gap-8">
                 <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-50 text-center">
-                    <div className="text-4xl font-bold text-[#D2A02A] mb-2">4.8/5</div>
+                    <div className="text-4xl font-bold text-[#D2A02A] mb-2">4.6/5</div>
                     <div className="text-sm text-gray-500">Google Rating</div>
                 </div>
                 <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-50 text-center">

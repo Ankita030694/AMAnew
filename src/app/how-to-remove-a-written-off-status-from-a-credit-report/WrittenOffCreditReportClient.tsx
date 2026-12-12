@@ -131,10 +131,10 @@ const jsonLdGraph = {
       brand: { "@type": "Brand", name: "AMA Legal Solutions" },
       aggregateRating: {
         "@type": "AggregateRating",
-        ratingValue: "4.9",
+        ratingValue: "4.6",
         bestRating: "5",
         worstRating: "1",
-        reviewCount: "1243",
+        reviewCount: "166",
       },
       review: [
         {
@@ -168,7 +168,7 @@ const jsonLdGraph = {
         streetAddress: "2493AP, Block G, Sushant Lok 2, Sector 57",
         addressLocality: "Gurugram",
         addressRegion: "Haryana",
-        postalCode: "122001",
+        postalCode: "122011",
         addressCountry: "IN",
       },
       sameAs: [
@@ -1009,7 +1009,7 @@ export default function WrittenOffCreditReportClient() {
                   <Stars />
                   <span className="font-extrabold text-gray-900">4.9</span>
                 </div>
-                <p className="text-xs text-gray-500 mb-4">Based on 1,243 verified client reviews</p>
+                <p className="text-xs text-gray-500 mb-4">Based on 166 Google reviews</p>
                 <div className="space-y-4">
                   {[
                     { name: "Deepak Sharma", text: "Advocate Anuj helped me get the written-off tag removed from CIBIL in 45 days. Absolutely professional and result-oriented." },

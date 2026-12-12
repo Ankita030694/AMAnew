@@ -139,8 +139,8 @@ const reviewSchema = {
   "name": "Bank Loan Settlement Advisory",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1500"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -626,7 +626,7 @@ export default function BankLoanSettlementRulesPage() {
               
               <div className="bg-[#1a202c] p-6 rounded-xl shadow-sm text-white">
                 <h3 className="text-xl font-bold mb-4">Call Our Helpline</h3>
-                <p className="text-gray-400 text-sm mb-6">Available 10 AM - 7 PM</p>
+                <p className="text-gray-400 text-sm mb-6">Available 10 AM - 7:30 PM</p>
                 <a href="tel:+918700343611" className="text-2xl font-bold text-[#D2A02A] block mb-2">+91 8700343611</a>
                 <p className="text-xs text-gray-500">Professional Legal Support for Debt Relief</p>
               </div>

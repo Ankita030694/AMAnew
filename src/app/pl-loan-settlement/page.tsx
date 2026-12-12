@@ -122,7 +122,7 @@ const legalServiceSchema = {
     "streetAddress": "Sector 57",
     "addressLocality": "Gurugram",
     "addressRegion": "Haryana",
-    "postalCode": "122003",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "priceRange": "$$"

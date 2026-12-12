@@ -118,8 +118,8 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/newAssets/bhiya.png",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "5",
-    "reviewCount": "2"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": reviews.map(review => ({
     "@type": "Review",

@@ -125,8 +125,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2250"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -719,7 +719,7 @@ export default function TrademarkClass45Page() {
                    </div>
                    <div className="mt-12 text-center">
                      <div className="inline-flex items-center gap-4 bg-slate-900 px-10 py-4 rounded-full border border-white/10 shadow-lg">
-                        <span className="text-[#D2A02A] font-black text-2xl uppercase tracking-widest">4.9/5 Average rating</span>
+                        <span className="text-[#D2A02A] font-black text-2xl uppercase tracking-widest">4.6/5 Average rating</span>
                         <div className="w-px h-8 bg-white/20"></div>
                         <span className="text-white text-sm opacity-80 font-medium italic">Based on 2,250+ Successful registrations in sector 57</span>
                      </div>
@@ -847,7 +847,7 @@ export default function TrademarkClass45Page() {
                    <p className="text-gray-600 text-[12px] leading-snug">Sector 57, Sushant Lok 2, Gurugram, Haryana</p>
                    <div className="mt-4 flex items-center gap-2">
                      <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
-                     <span className="text-[11px] text-green-700 font-bold">Office Open 10AM - 7PM</span>
+                     <span className="text-[11px] text-green-700 font-bold">Office Open 10AM - 7:30PM</span>
                    </div>
                 </div>
             </div>

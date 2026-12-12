@@ -126,7 +126,7 @@ const reviewSchema = {
   "name": "Trademark Registration Consultation",
   "description": "Expert legal consultation for trademark filing, search, and litigation.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2150" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
   "review": [
     {
       "@type": "Review",

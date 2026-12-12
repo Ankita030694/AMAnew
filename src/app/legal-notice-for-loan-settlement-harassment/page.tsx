@@ -121,8 +121,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2150"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -686,7 +686,7 @@ export default function LoanHarassmentPage() {
                   <a href="tel:8700343611" className="block w-full bg-[#D2A02A] text-white text-center py-4 rounded-xl font-bold text-lg hover:bg-[#b88a22] transition-colors relative z-10 shadow-lg">
                     Dial 8700343611
                   </a>
-                  <p className="text-center mt-4 text-xs text-gray-500 font-medium">Available 10 AM - 7 PM</p>
+                  <p className="text-center mt-4 text-xs text-gray-500 font-medium">Available 10 AM - 7:30 PM</p>
                </div>
 
                {/* Location Card */}

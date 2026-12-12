@@ -118,7 +118,7 @@ export default function BorrowerRightsGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Borrower Rights Legal Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1520" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

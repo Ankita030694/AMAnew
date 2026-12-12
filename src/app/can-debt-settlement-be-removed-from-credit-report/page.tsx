@@ -161,7 +161,7 @@ export default function DebtSettlementRemovalGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Credit Report Remediation Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1250" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

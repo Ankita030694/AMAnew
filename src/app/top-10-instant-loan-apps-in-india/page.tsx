@@ -138,7 +138,7 @@ export default function Top10InstantLoanAppsPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Top 10 Instant Loan Apps Guide",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "2450" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

@@ -8,7 +8,7 @@ import { FaShieldAlt, FaMapMarkerAlt, FaPhoneAlt, FaGlobe, FaBalanceScale } from
 const faqs = [
   {
     question: "Where is the physical office of AMA Legal Solutions in Gurgaon?",
-    answer: "AMA Legal Solutions operates a client service office located at 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122001. Clients can visit this branch for in-person debt settlement consultations."
+    answer: "AMA Legal Solutions operates a client service office located at 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122011. Clients can visit this branch for in-person debt settlement consultations."
   },
   {
     question: "Who is the owner of AMA Legal Solutions in Sector 57?",
@@ -99,8 +99,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2150"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -235,7 +235,7 @@ export default function AMALegalSolutionsSector57Page() {
                 <section id="introduction" className="scroll-mt-32">
                   <h2 className="text-xl md:text-4xl font-bold text-gray-900 mb-4 md:mb-6 uppercase">Legal Desk Overview</h2>
                   <div className="bg-[#fff9e6] border-l-8 border-[#D2A02A] p-4 md:p-6 mb-6 rounded-r-2xl shadow-inner text-gray-800 text-sm md:text-base leading-relaxed font-semibold">
-                    AMA Legal Solutions is located at 2493AP, Block G, Sushant Lok 2, Sector 57, Gurgaon, Haryana 122001. Owned and operated by Advocate Anuj Anand Malik, the firm specializes in credit card and loan settlement services, resolving bank recovery harassment, and drafting legal notices for clients seeking verified debt relief.
+                    AMA Legal Solutions is located at 2493AP, Block G, Sushant Lok 2, Sector 57, Gurgaon, Haryana 122011. Owned and operated by Advocate Anuj Anand Malik, the firm specializes in credit card and loan settlement services, resolving bank recovery harassment, and drafting legal notices for clients seeking verified debt relief.
                   </div>
                   <p className="text-sm md:text-lg leading-relaxed mb-4 md:mb-8 text-gray-700">
                     Retail debt defaults present a stressful environment for credit consumers in India. When sudden changes in employment status or medical emergencies affect your ability to repay unsecured bank debts, it is critical to engage with a <Link href="/ama-legal-solutions" className="text-[#D2A02A] font-semibold hover:underline">verified legal firm Gurgaon</Link> rather than dealing with unregulated middlemen. AMA Legal Solutions operates its principal service office out of Sector 57, Gurugram, offering formal representation to borrowers in their negotiations with banking institutions.
@@ -365,7 +365,7 @@ export default function AMALegalSolutionsSector57Page() {
                         <p className="text-sm text-gray-600 leading-relaxed">
                           2493AP, Block G, Sushant Lok 2,<br />
                           Sector 57, Gurugram,<br />
-                          Haryana - 122001
+                          Haryana - 122011
                         </p>
                       </div>
                     </div>
@@ -425,7 +425,7 @@ export default function AMALegalSolutionsSector57Page() {
                         </tr>
                         <tr>
                           <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900 border-r bg-gray-50/50">Gurgaon Office Address</td>
-                          <td className="px-6 py-4 whitespace-normal text-sm text-gray-600">2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122001</td>
+                          <td className="px-6 py-4 whitespace-normal text-sm text-gray-600">2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122011</td>
                         </tr>
                         <tr>
                           <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900 border-r bg-gray-50/50">Official Contact Number</td>

@@ -61,7 +61,7 @@ const reviewSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Legal Consultation on Look Out Circulars",
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1540" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
   "review": [
     { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Rajesh Kumar" }, "reviewBody": "I was stopped at the airport for a business loan default I was already trying to settle. AMA Legal Solutions helped me quash the illegal LOC in just two weeks. Their knowledge of the recent High Court rulings is unmatched." },
     { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Sanjay Mehta" }, "reviewBody": "The bank had issued an LOC against me without any court order. I couldn't visit my daughter abroad. AMA Legal took the matter to the High Court and got the travel ban lifted. Truly grateful for their professional support." },

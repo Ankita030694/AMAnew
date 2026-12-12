@@ -156,10 +156,10 @@ const jsonLdGraph = {
       brand: { "@type": "Brand", name: "AMA Legal Solutions" },
       aggregateRating: {
         "@type": "AggregateRating",
-        ratingValue: "4.9",
+        ratingValue: "4.6",
         bestRating: "5",
         worstRating: "1",
-        reviewCount: "1680",
+        reviewCount: "166",
       },
       review: clientReviews.map((rev) => ({
         "@type": "Review",
@@ -186,7 +186,7 @@ const jsonLdGraph = {
         streetAddress: "2493AP, Block G, Sushant Lok 2, Sector 57",
         addressLocality: "Gurugram",
         addressRegion: "Haryana",
-        postalCode: "122001",
+        postalCode: "122011",
         addressCountry: "IN",
       },
       sameAs: [

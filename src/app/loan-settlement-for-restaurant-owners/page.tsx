@@ -268,8 +268,8 @@ export default function RestaurantLoanSettlement() {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "184"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

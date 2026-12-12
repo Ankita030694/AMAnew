@@ -133,8 +133,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1250"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -583,7 +583,7 @@ export default function P2PCryptoScamPage() {
                     <p className="text-[10px] text-gray-400 uppercase tracking-[0.3em] font-black mb-4">Central Office</p>
                     <p className="text-sm text-gray-500 leading-relaxed font-bold">
                       <strong>Sector 57</strong>, Gurugram<br />
-                      Haryana 122001, India<br />
+                      Haryana 122011, India<br />
                       <span className="text-[#D2A02A] text-xs">A Global Cyber Law Hub</span>
                     </p>
                   </div>

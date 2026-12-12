@@ -119,7 +119,7 @@ export default function LocationsPage() {
             <div className="bg-white p-6 rounded-2xl border border-[#D2A02A]/10 shadow-sm">
               <h3 className="text-xl font-bold text-[#30261C] mb-2">Mumbai</h3>
               <p className="text-[#30261C]/70 leading-relaxed text-sm">
-                Mumbai is India&apos;s financial capital, and our office here specializes in banking and finance law, SARFAESI proceedings, Debt Recovery Tribunal cases, and corporate insolvency matters before the NCLT Mumbai Bench.
+                Mumbai is India&apos;s financial capital, and our advocates handle Mumbai matters in banking and finance law, SARFAESI proceedings, Debt Recovery Tribunal cases, and corporate insolvency matters before the NCLT Mumbai Bench.
               </p>
               <Link href="/locations/mumbai" className="text-[#D2A02A] font-semibold text-sm mt-3 inline-block hover:underline">
                 Learn More →

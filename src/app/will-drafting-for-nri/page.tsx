@@ -111,8 +111,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "520"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -616,7 +616,7 @@ export default function WillDraftingNRIPage() {
                   <div className="mt-12 text-center p-6 bg-gray-50 rounded-2xl inline-flex items-center gap-4 mx-auto w-full justify-center">
                     <span className="flex text-[#D2A02A] text-2xl">★★★★★</span>
                     <p className="text-gray-900 font-bold text-lg">
-                      Average NRI Rating 4.9/5 based on 520+ Global Reviews
+                      Average NRI Rating 4.6/5 based on 520+ Global Reviews
                     </p>
                   </div>
                 </section>

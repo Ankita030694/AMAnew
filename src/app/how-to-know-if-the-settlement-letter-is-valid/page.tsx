@@ -117,8 +117,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -226,7 +226,7 @@ export default function SettlementLetterValidityPage() {
                   </svg>
                 ))}
               </div>
-              <span className="text-sm font-medium tracking-wide">Rated 4.9/5 by 850+ Clients</span>
+              <span className="text-sm font-medium tracking-wide">Rated 4.6/5 by 850+ Clients</span>
             </div>
 
             <h1 className="text-2xl md:text-6xl font-bold mb-4 md:mb-6 leading-tight mt-0">
@@ -612,7 +612,7 @@ export default function SettlementLetterValidityPage() {
                         </svg>
                       ))}
                     </div>
-                    <span className="font-bold text-gray-900">4.9/5</span>
+                    <span className="font-bold text-gray-900">4.6/5</span>
                   </div>
                   <h4 className="text-sm font-bold text-gray-900 mb-2">Google Verified Reviews</h4>
                   <p className="text-xs text-gray-600 mb-4 font-light italic">"The most transparent legal team in Gurgaon. Verified my settlement within hours."</p>

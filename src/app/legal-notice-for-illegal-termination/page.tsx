@@ -163,7 +163,7 @@ export default function IllegalTerminationGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Illegal Termination Legal Assistance",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2450" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

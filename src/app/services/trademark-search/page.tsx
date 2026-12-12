@@ -126,7 +126,7 @@ const reviewSchema = {
   "name": "Professional Trademark Search Report",
   "description": "Comprehensive attorney-led search report covering all 45 classes, phonetic similarity, and Vienna classification.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1840" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
   "review": [
     {
       "@type": "Review",

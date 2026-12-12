@@ -110,8 +110,8 @@ const reviewSchema = {
   "description": "Professional debt management services to consolidate unsecured liabilities.",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

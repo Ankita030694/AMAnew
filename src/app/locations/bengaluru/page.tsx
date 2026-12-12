@@ -78,7 +78,7 @@ const breadcrumbSchema = {
 const locationSchema = {
   "@context": "https://schema.org",
   "@type": "LegalService",
-  "name": "AMA Legal Solutions Bengaluru",
+  "name": "AMA Legal Solutions",
   "image": "https://www.amalegalsolutions.com/city3.svg",
   "description": "Leading law firm in Bengaluru providing expert legal services in Startup Law, Real Estate, and High Court Litigation.",
   "@id": "https://www.amalegalsolutions.com/locations/bengaluru#organization",
@@ -87,27 +87,29 @@ const locationSchema = {
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Bengaluru",
-    "addressRegion": "Karnataka",
+    "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+    "addressLocality": "Gurugram",
+    "addressRegion": "Haryana",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": "12.9716",
-    "longitude": "77.5946"
+    "latitude": "28.4256874",
+    "longitude": "77.0872075"
   },
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "09:00",
-      "closes": "20:00"
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "10:00",
+      "closes": "19:30"
     }
   ],
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "340"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

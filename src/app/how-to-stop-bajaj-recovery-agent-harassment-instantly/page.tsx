@@ -196,8 +196,8 @@ export default function BajajHarassmentGuide() {
     "name": "Bank Harassment Legal Protection",
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "1250"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {
@@ -819,7 +819,7 @@ export default function BajajHarassmentGuide() {
               <a href="tel:+918700343611" className="text-xl font-bold text-[#30261C] hover:text-[#D29E0D] transition-colors">
                 +91 8700343611
               </a>
-              <p className="text-[10px] text-gray-400 mt-2 italic">Available 10 AM - 7 PM</p>
+              <p className="text-[10px] text-gray-400 mt-2 italic">Available 10 AM - 7:30 PM</p>
             </div>
           </div>
         </aside>

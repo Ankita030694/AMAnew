@@ -104,8 +104,8 @@ const reviewSchema = {
   "name": "Legal Consultation for Recovery Agent Harassment",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   }
 };
 

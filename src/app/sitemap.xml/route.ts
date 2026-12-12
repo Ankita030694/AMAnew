@@ -21,7 +21,14 @@ const BANK_ROUTES_LASTMOD = '2026-08-17';
 const LOK_ADALAT_LASTMOD = '2026-07-14';
 const CREDIT_CARD_BANKS_LASTMOD = '2026-07-04';
 const SUCCESS_STORIES_LASTMOD = '2026-06-17';
-const LAWYER_BY_CITY_LASTMOD = '2026-04-24';
+// City template last changed 2026-12-08 (added the link to the loan settlement agency page)
+const LAWYER_BY_CITY_LASTMOD = '2026-12-08';
+
+// Static pages rewritten after STATIC_ROUTES_LASTMOD. Add a page here on the day its content changes substantially.
+const STATIC_ROUTE_LASTMOD_OVERRIDES: Record<string, string> = {
+  '/loan-settlement': '2026-12-02',
+  '/best-loan-settlement-agencies-in-india': '2026-12-08',
+};
 
 // Reusable slugify function to perfectly match the dynamic route URLs
 const slugify = (text: string) => {
@@ -771,6 +778,8 @@ export async function GET(): Promise<Response> {
       lastModified = latestArticleLastMod
     } else if (route === '/success-stories') {
       lastModified = SUCCESS_STORIES_LASTMOD
+    } else if (STATIC_ROUTE_LASTMOD_OVERRIDES[route]) {
+      lastModified = STATIC_ROUTE_LASTMOD_OVERRIDES[route]
     }
     return {
       url: `${baseUrl}${route}`,

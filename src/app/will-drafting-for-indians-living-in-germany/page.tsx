@@ -97,8 +97,8 @@ const reviewSchema = {
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1420"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

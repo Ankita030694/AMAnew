@@ -153,7 +153,7 @@ export default function RootLayout({
                 "@type": "PostalAddress",
                 "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
                 "addressLocality": "Gurugram",
-                "postalCode": "122001",
+                "postalCode": "122011",
                 "addressCountry": "IN"
               },
               "geo": {
@@ -178,10 +178,11 @@ export default function RootLayout({
                   "Wednesday",
                   "Thursday",
                   "Friday",
-                  "Saturday"
+                  "Saturday",
+                  "Sunday"
                 ],
                 "opens": "10:00",
-                "closes": "18:00"
+                "closes": "19:30"
               },
               "sameAs": [
                 "https://www.facebook.com/amalegalsolutions/",

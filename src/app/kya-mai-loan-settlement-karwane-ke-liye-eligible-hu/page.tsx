@@ -99,8 +99,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "910"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -204,7 +204,7 @@ export default function LoanSettlementEligibilityPage() {
                     </svg>
                   ))}
                 </div>
-                <span className="text-[10px] md:text-sm font-medium tracking-wide">4.9/5 Rating | 910+ Dues Resolved</span>
+                <span className="text-[10px] md:text-sm font-medium tracking-wide">4.6/5 Rating | 910+ Dues Resolved</span>
               </div>
             </div>
 

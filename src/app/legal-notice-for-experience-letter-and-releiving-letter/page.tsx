@@ -219,7 +219,7 @@ export default function ExperienceLetterNotice() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Employment Document Legal Assistance",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1250" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

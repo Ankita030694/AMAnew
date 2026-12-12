@@ -97,8 +97,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1350"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -396,7 +396,7 @@ export default function TenPracticalStepsForDebtSolutionPage() {
                     </div>
                     <div className="flex items-center mt-4 md:mt-0 bg-yellow-50 px-4 py-2 rounded-full">
                       <span className="text-yellow-400 text-2xl tracking-widest">★★★★★</span>
-                      <span className="ml-3 text-sm text-gray-800 font-bold">4.9/5 (1350 Reviews)</span>
+                      <span className="ml-3 text-sm text-gray-800 font-bold">4.6/5 (166 Google Reviews)</span>
                     </div>
                   </div>
                   

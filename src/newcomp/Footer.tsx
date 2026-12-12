@@ -330,7 +330,7 @@ const Footer = () => {
                   <span>2493AP, Block G, Sushant Lok 2, Sector 57</span>,{' '}
                   <span>Gurugram</span>,{' '}
                   <span>Haryana</span>{' '}
-                  <span>122001</span>,{' '}
+                  <span>122011</span>,{' '}
                   <span>India</span>
                 </a>
               </div>

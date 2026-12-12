@@ -141,8 +141,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1540"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": reviews.map(rev => ({
     "@type": "Review",
@@ -441,7 +441,7 @@ export default function BestLawFirmPage() {
                   <div className="mt-8 text-center">
                     <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-gray-200 shadow-sm text-xs font-medium">
                       <span className="flex text-[#D2A02A]">★★★★★</span>
-                      <span className="text-gray-900">4.9/5 based on 1,540+ certified reviews</span>
+                      <span className="text-gray-900">4.6/5 based on 166 Google reviews</span>
                     </div>
                   </div>
                 </section>

@@ -138,8 +138,8 @@ const reviewSchema = {
   "name": "Loan for CIBIL Defaulters Legal Solutions",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "ratingCount": "125"
+    "ratingValue": "4.6",
+    "ratingCount": "166"
   },
   "review": [
     {

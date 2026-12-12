@@ -77,12 +77,15 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "LegalService",
-  "name": "AMA Legal Solutions Mizoram",
+  "name": "AMA Legal Solutions",
   "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
   "description": "Leading law firm in Mizoram specializing in Aizawl Bench Litigation, Customary Law, Border Trade, and Government Contracts.",
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "Mizoram",
+    "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+    "addressLocality": "Gurugram",
+    "addressRegion": "Haryana",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "areaServed": [
@@ -104,16 +107,17 @@ const articleSchema = {
         "Wednesday",
         "Thursday",
         "Friday",
-        "Saturday"
+        "Saturday",
+        "Sunday"
       ],
-      "opens": "09:00",
-      "closes": "18:00"
+      "opens": "10:00",
+      "closes": "19:30"
     }
   ],
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "120"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   }
 };
 
@@ -144,8 +148,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "120"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

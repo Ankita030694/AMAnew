@@ -151,8 +151,8 @@ export default async function BankSlugPage({ params }: { params: any }) {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "1024"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": bankProfile.reviews.map(r => ({
       "@type": "Review",

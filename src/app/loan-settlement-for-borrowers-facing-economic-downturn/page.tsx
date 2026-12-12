@@ -125,8 +125,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1840"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -601,7 +601,7 @@ export default function EconomicDownturnPage() {
                       ))}
                    </div>
                    <div className="mt-8 bg-gray-50 p-6 rounded-2xl text-center border border-gray-100 shadow-sm">
-                      <p className="text-[#D2A02A] text-2xl font-black mb-1">4.9/5 Average Rating</p>
+                      <p className="text-[#D2A02A] text-2xl font-black mb-1">4.6/5 Average Rating</p>
                       <p className="text-sm opacity-60">Based on 2,800+ successful settlements handled by Anuj Anand Malik in Sector 57.</p>
                    </div>
                 </section>
@@ -701,7 +701,7 @@ export default function EconomicDownturnPage() {
                     AMA Legal Solutions<br />
                     2493AP, Block G, Sushant Lok 2<br />
                     Sector 57, Gurugram<br />
-                    Haryana 122001
+                    Haryana 122011
                   </p>
                   <p className="text-sm font-bold">Founded by Anuj Anand Malik</p>
                </div>

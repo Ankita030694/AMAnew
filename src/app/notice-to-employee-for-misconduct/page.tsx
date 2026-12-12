@@ -160,7 +160,7 @@ export default function EmployeeMisconductGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Corporate Disciplinary Legal Support",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1540" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

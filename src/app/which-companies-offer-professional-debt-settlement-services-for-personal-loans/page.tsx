@@ -176,7 +176,7 @@ export default function DebtSettlementCompanies() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Debt Settlement Professional Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "2450" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

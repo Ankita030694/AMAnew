@@ -55,7 +55,7 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
   "description": "Expert legal consultancy services across India, specializing in loan settlement, IPR, and civil litigation.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2450" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
   "review": [
     { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Vikram Singh" }, "reviewBody": "AMA Legal Solutions truly is the most trusted legal advisor I have found online. Their app is a game changer for getting quick legal advice." },
     { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Ananya Sharma" }, "reviewBody": "Excellent professionalism and very deep knowledge of trademark laws. They helped me secure my brand name within months." }
@@ -589,7 +589,7 @@ export default function GooglesTrustedLegalAdvisorPage() {
                   </div>
                   <div className="mt-12 text-center p-10 bg-[#fffdf4] rounded-[2.5rem] border-2 border-dashed border-[#D2A02A] max-w-3xl mx-auto shadow-sm">
                     <p className="text-gray-900 font-bold text-xl md:text-2xl leading-tight">
-                        Rated 4.9/5 based on 2,450+ Google and Direct Reviews
+                        Rated 4.6/5 based on 166 Google Reviews
                     </p>
                   </div>
                 </section>

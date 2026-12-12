@@ -138,8 +138,8 @@ const reviewSchema = {
   "name": "Loan Settlement Services",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "15450"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": stateReviews.map((rev: Review) => ({
     "@type": "Review",
@@ -579,7 +579,7 @@ export default function LoanSettlementCompaniesPage() {
                       ))}
                    </div>
                    <div className="mt-12 text-center bg-gray-900 p-8 rounded-[40px] text-white">
-                      <p className="text-2xl font-bold text-[#D2A02A] mb-2">4.9/5 Average Rating</p>
+                      <p className="text-2xl font-bold text-[#D2A02A] mb-2">4.6/5 Average Rating</p>
                       <p className="text-sm opacity-70 italic">Verified reviews from 15,000+ satisfied clients across 28 states of India.</p>
                    </div>
                 </section>

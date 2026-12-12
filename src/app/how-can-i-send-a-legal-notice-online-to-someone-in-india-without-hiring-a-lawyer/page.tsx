@@ -116,7 +116,7 @@ export default function HowToSendLegalNoticeWithoutLawyerPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "DIY Legal Notice Consultation Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1540" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

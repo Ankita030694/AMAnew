@@ -254,7 +254,7 @@ export default async function DynamicServicePage({ params }: { params: Promise<{
     "name": serviceName,
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
+      "ratingValue": "4.6",
       "reviewCount": String(1800 + (h % 350))
     }
   };

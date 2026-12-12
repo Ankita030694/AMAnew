@@ -168,7 +168,7 @@ export default function LoanSettlementProcessGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Professional Loan Settlement Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "2150" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

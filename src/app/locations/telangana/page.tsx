@@ -77,7 +77,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "LegalService",
-  "name": "AMA Legal Solutions Telangana",
+  "name": "AMA Legal Solutions",
   "founder": {
     "@type": "Person",
     "name": "Anuj Anand Malik",
@@ -87,14 +87,16 @@ const articleSchema = {
   "description": "Leading law firm in Telangana providing expert legal services in Loan Settlement, Trademark Registration, and Corporate Law.",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Hyderabad",
-    "addressRegion": "Telangana",
+    "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+    "addressLocality": "Gurugram",
+    "addressRegion": "Haryana",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": "17.3850",
-    "longitude": "78.4867"
+    "latitude": "28.4256874",
+    "longitude": "77.0872075"
   },
   "url": "https://www.amalegalsolutions.com/locations/telangana",
   "telephone": "+918700343611",
@@ -108,16 +110,17 @@ const articleSchema = {
         "Wednesday",
         "Thursday",
         "Friday",
-        "Saturday"
+        "Saturday",
+        "Sunday"
       ],
-      "opens": "09:00",
-      "closes": "20:00"
+      "opens": "10:00",
+      "closes": "19:30"
     }
   ],
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "320"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   }
 };
 
@@ -148,8 +151,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "320"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

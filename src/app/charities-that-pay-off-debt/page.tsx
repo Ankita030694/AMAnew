@@ -141,8 +141,8 @@ const reviewSchema = {
   "name": "Debt Relief and Settlement Services",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "18250"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": stateReviews.map((rev: Review) => ({
     "@type": "Review",

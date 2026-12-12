@@ -77,19 +77,21 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "LegalService",
-  "name": "AMA Legal Solutions Kolkata",
+  "name": "AMA Legal Solutions",
   "image": "https://www.amalegalsolutions.com/city4.svg",
   "description": "Leading law firm in Kolkata providing expert legal services in High Court Litigation, Corporate Law, Real Estate, and Family Disputes.",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Kolkata",
-    "addressRegion": "West Bengal",
+    "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+    "addressLocality": "Gurugram",
+    "addressRegion": "Haryana",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": "22.5726",
-    "longitude": "88.3639"
+    "latitude": "28.4256874",
+    "longitude": "77.0872075"
   },
   "url": "https://www.amalegalsolutions.com/locations/kolkata",
   "telephone": "+918700343611",
@@ -103,16 +105,17 @@ const articleSchema = {
         "Wednesday",
         "Thursday",
         "Friday",
-        "Saturday"
+        "Saturday",
+        "Sunday"
       ],
       "opens": "10:00",
-      "closes": "20:00"
+      "closes": "19:30"
     }
   ],
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "320"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   }
 };
 
@@ -143,8 +146,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "320"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

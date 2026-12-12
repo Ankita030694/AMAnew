@@ -121,8 +121,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3120"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -805,7 +805,7 @@ export default function HarassmentComplaintPage() {
 
               <div className="bg-gray-50 p-6 rounded-2xl border border-gray-100 text-center space-y-2">
                   <div className="text-[10px] uppercase font-black text-gray-400 tracking-[0.2em] mb-2">Legal Trust</div>
-                  <div className="text-2xl font-black text-gray-900 tracking-tighter">4.9/5 RATING</div>
+                  <div className="text-2xl font-black text-gray-900 tracking-tighter">4.6/5 RATING</div>
                   <p className="text-[9px] text-gray-400 font-light leading-tight">Based on 3,000 plus verified complaints resolved since 2024.</p>
               </div>
             </div>

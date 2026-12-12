@@ -110,8 +110,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "1850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -634,7 +634,7 @@ export default function MinimalFeePage() {
                             <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
                           ))}
                         </div>
-                        <span className="ml-2 text-gray-600 font-bold text-sm">4.8/5</span>
+                        <span className="ml-2 text-gray-600 font-bold text-sm">4.6/5</span>
                       </div>
                       <p className="text-gray-700 italic mb-4">"I used their DIY advice initially but later hired them for the documentation. They adjusted my payment plan accordingly. Very flexible fees."</p>
                       <div className="flex items-center">

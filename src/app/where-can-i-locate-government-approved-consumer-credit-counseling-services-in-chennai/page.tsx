@@ -125,8 +125,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -648,7 +648,7 @@ export default function CreditCounselingChennaiPage() {
                 <a href="tel:+918700343611" className="block w-full bg-[#D2A02A] text-white text-center py-4 rounded-xl font-bold hover:bg-[#b88a22] transition-colors mb-4 shadow-lg">
                   Emergency Helpline
                 </a>
-                <p className="text-center text-xs text-gray-400">Available Mon-Sat, 10 AM - 7 PM</p>
+                <p className="text-center text-xs text-gray-400">Available Mon-Sun, 10 AM - 7:30 PM</p>
               </div>
 
               {/* Related Pages Container */}

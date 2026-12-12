@@ -234,7 +234,7 @@ export default function TrademarkClass14Page() {
                   <span key={s} className="text-[#D2A02A] text-xl">★</span>
                 ))}
               </div>
-              <p className="text-white text-sm opacity-80 italic">"Top-rated Class 14 Experts in Sector 57" - 4.9/5 based on 1,200+ reviews</p>
+              <p className="text-white text-sm opacity-80 italic">"Top-rated Class 14 Experts in Sector 57" - 4.6/5 based on 166 Google reviews</p>
             </div>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">

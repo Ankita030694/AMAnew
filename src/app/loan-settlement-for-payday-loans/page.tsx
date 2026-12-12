@@ -101,8 +101,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -209,7 +209,7 @@ export default function PaydayLoanSettlementPage() {
                     </svg>
                   ))}
                 </div>
-                <span className="text-[10px] md:text-sm font-medium tracking-wide">4.9/5 Rating | 850+ Success Stories</span>
+                <span className="text-[10px] md:text-sm font-medium tracking-wide">4.6/5 Rating | 850+ Success Stories</span>
               </div>
             </div>
 
@@ -553,7 +553,7 @@ export default function PaydayLoanSettlementPage() {
                       </svg>
                     ))}
                   </div>
-                  <p className="text-sm font-bold text-gray-900 mb-1">4.9 / 5.0</p>
+                  <p className="text-sm font-bold text-gray-900 mb-1">4.6 / 5.0</p>
                   <p className="text-xs text-gray-500 mb-6">Based on 850+ Verified Cases</p>
                   
                   <h3 className="text-xl font-bold text-gray-900 mb-4">Need Urgent Help?</h3>
@@ -566,7 +566,7 @@ export default function PaydayLoanSettlementPage() {
                   >
                     Call +91-8700343611
                   </a>
-                  <p className="text-xs text-gray-400 text-center">Available Mon-Sat | 10AM - 6PM</p>
+                  <p className="text-xs text-gray-400 text-center">Available Mon-Sun | 10AM - 7:30PM</p>
                 </div>
 
                 <div className="bg-gray-900 p-8 rounded-3xl shadow-xl text-white">

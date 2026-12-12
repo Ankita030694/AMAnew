@@ -102,8 +102,8 @@ const reviewSchema = {
   "name": "Debt Management Legal Services",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -582,7 +582,7 @@ export default function DebtManagementPage() {
                   </svg>
                   +91 8700343611
                 </a>
-                <p className="text-xs text-gray-400 mt-3 text-center">Available Mon to Sat, 10 AM to 7 PM</p>
+                <p className="text-xs text-gray-400 mt-3 text-center">Available Mon to Sun, 10 AM to 7:30 PM</p>
               </div>
               
               <div className="bg-[#f9f5e8] p-6 rounded-xl border border-amber-200">

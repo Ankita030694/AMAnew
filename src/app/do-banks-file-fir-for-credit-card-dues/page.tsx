@@ -125,8 +125,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3450"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -684,7 +684,7 @@ export default function CreditCardFIRPage() {
                         AMA Legal Solutions<br />
                         Block G, Sushant Lok 2<br />
                         <strong>Sector 57</strong>, Gurugram<br />
-                        Haryana 122001<br />
+                        Haryana 122011<br />
                         India
                     </p>
                 </div>

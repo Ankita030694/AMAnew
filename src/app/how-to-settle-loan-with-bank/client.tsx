@@ -100,8 +100,8 @@ const reviewSchema = {
   "name": "Loan Settlement Services",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "12450"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   }
 };
 
@@ -490,7 +490,7 @@ export default function HowToSettleLoanClient() {
                        ))}
                     </div>
                     <div className="mt-12 text-center">
-                       <p className="text-gray-400 font-bold text-sm tracking-widest uppercase">Average Rating: 4.9/5 based on 12,450+ settlements</p>
+                       <p className="text-gray-400 font-bold text-sm tracking-widest uppercase">Average Rating: 4.6/5 based on 12,450+ settlements</p>
                     </div>
                   </section>
 

@@ -158,7 +158,7 @@ export default function GstSclGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "GST Legal Consultation Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1250" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

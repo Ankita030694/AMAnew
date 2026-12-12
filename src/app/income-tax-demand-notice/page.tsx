@@ -163,7 +163,7 @@ export default function IncomeTaxDemandGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Income Tax Legal Advisory",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2150" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

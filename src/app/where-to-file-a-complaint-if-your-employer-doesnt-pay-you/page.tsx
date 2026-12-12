@@ -100,8 +100,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1840"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -211,7 +211,7 @@ export default function ComplaintFilingPage() {
           <div className="relative z-20 container mx-auto px-4 py-16 md:py-32 text-center">
             <div className="flex items-center justify-center gap-2 mb-8 bg-white/10 backdrop-blur-sm w-fit mx-auto px-4 py-1.5 rounded-full border border-white/20">
               <div className="flex text-[#D2A02A] text-sm">★★★★★</div>
-              <span className="text-xs font-bold tracking-widest uppercase text-white/90">4.9/5 Rating (1,840+ Recovery Cases)</span>
+              <span className="text-xs font-bold tracking-widest uppercase text-white/90">4.6/5 Rating (1,840+ Recovery Cases)</span>
             </div>
             <h1 className="text-3xl md:text-6xl font-extrabold mb-6 md:mb-10 leading-tight tracking-tight">
               Where to File a <span className="text-[#D2A02A]">Complaint Against Your Employer</span> for Unpaid Salary?
@@ -890,7 +890,7 @@ export default function ComplaintFilingPage() {
                       <div className="flex text-[#D2A02A] text-4xl">
                         {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
                       </div>
-                      <span className="text-4xl font-black text-gray-900">4.9/5</span>
+                      <span className="text-4xl font-black text-gray-900">4.6/5</span>
                     </div>
                     <p className="text-gray-500 font-medium uppercase tracking-[0.2em] text-sm">Based on 1,840+ Salary Recovery Cases</p>
                   </div>

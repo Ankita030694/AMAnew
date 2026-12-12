@@ -126,8 +126,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "840"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -812,7 +812,7 @@ export default function TenLakhsLoanSettlement() {
                         <div className="flex text-[#D2A02A]">
                             {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
                         </div>
-                        <span className="font-black text-gray-900 text-sm">4.9/5</span>
+                        <span className="font-black text-gray-900 text-sm">4.6/5</span>
                     </div>
                     <p className="text-xs text-gray-700 italic leading-relaxed">
                         "AMA Legal Solutions resolved my 10 lakh HDFC loan in 4 months. Saved me from total bankruptcy."

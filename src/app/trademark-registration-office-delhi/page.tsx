@@ -150,8 +150,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2150"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -270,7 +270,7 @@ export default function TrademarkDelhiPage() {
           <div className="relative z-20 container mx-auto px-4 py-8 md:py-20 text-center">
             <div className="flex items-center justify-center gap-2 mb-4 bg-white/10 backdrop-blur-sm w-fit mx-auto px-4 py-1.5 rounded-full border border-white/20">
               <div className="flex text-[#D2A02A] text-sm">★★★★★</div>
-              <span className="text-xs font-bold tracking-widest uppercase text-white/90">4.9/5 Rating (2,150+ Reviews)</span>
+              <span className="text-xs font-bold tracking-widest uppercase text-white/90">4.6/5 Rating (166 Google Reviews)</span>
             </div>
             <h1 className="text-lg md:text-4xl font-bold mb-2 md:mb-4 leading-tight mt-8">
                Secure Your Brand Identity with <span className="text-[#D2A02A]">Trademark Registration Office Delhi</span>

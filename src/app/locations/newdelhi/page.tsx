@@ -77,19 +77,21 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "LegalService",
-  "name": "AMA Legal Solutions New Delhi",
+  "name": "AMA Legal Solutions",
   "image": "https://www.amalegalsolutions.com/city1.svg",
   "description": "Leading law firm in New Delhi providing expert legal services in Corporate Law, Litigation, and Arbitration.",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "New Delhi",
-    "addressRegion": "Delhi",
+    "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+    "addressLocality": "Gurugram",
+    "addressRegion": "Haryana",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": "28.6139",
-    "longitude": "77.2090"
+    "latitude": "28.4256874",
+    "longitude": "77.0872075"
   },
   "url": "https://www.amalegalsolutions.com/locations/newdelhi",
   "telephone": "+918700343611",
@@ -103,16 +105,17 @@ const articleSchema = {
         "Wednesday",
         "Thursday",
         "Friday",
-        "Saturday"
+        "Saturday",
+        "Sunday"
       ],
-      "opens": "09:00",
-      "closes": "20:00"
+      "opens": "10:00",
+      "closes": "19:30"
     }
   ],
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "580"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   }
 };
 
@@ -143,8 +146,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "580"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

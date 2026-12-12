@@ -181,8 +181,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "2100"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": reviews.map(rev => ({
     "@type": "Review",
@@ -208,10 +208,10 @@ const serviceSchema = {
   "url": "https://www.amalegalsolutions.com/legal-services-near-me",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Legal Solutions Tower",
-    "addressLocality": "New Delhi",
-    "addressRegion": "Delhi",
-    "postalCode": "110001",
+    "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+    "addressLocality": "Gurugram",
+    "addressRegion": "Haryana",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "priceRange": "$$",
@@ -223,10 +223,11 @@ const serviceSchema = {
       "Wednesday",
       "Thursday",
       "Friday",
-      "Saturday"
+      "Saturday",
+      "Sunday"
     ],
-    "opens": "09:00",
-    "closes": "20:00"
+    "opens": "10:00",
+    "closes": "19:30"
   }
 };
 
@@ -662,7 +663,7 @@ export default function LegalServicesPage() {
                   <div className="mt-8 text-center">
                     <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-gray-200 shadow-sm text-xs font-medium">
                       <span className="flex text-[#D2A02A]">★★★★★</span>
-                      <span className="text-gray-900">4.8/5 based on 2,100+ certified reviews</span>
+                      <span className="text-gray-900">4.6/5 based on 166 Google reviews</span>
                     </div>
                   </div>
                 </section>

@@ -266,8 +266,8 @@ export default function ConstructionContractorLoanSettlement() {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "320"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

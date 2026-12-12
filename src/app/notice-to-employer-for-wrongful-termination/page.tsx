@@ -164,7 +164,7 @@ export default function WrongfulTerminationGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Employment Dispute Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1840" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

@@ -104,8 +104,8 @@ export default function BestLawyerLoanSettlement() {
     "description": "Professional legal services for resolving unsecured debt in India.",
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "3"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

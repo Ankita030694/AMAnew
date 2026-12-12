@@ -156,10 +156,10 @@ const jsonLdGraph = {
       brand: { "@type": "Brand", name: "AMA Legal Solutions" },
       aggregateRating: {
         "@type": "AggregateRating",
-        ratingValue: "4.9",
+        ratingValue: "4.6",
         bestRating: "5",
         worstRating: "1",
-        reviewCount: "2140",
+        reviewCount: "166",
       },
       review: clientReviews.map((rev) => ({
         "@type": "Review",
@@ -186,7 +186,7 @@ const jsonLdGraph = {
         streetAddress: "2493AP, Block G, Sushant Lok 2, Sector 57",
         addressLocality: "Gurugram",
         addressRegion: "Haryana",
-        postalCode: "122001",
+        postalCode: "122011",
         addressCountry: "IN",
       },
       sameAs: [
@@ -1337,7 +1337,7 @@ Details: ${formData.message || "Requesting advocate evaluation for bank/NBFC loa
                   <div className="flex items-center gap-2 bg-white px-3.5 py-1.5 rounded-xl border border-[#D2A02A]/40 shadow-xs">
                     <Stars count={5} />
                     <span className="text-xs font-extrabold text-[#5A4C33]">
-                      4.7 / 5.0 Google Rating
+                      4.6 / 5.0 Google Rating
                     </span>
                   </div>
                 </div>

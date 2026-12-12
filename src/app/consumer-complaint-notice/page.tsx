@@ -163,7 +163,7 @@ export default function ConsumerComplaintNotice() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Consumer Protection Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2150" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

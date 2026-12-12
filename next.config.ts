@@ -216,6 +216,13 @@ const nextConfig = {
         permanent: true,
       },
 
+      // ── SEO Fix: the city's official name had no page; the city page lives at /gurgaon ───
+      {
+        source: '/lawyer-by-city/gurugram',
+        destination: '/lawyer-by-city/gurgaon',
+        permanent: true,
+      },
+
       // ── Existing redirects ──────────────────────────────────────────────
       {
         source: "/blogs/:slug",

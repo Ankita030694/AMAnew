@@ -154,8 +154,8 @@ export default function Tier1Template({ bankName, slug, uniqueBankStrategy }: { 
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "2240"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

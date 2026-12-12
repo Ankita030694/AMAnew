@@ -128,8 +128,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "5200"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -644,7 +644,7 @@ export default function LoanSettlementIllegalTruthPage() {
                   </div>
                   <div className="mt-6 pt-6 border-t border-gray-100">
                      <p className="text-xs text-gray-400 text-center uppercase tracking-wider font-bold">
-                        Available 10 AM - 7 PM
+                        Available 10 AM - 7:30 PM
                      </p>
                   </div>
                </div>

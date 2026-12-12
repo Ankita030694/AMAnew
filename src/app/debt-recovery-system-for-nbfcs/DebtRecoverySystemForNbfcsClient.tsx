@@ -247,10 +247,10 @@ const jsonLdGraph = {
       email: "contact@amalegalsolutions.com",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Plot No. 124, Sector 44",
+        streetAddress: "2493AP, Block G, Sushant Lok 2, Sector 57",
         addressLocality: "Gurugram",
         addressRegion: "Haryana",
-        postalCode: "122003",
+        postalCode: "122011",
         addressCountry: "IN",
       },
       sameAs: [
@@ -1359,7 +1359,7 @@ Specific Requirements: ${formData.message || "Requesting demonstration of Excel 
                     </div>
                     <div className="flex items-center gap-2 bg-white px-4 py-2 rounded-2xl border border-gray-200 shadow-sm">
                       <span className="text-yellow-500 text-lg">★★★★★</span>
-                      <span className="text-sm font-extrabold text-gray-900">4.7 / 5.0</span>
+                      <span className="text-sm font-extrabold text-gray-900">4.6 / 5.0</span>
                       <span className="text-xs text-gray-500">(Google Rating)</span>
                     </div>
                   </div>

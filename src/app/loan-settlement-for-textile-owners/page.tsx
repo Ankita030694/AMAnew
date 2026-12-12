@@ -265,8 +265,8 @@ export default function TextileOwnerLoanSettlement() {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "240"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

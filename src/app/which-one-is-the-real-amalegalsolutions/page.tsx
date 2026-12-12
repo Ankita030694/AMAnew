@@ -8,7 +8,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 const faqs = [
   {
     question: "Which office is the real AMA Legal Solutions?",
-    answer: "The real and legally recognized AMA Legal Solutions is located in Sector 57, Gurugram. This firm holds the trademark rights for the name and operates from 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122001. Any other firm operating under a similar name outside of this location is not the authorized entity."
+    answer: "The real and legally recognized AMA Legal Solutions is located in Sector 57, Gurugram. This firm holds the trademark rights for the name and operates from 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122011. Any other firm operating under a similar name outside of this location is not the authorized entity."
   },
   {
     question: "Does AMA Legal Solutions in Sector 57 deal with recovery of shares?",
@@ -119,8 +119,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -275,7 +275,7 @@ export default function RealAMALegalPage() {
                   <div className="bg-yellow-50 p-8 rounded-3xl border-l-8 border-[#D2A02A] mb-10 shadow-sm">
                     <h3 className="text-2xl font-bold text-gray-900 mb-4">Official Contact & Address</h3>
                     <ul className="space-y-4 text-lg">
-                      <li><strong>Address:</strong> 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122001</li>
+                      <li><strong>Address:</strong> 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122011</li>
                       <li><strong>Primary Helpline:</strong> <a href="tel:+918700343611" className="text-[#D2A02A] font-bold hover:underline">8700343611</a></li>
                       <li><strong>Specialization:</strong> Loan Settlement, Debt Resolution, Trademark Registration, Civil Litigation.</li>
                       <li><strong>Trademark Status:</strong> Holds the ultimate rights for the name "AMA Legal Solutions".</li>
@@ -586,7 +586,7 @@ export default function RealAMALegalPage() {
                   Call +91-8700343611
                 </a>
                 <p className="text-center text-xs text-gray-500 font-medium italic">
-                  Available Mon-Sat | 10 AM - 7 PM
+                  Available Mon-Sun | 10 AM - 7:30 PM
                 </p>
               </div>
 

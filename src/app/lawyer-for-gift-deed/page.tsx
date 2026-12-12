@@ -120,8 +120,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

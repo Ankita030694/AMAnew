@@ -77,13 +77,15 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "LegalService",
-  "name": "AMA Legal Solutions Chandigarh",
+  "name": "AMA Legal Solutions",
   "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
   "description": "Premier law firm in Chandigarh specializing in High Court Litigation, NCLT, Estate Office matters, and Corporate Law.",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Sector 48",
-    "addressRegion": "Chandigarh",
+    "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+    "addressLocality": "Gurugram",
+    "addressRegion": "Haryana",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "areaServed": [
@@ -106,16 +108,17 @@ const articleSchema = {
         "Wednesday",
         "Thursday",
         "Friday",
-        "Saturday"
+        "Saturday",
+        "Sunday"
       ],
-      "opens": "09:00",
-      "closes": "20:00"
+      "opens": "10:00",
+      "closes": "19:30"
     }
   ],
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "420"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   }
 };
 
@@ -146,8 +149,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "420"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

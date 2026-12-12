@@ -78,16 +78,16 @@ export default function Home() {
                   "@type": "PostalAddress",
                   "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
                   "addressLocality": "Gurugram",
-                  "postalCode": "122001",
+                  "postalCode": "122011",
                   "addressCountry": "IN"
                 },
                 "aggregateRating": {
                   "@type": "AggregateRating",
-                  "ratingValue": "5",
+                  "ratingValue": "4.6",
                   "bestRating": "5",
                   "worstRating": "1",
-                  "ratingCount": "10",
-                  "reviewCount": "10"
+                  "ratingCount": "166",
+                  "reviewCount": "166"
                 },
                 "review": baseTestimonials.slice(0, 10).map((t, i) => ({
                   "@type": "Review",

@@ -167,7 +167,7 @@ export default function DebtSettlementImpactGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Credit Recovery Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1250" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

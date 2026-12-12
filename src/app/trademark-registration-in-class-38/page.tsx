@@ -90,7 +90,7 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/assets/images/class-38-trademark.jpg",
   "description": "Expert legal assistance for Trademark Registration in Class 38 for telecommunications, broadcasting, and streaming services.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1540" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
   "review": [
     {
       "@type": "Review",

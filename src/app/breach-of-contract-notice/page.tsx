@@ -161,7 +161,7 @@ export default function BreachOfContractGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Contractual Dispute Legal Support",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1250" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

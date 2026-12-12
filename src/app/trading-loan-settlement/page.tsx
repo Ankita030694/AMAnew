@@ -151,10 +151,10 @@ export default function TradingLoanSettlementPage() {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
+      "ratingValue": "4.6",
       "bestRating": "5",
       "worstRating": "1",
-      "reviewCount": "1240"
+      "reviewCount": "166"
     },
     "review": [
       {

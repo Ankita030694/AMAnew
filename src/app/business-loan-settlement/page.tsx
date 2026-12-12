@@ -85,8 +85,8 @@ const reviewSchema = {
   "name": "Business Loan Settlement Legal Service",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2450"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

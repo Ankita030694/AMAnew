@@ -125,8 +125,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3200"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -492,7 +492,7 @@ export default function ResourceLockdownPage() {
                       ))}
                    </div>
                    <div className="mt-8 bg-[#1a202c] p-6 rounded-2xl text-center text-white shadow-xl">
-                      <p className="text-[#D2A02A] text-3xl font-black mb-2">4.9/5 Average Rating</p>
+                      <p className="text-[#D2A02A] text-3xl font-black mb-2">4.6/5 Average Rating</p>
                       <p className="text-sm md:text-lg opacity-80">Based on 3,200+ successful legal consultations across Sector 57 and all of India.</p>
                    </div>
                 </section>

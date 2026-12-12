@@ -158,7 +158,7 @@ export default function IsEmailOrWhatsAppValidPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Electronic Legal Notice Vetting Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1890" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",

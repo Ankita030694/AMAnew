@@ -196,7 +196,7 @@ const jsonLdGraph = {
         streetAddress: "2493AP, Block G, Sushant Lok 2, Sector 57",
         addressLocality: "Gurugram",
         addressRegion: "Haryana",
-        postalCode: "122001",
+        postalCode: "122011",
         addressCountry: "IN",
       },
       sameAs: [
@@ -1406,7 +1406,7 @@ Details: ${formData.message || "Requesting advocate representation for court app
                   </div>
                   <div className="flex items-center gap-1.5 bg-black/40 px-3.5 py-1.5 rounded-full border border-[#D2A02A]/40 text-xs">
                     <Stars count={5} />
-                    <span className="font-bold text-white ml-1">4.7 / 5.0 Google Rating</span>
+                    <span className="font-bold text-white ml-1">4.6 / 5.0 Google Rating</span>
                   </div>
                 </div>
 

@@ -162,7 +162,7 @@ export default function NPAGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "NPA Legal Resolution Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2450" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
     "review": [
       {
         "@type": "Review",
@@ -212,7 +212,7 @@ export default function NPAGuide() {
             </h1>
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="flex text-[#D29E0D]">★★★★★</div>
-              <span className="text-sm font-semibold text-[#30261C]/80">4.9/5 Rating by 2,450+ Borrowers</span>
+              <span className="text-sm font-semibold text-[#30261C]/80">4.6/5 Rating by 2,450+ Borrowers</span>
             </div>
             <p className="text-lg md:text-xl text-[#30261C]/70 max-w-4xl mx-auto font-light leading-relaxed mb-10">
               When a loan becomes an NPA, the relationship with your bank changes forever. From legal notices to asset seizure, understand the lifecycle of bad debt and how to protect your financial future.

@@ -161,7 +161,7 @@ export default function IPCeaseDesistGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "IP Protection & Enforcement Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2150" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

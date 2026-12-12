@@ -161,8 +161,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2150"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -364,7 +364,7 @@ export default function TopLoanSettlementPage() {
                           AMA Legal Solutions stands out because it is a law firm, not just a call center. Our reviews consistently praise our ability to issue legal notices to banks to stop harassment instantly. Customers appreciate the peace of mind that comes from having a lawyer handle their case.
                        </p>
                        <div className="flex items-center gap-1 text-yellow-500 mb-2">
-                          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span> <span className="text-gray-500 text-sm ml-2">(4.9/5 Average Rating)</span>
+                          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span> <span className="text-gray-500 text-sm ml-2">(4.6/5 Average Rating)</span>
                        </div>
                     </div>
 

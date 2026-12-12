@@ -312,7 +312,7 @@ export default function BestDebtSettlementCompanyClient() {
               <div className="flex flex-col items-center justify-center p-2 pt-4 md:pt-2">
                 <div className="text-2xl md:text-3xl mb-1.5 text-[#D2A02A]">⭐</div>
                 <div className="text-base md:text-lg font-bold text-gray-900">5-Star Advocate Ratings</div>
-                <p className="text-xs md:text-sm text-gray-600 font-medium mt-0.5">4.9/5 Score Across 30,000+ Matters</p>
+                <p className="text-xs md:text-sm text-gray-600 font-medium mt-0.5">4.6/5 Score Across 30,000+ Matters</p>
               </div>
 
               <div className="flex flex-col items-center justify-center p-2 pt-4 md:pt-2">

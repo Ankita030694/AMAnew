@@ -161,7 +161,7 @@ export default function SalaryRecoveryGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Employee Legal Protection Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1250" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

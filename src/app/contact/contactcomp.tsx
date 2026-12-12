@@ -593,8 +593,8 @@ const ContactComp = () => {
                 <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm mb-2">
                    <Clock className="w-4 h-4 text-[#E19100]" />
                 </div>
-                <p className="text-[10px] text-[#30261C] mb-0.5">Mon - Sat</p>
-                <p className="text-[11px] font-bold text-[#30261C]">10AM - 7PM</p>
+                <p className="text-[10px] text-[#30261C] mb-0.5">Mon - Sun</p>
+                <p className="text-[11px] font-bold text-[#30261C]">10AM - 7:30PM</p>
              </div>
 
              <div className="flex flex-col items-center justify-center text-center px-1">
@@ -815,7 +815,7 @@ const ContactComp = () => {
             </div>
             <div>
               <p className="text-sm text-[#30261C]">Our Office Hours</p>
-              <p className="font-bold text-[#30261C]">Mon - Sat: 10:00 AM - 7:00 PM</p>
+              <p className="font-bold text-[#30261C]">Mon - Sun: 10:00 AM - 7:30 PM</p>
             </div>
           </div>
 
@@ -848,13 +848,13 @@ const ContactComp = () => {
                 <div>
                   <h3 className="font-bold text-[#30261C] text-sm">Office Address</h3>
                   <p className="text-sm text-[#30261C]/70 mt-1">
-                    Sector 57, Sushant Lok 2, Gurugram, Haryana 122003
+                    Sector 57, Sushant Lok 2, Gurugram, Haryana 122011
                   </p>
                 </div>
                 <div>
                   <h3 className="font-bold text-[#30261C] text-sm">Office Hours</h3>
                   <p className="text-sm text-[#30261C]/70 mt-1">
-                    Monday – Saturday: 10:00 AM – 7:00 PM
+                    Monday – Sunday: 10:00 AM – 7:30 PM
                   </p>
                 </div>
               </div>

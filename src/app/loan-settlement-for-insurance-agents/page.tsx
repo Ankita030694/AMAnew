@@ -267,8 +267,8 @@ export default function InsuranceAgentLoanSettlement() {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "190"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

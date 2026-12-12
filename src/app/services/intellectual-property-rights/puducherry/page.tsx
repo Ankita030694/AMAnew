@@ -100,9 +100,10 @@ const webPageSchema = {
       "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110075",
+        "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
+        "addressLocality": "Gurugram",
+        "addressRegion": "Haryana",
+        "postalCode": "122011",
         "addressCountry": "IN"
       },
       "telephone": "+918700343611"
@@ -122,8 +123,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "215"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

@@ -188,7 +188,7 @@ const jsonLdGraph = {
         streetAddress: "2493AP, Block G, Sushant Lok 2, Sector 57",
         addressLocality: "Gurugram",
         addressRegion: "Haryana",
-        postalCode: "122001",
+        postalCode: "122011",
         addressCountry: "IN",
       },
       sameAs: [
@@ -1452,7 +1452,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory and 
                   </div>
                   <div className="flex items-center gap-2 bg-white px-4 py-2 rounded-xl border border-gray-200 shadow-sm">
                     <span className="text-yellow-500 text-lg">⭐</span>
-                    <span className="font-extrabold text-sm text-gray-900">4.7 / 5.0</span>
+                    <span className="font-extrabold text-sm text-gray-900">4.6 / 5.0</span>
                     <span className="text-xs text-gray-500 font-medium">(Verified Client Reviews)</span>
                   </div>
                 </div>

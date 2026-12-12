@@ -110,8 +110,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1790"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": baseTestimonials.slice(0, 10).map(t => ({
     "@type": "Review",

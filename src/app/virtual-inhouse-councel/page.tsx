@@ -122,8 +122,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "125"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -267,7 +267,7 @@ export default function VirtualInhouseCouncelPage() {
                           <div className="flex gap-0.5 mb-1">
                               {[1,2,3,4,5].map(s => <span key={s} className="text-[#F4B400] text-sm leading-none">★</span>)}
                           </div>
-                          <div className="text-white text-[10px] font-light leading-none mb-0.5">Overall 4.7/5</div>
+                          <div className="text-white text-[10px] font-light leading-none mb-0.5">Overall 4.6/5</div>
                           <div className="text-[#D2A02A] text-[9px] font-bold uppercase tracking-widest leading-none">Excellent</div>
                       </div>
                    </div>

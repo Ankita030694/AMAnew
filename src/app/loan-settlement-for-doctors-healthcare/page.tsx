@@ -264,8 +264,8 @@ export default function DoctorLoanSettlement() {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "850"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

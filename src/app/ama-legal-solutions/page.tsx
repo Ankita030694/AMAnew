@@ -188,7 +188,7 @@ const legalServiceSchema = {
     "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
     "addressLocality": "Gurugram",
     "addressRegion": "Haryana",
-    "postalCode": "122003",
+    "postalCode": "122011",
     "addressCountry": "IN"
   },
   "geo": {
@@ -204,10 +204,11 @@ const legalServiceSchema = {
       "Wednesday",
       "Thursday",
       "Friday",
-      "Saturday"
+      "Saturday",
+      "Sunday"
     ],
-    "opens": "09:00",
-    "closes": "19:00"
+    "opens": "10:00",
+    "closes": "19:30"
   },
   "sameAs": [
     "https://www.facebook.com/amalegalsolutions",
@@ -230,8 +231,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2500"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {

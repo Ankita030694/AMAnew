@@ -165,8 +165,8 @@ export default function LoanSettlementPlansPage() {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "2180"
+      "ratingValue": "4.6",
+      "reviewCount": "166"
     },
     "review": [
       {

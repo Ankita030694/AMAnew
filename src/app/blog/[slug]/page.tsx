@@ -433,7 +433,7 @@ function generateSchemas(blogData: any, faqs: any[], reviews: any[]) {
       "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
       "addressLocality": "Gurugram",
       "addressRegion": "Haryana",
-      "postalCode": "122001",
+      "postalCode": "122011",
       "addressCountry": "IN"
     },
     "contactPoint": {
@@ -516,7 +516,7 @@ function generateSchemas(blogData: any, faqs: any[], reviews: any[]) {
         "streetAddress": "2493AP, Block G, Sushant Lok 2, Sector 57",
         "addressLocality": "Gurugram",
         "addressRegion": "Haryana",
-        "postalCode": "122001",
+        "postalCode": "122011",
         "addressCountry": "IN"
       },
       "aggregateRating": {

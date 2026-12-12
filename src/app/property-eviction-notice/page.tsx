@@ -159,7 +159,7 @@ export default function PropertyEvictionGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Property Legal Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "2150" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

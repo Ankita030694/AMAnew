@@ -156,8 +156,8 @@ const reviewSchema = {
   "name": "Loan Settlement Services",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1250",
+    "ratingValue": "4.6",
+    "reviewCount": "166",
     "bestRating": "5",
     "worstRating": "1"
   },

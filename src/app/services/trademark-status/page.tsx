@@ -126,7 +126,7 @@ const reviewSchema = {
   "name": "Trademark Status Recovery Service",
   "description": "Expert legal assistance to recover 'Objected', 'Abandoned', or 'Refused' trademarks in the Indian Registry.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2150" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
   "review": [
     {
       "@type": "Review",

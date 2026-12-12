@@ -125,8 +125,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "2150"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -819,7 +819,7 @@ export default function ReliableServicesPage() {
                             <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
                           ))}
                         </div>
-                        <span className="ml-2 text-gray-600 font-bold">4.8/5</span>
+                        <span className="ml-2 text-gray-600 font-bold">4.6/5</span>
                       </div>
                       <p className="text-gray-700 italic mb-4">"Used SettleLoans for a small credit card debt. Very fast. Got a 3 month plan. Good for small amounts."</p>
                       <div className="flex items-center">

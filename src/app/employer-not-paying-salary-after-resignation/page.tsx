@@ -182,8 +182,8 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "850"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
@@ -1212,7 +1212,7 @@ export default function UnpaidSalaryPage() {
                       <div className="text-[#D2A02A] flex mr-2">
                         {"★★★★★".split("").map((s,i) => <span key={i}>{s}</span>)}
                       </div>
-                      <span className="text-sm font-bold text-gray-900">4.9/5 Rating</span>
+                      <span className="text-sm font-bold text-gray-900">4.6/5 Rating</span>
                    </div>
                    <p className="text-sm text-gray-700 italic leading-relaxed">
                      "The team at AMA is unstoppable. They handled my salary dues recovery with such ease that I regret not hiring them earlier."

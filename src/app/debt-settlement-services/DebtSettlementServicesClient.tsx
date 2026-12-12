@@ -317,7 +317,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
           streetAddress: "2493AP, Block G, Sushant Lok 2, Sector 57",
           addressLocality: "Gurugram",
           addressRegion: "Haryana",
-          postalCode: "122001",
+          postalCode: "122011",
           addressCountry: "IN",
         },
         sameAs: [
@@ -498,7 +498,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7/5 Client Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6/5 Client Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
                   Over 25,000 Distressed Borrowers Defended

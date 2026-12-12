@@ -127,8 +127,8 @@ const reviewSchema = {
   "name": "Can I Settle My Personal Loan? Legal Advisory Service",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1420"
+    "ratingValue": "4.6",
+    "reviewCount": "166"
   },
   "review": [
     {
