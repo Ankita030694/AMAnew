@@ -5,7 +5,6 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
 import { FaStar, FaQuoteLeft, FaCheckCircle, FaBalanceScale, FaUserShield, FaHandshake, FaCar, FaMotorcycle, FaGavel, FaMoneyBillWave, FaShieldAlt, FaStarOfLife, FaInfoCircle, FaRegFileAlt, FaGlobe, FaCreditCard } from "react-icons/fa";
 
 // FAQ data for rendering and Schema - Initial seed for expansion
@@ -389,11 +388,11 @@ export default function ChallanLokAdalatPage() {
               Join the 2026 Special Lok Adalat movement. Dispose of pending court notices, camera challans, and impounded vehicle cases with legal finality and maximum waivers.
             </p>
             <div className="flex flex-col md:flex-row gap-6 justify-center items-center">
-                <Link href="/contact">
+                <a href="#online-procedure">
                 <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-black py-4 px-10 md:py-5 md:px-12 rounded-full transition-all transform hover:scale-105 shadow-[0_15px_30px_-10px_rgba(210,160,42,0.6)] text-base md:text-xl flex items-center gap-3">
-                    <FaGavel /> Settle Your Challans Now
+                    <FaGavel /> See How to Settle Your Challans
                 </button>
-                </Link>
+                </a>
                 <div className="flex items-center gap-4 bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/20">
                     <div className="flex -space-x-3">
                         {[1,2,3,4].map(i => <div key={i} className="w-10 h-10 rounded-full border-2 border-[#D2A02A] bg-gray-600 flex items-center justify-center text-[10px] font-bold">U{i}</div>)}
@@ -412,11 +411,11 @@ export default function ChallanLokAdalatPage() {
             <div className="hidden lg:block sticky top-28">
               <TableOfContents sections={tocSections} orientation="vertical" />
               <div className="mt-12 p-8 bg-gradient-to-b from-[#1E293B] to-[#0F172A] rounded-3xl border border-white/10 shadow-2xl">
-                  <p className="font-bold text-[#D2A02A] mb-4 uppercase tracking-widest text-xs">Legal Assistance</p>
-                  <p className="text-xs text-gray-400 leading-relaxed mb-6 font-medium">Don't let complex traffic notices ruin your peace. Get expert representation for bulk challan settlement.</p>
-                  <Link href="/contact" className="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-[#D2A02A] transition-colors">
-                    Talk to a Lawyer <FaHandshake />
-                  </Link>
+                  <p className="font-bold text-[#D2A02A] mb-4 uppercase tracking-widest text-xs">Settle It Yourself</p>
+                  <p className="text-xs text-gray-400 leading-relaxed mb-6 font-medium">Traffic challans are settled directly through the Lok Adalat and Virtual Court portals. This guide walks you through each step.</p>
+                  <a href="#online-procedure" className="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-[#D2A02A] transition-colors">
+                    See the Steps <FaHandshake />
+                  </a>
               </div>
             </div>
 
@@ -452,11 +451,6 @@ export default function ChallanLokAdalatPage() {
                     </div>
                   </div>
                 </section>
-
-                {/* Immediate Lead Funnel Intake */}
-                <div className="not-prose my-10">
-                  <InteractiveLeadFunnel preset="lok-adalat" />
-                </div>
 
                 {/* What is it? */}
                 <section id="what-is-challan-adalat" className="scroll-mt-32">
@@ -969,9 +963,9 @@ export default function ChallanLokAdalatPage() {
                     <div className="w-20 h-20 bg-green-50 rounded-full flex items-center justify-center mb-6">
                         <FaShieldAlt className="text-4xl text-green-600" />
                     </div>
-                    <p className="font-black text-xl mb-4 text-gray-900">Certified Legal Help</p>
-                    <p className="text-sm text-gray-500 mb-8 leading-relaxed">Join 10,000+ satisfied clients who cleared their road records with AMA Legal Solutions.</p>
-                    <Link href="/contact" className="w-full bg-[#D2A02A] text-white font-bold py-4 rounded-2xl shadow-lg hover:shadow-xl transition-all">Get Free Consultation</Link>
+                    <p className="font-black text-xl mb-4 text-gray-900">Loan or Credit Card Dues?</p>
+                    <p className="text-sm text-gray-500 mb-8 leading-relaxed">Our advocates handle bank loan and credit card settlement across India. For traffic challans, follow the steps in this guide.</p>
+                    <Link href="/loan-settlement" className="w-full bg-[#D2A02A] text-white font-bold py-4 rounded-2xl shadow-lg hover:shadow-xl transition-all">See Loan Settlement</Link>
                 </div>
 
                 <div className="p-8 bg-gray-900 rounded-[2.5rem] shadow-2xl text-white">

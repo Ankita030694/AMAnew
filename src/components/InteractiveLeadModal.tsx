@@ -51,7 +51,9 @@ export function isUtilityPath(pathname: string | null): boolean {
     path === "/settlement-thank-you" ||
     path.startsWith("/settlement-thank-you/") ||
     path === "/sales-job-vacancies-in-gurgaon" ||
-    path === "/telecaller-vacancies-in-gurgaon"
+    path === "/telecaller-vacancies-in-gurgaon" ||
+    // Traffic-challan guide: informational only, challan enquiries are not taken
+    path === "/special-lok-adalat-for-challan"
   );
 }
 
@@ -247,7 +249,6 @@ const MANUAL_INLINE_ROUTES = new Set([
   "/services/loan-settlement/surat",
   "/services/loan-settlement/west-bengal",
   "/settlement-waiver-percentage-of-axis-bank",
-  "/special-lok-adalat-for-challan",
   "/what-happens-after-bank-issues-recall-notice",
   "/where-to-file-a-complaint-if-your-employer-doesnt-pay-you"
 ]);
