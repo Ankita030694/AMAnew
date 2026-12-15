@@ -44,6 +44,15 @@ const SERVICE_OPTIONS = [
   { label: "Civil/Family/Divorce", description: "Divorce, custody, and family disputes." },
 ];
 
+// What the visitor has typed is kept for this browser tab, so leaving the page and coming back does not wipe it
+const DRAFT_KEY = "ama_contact_form_draft";
+const RESEND_WAIT_SECONDS = 30;
+// Letters of any script, combining marks, spaces, dots, apostrophes and hyphens are allowed in a name.
+// Built with RegExp() because the project's compile target is older than Unicode property escapes.
+const NOT_NAME_CHARACTERS = new RegExp("[^\\p{L}\\p{M}\\s.'-]", "gu");
+const OFFICE_PHONE_HREF = "tel:+918700343611";
+const OFFICE_PHONE_TEXT = "+91 87003 43611";
+
 const ContactComp = () => {
   const { executeRecaptcha } = useGoogleReCaptcha();
   const [formState, setFormState] = useState({
@@ -69,41 +78,67 @@ const ContactComp = () => {
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  // A problem sending the form (server or network), shown above the button
+  const [formError, setFormError] = useState("");
+  // A problem with the OTP step, shown under the OTP box
+  const [otpError, setOtpError] = useState("");
+  // Seconds until "Resend code" can be pressed again
+  const [resendIn, setResendIn] = useState(0);
+  const [draftReady, setDraftReady] = useState(false);
 
   // Validation functions
+  // Any script is fine (Hindi, Tamil, ...), as are dots, apostrophes and hyphens: "Mohd. Arif", "D'Souza"
   const validateName = (name: string) => {
-    const nameRegex = /^[A-Za-z\s]+$/;
-    if (!name) return "Name is required";
-    if (!nameRegex.test(name)) return "Name should contain only alphabets and spaces";
+    if (!name.trim()) return "Please enter your name";
+    if (name.trim().length < 2) return "Please enter your full name";
     return "";
   };
 
   const validateEmail = (email: string) => {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!email) return "Email is required";
-    if (!emailRegex.test(email)) return "Please enter a valid email address";
+    if (!email.trim()) return ""; // optional
+    if (!emailRegex.test(email.trim())) return "This email does not look right. Fix it or leave it blank";
     return "";
   };
 
   const validatePhone = (phone: string) => {
     const phoneRegex = /^\d{10}$/;
-    if (!phone) return "Phone number is required";
-    if (!phoneRegex.test(phone)) return "Phone number must be exactly 10 digits";
+    if (!phone) return "Please enter your phone number";
+    if (!phoneRegex.test(phone)) return "Phone number must be 10 digits, without +91 or 0";
     return "";
   };
 
+  // The message is optional
   const validateMessage = (message: string) => {
-    if (!message) return "Message is required";
+    if (message.length > 3000) return "Please shorten your message";
     return "";
   };
 
   const validateService = (service: string) => {
-    if (!service) return "Please select a service";
+    if (!service) return "Please choose the service you need";
     return "";
   };
 
   useEffect(() => {
     setRenderTime(Date.now());
+    try {
+      const draft = JSON.parse(sessionStorage.getItem(DRAFT_KEY) || "null");
+      if (draft && typeof draft === "object") {
+        const text = (value: unknown, max: number) => (typeof value === "string" ? value.slice(0, max) : "");
+        const service = text(draft.serviceRequired, 80);
+        setFormState((prev) => ({
+          ...prev,
+          name: text(draft.name, 80),
+          email: text(draft.email, 120),
+          phone: text(draft.phone, 10).replace(/[^0-9]/g, ""),
+          serviceRequired: SERVICE_OPTIONS.some((option) => option.label === service) ? service : "",
+          message: text(draft.message, 3000),
+        }));
+      }
+    } catch {
+      // Ignore storage errors
+    }
+    setDraftReady(true);
     try {
       const savedUrl = sessionStorage.getItem("ama_seo_landing_url") || "";
       const refUrl =
@@ -128,6 +163,31 @@ const ContactComp = () => {
     }
   }, []);
 
+  useEffect(() => {
+    if (!draftReady) return;
+    try {
+      sessionStorage.setItem(DRAFT_KEY, JSON.stringify(formState));
+    } catch {
+      // Ignore storage errors
+    }
+  }, [formState, draftReady]);
+
+  // Countdown for "Resend code"
+  useEffect(() => {
+    if (resendIn <= 0) return;
+    const timer = setTimeout(() => setResendIn((seconds) => seconds - 1), 1000);
+    return () => clearTimeout(timer);
+  }, [resendIn]);
+
+  const clearDraft = () => {
+    setDraftReady(false);
+    try {
+      sessionStorage.removeItem(DRAFT_KEY);
+    } catch {
+      // Ignore storage errors
+    }
+  };
+
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
@@ -135,7 +195,7 @@ const ContactComp = () => {
     let newValue = value;
 
     if (name === "name") {
-      newValue = value.replace(/[^A-Za-z\s]/g, "");
+      newValue = value.replace(NOT_NAME_CHARACTERS, "");
     } else if (name === "phone") {
       newValue = value.replace(/[^0-9]/g, "");
     }
@@ -149,6 +209,7 @@ const ContactComp = () => {
       ...errors,
       [name]: "",
     });
+    setFormError("");
   };
 
   const validateForm = () => {
@@ -166,92 +227,165 @@ const ContactComp = () => {
       message: messageError,
     });
 
-    return !(nameError || emailError || phoneError || serviceError || messageError);
+    // The first field that needs fixing, in the order they appear on the page
+    if (nameError) return "name";
+    if (emailError) return "email";
+    if (phoneError) return "phone";
+    if (serviceError) return "serviceRequired";
+    if (messageError) return "message";
+    return "";
+  };
+
+  const focusField = (form: HTMLFormElement | null, field: string) => {
+    const element = form?.querySelector<HTMLElement>(`[name="${field}"]`);
+    if (!element) return;
+    element.scrollIntoView({ behavior: "smooth", block: "center" });
+    element.focus({ preventScroll: true });
+  };
+
+  // Ask the server to send the OTP. The first send and "Resend code" both come here.
+  const requestOtp = async () => {
+    const isResend = otpSent;
+    setIsSubmitting(true);
+    setFormError("");
+    setOtpError("");
+    try {
+      // The server treats a submit within 4 seconds of the page loading as a bot and quietly sends no OTP.
+      // A returning visitor whose details were restored can be that fast, so wait those seconds out.
+      const sinceRender = Date.now() - renderTime;
+      if (renderTime && sinceRender < 4500) {
+        await new Promise((resolve) => setTimeout(resolve, 4500 - sinceRender));
+      }
+
+      let recaptchaToken = "";
+      if (executeRecaptcha) {
+        recaptchaToken = await executeRecaptcha("contact_form");
+      }
+
+      let trackedSubmissionUrl = window.location.href;
+      try {
+        const savedSeoUrl = sessionStorage.getItem("ama_seo_landing_url");
+        const validReferrer =
+          document.referrer &&
+          document.referrer.includes(window.location.host) &&
+          !document.referrer.endsWith("/contact")
+            ? document.referrer
+            : "";
+        if (savedSeoUrl) {
+          trackedSubmissionUrl = savedSeoUrl;
+        } else if (validReferrer) {
+          trackedSubmissionUrl = validReferrer;
+        }
+      } catch {
+        // Fallback to window.location.href
+      }
+
+      const response = await fetch("/api/otp/send", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ...formState,
+          name: formState.name.trim(),
+          email: formState.email.trim(),
+          source: "Contact Page",
+          submissionUrl: trackedSubmissionUrl,
+          recaptchaToken,
+          renderTime
+        }),
+      });
+
+      const data = await response.json();
+      if (response.status === 409 && data.error === "DUPLICATE_LEAD") {
+        setIsDuplicate(true);
+        markLeadSubmitted(formState.phone);
+        clearDraft();
+        return;
+      }
+      if (!response.ok) throw new Error(data.message || data.error || "");
+
+      setOtp("");
+      setOtpSent(true);
+      setPendingId(data.pendingId);
+      setResendIn(RESEND_WAIT_SECONDS);
+    } catch (error) {
+      console.error("Error sending OTP:", error);
+      const reason = error instanceof Error ? error.message : "";
+      const text =
+        !reason || reason === "Internal server error" || reason === "Failed to fetch"
+          ? `We could not send the code. Please try again, or call us at ${OFFICE_PHONE_TEXT}.`
+          : reason;
+      if (isResend) setOtpError(text);
+      else setFormError(text);
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
+  // Back to the form to correct the phone number
+  const changeNumber = () => {
+    setOtpSent(false);
+    setOtp("");
+    setOtpError("");
+    setPendingId("");
+    setResendIn(0);
   };
 
   const handleSubmitClick = async (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
+    const form = e.currentTarget.closest("form");
     if (!otpSent) {
-      if (!validateForm()) return;
-      setIsSubmitting(true);
-      try {
-        let recaptchaToken = "";
-        if (executeRecaptcha) {
-          recaptchaToken = await executeRecaptcha("contact_form");
-        }
-
-        let trackedSubmissionUrl = window.location.href;
-        try {
-          const savedSeoUrl = sessionStorage.getItem("ama_seo_landing_url");
-          const validReferrer =
-            document.referrer &&
-            document.referrer.includes(window.location.host) &&
-            !document.referrer.endsWith("/contact")
-              ? document.referrer
-              : "";
-          if (savedSeoUrl) {
-            trackedSubmissionUrl = savedSeoUrl;
-          } else if (validReferrer) {
-            trackedSubmissionUrl = validReferrer;
-          }
-        } catch {
-          // Fallback to window.location.href
-        }
-
-        const response = await fetch("/api/otp/send", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            ...formState,
-            source: "Contact Page",
-            submissionUrl: trackedSubmissionUrl,
-            recaptchaToken,
-            renderTime
-          }),
-        });
-
-        const data = await response.json();
-        if (response.status === 409 && data.error === "DUPLICATE_LEAD") {
-          setIsDuplicate(true);
-          markLeadSubmitted(formState.phone);
-          return;
-        }
-        if (!response.ok) throw new Error(data.error || "Failed to send OTP");
-
-        setOtpSent(true);
-        setPendingId(data.pendingId);
-      } catch (error) {
-        console.error("Error sending OTP:", error);
-        alert(error instanceof Error ? error.message : "Failed to send OTP");
-      } finally {
-        setIsSubmitting(false);
-      }
-    } else {
-      if (!otp || otp.length !== 6) {
-        setErrors({ ...errors, message: "Please enter a 6-digit OTP" });
+      const firstInvalid = validateForm();
+      if (firstInvalid) {
+        focusField(form, firstInvalid);
         return;
       }
-      setIsSubmitting(true);
-      try {
-        const response = await fetch("/api/otp/verify", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ pendingId, otp }),
-        });
+      await requestOtp();
+      return;
+    }
 
-        const data = await response.json();
-        if (!response.ok) throw new Error(data.error || "Invalid OTP");
+    if (otp.length !== 6) {
+      setOtpError("Please enter the 6-digit code we sent you on WhatsApp");
+      focusField(form, "otp");
+      return;
+    }
+    setIsSubmitting(true);
+    setOtpError("");
+    try {
+      const response = await fetch("/api/otp/verify", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ pendingId, otp }),
+      });
 
-        setSubmitted(true);
-        markLeadSubmitted(formState.phone);
-      } catch (error) {
-        console.error("Error verifying OTP:", error);
-        setErrors({ ...errors, message: error instanceof Error ? error.message : "Invalid OTP" });
-      } finally {
-        setIsSubmitting(false);
-      }
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || "");
+
+      setSubmitted(true);
+      markLeadSubmitted(formState.phone);
+      clearDraft();
+    } catch (error) {
+      console.error("Error verifying OTP:", error);
+      const reason = error instanceof Error ? error.message : "";
+      setOtpError(
+        reason === "Invalid OTP"
+          ? "That code is not right. Please check it and try again."
+          : reason === "OTP has expired" || reason === "Invalid or expired OTP session"
+          ? "That code has expired. Tap Resend code to get a new one."
+          : "We could not check the code. Please try again."
+      );
+      focusField(form, "otp");
+    } finally {
+      setIsSubmitting(false);
     }
   };
+
+  // The reason a field was not accepted, shown right under it
+  const fieldError = (text: string) =>
+    text ? (
+      <p role="alert" className="text-red-600 text-xs pl-1" style={{ marginTop: 4 }}>
+        {text}
+      </p>
+    ) : null;
 
   // The actual Form UI component so we can reuse it between mobile and desktop without duplicating a lot of code
   const renderFormInputs = (isMobile?: boolean) => (
@@ -268,8 +402,10 @@ const ContactComp = () => {
           onBlur={() => setErrors({ ...errors, name: validateName(formState.name) })}
           className={`w-full bg-[#FCFBF8] border ${errors.name ? 'border-red-400' : 'border-gray-200'} rounded-xl py-3.5 pl-11 pr-4 text-sm text-black focus:outline-none focus:border-[#E19100] transition-colors`}
           placeholder="Your Name"
+          autoComplete="name"
         />
       </div>
+      {fieldError(errors.name)}
 
       <div className="relative">
         <div className="absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none">
@@ -282,9 +418,11 @@ const ContactComp = () => {
           onChange={handleChange}
           onBlur={() => setErrors({ ...errors, email: validateEmail(formState.email) })}
           className={`w-full bg-[#FCFBF8] border ${errors.email ? 'border-red-400' : 'border-gray-200'} rounded-xl py-3.5 pl-11 pr-4 text-sm text-black focus:outline-none focus:border-[#E19100] transition-colors`}
-          placeholder="Your Email"
+          placeholder="Your Email (optional)"
+          autoComplete="email"
         />
       </div>
+      {fieldError(errors.email)}
 
       <div className="relative">
         <div className="absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none">
@@ -303,17 +441,61 @@ const ContactComp = () => {
         />
         <FaWhatsapp className="absolute right-4 top-1/2 -translate-y-1/2 text-[#25D366] text-lg pointer-events-none" />
       </div>
+      {fieldError(errors.phone)}
 
       {otpSent && (
-        <motion.div initial={{ opacity: 0, y: -5 }} animate={{ opacity: 1, y: 0 }} className="relative">
+        <motion.div
+          initial={{ opacity: 0, y: -5 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="rounded-xl border border-[#E9C46A]/60 bg-[#FDF8E7] p-3 space-y-2"
+          data-otp-step
+        >
+          <p className="text-xs text-[#30261C] text-center">
+            We sent a 6-digit code on <span className="font-bold">WhatsApp</span> to +91 {formState.phone}.
+          </p>
           <input
             type="text"
             name="otp"
+            inputMode="numeric"
+            autoComplete="one-time-code"
+            autoFocus
             value={otp}
-            onChange={(e) => setOtp(e.target.value.replace(/\D/g, "").slice(0, 6))}
-            className={`w-full bg-[#FCFBF8] border ${errors.message && otpSent ? 'border-red-400' : 'border-gray-200'} rounded-xl py-3.5 px-4 text-center tracking-widest font-bold text-sm text-black focus:outline-none focus:border-[#E19100] transition-colors`}
+            onChange={(e) => {
+              setOtp(e.target.value.replace(/\D/g, "").slice(0, 6));
+              setOtpError("");
+            }}
+            className={`w-full bg-white border ${otpError ? 'border-red-400' : 'border-gray-200'} rounded-xl py-3.5 px-4 text-center tracking-widest font-bold text-sm text-black focus:outline-none focus:border-[#E19100] transition-colors`}
             placeholder="ENTER 6-DIGIT OTP"
           />
+          {otpError && (
+            <p role="alert" className="text-red-600 text-xs text-center">
+              {otpError}
+            </p>
+          )}
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-xs">
+            <button
+              type="button"
+              onClick={requestOtp}
+              disabled={resendIn > 0 || isSubmitting}
+              className="font-bold text-[#B77400] underline cursor-pointer disabled:no-underline disabled:text-gray-400 disabled:cursor-default"
+            >
+              {resendIn > 0 ? `Resend code in ${resendIn}s` : "Resend code"}
+            </button>
+            <button
+              type="button"
+              onClick={changeNumber}
+              disabled={isSubmitting}
+              className="font-bold text-[#B77400] underline cursor-pointer"
+            >
+              Change number
+            </button>
+          </div>
+          <p className="text-[11px] text-[#30261C] text-center">
+            No WhatsApp on this number?{" "}
+            <a href={OFFICE_PHONE_HREF} className="font-bold underline">
+              Call us at {OFFICE_PHONE_TEXT}
+            </a>
+          </p>
         </motion.div>
       )}
 
@@ -340,6 +522,7 @@ const ContactComp = () => {
           </svg>
         </div>
       </div>
+      {fieldError(errors.serviceRequired)}
 
       <div className="relative">
         <div className="absolute left-4 top-4 pointer-events-none">
@@ -352,12 +535,15 @@ const ContactComp = () => {
           onBlur={() => setErrors({ ...errors, message: validateMessage(formState.message) })}
           rows={4}
           className={`w-full bg-[#FCFBF8] border ${errors.message ? 'border-red-400' : 'border-gray-200'} rounded-xl py-3.5 pl-11 pr-4 text-sm text-black focus:outline-none focus:border-[#E19100] transition-colors resize-none`}
-          placeholder="Your Message"
+          placeholder="Your Message (optional)"
         />
       </div>
+      {fieldError(errors.message)}
 
-      {(errors.name || errors.email || errors.phone || errors.serviceRequired || errors.message) && (
-        <p className="text-red-500 text-xs text-center">Please fill out all fields correctly.</p>
+      {formError && (
+        <p role="alert" className="text-red-600 text-xs text-center">
+          {formError}
+        </p>
       )}
 
       {/* Trust badges below textarea */}
@@ -573,13 +759,13 @@ const ContactComp = () => {
 
           {/* Bottom Contact Info Mobile */}
           <div className="w-full bg-[#FDF8E7] rounded-[24px] py-5 px-4 mt-4 border border-[#E9C46A]/20 grid grid-cols-2 gap-y-6 gap-x-2">
-             <div className="flex flex-col items-center justify-center text-center px-1">
-                <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm mb-2">
+             <a href={OFFICE_PHONE_HREF} className="flex flex-col items-center justify-center text-center px-1 py-1 rounded-xl active:bg-white/60">
+                <span className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm mb-2">
                    <Phone className="w-4 h-4 text-[#E19100]" />
-                </div>
-                <p className="text-[10px] text-[#30261C] mb-0.5">Call Us</p>
-                <a href="tel:+918700343611" className="text-[11px] font-bold text-[#30261C] hover:text-[#E19100]">+91 87003 43611</a>
-             </div>
+                </span>
+                <span className="text-[10px] text-[#30261C] mb-0.5">Call Us</span>
+                <span className="text-[11px] font-bold text-[#30261C] underline">{OFFICE_PHONE_TEXT}</span>
+             </a>
              
              <div className="flex flex-col items-center justify-center text-center px-1">
                 <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm mb-2">
@@ -785,15 +971,15 @@ const ContactComp = () => {
         {/* Bottom Banner Section Desktop */}
         <div className="hidden lg:flex w-full bg-[#FDF8E7] rounded-3xl py-6 px-6 md:px-12 mt-16 flex-col md:flex-row items-center justify-between gap-6 border border-[#E9C46A]/20">
           
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm shrink-0">
+          <a href={OFFICE_PHONE_HREF} className="group flex items-center gap-4">
+            <span className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm shrink-0">
                <Phone className="w-5 h-5 text-[#E19100]" />
-            </div>
-            <div>
-              <p className="text-sm text-[#30261C]">Prefer to talk?</p>
-              <a href="tel:+918700343611" className="font-bold text-[#30261C] hover:text-[#E19100] transition-colors block">Call us at +91 87003 43611</a>
-            </div>
-          </div>
+            </span>
+            <span>
+              <span className="text-sm text-[#30261C] block">Prefer to talk?</span>
+              <span className="font-bold text-[#30261C] group-hover:text-[#E19100] transition-colors block">Call us at {OFFICE_PHONE_TEXT}</span>
+            </span>
+          </a>
           
           <div className="w-px h-12 bg-[#30261C]/10 hidden md:block"></div>
           
