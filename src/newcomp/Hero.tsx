@@ -6,6 +6,7 @@ import { useState, useEffect } from "react";
 import { Cormorant } from "next/font/google";
 
 import dynamic from "next/dynamic";
+import HomeHeroLeadForm from "./HomeHeroLeadForm";
 
 const GridBackground = dynamic(() => import("./GridBackground"), { ssr: false });
 
@@ -62,11 +63,11 @@ const Hero = () => {
     <section className="relative w-full overflow-hidden">
       <GridBackground />
       {/* Hero Content - takes full screen height minus navbar */}
-      <div className="relative flex flex-col items-center justify-center pt-40 pb-10 min-h-0 sm:min-h-screen px-4 sm:px-6 lg:px-8">
+      <div className="relative flex flex-col items-center justify-center pt-[104px] sm:pt-40 pb-10 min-h-0 sm:min-h-screen px-4 sm:px-6 lg:px-8">
         <div className="w-full max-w-[1400px] mx-auto relative flex flex-col items-center">
           {/* Content Area */}
           <div className="relative z-10 px-2 sm:px-6 md:px-12 max-w-6xl mx-auto flex flex-col items-center text-center">
-            <h1 className="text-3xl sm:text-[26px] md:text-[40px] lg:text-[48px] xl:text-[56px] font-normal text-[#30261C] leading-[34px] sm:leading-[35px] md:leading-[50px] lg:leading-[59px] xl:leading-[68px] mb-6 sm:mb-6 md:mb-8 opacity-100">
+            <h1 className="text-3xl sm:text-[26px] md:text-[40px] lg:text-[48px] xl:text-[56px] font-normal text-[#30261C] leading-[34px] sm:leading-[35px] md:leading-[50px] lg:leading-[59px] xl:leading-[68px] mb-4 sm:mb-6 md:mb-8 opacity-100">
               Empowering{" "}
               <span style={{ color: "#D29E0D", fontWeight: 400 }}>
                 Legal Expertise
@@ -76,21 +77,13 @@ const Hero = () => {
               Law Firm In India
             </h1>
 
-            <p className="text-[17px] sm:text-base md:text-base lg:text-[19px] xl:text-[21px] text-[#30261C] leading-[25px] sm:leading-[24px] md:leading-[27px] lg:leading-[30px] xl:leading-[34px] font-normal mb-7 sm:mb-8 md:mb-10 lg:mb-12 max-w-4xl mx-auto opacity-85">
-              AMA Legal Solutions embodies a culture rooted in values and
-              principles that prioritize excellence, integrity, and client
-              satisfaction.
+            <p className="text-[16px] sm:text-base md:text-base lg:text-[19px] xl:text-[21px] text-[#30261C] leading-[24px] sm:leading-[24px] md:leading-[27px] lg:leading-[30px] xl:leading-[34px] font-normal mb-5 sm:mb-7 md:mb-9 max-w-4xl mx-auto opacity-85">
+              Legal help with loan and credit card settlement, recovery agent
+              harassment, cheque bounce and other disputes.
             </p>
 
-            <Link
-              href="/contact"
-              className="inline-block px-7 sm:px-8 md:px-10 lg:px-11 py-3 sm:py-3 md:py-4 rounded-xl text-white text-base sm:text-base md:text-lg font-normal transition-all hover:opacity-90 shadow-lg"
-              style={{
-                background: "#30261C",
-              }}
-            >
-              Get Legal Help Today
-            </Link>
+            {/* Call back form: the first thing a visitor can act on */}
+            <HomeHeroLeadForm />
 
             {/* Know about us with AI Section */}
             <div className="mt-12 flex flex-col items-center z-20">
