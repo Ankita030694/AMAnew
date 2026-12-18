@@ -7,6 +7,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaPhoneSlash } from "react-icons/fa";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
 import SettlementLetterGuide from "@/components/SettlementLetterGuide";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
 
 // Breadcrumb Schema
 const breadcrumbSchema = {
@@ -44,7 +45,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Kotak Mahindra Bank Loan Settlement Process 2025: Complete Guide",
+  "headline": "Kotak Mahindra Bank Loan Settlement: Personal Loan, Credit Card and Settlement Letter",
   "description": "Expert legal guide on Kotak Mahindra Bank loan settlement. Learn how to settle Kotak personal loans and credit cards, stop harassment, and negotiate OTS.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
@@ -61,7 +62,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-21",
-  "dateModified": "2023-11-21"
+  "dateModified": "2026-12-18"
 };
 
 // Review Schema
@@ -109,15 +110,15 @@ const reviewSchema = {
 };
 
 export const metadata = {
-  title: "Kotak Mahindra Loan Settlement Process | AMA Legal",
+  title: "Kotak Mahindra Bank Loan Settlement: Personal Loan & Credit Card",
   description:
-    "Complete guide to Kotak Mahindra Bank loan settlement. Negotiate OTS, stop recovery harassment, and settle your personal loan or credit card debt legally.",
+    "How Kotak personal loan and credit card settlement works: who you settle with, what decides the percentage, the settlement letter, and advocate-led negotiation.",
   alternates: {
     canonical: 'https://www.amalegalsolutions.com/services/loan-settlement/kotak-mahindra',
   },
   openGraph: {
-    title: "Kotak Mahindra Loan Settlement Process | AMA Legal",
-    description: "Complete guide to Kotak Mahindra Bank loan settlement. Negotiate OTS, stop recovery harassment, and settle your personal loan or credit card debt legally.",
+    title: "Kotak Mahindra Bank Loan Settlement: Personal Loan & Credit Card",
+    description: "How Kotak personal loan and credit card settlement works: who you settle with, what decides the percentage, the settlement letter, and advocate-led negotiation.",
     url: "https://www.amalegalsolutions.com/services/loan-settlement/kotak-mahindra",
     type: "website",
     images: [
@@ -134,6 +135,7 @@ export const metadata = {
 export default function KotakLoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "kotak-settlement-facts", title: "Kotak Settlement Facts" },
     { id: "what-is-ots", title: "What is Kotak OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "process", title: "Settlement Process" },
@@ -222,6 +224,87 @@ export default function KotakLoanSettlementPage() {
             <strong>Kotak Loan Settlement</strong> is a legitimate process that allows you to negotiate with the bank to close your loan account by paying a reduced amount. At AMA Legal Solutions, we provide expert legal representation to help you navigate this process, stop the harassment, and settle your debt for a fraction of the outstanding amount.
           </p>
         </div>
+
+        <BankSettlementFacts
+          id="kotak-settlement-facts"
+          heading="Kotak Loan and Credit Card Settlement: What to Know First"
+          checkedOn="December 2026"
+          intro={
+            <p>
+              Before you write to Kotak, be clear about which Kotak company holds your account, how a card
+              settlement differs from a loan settlement, and what the settlement letter has to say.
+            </p>
+          }
+          facts={[
+            {
+              heading: "Which Kotak company holds your account",
+              body: (
+                <>
+                  <p>
+                    Kotak Mahindra Bank issues its own personal loans and credit cards, so both are settled
+                    with the bank. A car loan from Kotak Mahindra Prime is different: Kotak Mahindra Prime
+                    is a separate NBFC in the group, and its loans are settled with that company.
+                  </p>
+                  <p>
+                    If you took a personal loan from Standard Chartered Bank in India, it may now be a Kotak
+                    account. Kotak Mahindra Bank completed its purchase of Standard Chartered&apos;s India
+                    personal loan book on 23 January 2025. Check the lender&apos;s name on your latest
+                    statement to see who you owe.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "Kotak credit card settlement",
+              body: (
+                <p>
+                  A Kotak card is normally considered for settlement once it is more than 90 days overdue
+                  and classified as an NPA. Much of the balance by then is usually interest and late fees on
+                  top of what you spent, and that is the part a settlement proposal asks the bank to give
+                  up. Each card is its own account, so if you hold more than one Kotak card, make sure the
+                  letter names every card being closed. Our{" "}
+                  <Link href="/credit-card-settlement/kotak" className="text-[#D2A02A] font-semibold underline">
+                    Kotak credit card settlement
+                  </Link>{" "}
+                  page covers the card side in detail.
+                </p>
+              ),
+            },
+            {
+              heading: "Is there a fixed Kotak settlement percentage?",
+              body: (
+                <>
+                  <p>
+                    No. Kotak Mahindra Bank does not publish a settlement percentage for personal loans or
+                    credit cards. The offer depends on:
+                  </p>
+                  <ul className="list-disc pl-6 space-y-1">
+                    <li>How long the account has been overdue, and whether it has been written off</li>
+                    <li>The split between principal and interest, fees and charges</li>
+                    <li>What you have already repaid</li>
+                    <li>Your documents on job loss, medical costs or business loss</li>
+                    <li>Whether you can pay in one lump sum</li>
+                  </ul>
+                </>
+              ),
+            },
+            {
+              heading: "Kotak settlement letter: get it before you pay",
+              body: (
+                <p>
+                  Do not pay a settlement amount on the strength of a call from the collections team. Ask
+                  for the settlement letter on Kotak Mahindra Bank letterhead or from an official bank
+                  email address, and check that it states the account number, the agreed amount, the
+                  payment date and that no further dues will be claimed. We know of no official download
+                  for a Kotak settlement letter: the bank issues it for your account after it approves the
+                  amount. The{" "}
+                  <a href="#settlement-letter" className="text-[#D2A02A] font-semibold underline">settlement letter checklist</a>{" "}
+                  below lists what to verify.
+                </p>
+              ),
+            },
+          ]}
+        />
 
         {/* Immediate Lead Funnel Intake */}
         <div className="container mx-auto px-4 max-w-4xl my-10">

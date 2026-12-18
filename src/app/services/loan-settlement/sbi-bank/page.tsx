@@ -7,6 +7,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaPhoneSlash } from "react-icons/fa";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
 import SettlementLetterGuide from "@/components/SettlementLetterGuide";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
 
 // Breadcrumb Schema
 const breadcrumbSchema = {
@@ -44,7 +45,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "SBI Loan Settlement Process 2025: Rinn Samadhan & OTS Scheme Guide",
+  "headline": "SBI Loan Settlement: OTS Process and Rinn Samadhan Scheme Status",
   "description": "Struggling with SBI loan repayment? Learn about the SBI loan settlement process, Rinn Samadhan scheme, OTS policies, and how to settle your personal loan or credit card debt legally.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
@@ -61,7 +62,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-21",
-  "dateModified": "2023-11-21"
+  "dateModified": "2026-12-18"
 };
 
 // Review Schema
@@ -109,15 +110,15 @@ const reviewSchema = {
 };
 
 export const metadata = {
-  title: "SBI Personal Loan Settlement Process & Rinn Samadhan 2026",
+  title: "SBI Loan Settlement & Rinn Samadhan OTS Scheme: 2026 Status",
   description:
-    "How to settle an SBI personal loan or credit card: the SBI settlement process, Rinn Samadhan scheme eligibility, documents, and advocate-led OTS negotiation.",
+    "How SBI personal loan settlement works, whether the Rinn Samadhan OTS scheme is open, how to apply at your branch, and how SBI Card dues are settled.",
   alternates: {
     canonical: 'https://www.amalegalsolutions.com/services/loan-settlement/sbi-bank',
   },
   openGraph: {
-    title: "SBI Personal Loan Settlement Process & Rinn Samadhan 2026",
-    description: "How to settle an SBI personal loan or credit card: the SBI settlement process, Rinn Samadhan scheme eligibility, documents, and advocate-led OTS negotiation.",
+    title: "SBI Loan Settlement & Rinn Samadhan OTS Scheme: 2026 Status",
+    description: "How SBI personal loan settlement works, whether the Rinn Samadhan OTS scheme is open, how to apply at your branch, and how SBI Card dues are settled.",
     url: "https://www.amalegalsolutions.com/services/loan-settlement/sbi-bank",
     type: "website",
     images: [
@@ -134,6 +135,7 @@ export const metadata = {
 export default function SBILoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "rinn-samadhan-status", title: "Rinn Samadhan Status" },
     { id: "what-is-ots", title: "What is SBI OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "process", title: "Settlement Process" },
@@ -180,10 +182,10 @@ export default function SBILoanSettlementPage() {
               State Bank of India Specialization
             </div>
             <h1 className="text-4xl md:text-7xl font-extrabold mb-6 leading-tight tracking-tight">
-              Settle Your <span className="text-blue-200">SBI Loan</span> <br className="hidden md:block" /> Under Rinn Samadhan
+              <span className="text-blue-200">SBI Loan Settlement</span> <br className="hidden md:block" /> OTS &amp; Rinn Samadhan Scheme
             </h1>
             <p className="text-xl md:text-2xl mb-10 max-w-3xl mx-auto text-blue-100 font-light">
-              Stop legal action, reduce your debt by up to 50%, and close your SBI personal loan or credit card permanently with expert legal help.
+              How an SBI personal loan or SBI Card account is settled, whether a Rinn Samadhan window is open, and how our advocates negotiate the one-time settlement for you.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -232,6 +234,109 @@ export default function SBILoanSettlementPage() {
         </div>
 
 
+        <BankSettlementFacts
+          id="rinn-samadhan-status"
+          heading="SBI OTS and Rinn Samadhan: Where Things Stand"
+          checkedOn="December 2026"
+          intro={
+            <p>
+              Most people who search for the &quot;SBI OTS scheme&quot; mean Rinn Samadhan (ऋण समाधान), the
+              bank&apos;s special one-time settlement scheme. Here is what we could confirm about it, and what
+              to do when no scheme window is open.
+            </p>
+          }
+          facts={[
+            {
+              heading: "Is the Rinn Samadhan scheme open right now?",
+              body: (
+                <>
+                  <p>
+                    Rinn Samadhan is not open all year. SBI runs it for a fixed window and changes the terms
+                    with each edition. The 2023-24 edition, as SBI published it, ran from 20 October 2023 to
+                    31 March 2024 and was meant for small NPA accounts, with a borrower&apos;s total
+                    outstanding capped at ₹20 lakh. Fraud and wilful-default accounts were kept out.
+                  </p>
+                  <p>
+                    When we checked on 18 December 2026, SBI&apos;s website (sbi.bank.in) carried no notice
+                    of a 2026-27 edition. Ask the branch that holds your loan whether a window is open, and
+                    treat any closing date you read on a settlement website, including this one, as
+                    something to confirm with the bank.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "Can I settle an SBI loan when no scheme is running?",
+              body: (
+                <>
+                  <p>
+                    Yes. A scheme is only one route. RBI&apos;s June 2023 framework on compromise settlements
+                    requires every bank to have a board-approved settlement policy, and SBI can consider a
+                    one-time settlement on an NPA account under that policy at any time of the year.
+                  </p>
+                  <p>
+                    The difference is in how the amount is fixed. A scheme applies a set formula to every
+                    eligible account. Outside a scheme, the amount is negotiated case by case, based on how
+                    old the default is, whether the loan is secured, and what you can show about your income
+                    and hardship. This is the part where a written proposal with documents matters most.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "How to apply, and the \"Rinn Samadhan portal login\"",
+              body: (
+                <>
+                  <p>
+                    An SBI settlement request goes to the branch that holds the loan, in writing, with your
+                    loan account number, the amount you can pay and proof of hardship. The branch sends it
+                    up to the sanctioning authority, and the decision comes back as a sanction or settlement
+                    letter.
+                  </p>
+                  <p>
+                    We did not find a public borrower login for Rinn Samadhan on SBI&apos;s website when we
+                    checked. If an agent sends you a &quot;portal&quot; or payment link on WhatsApp or SMS,
+                    confirm it with your branch before you enter any details or pay.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "SBI credit card dues are settled with SBI Card, not the bank",
+              body: (
+                <>
+                  <p>
+                    SBI credit cards are issued by SBI Cards and Payment Services Ltd, a separate company
+                    from the bank. Rinn Samadhan is the bank&apos;s scheme for the bank&apos;s own loans, so
+                    it does not decide a card settlement. Card dues are negotiated with SBI Card, and the
+                    settlement letter comes from SBI Card.
+                  </p>
+                  <p>
+                    If you have both an SBI personal loan and an SBI credit card, they are two settlements
+                    with two lenders. See our{" "}
+                    <Link href="/blog/sbi-credit-card-settlement-process" className="text-[#D2A02A] font-semibold underline">
+                      SBI credit card settlement process
+                    </Link>{" "}
+                    guide for the card side.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "What a settlement leaves behind",
+              body: (
+                <p>
+                  A settled account is reported to the credit bureaus as &quot;Settled&quot;, not
+                  &quot;Closed&quot;. Under the same RBI framework, a lender has to wait out a cooling period
+                  before it lends again to a borrower it settled with. For loans other than farm credit the
+                  minimum is 12 months, and a bank can set a longer period in its own policy. Weigh this
+                  against paying in full or restructuring before you decide.
+                </p>
+              ),
+            },
+          ]}
+        />
+
         {/* What is OTS - Card Layout */}
         <div id="what-is-ots" className="bg-gray-50 py-20 scroll-mt-32">
           <div className="container mx-auto px-4 max-w-6xl">
@@ -239,7 +344,7 @@ export default function SBILoanSettlementPage() {
               <div>
                 <h2 className="text-3xl font-bold text-[#004c8f] mb-6">What is SBI One Time Settlement (OTS)?</h2>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                  One Time Settlement (OTS) is a compromise agreement where SBI agrees to accept a payment lower than the total outstanding dues to close a Non-Performing Asset (NPA). This is often structured under specific schemes like <strong>Rinn Samadhan</strong>, which are launched periodically to clean up the bank's balance sheet.
+                  One Time Settlement (OTS) is a compromise agreement where SBI agrees to accept a payment lower than the total outstanding dues to close a Non-Performing Asset (NPA). SBI also opens special schemes such as <strong>Rinn Samadhan</strong> for fixed periods, with their own eligibility rules and settlement formula.
                 </p>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
                   For the bank, an OTS ensures immediate recovery of at least the principal component, saving them the cost and time of prolonged litigation. For you, it means freedom from debt and the end of legal threats. The settlement amount is mutually agreed upon based on your repayment capacity and the bank's policy.

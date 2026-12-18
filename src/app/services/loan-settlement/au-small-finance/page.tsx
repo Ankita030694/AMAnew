@@ -1,4 +1,6 @@
 import Link from "next/link";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
+import SettlementLetterGuide from "@/components/SettlementLetterGuide";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -9,14 +11,14 @@ import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUnivers
 
 // Metadata
 export const metadata = {
-  title: "AU Small Finance Bank Loan Settlement | AMA Legal",
-  description: "Struggling with AU Small Finance Bank loan repayment? Expert legal help for AU Bank loan settlement. Reduce your debt with One Time Settlement (OTS)..",
+  title: "AU Bank Loan Settlement: AU Small Finance Bank OTS & Letter",
+  description: "How AU Small Finance Bank loan settlement works: vehicle and other secured loans, AU credit cards, former Fincare accounts, and the settlement letter.",
   alternates: {
     canonical: 'https://www.amalegalsolutions.com/services/loan-settlement/au-small-finance',
   },
   openGraph: {
-    title: "AU Small Finance Bank Loan Settlement | AMA Legal",
-    description: "Struggling with AU Small Finance Bank loan repayment? Expert legal help for AU Bank loan settlement. Reduce your debt with One Time Settlement (OTS)..",
+    title: "AU Bank Loan Settlement: AU Small Finance Bank OTS & Letter",
+    description: "How AU Small Finance Bank loan settlement works: vehicle and other secured loans, AU credit cards, former Fincare accounts, and the settlement letter.",
     url: "https://www.amalegalsolutions.com/services/loan-settlement/au-small-finance",
     type: "website",
     images: [
@@ -65,7 +67,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AU Small Finance Bank Loan Settlement: A Comprehensive Guide",
+  "headline": "AU Small Finance Bank Loan Settlement: Vehicle Loans, Fincare Accounts and Settlement Letter",
   "description": "Learn how to settle your AU Small Finance Bank loan through the One Time Settlement (OTS) scheme. Expert legal advice to stop harassment and reduce debt.",
   "image": "https://www.amalegalsolutions.com/services/4.png",
   "author": {
@@ -82,7 +84,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-24",
-  "dateModified": "2023-11-24"
+  "dateModified": "2026-12-18"
 };
 
 const faqSchema = {
@@ -132,6 +134,7 @@ const reviewSchema = {
 export default function AuSmallFinanceLoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "au-settlement-facts", title: "AU Bank Settlement Facts" },
     { id: "loan-types", title: "Loan Types Covered" },
     { id: "understanding-ots", title: "What is AU Bank OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
@@ -142,6 +145,7 @@ export default function AuSmallFinanceLoanSettlementPage() {
     { id: "cibil-impact", title: "CIBIL Score Impact" },
     { id: "why-choose-us", title: "Why Choose AMA?" },
     { id: "testimonials", title: "Success Stories" },
+    { id: "settlement-letter", title: "Settlement Letter" },
     { id: "faqs", title: "FAQs" },
   ];
 
@@ -225,6 +229,81 @@ export default function AuSmallFinanceLoanSettlementPage() {
               At AMA Legal Solutions, we understand the stakes. We specialize in negotiating with AU Small Finance Bank to stop vehicle seizure, handle arbitration notices, and secure a <strong>One Time Settlement (OTS)</strong>. We aim to protect your assets and help you close the debt legally and affordably.
             </p>
           </div>
+
+          <BankSettlementFacts
+            id="au-settlement-facts"
+            heading="AU Bank Loan Settlement: Vehicle Loans, Fincare Accounts and the Percentage"
+            checkedOn="December 2026"
+            intro={
+              <p>
+                AU Small Finance Bank began as a vehicle financier, and much of its lending is still secured. That changes how a settlement works compared with a personal loan or a credit card.
+              </p>
+            }
+            facts={[
+              {
+                heading: "Secured and unsecured AU loans settle differently",
+                body: (
+                  <>
+                    <p>
+                      For a vehicle loan or a loan against property, the bank holds a security. It can repossess and sell
+                      it, and what you then owe is the shortfall after the sale. A settlement on a secured loan is therefore
+                      about either keeping the asset by paying an agreed amount, or closing the shortfall after it is sold.
+                      Ask for the sale details in writing before you agree to any shortfall figure.
+                    </p>
+                    <p>
+                      A personal loan or an AU credit card is unsecured. AU Small Finance Bank issues its own credit cards,
+                      so card dues are settled with the bank, normally once the account is more than 90 days overdue and
+                      classified as an NPA.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "Fincare Small Finance Bank loans are now AU loans",
+                body: (
+                  <>
+                    <p>
+                      Fincare Small Finance Bank merged into AU Small Finance Bank with effect from 1 April 2024. A
+                      microfinance, gold or other loan taken from Fincare is now an AU Small Finance Bank account, and its
+                      settlement is handled by AU.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "Is there a fixed AU Bank settlement percentage?",
+                body: (
+                  <>
+                    <p>
+                      No. AU Small Finance Bank does not publish a settlement percentage for loans or credit cards. The
+                      offer depends on:
+                    </p>
+                    <ul className="list-disc pl-6 space-y-1">
+                      <li>How long the account has been overdue, and whether it has been written off</li>
+                      <li>The split between principal and interest, fees and charges</li>
+                      <li>What you have already repaid</li>
+                      <li>Your documents on job loss, medical costs or business loss</li>
+                      <li>Whether the loan is secured, and what the security is worth</li>
+                      <li>Whether you can pay in one lump sum</li>
+                    </ul>
+                  </>
+                ),
+              },
+              {
+                heading: "AU Bank settlement letter",
+                body: (
+                  <>
+                    <p>
+                      Ask for the settlement letter on AU Small Finance Bank letterhead or from an official bank email
+                      address before you pay. For a vehicle loan, check that the letter also covers release of the
+                      hypothecation, so that the bank&apos;s charge on the registration certificate can be removed. The
+                      <a href="#settlement-letter" className="text-[#D2A02A] font-semibold underline">settlement letter checklist</a> further down this page lists what else the letter must contain.
+                    </p>
+                  </>
+                ),
+              },
+            ]}
+          />
 
           {/* Loan Types Covered */}
           <div id="loan-types" className="bg-[#F3E5F5] py-20 scroll-mt-32">
@@ -499,6 +578,8 @@ export default function AuSmallFinanceLoanSettlementPage() {
               </div>
             </div>
           </div>
+
+          <SettlementLetterGuide bank="AU Small Finance Bank" domains={["aubank.in"]} />
 
           {/* FAQ Section */}
           <div id="faqs" className="container mx-auto px-4 py-20 max-w-4xl scroll-mt-32">

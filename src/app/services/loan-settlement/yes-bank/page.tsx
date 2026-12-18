@@ -1,4 +1,6 @@
 import Link from "next/link";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
+import SettlementLetterGuide from "@/components/SettlementLetterGuide";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -8,14 +10,14 @@ import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUnivers
 
 // Metadata
 export const metadata = {
-  title: "Yes Bank Loan Settlement | AMA Legal",
-  description: "Struggling with Yes Bank loan repayment? Expert legal help for Yes Bank loan settlement. Reduce your debt with One Time Settlement (OTS). Stop.",
+  title: "Yes Bank Loan & Credit Card Settlement: Process & Settlement Letter",
+  description: "How Yes Bank personal loan and credit card settlement works: the settlement letter, what decides the amount, loans assigned to an ARC, and advocate-led negotiation.",
   alternates: {
     canonical: 'https://www.amalegalsolutions.com/services/loan-settlement/yes-bank',
   },
   openGraph: {
-    title: "Yes Bank Loan Settlement | AMA Legal",
-    description: "Struggling with Yes Bank loan repayment? Expert legal help for Yes Bank loan settlement. Reduce your debt with One Time Settlement (OTS). Stop.",
+    title: "Yes Bank Loan & Credit Card Settlement: Process & Settlement Letter",
+    description: "How Yes Bank personal loan and credit card settlement works: the settlement letter, what decides the amount, loans assigned to an ARC, and advocate-led negotiation.",
     url: "https://www.amalegalsolutions.com/services/loan-settlement/yes-bank",
     type: "website",
     images: [
@@ -64,7 +66,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Yes Bank Loan Settlement: A Comprehensive Guide to Debt Relief",
+  "headline": "Yes Bank Loan and Credit Card Settlement: Process and Settlement Letter",
   "description": "Learn how to settle your Yes Bank personal loan or credit card debt through the One Time Settlement (OTS) scheme. Expert legal advice to stop harassment and reduce debt.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
@@ -81,7 +83,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-22",
-  "dateModified": "2023-11-22"
+  "dateModified": "2026-12-18"
 };
 
 const reviewSchema = {
@@ -118,6 +120,7 @@ const reviewSchema = {
 export default function YesBankLoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "yes-settlement-facts", title: "Yes Bank Settlement Facts" },
     { id: "understanding-settlement", title: "What is Yes Bank OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "settlement-process", title: "Settlement Process" },
@@ -127,6 +130,7 @@ export default function YesBankLoanSettlementPage() {
     { id: "cibil-impact", title: "CIBIL Score Impact" },
     { id: "why-choose-us", title: "Why Choose AMA?" },
     { id: "testimonials", title: "Success Stories" },
+    { id: "settlement-letter", title: "Settlement Letter" },
     { id: "faqs", title: "FAQs" },
   ];
 
@@ -205,6 +209,76 @@ export default function YesBankLoanSettlementPage() {
               At AMA Legal Solutions, we specialize in negotiating with banks like Yes Bank to secure favorable settlement terms for our clients. We stand between you and the bank, ensuring you are treated with respect and that your rights are protected throughout the process.
             </p>
           </div>
+
+          <BankSettlementFacts
+            id="yes-settlement-facts"
+            heading="Yes Bank Settlement: Letter, Card Dues and Loans Sold to an ARC"
+            checkedOn="December 2026"
+            intro={
+              <p>
+                Yes Bank issues its own personal loans and credit cards, so both are settled with the bank, unless the bank has since transferred your loan to someone else.
+              </p>
+            }
+            facts={[
+              {
+                heading: "Yes Bank settlement letter",
+                body: (
+                  <>
+                    <p>
+                      The settlement letter is the bank&apos;s written acceptance of the agreed amount. It is issued for your
+                      account after approval; there is no format to download. Ask for it on Yes Bank letterhead or from an
+                      official bank email address, and do not pay on a phone call alone. The <a href="#settlement-letter" className="text-[#D2A02A] font-semibold underline">settlement letter checklist</a> further down this
+                      page lists what the letter must contain.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "Has your Yes Bank loan been sold to an ARC?",
+                body: (
+                  <>
+                    <p>
+                      Banks can assign bad loans to an asset reconstruction company (ARC). Yes Bank transferred a large
+                      portfolio of stressed loans to J.C. Flowers ARC in December 2022. If you have received a notice that
+                      your loan has been assigned, the ARC is now your creditor: the settlement is negotiated with the ARC,
+                      and the settlement letter and No Dues Certificate come from it. Check the latest notice on your
+                      account to see who you owe before you write to anyone.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "Yes Bank credit card settlement and the percentage",
+                body: (
+                  <>
+                    <p>
+                      A card account is normally considered for settlement once it is more than 90 days overdue and
+                      classified as an NPA. Yes Bank does not publish a settlement percentage. The offer depends on:
+                    </p>
+                    <ul className="list-disc pl-6 space-y-1">
+                      <li>How long the account has been overdue, and whether it has been written off</li>
+                      <li>The split between principal and interest, fees and charges</li>
+                      <li>What you have already repaid</li>
+                      <li>Your documents on job loss, medical costs or business loss</li>
+                      <li>Whether you can pay in one lump sum</li>
+                    </ul>
+                  </>
+                ),
+              },
+              {
+                heading: "Settlement email id",
+                body: (
+                  <>
+                    <p>
+                      We could not confirm a dedicated settlement email id for borrowers on Yes Bank&apos;s website, so we
+                      are not listing one. Use the customer care channels on the bank&apos;s official website or your branch,
+                      and do not rely on an email id or payment link given by a recovery agent.
+                    </p>
+                  </>
+                ),
+              },
+            ]}
+          />
 
           {/* What is OTS - Card Layout */}
           <div id="understanding-settlement" className="bg-gray-50 py-20 scroll-mt-32">
@@ -606,6 +680,8 @@ export default function YesBankLoanSettlementPage() {
               </div>
             </div>
           </div>
+
+          <SettlementLetterGuide bank="Yes Bank" domains={["yesbank.in"]} note="If your loan has been assigned to an asset reconstruction company, the settlement letter comes from that company and not from Yes Bank, so check it against the assignment notice you received." />
 
           {/* FAQ Section */}
           <div id="faqs" className="container mx-auto px-4 py-20 max-w-4xl scroll-mt-32">

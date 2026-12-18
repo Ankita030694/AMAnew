@@ -6,6 +6,18 @@ const faqs = [
     answer: "The IDFC FIRST Bank loan settlement process involves negotiating with the bank to pay a reduced lump sum amount to close a loan account that has turned into a Non-Performing Asset (NPA). This usually happens when a borrower is unable to pay EMIs for more than 90 days due to genuine financial hardship. The process starts with a proposal to the bank, followed by negotiations on the settlement amount. Once an amount is agreed upon, the bank issues a settlement letter. After the payment is made, the loan is closed, and the status is updated to 'Settled' in the credit report."
   },
   {
+    question: "Is there a fixed IDFC personal loan settlement percentage?",
+    answer: "No. IDFC FIRST Bank does not publish a settlement percentage. The offer depends on how long the account has been overdue, the split between principal and interest and charges, what you have already repaid, your hardship documents, and whether you can pay in one lump sum.",
+  },
+  {
+    question: "Can I settle my IDFC loan through Quick Pay?",
+    answer: "No. Quick Pay EMI is IDFC FIRST Bank's online page for paying an EMI or an overdue amount. It does not record a settlement, and a part payment made there does not reduce what the bank can claim later. Pay a settlement amount only after you have the settlement letter, in the way the letter says.",
+  },
+  {
+    question: "Is an old Capital First loan settled with IDFC FIRST Bank?",
+    answer: "Yes. IDFC FIRST Bank was formed in December 2018 when Capital First merged with IDFC Bank, so a loan that began with Capital First is now an IDFC FIRST Bank account and is settled with the bank.",
+  },
+  {
     question: "Can I settle my IDFC FIRST Bank Credit Card debt?",
     answer: "Yes, IDFC FIRST Bank credit card debt can be settled. Credit card debts are unsecured, and banks are often willing to settle them if the borrower can prove genuine inability to pay. The settlement amount depends on the total outstanding, the duration of default, and your negotiation. It is possible to save a significant portion of the outstanding amount, sometimes up to 50% or more, depending on the case specifics."
   },

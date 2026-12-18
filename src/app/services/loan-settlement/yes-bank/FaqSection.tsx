@@ -6,6 +6,14 @@ const faqs = [
     answer: "The Yes Bank loan settlement process, often involving a One-Time Settlement (OTS), allows borrowers who are unable to repay their full debt due to genuine financial hardship to close their loan account by paying a reduced lump-sum amount. This is a legal process where the bank agrees to waive a portion of the interest and principal to recover the remaining dues."
   },
   {
+    question: "My Yes Bank loan was sold to an ARC. Who do I settle with?",
+    answer: "With the asset reconstruction company. Once a loan is assigned, the ARC is your creditor, so the settlement is negotiated with it and the settlement letter and No Dues Certificate come from it. Yes Bank transferred a large portfolio of stressed loans to J.C. Flowers ARC in December 2022. Check the assignment notice on your account to see who you owe.",
+  },
+  {
+    question: "Is there a fixed Yes Bank credit card settlement percentage?",
+    answer: "No. Yes Bank does not publish a settlement percentage. The offer depends on how long the account has been overdue, the split between principal and interest and charges, what you have already repaid, your hardship documents, and whether you can pay in one lump sum.",
+  },
+  {
     question: "Does Yes Bank offer an OTS scheme for personal loans?",
     answer: "Yes, Yes Bank offers One-Time Settlement (OTS) schemes for personal loans, especially for accounts that have become Non-Performing Assets (NPAs). The settlement amount depends on the borrower's repayment capacity, the duration of the default, and the bank's internal policies at the time of negotiation."
   },

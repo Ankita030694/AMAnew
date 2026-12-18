@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
 import Image from "next/image";
 import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
@@ -45,11 +46,11 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "ICICI Loan Settlement Process 2026: Legal Guide & Letter Format",
+  "headline": "ICICI Bank Loan and Credit Card Settlement: Process, Percentage and Letter",
   "description": "Complete guide to ICICI Bank loan settlement. Learn how to settle ICICI personal loans and credit cards, understand OTS policies, and get legal help to stop harassment.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "datePublished": "2023-11-21",
-  "dateModified": "2026-09-22",
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Person",
     "name": "Adv. Anuj Anand Malik",
@@ -141,6 +142,7 @@ export const metadata = {
 export default function ICICILoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "icici-settlement-facts", title: "ICICI Settlement Facts" },
     { id: "what-is-ots", title: "What is ICICI OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "process", title: "Settlement Process" },
@@ -232,6 +234,97 @@ export default function ICICILoanSettlementPage() {
             Dealing with card dues? Read our <Link href="/articles/credit-card-icici-bank-guide-with-legal-insights-by-ama-legal-solutions" className="text-[#D2A02A] font-semibold underline">ICICI credit card settlement</Link> guide.
           </p>
         </div>
+
+        <BankSettlementFacts
+          id="icici-settlement-facts"
+          heading="ICICI Bank Settlement: Credit Card Process, Percentage and the Letter"
+          checkedOn="December 2026"
+          intro={
+            <p>
+              ICICI Bank issues its own personal loans and credit cards, so both are settled with the bank. These are the points borrowers most often get wrong.
+            </p>
+          }
+          facts={[
+            {
+              heading: "ICICI credit card settlement process",
+              body: (
+                <>
+                  <p>
+                    A card account is normally considered for settlement once it is more than 90 days overdue and
+                    classified as an NPA. The steps are the same each time:
+                  </p>
+                  <ol className="list-decimal pl-6 space-y-1">
+                    <li>Write to the bank with your card number, the reason you cannot pay and your documents</li>
+                    <li>State the amount you can pay and when</li>
+                    <li>Get the bank&apos;s offer, and negotiate it if it is beyond your means</li>
+                    <li>Get the settlement letter before paying anything</li>
+                    <li>Pay as the letter says, then collect the No Dues Certificate</li>
+                  </ol>
+                  <p>
+                    Co-branded cards such as the Amazon Pay ICICI Bank card are ICICI Bank cards. Their dues are settled
+                    with ICICI Bank, not with the partner brand.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "Is there a fixed ICICI settlement percentage?",
+              body: (
+                <>
+                  <p>
+                    No. ICICI Bank does not publish a settlement percentage for credit cards or personal loans. The offer
+                    depends on:
+                  </p>
+                  <ul className="list-disc pl-6 space-y-1">
+                    <li>How long the account has been overdue, and whether it has been written off</li>
+                    <li>The split between principal and interest, fees and charges</li>
+                    <li>What you have already repaid</li>
+                    <li>Your documents on job loss, medical costs or business loss</li>
+                    <li>Whether you can pay in one lump sum</li>
+                  </ul>
+                </>
+              ),
+            },
+            {
+              heading: "ICICI settlement letter: there is no PDF to download",
+              body: (
+                <>
+                  <p>
+                    People search for an &quot;ICICI settlement letter PDF&quot; or a format to fill in. There is none. The
+                    letter is issued by the bank for your account after it approves the amount, and a letter you or an
+                    agent draft has no value. Ask for it on ICICI Bank letterhead or from an official bank email address.
+                    The bank&apos;s website moved to icici.bank.in in 2025 under RBI&apos;s .bank.in rule for banks. The
+                    <a href="#settlement-letter" className="text-[#D2A02A] font-semibold underline">settlement letter checklist</a> further down this page lists what the letter must contain.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "Settlement email id and contact number",
+              body: (
+                <>
+                  <p>
+                    We could not confirm a dedicated settlement email id or phone number for borrowers on ICICI
+                    Bank&apos;s website, so we are not listing one. Use the customer care channels shown on the bank&apos;s
+                    official website or your branch, and do not rely on an email id, phone number or payment link given by
+                    a recovery agent.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "A loan from ICICI Home Finance is a separate matter",
+              body: (
+                <>
+                  <p>
+                    ICICI Home Finance Company is a subsidiary and a separate lender from ICICI Bank. If your statement
+                    names ICICI Home Finance, the settlement is with that company and not at an ICICI Bank branch.
+                  </p>
+                </>
+              ),
+            },
+          ]}
+        />
 
         {/* Immediate Lead Funnel Intake */}
         <div className="container mx-auto px-4 max-w-4xl my-10">

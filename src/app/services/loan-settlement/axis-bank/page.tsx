@@ -7,6 +7,7 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie } from "react-icons/fa";
 import SettlementLetterGuide from "@/components/SettlementLetterGuide";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
 
 // Metadata
 export const metadata = {
@@ -66,7 +67,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Axis Bank Loan Settlement: A Comprehensive Guide to Debt Relief",
+  "headline": "Axis Bank Credit Card and Personal Loan Settlement: How Each Works",
   "description": "Learn how to settle your Axis Bank personal loan or credit card debt through the One Time Settlement (OTS) scheme. Expert legal advice to stop harassment and reduce debt.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
@@ -83,7 +84,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-24",
-  "dateModified": "2023-11-24"
+  "dateModified": "2026-12-18"
 };
 
 const faqSchema = {
@@ -133,6 +134,7 @@ const reviewSchema = {
 export default function AxisBankLoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "axis-card-and-loan", title: "Card & Loan Settlement" },
     { id: "understanding-settlement", title: "What is Axis Bank OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "settlement-process", title: "Settlement Process" },
@@ -229,6 +231,90 @@ export default function AxisBankLoanSettlementPage() {
               Dealing with card dues? Read our <Link href="/settlement-waiver-percentage-of-axis-bank" className="text-[#D2A02A] font-semibold underline">Axis Bank credit card settlement</Link> guide.
             </p>
           </div>
+
+          <BankSettlementFacts
+            id="axis-card-and-loan"
+            heading="Axis Bank Credit Card and Personal Loan Settlement: How Each Works"
+            checkedOn="December 2026"
+            intro={
+              <p>
+                Axis Bank issues its own credit cards and personal loans, so both are settled with the bank
+                itself. The two still run differently, and former Citibank customers now come under Axis as
+                well.
+              </p>
+            }
+            facts={[
+              {
+                heading: "Axis Bank credit card settlement",
+                body: (
+                  <>
+                    <p>
+                      A card account is normally considered for settlement once it is more than 90 days
+                      overdue and classified as an NPA. By then a large part of the outstanding is usually
+                      interest, late fees and other charges and not what you actually spent. A settlement
+                      proposal asks the bank to give up part of that and close the card for one agreed
+                      amount.
+                    </p>
+                    <p>
+                      Send the proposal in writing with your hardship documents, get the bank&apos;s offer
+                      in writing, and pay only into Axis Bank&apos;s own account or official payment link.
+                      Our{" "}
+                      <Link href="/settlement-waiver-percentage-of-axis-bank" className="text-[#D2A02A] font-semibold underline">
+                        Axis Bank settlement waiver guide
+                      </Link>{" "}
+                      covers how the waiver is worked out.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "Axis Bank personal loan settlement",
+                body: (
+                  <p>
+                    A personal loan is unsecured, so the bank has no asset to seize. Its pressure comes from
+                    recovery calls, a bounced-mandate notice under Section 25 of the Payment and Settlement
+                    Systems Act or a cheque case under Section 138, and sometimes an arbitration notice. A
+                    settlement closes these together only if the letter says so. Before you pay, check that
+                    the letter covers the loan account and the withdrawal of any case or arbitration filed
+                    on it.
+                  </p>
+                ),
+              },
+              {
+                heading: "Former Citibank card or loan? It is now an Axis Bank account",
+                body: (
+                  <p>
+                    Axis Bank took over Citibank India&apos;s consumer business on 1 March 2023, and Citi
+                    credit cards and personal loans have since moved to Axis. If your default began on a
+                    Citi card or loan, the settlement talks, the letter and the payment are now all with
+                    Axis Bank. Do not pay anyone who claims to be collecting for Citibank without checking
+                    with Axis first.
+                  </p>
+                ),
+              },
+              {
+                heading: "Settlement percentage, email id and settling online",
+                body: (
+                  <>
+                    <p>
+                      Axis Bank does not publish a settlement percentage. The offer depends on how old the
+                      default is, the split between principal and charges, what you have repaid and what
+                      your documents show.
+                    </p>
+                    <p>
+                      We could not confirm a dedicated settlement email id for borrowers on Axis Bank&apos;s
+                      website, so we are not listing one. Use the contact channels on the bank&apos;s
+                      official website or your branch, and do not rely on an email id or payment link given
+                      by a recovery agent. There is no need to settle online in a hurry: get the letter
+                      first, then pay through the bank&apos;s official channels. The{" "}
+                      <a href="#settlement-letter" className="text-[#D2A02A] font-semibold underline">settlement letter checklist</a>{" "}
+                      below lists what the letter must contain.
+                    </p>
+                  </>
+                ),
+              },
+            ]}
+          />
 
           {/* What is OTS - Card Layout */}
           <div id="understanding-settlement" className="bg-gray-50 py-20 scroll-mt-32">

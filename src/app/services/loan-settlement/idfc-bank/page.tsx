@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
 import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import FaqSection from "./FaqSection";
@@ -43,7 +44,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IDFC FIRST Bank Loan Settlement Process 2025: Legal Guide",
+  "headline": "IDFC FIRST Bank Loan Settlement: Percentage, Process and Settlement Letter",
   "description": "Expert guide on IDFC FIRST Bank loan settlement. Learn how to settle IDFC personal loans and credit cards, stop harassment, and understand the OTS process.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
@@ -60,7 +61,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-21",
-  "dateModified": "2023-11-21"
+  "dateModified": "2026-12-18"
 };
 
 // Review Schema
@@ -133,6 +134,7 @@ export const metadata = {
 export default function IDFCLoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "idfc-settlement-facts", title: "IDFC Settlement Facts" },
     { id: "what-is-ots", title: "What is IDFC OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "process", title: "Settlement Process" },
@@ -221,6 +223,84 @@ export default function IDFCLoanSettlementPage() {
             <strong>IDFC Loan Settlement</strong> offers a legal and structured way out of this debt trap. It is a process where you negotiate with the bank to pay a reduced amount to close your loan account permanently. At AMA Legal Solutions, we specialize in navigating the complexities of IDFC's settlement policies to help you regain your financial freedom.
           </p>
         </div>
+
+        <BankSettlementFacts
+          id="idfc-settlement-facts"
+          heading="IDFC FIRST Bank Settlement: Percentage, Quick Pay and Who Holds Your Loan"
+          checkedOn="December 2026"
+          intro={
+            <p>
+              Three things trip up most IDFC FIRST borrowers: expecting a fixed settlement percentage, mistaking the Quick Pay page for a settlement, and not knowing that an old Capital First loan is now an IDFC FIRST Bank account.
+            </p>
+          }
+          facts={[
+            {
+              heading: "Is there a fixed IDFC personal loan settlement percentage?",
+              body: (
+                <>
+                  <p>
+                    No. IDFC FIRST Bank does not publish a settlement percentage for personal loans or credit cards, and
+                    two borrowers with the same outstanding can get different offers. The offer depends on:
+                  </p>
+                  <ul className="list-disc pl-6 space-y-1">
+                    <li>How long the account has been overdue, and whether it has been written off</li>
+                    <li>The split between principal and interest, fees and charges</li>
+                    <li>What you have already repaid</li>
+                    <li>Your documents on job loss, medical costs or business loss</li>
+                    <li>Whether you can pay in one lump sum</li>
+                  </ul>
+                  <p>
+                    Any agent who quotes a percentage before seeing your loan statement is guessing.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "IDFC Quick Pay is a payment page, not a settlement",
+              body: (
+                <>
+                  <p>
+                    Quick Pay EMI is IDFC FIRST Bank&apos;s online facility for paying a loan EMI or an overdue amount. You
+                    enter your loan account number, or your mobile number and date of birth, and pay by UPI, net banking
+                    or debit card.
+                  </p>
+                  <p>
+                    It collects whatever is due on the account. It does not record a settlement, and a part payment made
+                    there does not reduce what the bank can claim later. Pay a settlement amount only after you hold the
+                    settlement letter, and pay it the way the letter says.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "Capital First loans are IDFC FIRST Bank loans",
+              body: (
+                <>
+                  <p>
+                    IDFC FIRST Bank was formed in December 2018 when Capital First merged with IDFC Bank. A consumer
+                    durable, two-wheeler or personal loan that began with Capital First is now on IDFC FIRST Bank&apos;s
+                    books, and its settlement is handled by the bank. IDFC FIRST Bank also issues its own credit cards, so
+                    card dues are settled with the bank as well, as a separate account with its own letter.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "IDFC settlement offer and settlement letter",
+              body: (
+                <>
+                  <p>
+                    A settlement offer made on a call or by SMS is not binding on the bank. Ask for the settlement letter
+                    on IDFC FIRST Bank letterhead or from an official bank email address before you pay. The bank&apos;s
+                    website moved to idfcfirst.bank.in in 2025 under RBI&apos;s .bank.in rule for banks, so be careful with
+                    look-alike addresses and payment links. The <a href="#settlement-letter" className="text-[#D2A02A] font-semibold underline">settlement letter checklist</a> further down this page lists what the letter
+                    must contain.
+                  </p>
+                </>
+              ),
+            },
+          ]}
+        />
 
         {/* What is OTS - Card Layout */}
         <div id="what-is-ots" className="bg-gray-50 py-20 scroll-mt-32">

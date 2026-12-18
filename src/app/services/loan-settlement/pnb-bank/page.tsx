@@ -6,6 +6,8 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaPhoneSlash, FaTractor, FaIndustry } from "react-icons/fa";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import SettlementLetterGuide from "@/components/SettlementLetterGuide";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
 
 // Breadcrumb Schema
 const breadcrumbSchema = {
@@ -43,8 +45,8 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "PNB Loan Settlement 2025: Special OTS Scheme & Lok Adalat Process",
-  "description": "Settle your Punjab National Bank (PNB) loan legally. Learn about the Special OTS Scheme 2024-25, Lok Adalat settlement for Agriculture/MSME loans, and how to stop SARFAESI action.",
+  "headline": "PNB OTS Scheme and e-OTS Portal: How Punjab National Bank Loan Settlement Works",
+  "description": "How PNB one-time settlement works: the e-OTS portal steps, how to check OTS status, special OTS schemes, Lok Adalat settlement and SARFAESI action.",
   "image": "https://www.amalegalsolutions.com/services/6.png",
   "author": {
     "@type": "Organization",
@@ -60,7 +62,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-24",
-  "dateModified": "2023-11-24"
+  "dateModified": "2026-12-18"
 };
 
 // Review Schema
@@ -108,15 +110,15 @@ const reviewSchema = {
 };
 
 export const metadata = {
-  title: "PNB Loan Settlement | Special OTS Scheme 2025 & Lok Adalat",
+  title: "PNB OTS Scheme 2026: e-OTS Portal, Status & Loan Settlement",
   description:
-    "Expert legal help for PNB loan settlement. Settle Personal, MSME & Agriculture loans under Special OTS Scheme. Stop SARFAESI & DRT action.",
+    "How PNB one-time settlement works in 2026: e-OTS portal login and steps, how to check OTS status, who qualifies, and advocate-led help for larger PNB loans.",
   alternates: {
     canonical: 'https://www.amalegalsolutions.com/services/loan-settlement/pnb-bank',
   },
   openGraph: {
-    title: "PNB Loan Settlement | Special OTS Scheme 2025 & Lok Adalat",
-    description: "Expert legal help for PNB loan settlement. Settle Personal, MSME & Agriculture loans under Special OTS Scheme. Stop SARFAESI & DRT action.",
+    title: "PNB OTS Scheme 2026: e-OTS Portal, Status & Loan Settlement",
+    description: "How PNB one-time settlement works in 2026: e-OTS portal login and steps, how to check OTS status, who qualifies, and advocate-led help for larger PNB loans.",
     url: "https://www.amalegalsolutions.com/services/loan-settlement/pnb-bank",
     type: "website",
     images: [
@@ -133,7 +135,8 @@ export const metadata = {
 export default function PNBLoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
-    { id: "ots-schemes", title: "PNB Special OTS Schemes" },
+    { id: "pnb-e-ots", title: "PNB e-OTS Portal & Status" },
+    { id: "ots-schemes", title: "PNB OTS Schemes" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "process", title: "Settlement Process" },
     { id: "lok-adalat", title: "Lok Adalat Settlement" },
@@ -143,6 +146,7 @@ export default function PNBLoanSettlementPage() {
     { id: "cibil-impact", title: "CIBIL Impact" },
     { id: "why-choose-ama", title: "Why AMA?" },
     { id: "testimonials", title: "Success Stories" },
+    { id: "settlement-letter", title: "Settlement Letter" },
     { id: "faqs", title: "FAQs" },
   ];
 
@@ -179,7 +183,7 @@ export default function PNBLoanSettlementPage() {
               PSU Bank Settlement Experts
             </div>
             <h1 className="text-4xl md:text-7xl font-extrabold mb-6 leading-tight tracking-tight">
-              Settle Your <span className="text-[#FFC72C]">PNB Loan</span> <br className="hidden md:block" /> Under Special OTS Scheme
+              <span className="text-[#FFC72C]">PNB Loan Settlement</span> <br className="hidden md:block" /> OTS Scheme &amp; e-OTS Portal
             </h1>
             <p className="text-xl md:text-2xl mb-10 max-w-3xl mx-auto text-gray-100 font-light">
               Struggling with Punjab National Bank debt? We help you navigate the PSU bureaucracy, utilize Lok Adalats, and settle your Personal, MSME, or Agri loan legally.
@@ -225,19 +229,116 @@ export default function PNBLoanSettlementPage() {
         </div>
 
 
+          <BankSettlementFacts
+            id="pnb-e-ots"
+            heading="PNB e-OTS Portal: Login, Steps and Status Check"
+            checkedOn="December 2026"
+            intro={
+              <p>
+                PNB lets borrowers with eligible NPA accounts settle online through a portal it calls e-OTS.
+                The details below are taken from PNB&apos;s own portal and app, as we found them on
+                18 December 2026.
+              </p>
+            }
+            facts={[
+              {
+                heading: "How to apply for PNB OTS online",
+                body: (
+                  <>
+                    <p>
+                      The e-OTS portal is at{" "}
+                      <a href="https://pnbnet.pnb.bank.in/EOTS/" target="_blank" rel="noopener noreferrer" className="text-[#A20416] font-semibold underline">
+                        pnbnet.pnb.bank.in/EOTS
+                      </a>
+                      . The PNB ONE app also lists e-OTS on its pre-login menu. You log in with any one of
+                      your Customer ID, loan account number, Aadhaar number or PAN, and confirm with an OTP
+                      sent to your registered mobile number.
+                    </p>
+                    <p>PNB shows the journey on the portal in four steps:</p>
+                    <ol className="list-decimal pl-6 space-y-1">
+                      <li>Login and OTP authentication</li>
+                      <li>View your account and the OTS amount</li>
+                      <li>Pay the OTS amount</li>
+                      <li>Generate the sanction letter and NOC</li>
+                    </ol>
+                    <p>
+                      Use only an address that ends in pnb.bank.in. Do not log in through a link sent by a
+                      recovery agent.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "How to check PNB OTS status",
+                body: (
+                  <>
+                    <p>
+                      If you applied online, log in to the e-OTS portal again with the same ID. The portal
+                      shows your account, the OTS amount and, once you have paid, the sanction letter and
+                      NOC to download.
+                    </p>
+                    <p>
+                      If your settlement was proposed through the branch, the status sits with that branch
+                      and the office above it, so ask them in writing and keep the acknowledgement. The
+                      portal lists a help desk on 1800 180 2222 and 1800 103 2222, and the email
+                      eots@pnb.bank.in.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "Who can use e-OTS, and what happens if you cannot",
+                body: (
+                  <>
+                    <p>
+                      e-OTS is for accounts PNB has already classified as NPA, and the bank has described it
+                      as a route for smaller accounts. The portal decides this itself: if your account
+                      qualifies, it shows an OTS amount after login. If it shows nothing, your account is
+                      outside the online route.
+                    </p>
+                    <p>
+                      Larger loans, secured loans under SARFAESI action and accounts already in court or DRT
+                      are settled through the branch as a negotiated compromise. This is where a written
+                      proposal and legal representation make a difference, and it is the work our advocates
+                      take up.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "PNB OTS scheme 2026: terms, last date and the scheme PDF",
+                body: (
+                  <>
+                    <p>
+                      PNB issues its special OTS schemes by financial year, each with its own eligibility,
+                      settlement formula and closing date. An earlier one was published on the bank&apos;s
+                      website as a non-discretionary and non-discriminatory special OTS scheme for
+                      FY 2022-23.
+                    </p>
+                    <p>
+                      We could not confirm the terms or the last date of the current year&apos;s scheme from
+                      PNB&apos;s website when we checked, so we are not quoting them here. Ask your branch
+                      for the current circular, and download any scheme PDF only from pnb.bank.in.
+                    </p>
+                  </>
+                ),
+              },
+            ]}
+          />
+
           {/* OTS Schemes Section */}
           <div id="ots-schemes" className="bg-gray-50 py-20 scroll-mt-32">
             <div className="container mx-auto px-4 max-w-6xl">
-              <h2 className="text-3xl font-bold text-center text-[#A20416] mb-12">PNB Special OTS Schemes 2024-25</h2>
+              <h2 className="text-3xl font-bold text-center text-[#A20416] mb-12">PNB Special OTS Schemes: How They Work</h2>
               <div className="grid md:grid-cols-2 gap-12 items-center">
                 <div>
                   <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                    PNB regularly announces special OTS schemes to reduce its Non-Performing Assets (NPAs). The current <strong>"Special OTS Scheme 2024-25"</strong> is a golden opportunity for borrowers.
+                    PNB announces special OTS schemes from time to time to reduce its Non-Performing Assets (NPAs). Each scheme sets its own eligibility, settlement formula and closing date, so the terms of one year do not carry over to the next.
                   </p>
                   <ul className="space-y-4">
                     <li className="flex items-start">
                       <FaCheckCircle className="text-green-500 mt-1 mr-3 flex-shrink-0" />
-                      <span className="text-gray-700"><strong>Coverage:</strong> Applicable for NPAs with outstanding up to ₹5 Crore.</span>
+                      <span className="text-gray-700"><strong>Coverage:</strong> Only accounts already classified as NPA, up to the outstanding limit fixed in that year&apos;s scheme.</span>
                     </li>
                     <li className="flex items-start">
                       <FaCheckCircle className="text-green-500 mt-1 mr-3 flex-shrink-0" />
@@ -245,11 +346,11 @@ export default function PNBLoanSettlementPage() {
                     </li>
                     <li className="flex items-start">
                       <FaCheckCircle className="text-green-500 mt-1 mr-3 flex-shrink-0" />
-                      <span className="text-gray-700"><strong>Benefits:</strong> Significant waiver on penal interest and legal charges.</span>
+                      <span className="text-gray-700"><strong>Benefits:</strong> A reduced settlement amount worked out by the scheme&apos;s formula, usually with relief on unapplied interest and charges.</span>
                     </li>
                     <li className="flex items-start">
                       <FaCheckCircle className="text-green-500 mt-1 mr-3 flex-shrink-0" />
-                      <span className="text-gray-700"><strong>Validity:</strong> The scheme is active till March 31, 2026.</span>
+                      <span className="text-gray-700"><strong>Validity:</strong> Every scheme has a closing date. Confirm the current one with your branch before you plan a payment.</span>
                     </li>
                   </ul>
                 </div>
@@ -545,6 +646,9 @@ export default function PNBLoanSettlementPage() {
             </div>
           </div>
 
+
+          <SettlementLetterGuide bank="PNB" domains={["pnb.bank.in", "pnb.co.in"]} note="If you settle through the e-OTS portal, the sanction letter and NOC are generated on the portal itself after payment. For a settlement negotiated through the branch, the letter comes from the branch or the office that sanctioned it." />
+
           {/* FAQ Section */}
           <div id="faqs" className="container mx-auto px-4 py-20 max-w-4xl scroll-mt-32">
             <h2 className="text-3xl font-bold text-center text-[#A20416] mb-12">Frequently Asked Questions</h2>
@@ -556,7 +660,7 @@ export default function PNBLoanSettlementPage() {
             <div className="bg-[#A20416] rounded-3xl p-10 md:p-16 text-center text-white shadow-2xl">
               <h2 className="text-3xl md:text-5xl font-bold mb-6">Ready to Close Your PNB Loan?</h2>
               <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto">
-                Don't let debt stress you out. Use the Special OTS Scheme 2025 to settle your PNB loan legally.
+                Don't let debt stress you out. Settle your PNB loan through the right OTS route, with the terms in writing.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/contact">

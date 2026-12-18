@@ -10,6 +10,16 @@ export const faqs = [
             "To settle your Axis Bank Credit Card dues, you typically need to be in default for more than 90 days. Once the bank or its recovery agencies initiate collection, you can negotiate for a settlement. It involves paying a lump sum amount (often less than the total outstanding) to close the account. Professional negotiation can help reduce the settlement amount significantly.",
     },
     {
+        question: "Is my old Citibank credit card or loan settled with Axis Bank?",
+        answer:
+            "Yes. Axis Bank took over Citibank India's consumer business on 1 March 2023, and Citi credit cards and personal loans have since moved to Axis. Settlement talks, the settlement letter and the payment are now all with Axis Bank.",
+    },
+    {
+        question: "Is there a fixed Axis Bank credit card settlement percentage?",
+        answer:
+            "No. Axis Bank does not publish a settlement percentage. The offer depends on how old the default is, how much of the outstanding is principal and how much is interest and charges, what you have already repaid, and your hardship documents.",
+    },
+    {
         question: "Will settling my Axis Bank loan affect my CIBIL score?",
         answer:
             "Yes, opting for a settlement will negatively impact your credit score. Axis Bank will report the account status as 'Settled' to credit bureaus (CIBIL, Experian, etc.), which indicates that the loan was not paid in full. This can lower your score by 50-100 points, but it stops the ongoing damage of a 'Written Off' status.",

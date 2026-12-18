@@ -6,7 +6,15 @@ import Script from "next/script";
 const faqs = [
   {
     question: "Does Punjab National Bank (PNB) have an OTS scheme?",
-    answer: "Yes, PNB regularly launches One Time Settlement (OTS) schemes. Currently, the 'Special OTS Scheme 2024-25' is active for NPA accounts with outstanding dues up to ₹5 Crore. This scheme covers personal loans, MSME loans, and agricultural debts."
+    answer: "Yes. PNB issues special One Time Settlement (OTS) schemes by financial year, each with its own eligibility, formula and closing date, and it also runs an online e-OTS portal for eligible NPA accounts. We could not confirm the terms or last date of the current year's scheme from PNB's website in December 2026, so ask your branch for the current circular."
+  },
+  {
+    question: "How do I apply for PNB OTS online and check the status?",
+    answer: "Use PNB's e-OTS portal at pnbnet.pnb.bank.in/EOTS, or the e-OTS option on the PNB ONE app. Log in with your Customer ID, loan account number, Aadhaar or PAN and confirm with a mobile OTP. The portal shows your account and OTS amount, takes the payment and then generates the sanction letter and NOC. To check status, log in again with the same ID; for a branch-processed settlement, ask the branch in writing."
+  },
+  {
+    question: "What if the PNB e-OTS portal does not show an OTS amount for my loan?",
+    answer: "Then your account is outside the online route. Larger loans, secured loans under SARFAESI action and accounts already in court or DRT are settled through the branch as a negotiated compromise, based on a written proposal."
   },
   {
     question: "Can I settle my PNB Agriculture Loan?",

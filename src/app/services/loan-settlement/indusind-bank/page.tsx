@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -66,7 +67,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IndusInd Bank Loan Settlement: A Comprehensive Guide to Debt Relief",
+  "headline": "IndusInd Bank Loan and Credit Card Settlement: Process, Contact Channels and Letter",
   "description": "Learn how to settle your IndusInd Bank personal loan or credit card debt through the One Time Settlement (OTS) scheme. Expert legal advice to stop harassment and reduce debt.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
@@ -83,7 +84,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-24",
-  "dateModified": "2023-11-24"
+  "dateModified": "2026-12-18"
 };
 
 const faqSchema = {
@@ -133,6 +134,7 @@ const reviewSchema = {
 export default function IndusIndBankLoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "indusind-settlement-facts", title: "IndusInd Settlement Facts" },
     { id: "understanding-settlement", title: "What is IndusInd Bank OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "settlement-process", title: "Settlement Process" },
@@ -226,6 +228,80 @@ export default function IndusIndBankLoanSettlementPage() {
               At AMA Legal Solutions, we specialize in negotiating with banks like IndusInd Bank to secure favorable settlement terms for our clients. We stand between you and the lender, ensuring you are treated with respect and that your rights are protected throughout the process.
             </p>
           </div>
+
+          <BankSettlementFacts
+            id="indusind-settlement-facts"
+            heading="IndusInd Bank Settlement: Contact Channels, Card Dues and the Letter"
+            checkedOn="December 2026"
+            intro={
+              <p>
+                IndusInd Bank issues its own personal loans and credit cards, so both are settled with the bank. Here is what we could and could not confirm.
+              </p>
+            }
+            facts={[
+              {
+                heading: "The \"cosmos settlement request\" email id",
+                body: (
+                  <>
+                    <p>
+                      Many borrowers search for an address that begins with &quot;cosmossettlementrequest&quot; at
+                      indusind.com. We could not find it on any of IndusInd Bank&apos;s published pages when we checked on
+                      18 December 2026, so we cannot tell you it is an official channel.
+                    </p>
+                    <p>
+                      The contact channels the bank does publish are its contact centre email reachus@indusind.com, the
+                      escalation email customercare@indusind.com and the contact centre number 1860 267 7777. If a recovery
+                      agent gives you any other email id, ask the bank through one of these channels to confirm it before
+                      you send documents or money.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "IndusInd credit card settlement process",
+                body: (
+                  <>
+                    <p>
+                      A card account is normally considered for settlement once it is more than 90 days overdue and
+                      classified as an NPA. Send a written proposal with your card number, your reason for default and
+                      documents, and the amount you can pay. Get the bank&apos;s offer in writing, negotiate it if needed,
+                      and pay only after you hold the settlement letter.
+                    </p>
+                    <p>
+                      IndusInd Bank does not publish a settlement percentage. The offer depends on how old the default is,
+                      how much of the outstanding is interest and charges, what you have repaid and what your documents
+                      show.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "Microfinance loan through Bharat Financial Inclusion?",
+                body: (
+                  <>
+                    <p>
+                      Bharat Financial Inclusion merged with IndusInd Bank in 2019. A small group or microfinance loan
+                      sourced through Bharat Financial Inclusion since then is an IndusInd Bank loan, so the bank is the
+                      lender you settle with.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "IndusInd settlement letter",
+                body: (
+                  <>
+                    <p>
+                      Ask for the letter on IndusInd Bank letterhead or from an official bank email address, and check that
+                      it names the account, the agreed amount and the payment date, and says no further dues will be
+                      claimed. The bank&apos;s website now uses the indusind.bank.in address. The <a href="#settlement-letter" className="text-[#D2A02A] font-semibold underline">settlement letter checklist</a> further down
+                      this page lists what to verify.
+                    </p>
+                  </>
+                ),
+              },
+            ]}
+          />
 
           {/* What is OTS - Card Layout */}
           <div id="understanding-settlement" className="bg-gray-50 py-20 scroll-mt-32">

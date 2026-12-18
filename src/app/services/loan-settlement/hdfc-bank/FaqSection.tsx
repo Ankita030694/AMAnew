@@ -8,6 +8,18 @@ const faqs = [
     answer: "The HDFC Bank loan settlement process, often called a One Time Settlement (OTS), is a provision for borrowers who are genuinely unable to repay their outstanding dues due to financial hardship. In this process, you negotiate with the bank to pay a reduced lump sum amount to close the loan account. This is typically an option when a loan has turned into a Non-Performing Asset (NPA) or is on the verge of default. The bank agrees to waive a portion of the interest and penalties, and sometimes even a part of the principal, to recover the remaining amount quickly."
   },
   {
+    question: "Is there a fixed HDFC personal loan settlement percentage?",
+    answer: "No. HDFC Bank does not publish a settlement percentage. The offer depends on how long the account has been overdue, how much of the outstanding is principal and how much is interest and charges, what you have already repaid, your hardship documents, and whether you can pay in one lump sum."
+  },
+  {
+    question: "Can I check an HDFC settlement letter online?",
+    answer: "We know of no public online tool for checking an HDFC settlement letter. Verify it by quoting the reference number to HDFC Bank's official customer care or at a branch, and check that it is on bank letterhead or from an official bank email address before you pay."
+  },
+  {
+    question: "Is an HDB Financial Services loan settled with HDFC Bank?",
+    answer: "No. HDB Financial Services is a separate NBFC, so its loans are settled with HDB and not at an HDFC Bank branch. HDFC Bank personal loans and credit cards are settled with the bank, and home loans taken from HDFC Ltd have been with HDFC Bank since the merger of 1 July 2023."
+  },
+  {
     question: "How can I initiate a settlement with HDFC Bank?",
     answer: "To initiate a settlement, you must first communicate your financial inability to pay to the bank. It is highly recommended to do this through a legal representative to ensure your rights are protected. You will need to submit a formal settlement proposal letter along with documents proving your financial hardship (like job loss proof, medical records, etc.). HDFC Bank will review your case and may offer a settlement amount. Negotiation follows until a mutually agreed figure is reached."
   },

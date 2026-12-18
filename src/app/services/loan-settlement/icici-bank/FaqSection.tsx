@@ -9,6 +9,18 @@ const faqs = [
     answer: "Yes, ICICI Bank does consider loan settlement proposals (One Time Settlement or OTS) from borrowers who are facing genuine financial hardship. This is typically an option when a loan has become a Non-Performing Asset (NPA) or is on the verge of default due to reasons like job loss, medical emergencies, or business failure. However, settlement is at the bank's discretion and is not a guaranteed right."
   },
   {
+    question: "Is there an ICICI settlement letter PDF or format I can download?",
+    answer: "No. An ICICI settlement letter is issued by the bank for your account after it approves the settlement amount. A letter drafted by you or by an agent has no value. Ask for it on ICICI Bank letterhead or from an official bank email address before you pay.",
+  },
+  {
+    question: "Is there a fixed ICICI credit card settlement percentage?",
+    answer: "No. ICICI Bank does not publish a settlement percentage. The offer depends on how long the account has been overdue, the split between principal and interest and charges, what you have already repaid, your hardship documents, and whether you can pay in one lump sum.",
+  },
+  {
+    question: "Is the Amazon Pay ICICI credit card settled with ICICI Bank?",
+    answer: "Yes. Co-branded cards such as the Amazon Pay ICICI Bank card are issued by ICICI Bank, so their dues are settled with the bank and not with the partner brand.",
+  },
+  {
     question: "How much discount can I get in an ICICI loan settlement?",
     answer: "The settlement amount varies significantly based on your specific case, the age of the default, and your negotiation. typically, settlements can range anywhere from 30% to 60% waiver on the total outstanding dues. The bank usually tries to recover at least the principal amount, but in severe hardship cases, they may waive off a portion of the principal along with the interest and penalties."
   },

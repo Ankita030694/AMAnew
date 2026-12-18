@@ -10,9 +10,19 @@ const FaqSection = () => {
         "Yes, SBI allows for the settlement of personal loans if the borrower can demonstrate genuine financial hardship, such as job loss, medical emergencies, or business failure. This is typically done through a One Time Settlement (OTS) or schemes like 'Rinn Samadhan' where a reduced lump sum payment is accepted to close the account.",
     },
     {
-      question: "What is the SBI Rinn Samadhan Scheme 2024-25?",
+      question: "What is the SBI Rinn Samadhan scheme, and is it open in 2026?",
       answer:
-        "The SBI Rinn Samadhan Scheme is a special One Time Settlement (OTS) initiative designed to help borrowers settle their non-performing assets (NPAs). It covers various loan categories, including agricultural loans, personal loans, and SME loans, offering significant waivers on interest and penalties for eligible borrowers who want to close their debts.",
+        "Rinn Samadhan is SBI's special One Time Settlement (OTS) scheme for small NPA accounts. SBI opens it for a fixed window and changes the terms with each edition; the 2023-24 edition ran from 20 October 2023 to 31 March 2024. When we checked in December 2026, SBI's website carried no notice of a 2026-27 edition, so ask the branch that holds your loan whether a window is open. If none is open, SBI can still consider a settlement under its regular policy.",
+    },
+    {
+      question: "How do I apply for an SBI OTS? Is there a Rinn Samadhan portal login?",
+      answer:
+        "You apply in writing at the SBI branch that holds your loan, with your loan account number, the amount you can pay and proof of hardship. We did not find a public borrower login for Rinn Samadhan on SBI's website when we checked in December 2026, so confirm any portal or payment link an agent sends you with your branch before using it.",
+    },
+    {
+      question: "Does Rinn Samadhan cover SBI credit card dues?",
+      answer:
+        "No. SBI credit cards are issued by SBI Cards and Payment Services Ltd, a separate company from the bank. Rinn Samadhan is the bank's scheme for its own loans. Credit card dues are negotiated with SBI Card, and the settlement letter comes from SBI Card.",
     },
     {
       question: "Will SBI file a legal case against me for non-payment?",
@@ -58,6 +68,7 @@ const FaqSection = () => {
 
   const faqSchema = {
     "@context": "https://schema.org",
+    "@type": "FAQPage",
     mainEntity: faqData.map((item) => ({
       "@type": "Question",
       name: item.question,

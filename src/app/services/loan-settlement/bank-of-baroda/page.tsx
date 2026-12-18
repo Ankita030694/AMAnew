@@ -7,17 +7,19 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaChartLine, FaPhoneAlt, FaEnvelope } from "react-icons/fa";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import SettlementLetterGuide from "@/components/SettlementLetterGuide";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
 
 // Metadata
 export const metadata = {
-  title: "Bank of Baroda Loan Settlement | AMA Legal",
-  description: "Struggling with Bank of Baroda personal loan or credit card debt? Get expert legal help for Bank of Baroda loan settlement. Reduce your debt with One.",
+  title: "Bank of Baroda Loan Settlement & OTS: Online Application Guide",
+  description: "How Bank of Baroda settlement works: the online OTS (eOTS) application and tracking, BOBCARD credit card dues, old Dena and Vijaya Bank loans, and legal help.",
   alternates: {
     canonical: 'https://www.amalegalsolutions.com/services/loan-settlement/bank-of-baroda',
   },
   openGraph: {
-    title: "Bank of Baroda Loan Settlement | AMA Legal",
-    description: "Struggling with Bank of Baroda personal loan or credit card debt? Get expert legal help for Bank of Baroda loan settlement. Reduce your debt with One.",
+    title: "Bank of Baroda Loan Settlement & OTS: Online Application Guide",
+    description: "How Bank of Baroda settlement works: the online OTS (eOTS) application and tracking, BOBCARD credit card dues, old Dena and Vijaya Bank loans, and legal help.",
     url: "https://www.amalegalsolutions.com/services/loan-settlement/bank-of-baroda",
     type: "website",
     images: [
@@ -66,7 +68,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Bank of Baroda Loan Settlement: A Comprehensive Guide to Debt Relief",
+  "headline": "Bank of Baroda Loan Settlement: Online OTS Application, BOBCARD Dues and Process",
   "description": "Learn how to settle your Bank of Baroda personal loan or credit card debt through the One Time Settlement (OTS) scheme. Expert legal advice to stop harassment and reduce debt.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
@@ -83,7 +85,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-24",
-  "dateModified": "2023-11-24"
+  "dateModified": "2026-12-18"
 };
 
 const faqSchema = {
@@ -133,6 +135,7 @@ const reviewSchema = {
 export default function BankOfBarodaLoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "bob-ots-online", title: "BoB OTS Online" },
     { id: "understanding-settlement", title: "What is BoB OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "settlement-process", title: "Settlement Process" },
@@ -142,6 +145,7 @@ export default function BankOfBarodaLoanSettlementPage() {
     { id: "cibil-impact", title: "CIBIL Score Impact" },
     { id: "why-choose-us", title: "Why Choose AMA?" },
     { id: "testimonials", title: "Success Stories" },
+    { id: "settlement-letter", title: "Settlement Letter" },
     { id: "faqs", title: "FAQs" },
   ];
 
@@ -225,6 +229,76 @@ export default function BankOfBarodaLoanSettlementPage() {
               At AMA Legal Solutions, we specialize in negotiating with public sector banks like Bank of Baroda. We understand their internal hierarchy, their settlement policies, and the legal framework they operate within. We stand between you and the bank, ensuring you are treated with dignity and that your rights are protected while we negotiate a settlement that you can afford.
             </p>
           </div>
+
+          <BankSettlementFacts
+            id="bob-ots-online"
+            heading="Bank of Baroda OTS Online (eOTS): How to Apply and Track"
+            checkedOn="December 2026"
+            intro={
+              <p>
+                Bank of Baroda takes one-time settlement requests online as well as at the branch. The
+                details below are from the bank&apos;s own application page, as we found it on
+                18 December 2026.
+              </p>
+            }
+            facts={[
+              {
+                heading: "The online OTS application",
+                body: (
+                  <>
+                    <p>
+                      The page is titled &quot;OTS (One Time Settlement) Application&quot; and sits at{" "}
+                      <a href="https://bobcrm.bankofbaroda.bank.in/otsleadapp/" target="_blank" rel="noopener noreferrer" className="text-[#F26522] font-semibold underline">
+                        bobcrm.bankofbaroda.bank.in/otsleadapp
+                      </a>
+                      . Many borrowers call it eOTS. You enter your NPA account number, confirm with an OTP
+                      and a captcha, and agree that the bank may call or message you about the application.
+                    </p>
+                    <p>
+                      This registers a request. It is not an instant sanction: the bank contacts you, and
+                      the amount is decided afterwards. The same page has a &quot;Track OTS Lead&quot; link
+                      for checking where your request stands.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "Who can use it",
+                body: (
+                  <p>
+                    The form asks for an NPA account number, so it is for accounts the bank has already
+                    classified as non-performing, normally after more than 90 days of default. The page
+                    does not state a scheme name, an outstanding limit or a closing date, and we are not
+                    adding any. If your account is not yet an NPA, or is a larger or secured loan already
+                    under SARFAESI or DRT action, the settlement goes through the branch as a written
+                    proposal.
+                  </p>
+                ),
+              },
+              {
+                heading: "BoB credit card dues are settled with BOBCARD",
+                body: (
+                  <p>
+                    Bank of Baroda credit cards are issued by BOBCARD Limited, earlier called BOB Financial
+                    Solutions Limited, a subsidiary of the bank. A card settlement is negotiated with
+                    BOBCARD, and the settlement letter comes from BOBCARD. The bank&apos;s OTS application
+                    for loan accounts does not decide it. If you have both a BoB personal loan and a BoB
+                    credit card, treat them as two settlements.
+                  </p>
+                ),
+              },
+              {
+                heading: "Old Dena Bank or Vijaya Bank loan?",
+                body: (
+                  <p>
+                    Dena Bank and Vijaya Bank merged into Bank of Baroda on 1 April 2019. A loan taken from
+                    either bank is now a Bank of Baroda account, and its settlement is handled by Bank of
+                    Baroda under the same process.
+                  </p>
+                ),
+              },
+            ]}
+          />
 
         {/* Immediate Lead Funnel Intake */}
         <div className="container mx-auto px-4 max-w-4xl my-10">
@@ -632,6 +706,8 @@ export default function BankOfBarodaLoanSettlementPage() {
               </div>
             </div>
           </div>
+
+          <SettlementLetterGuide bank="Bank of Baroda" domains={["bankofbaroda.bank.in", "bankofbaroda.com", "bankofbaroda.co.in"]} note="For Bank of Baroda credit cards, the settlement letter comes from BOBCARD Limited and not from the bank, so check the sender against BOBCARD's official contact details." />
 
           {/* FAQ Section */}
           <div id="faqs" className="container mx-auto px-4 py-20 max-w-4xl scroll-mt-32">

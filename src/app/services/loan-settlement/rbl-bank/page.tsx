@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -65,7 +66,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "RBL Bank Loan Settlement: A Comprehensive Guide to Debt Relief",
+  "headline": "RBL Bank Credit Card Settlement: Process, SuperCard Dues and Settlement Letter",
   "description": "Learn how to settle your RBL Bank personal loan or credit card debt through the One Time Settlement (OTS) scheme. Expert legal advice to stop harassment and reduce debt.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
@@ -82,7 +83,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-24",
-  "dateModified": "2023-11-24"
+  "dateModified": "2026-12-18"
 };
 
 const reviewSchema = {
@@ -119,6 +120,7 @@ const reviewSchema = {
 export default function RBLBankLoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "rbl-card-settlement", title: "RBL Card Settlement" },
     { id: "understanding-settlement", title: "What is RBL Bank OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "settlement-process", title: "Settlement Process" },
@@ -207,6 +209,81 @@ export default function RBLBankLoanSettlementPage() {
               At AMA Legal Solutions, we specialize in negotiating with banks like RBL Bank to secure favorable settlement terms for our clients. We stand between you and the bank, ensuring you are treated with respect and that your rights are protected throughout the process.
             </p>
           </div>
+
+          <BankSettlementFacts
+            id="rbl-card-settlement"
+            heading="RBL Credit Card Settlement Process: Step by Step"
+            checkedOn="December 2026"
+            intro={
+              <p>
+                Most RBL Bank settlements are credit card settlements. This is how one runs, and what to check if your card carries the Bajaj Finserv name.
+              </p>
+            }
+            facts={[
+              {
+                heading: "The RBL credit card settlement process",
+                body: (
+                  <>
+                    <ol className="list-decimal pl-6 space-y-1">
+                      <li>The card goes more than 90 days overdue and RBL Bank classifies it as an NPA</li>
+                      <li>You send a written proposal with your card number, the reason for default and your documents</li>
+                      <li>You state the amount you can pay and whether it will be one payment or instalments</li>
+                      <li>The bank replies with an offer, which can be negotiated</li>
+                      <li>The bank issues a settlement letter for the agreed amount</li>
+                      <li>You pay as the letter says and collect the No Dues Certificate</li>
+                    </ol>
+                    <p>
+                      Do not pay at step 4. An offer made on a call is not binding until it is in the letter.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "Bajaj Finserv RBL Bank SuperCard dues are settled with RBL Bank",
+                body: (
+                  <>
+                    <p>
+                      The co-branded SuperCard was issued by RBL Bank, not by Bajaj Finance. The two companies stopped
+                      issuing new co-branded cards in late 2024, and RBL Bank said existing cardholders remain its
+                      customers, with cards reissued as RBL Bank cards on renewal. So the dues on a SuperCard are RBL Bank
+                      dues, and the settlement talks, the letter and the payment are all with RBL Bank. A Bajaj Finance
+                      loan on the same customer is a separate account with a separate lender.
+                    </p>
+                  </>
+                ),
+              },
+              {
+                heading: "Is there a fixed RBL credit card settlement percentage?",
+                body: (
+                  <>
+                    <p>
+                      No. RBL Bank does not publish a settlement percentage. The offer depends on:
+                    </p>
+                    <ul className="list-disc pl-6 space-y-1">
+                      <li>How long the account has been overdue, and whether it has been written off</li>
+                      <li>The split between principal and interest, fees and charges</li>
+                      <li>What you have already repaid</li>
+                      <li>Your documents on job loss, medical costs or business loss</li>
+                      <li>Whether you can pay in one lump sum</li>
+                    </ul>
+                  </>
+                ),
+              },
+              {
+                heading: "RBL settlement letter",
+                body: (
+                  <>
+                    <p>
+                      Ask for the letter on RBL Bank letterhead or from an official bank email address. The bank&apos;s
+                      website moved to rbl.bank.in in 2025 under RBI&apos;s .bank.in rule for banks, so be careful with
+                      look-alike addresses and payment links. Check that the letter names every card being closed. The
+                      <a href="#settlement-letter" className="text-[#D2A02A] font-semibold underline">settlement letter checklist</a> further down this page lists what the letter must contain.
+                    </p>
+                  </>
+                ),
+              },
+            ]}
+          />
 
           {/* What is OTS - Card Layout */}
           <div id="understanding-settlement" className="bg-gray-50 py-20 scroll-mt-32">

@@ -6,6 +6,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaPhoneSlash } from "react-icons/fa";
 import SettlementLetterGuide from "@/components/SettlementLetterGuide";
+import BankSettlementFacts from "@/components/BankSettlementFacts";
 
 // Breadcrumb Schema
 const breadcrumbSchema = {
@@ -43,7 +44,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "HDFC Loan Settlement Process & Policy 2025: Complete Legal Guide",
+  "headline": "HDFC Bank Loan Settlement: Process, Settlement Percentage and Settlement Letter",
   "description": "Struggling with HDFC Bank loan repayment? Learn about the HDFC loan settlement process, OTS policies, settlement letter format, and how to settle your personal loan or credit card debt legally.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
@@ -60,7 +61,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2023-11-21",
-  "dateModified": "2023-11-21"
+  "dateModified": "2026-12-18"
 };
 
 // Review Schema
@@ -133,6 +134,7 @@ export const metadata = {
 export default function HDFCLoanSettlementPage() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
+    { id: "hdfc-settlement-facts", title: "HDFC Settlement Facts" },
     { id: "what-is-ots", title: "What is HDFC OTS?" },
     { id: "eligibility", title: "Eligibility Criteria" },
     { id: "process", title: "Settlement Process" },
@@ -221,6 +223,94 @@ export default function HDFCLoanSettlementPage() {
             However, it is crucial to know that you are not without options. <strong>HDFC Loan Settlement</strong> is a legitimate, legal, and effective financial recourse available to borrowers who are in genuine financial distress. It allows you to close your loan account by paying a negotiated lump sum amount that is often significantly lower than your total outstanding dues. At AMA Legal Solutions, we don't just settle debts; we protect your dignity, stop the harassment, and help you reclaim your financial future.
           </p>
         </div>
+
+        <BankSettlementFacts
+          id="hdfc-settlement-facts"
+          heading="HDFC Bank Settlement: Who You Settle With, the Percentage and the Letter"
+          checkedOn="December 2026"
+          intro={
+            <p>
+              Four things decide how an HDFC settlement goes: which HDFC company holds the loan, how the bank
+              arrives at its offer, what the amount depends on, and whether you have the settlement letter
+              before you pay.
+            </p>
+          }
+          facts={[
+            {
+              heading: "First check which HDFC company holds your loan",
+              body: (
+                <>
+                  <p>
+                    HDFC Bank personal loans and HDFC Bank credit cards are both on the bank&apos;s own
+                    books. One lender decides both, but each account gets its own settlement and its own
+                    letter. Home loans taken from HDFC Ltd have been with HDFC Bank since the two merged on
+                    1 July 2023.
+                  </p>
+                  <p>
+                    A loan from HDB Financial Services is a different matter. HDB is a separate NBFC, so it
+                    is settled with HDB and not at an HDFC Bank branch. Check the lender&apos;s name on your
+                    loan statement before you write to anyone.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "HDFC Bank has no public OTS scheme or portal",
+              body: (
+                <p>
+                  Public sector banks such as SBI and PNB announce OTS schemes with a set formula and a
+                  closing date. We did not find any such scheme, application form or settlement portal on
+                  HDFC Bank&apos;s website. A settlement is offered case by case by the bank&apos;s
+                  collections team, normally after the account is more than 90 days overdue and classified
+                  as an NPA. So an HDFC loan settlement starts with a written request and a proposal, not
+                  with an online form.
+                </p>
+              ),
+            },
+            {
+              heading: "Is there a fixed HDFC personal loan or credit card settlement percentage?",
+              body: (
+                <>
+                  <p>
+                    No. HDFC Bank does not publish a settlement percentage, and two borrowers with the same
+                    outstanding can get different offers. What the bank looks at:
+                  </p>
+                  <ul className="list-disc pl-6 space-y-1">
+                    <li>How long the account has been overdue, and whether it has been written off</li>
+                    <li>How much of the outstanding is principal and how much is interest and charges</li>
+                    <li>What you have already repaid on the loan or card</li>
+                    <li>Your documents on income loss, medical costs or other hardship</li>
+                    <li>Whether you can pay in one lump sum or need instalments</li>
+                  </ul>
+                  <p>
+                    Any website or agent that promises a fixed percentage before seeing your account
+                    statement is guessing.
+                  </p>
+                </>
+              ),
+            },
+            {
+              heading: "HDFC settlement letter: how to get it and how to check it",
+              body: (
+                <>
+                  <p>
+                    The settlement letter is issued once the bank approves the amount. Ask for it on HDFC
+                    Bank letterhead or from an official bank email address, and do not pay on a phone call
+                    or a WhatsApp message alone.
+                  </p>
+                  <p>
+                    We know of no public online tool for checking an HDFC settlement letter. To verify one,
+                    quote its reference number to HDFC Bank&apos;s official customer care or at a branch.
+                    The bank&apos;s website moved to hdfc.bank.in in 2025 under RBI&apos;s .bank.in rule for
+                    banks, so be careful with look-alike addresses. The{" "}
+                    <a href="#settlement-letter" className="text-[#D2A02A] font-semibold underline">settlement letter checklist</a>{" "}
+                    further down this page lists what the letter must contain.
+                  </p>
+                </>
+              ),
+            },
+          ]}
+        />
 
         {/* What is OTS - Card Layout */}
         <div id="what-is-ots" className="bg-gray-50 py-20 scroll-mt-32">

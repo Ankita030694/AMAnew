@@ -10,6 +10,14 @@ const faqs = [
     answer: "Yes, Kotak Mahindra Bank credit card dues can be settled. Since credit card debt is unsecured, banks are often more willing to negotiate a settlement rather than risk a total loss. If you are stuck in a debt trap with high interest and penalties, we can help you negotiate a settlement that waives off a significant portion of the interest and principal, allowing you to become debt-free with a single payment."
   },
   {
+    question: "Is there a fixed Kotak credit card settlement percentage?",
+    answer: "No. Kotak Mahindra Bank does not publish a settlement percentage. The offer depends on how long the account has been overdue, the split between principal and interest and charges, what you have already repaid, your hardship documents, and whether you can pay in one lump sum."
+  },
+  {
+    question: "My Standard Chartered personal loan moved to Kotak. Who do I settle with?",
+    answer: "Kotak Mahindra Bank completed its purchase of Standard Chartered Bank's India personal loan book on 23 January 2025. If your statement now shows Kotak Mahindra Bank as the lender, the settlement talks, the letter and the payment are with Kotak."
+  },
+  {
     question: "Does Kotak Bank offer One Time Settlement (OTS)?",
     answer: "Yes, Kotak Mahindra Bank provides One Time Settlement (OTS) schemes for Non-Performing Assets (NPAs). An OTS allows you to pay a lump sum amount, which is lower than your total outstanding debt, to close the account. This is a win-win solution where the bank recovers a portion of its funds, and you get relief from the debt burden and legal harassment."
   },

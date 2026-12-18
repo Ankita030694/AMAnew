@@ -4,6 +4,14 @@ export const faqs = [
         answer: "Yes, if you are facing genuine financial hardship such as job loss, medical emergency, or business loss, you can approach AU Small Finance Bank for a One Time Settlement (OTS). We help negotiate a reduced payoff amount to close the loan account."
     },
     {
+        question: "Is a Fincare Small Finance Bank loan settled with AU Bank?",
+        answer: "Yes. Fincare Small Finance Bank merged into AU Small Finance Bank with effect from 1 April 2024, so a loan taken from Fincare is now an AU Small Finance Bank account and is settled with AU.",
+    },
+    {
+        question: "Is there a fixed AU Bank settlement percentage?",
+        answer: "No. AU Small Finance Bank does not publish a settlement percentage. The offer depends on how long the account has been overdue, the split between principal and interest and charges, what you have already repaid, whether the loan is secured and what the security is worth, and your hardship documents.",
+    },
+    {
         question: "Does AU Small Finance Bank seize vehicles for loan default?",
         answer: "For vehicle loans, AU Bank has the right to repossess the vehicle if EMIs are unpaid. However, they must follow due process. If your vehicle has been seized or you are receiving threats, we can help you negotiate a release or a settlement to close the loan."
     },

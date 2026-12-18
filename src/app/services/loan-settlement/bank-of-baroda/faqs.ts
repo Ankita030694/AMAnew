@@ -1,7 +1,15 @@
 export const faqs = [
     {
-        question: "What is the Bank of Baroda One Time Settlement (OTS) Scheme 2024-2025?",
+        question: "What is the Bank of Baroda One Time Settlement (OTS) scheme?",
         answer: "The Bank of Baroda One Time Settlement (OTS) Scheme is a special provision that allows borrowers who are unable to repay their loans due to genuine financial hardships to settle their outstanding dues for a reduced amount. This scheme is particularly beneficial for accounts classified as Non-Performing Assets (NPAs). Under this scheme, the bank may waive a significant portion of the interest and penalties, and in some cases, a part of the principal amount, to close the loan account permanently. This is often in line with RBI guidelines to reduce bad debts and help borrowers become debt-free."
+    },
+    {
+        question: "How do I apply for Bank of Baroda OTS online (eOTS) and track it?",
+        answer: "Bank of Baroda has an online page titled 'OTS (One Time Settlement) Application' at bobcrm.bankofbaroda.bank.in/otsleadapp. You enter your NPA account number and confirm with an OTP and captcha. This registers a request and the bank then contacts you; it is not an instant sanction. The same page has a 'Track OTS Lead' link to check the status.",
+    },
+    {
+        question: "Is a Bank of Baroda credit card settled with the bank?",
+        answer: "No. Bank of Baroda credit cards are issued by BOBCARD Limited, earlier called BOB Financial Solutions Limited. Card dues are negotiated with BOBCARD, and the settlement letter comes from BOBCARD.",
     },
     {
         question: "How can I apply for a loan settlement with Bank of Baroda?",

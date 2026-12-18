@@ -13,6 +13,14 @@ const FaqSection = () => {
         "Yes, RBL Bank accepts loan settlement (One Time Settlement or OTS) for borrowers who are genuinely unable to repay their loans due to financial hardships like job loss, medical emergencies, or business failure. However, this is at the bank's discretion and usually offered when the loan becomes a Non-Performing Asset (NPA).",
     },
     {
+      question: "Is a Bajaj Finserv RBL Bank SuperCard settled with RBL Bank or Bajaj Finance?",
+      answer: "With RBL Bank. The co-branded SuperCard was issued by RBL Bank. The two companies stopped issuing new co-branded cards in late 2024, and existing cardholders remain RBL Bank customers, so the settlement talks, the letter and the payment are all with RBL Bank.",
+    },
+    {
+      question: "Is there a fixed RBL credit card settlement percentage?",
+      answer: "No. RBL Bank does not publish a settlement percentage. The offer depends on how long the card has been overdue, the split between what you spent and the interest and charges, what you have already repaid, your hardship documents, and whether you can pay in one lump sum.",
+    },
+    {
       question: "How can I settle my RBL Bank credit card debt?",
       answer:
         "To settle your RBL Bank credit card debt, you need to stop making minimum payments and allow the account to go into default (usually 90 days). Once you receive settlement offers or legal notices, you can negotiate with the bank for a reduced lump sum payment. It is highly recommended to hire a legal expert to handle negotiations and ensure you get a proper settlement letter.",
