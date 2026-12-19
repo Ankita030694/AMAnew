@@ -1,7 +1,7 @@
 import { adminDb } from '@/lib/firebase-admin'
 import { noindexBlogSlugs } from '@/data/noindexBlogSlugs'
 
-export const revalidate = 300; // Firestore-backed: served from cache, refreshed at most every 5 minutes
+export const revalidate = 3600; // Firestore-backed: served from cache, refreshed at most once an hour (sooner via /api/revalidate-sitemap)
 
 const STATIC_IMAGE_LASTMOD = '2026-11-17';
 const DEFAULT_IMAGE_LASTMOD = '2026-11-14';

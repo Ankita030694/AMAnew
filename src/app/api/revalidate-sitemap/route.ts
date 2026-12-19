@@ -52,6 +52,7 @@ export async function GET(request: NextRequest) {
     revalidatePath('/blog');
     revalidatePath('/paged/blog/[page]', 'page');
     revalidatePath('/articles');
+    revalidatePath('/about');
 
     if (slug) {
       if (type === 'article') {

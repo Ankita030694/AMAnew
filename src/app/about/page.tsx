@@ -47,7 +47,7 @@ const aboutSchema = {
   ]
 };
 
-export const revalidate = 300; // Firestore-backed: served from cache, refreshed at most every 5 minutes
+export const revalidate = 3600; // Firestore-backed: served from cache, refreshed at most once an hour (sooner via /api/revalidate-sitemap)
 
 export default async function About() {
     const attorneys = await fetchAttorneys();

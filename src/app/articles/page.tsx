@@ -56,7 +56,7 @@ const getArticles = unstable_cache(async () => {
     console.error("Error fetching articles:", error);
     return [];
   }
-}, ['all-articles'], { revalidate: 300 }); // Cache for 5 mins
+}, ['all-articles'], { revalidate: 3600 }); // Cached for an hour; admin saves refresh it sooner via /api/revalidate-sitemap
 
 export default async function Page() {
   const articles = await getArticles();

@@ -3,7 +3,7 @@ import { pagedSearchParams } from '@/lib/pagedListing';
 
 export { metadata };
 
-export const revalidate = 300;
+export const revalidate = 3600; // same timer as /blog
 
 // Pages are rendered on their first request and then served from cache.
 export async function generateStaticParams() {

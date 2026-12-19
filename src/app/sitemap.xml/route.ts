@@ -12,7 +12,7 @@ import { noindexBlogSlugs } from '@/data/noindexBlogSlugs'
 import fs from 'fs';
 import path from 'path';
 
-export const revalidate = 300; // Firestore-backed: served from cache, refreshed at most every 5 minutes
+export const revalidate = 3600; // Firestore-backed: served from cache, refreshed at most once an hour (sooner via /api/revalidate-sitemap)
 
 const STATIC_ROUTES_LASTMOD = '2026-11-17';
 const LOAN_SERVICES_LASTMOD = '2026-11-11';
