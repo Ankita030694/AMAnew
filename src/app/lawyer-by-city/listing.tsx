@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { locationData } from "./locationData";
 
 export async function generateMetadata({
@@ -35,6 +36,7 @@ export default async function LawyerByCity({
 
   const totalItems = locationData.length;
   const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE);
+  if (currentPage > totalPages) notFound();
 
   const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
   const endIndex = Math.min(startIndex + ITEMS_PER_PAGE, totalItems);

@@ -127,29 +127,6 @@ export default async function LawyerBySlugPage({ params }: { params: Promise<{ s
     }))
   };
 
-  const reviewSchema = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": `Loan Settlement Services in ${locationName}`,
-    "image": "https://www.amalegalsolutions.com/services/3.png",
-    "description": `Expert legal loan settlement and anti-harassment services in ${locationName}, India.`,
-    "brand": {
-      "@type": "Brand",
-      "name": "AMA Legal Solutions"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.6",
-      "reviewCount": "166"
-    },
-    "review": cityProfile.testimonials.map(t => ({
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": t.author },
-      "reviewBody": t.quote
-    }))
-  };
-
   const tocSections = [
     { id: "introduction", title: "Introduction" },
     { id: "what-is-settlement", title: "What is Loan Settlement?" },
@@ -162,7 +139,6 @@ export default async function LawyerBySlugPage({ params }: { params: Promise<{ s
     { id: "types-of-loans", title: "Types of Loans" },
     { id: "credit-score", title: "Credit Score Impact" },
     { id: "why-choose-us", title: "Why Choose Us" },
-    { id: "testimonials", title: "Client Experiences" },
     { id: "faqs", title: "FAQs" },
   ];
 
@@ -501,28 +477,6 @@ export default async function LawyerBySlugPage({ params }: { params: Promise<{ s
                       <h3 className="font-bold text-lg mb-2">Maximum Waivers</h3>
                       <p className="text-gray-600 text-sm">Direct advocacy with senior bank compromise authorities secures optimal principal reductions.</p>
                     </div>
-                  </div>
-                </section>
-
-                {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-8">Client Success Experiences</h2>
-                  <div className="grid md:grid-cols-2 gap-4 md:gap-8">
-                    {cityProfile.testimonials.map((t, idx) => (
-                      <div key={idx} className="bg-gray-50 p-4 md:p-8 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">&quot;</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10 text-sm md:text-base leading-relaxed">
-                          &quot;{t.quote}&quot;
-                        </p>
-                        <div className="flex items-center justify-between">
-                          <div>
-                            <p className="font-bold text-gray-900 text-sm">{t.author}</p>
-                            <p className="text-xs text-gray-500">{t.profile}</p>
-                          </div>
-                          <span className="text-xs font-semibold text-[#D2A02A] bg-[#D2A02A]/10 px-3 py-1 rounded-full">{t.saving}</span>
-                        </div>
-                      </div>
-                    ))}
                   </div>
                 </section>
 
