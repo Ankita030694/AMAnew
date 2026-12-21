@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { allServices, getSlug } from "./services-data";
 
 export async function generateMetadata({
@@ -36,6 +37,7 @@ export default async function LoanSettlementServices({
 
   const totalItems = allServices.length;
   const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE);
+  if (currentPage > totalPages) notFound();
 
   const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
   const endIndex = Math.min(startIndex + ITEMS_PER_PAGE, totalItems);

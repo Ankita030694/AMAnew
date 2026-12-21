@@ -9,6 +9,7 @@ import { creditCardBanks } from '@/data/creditCardBanks'
 import { statesData } from '@/data/statesData'
 import consolidationRedirects from '@/data/consolidationRedirects.json'
 import { noindexBlogSlugs } from '@/data/noindexBlogSlugs'
+import { allServices as liveLoanServices, getSlug as getServiceSlug } from '@/app/loan-settlement-services/services-data'
 import fs from 'fs';
 import path from 'path';
 
@@ -1140,7 +1141,9 @@ function generateLoanSettlementServiceRoutes(baseUrl: string) {
     "Drafting Power of Attorney or Settlement MoUs"
   ];
 
-  return services.map(service => {
+  // Only services that still have a page (see services-data.ts); the rest return 410.
+  const live = new Set(liveLoanServices.map(getServiceSlug));
+  return services.filter(service => live.has(getServiceSlug(service))).map(service => {
     const slug = service
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, '-')
