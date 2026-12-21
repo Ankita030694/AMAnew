@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
@@ -16,8 +17,9 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const resolvedParams = await params;
   const match = getMatchedExpertise(resolvedParams.slug);
-  const matchedExpertise = match?.item || 
-    resolvedParams.slug.split("-").map((word: string) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+  // Only slugs listed in expertiseData.json are real pages; anything else is a 404.
+  if (!match) notFound();
+  const matchedExpertise = match.item;
 
   const { title, description } = getExpertiseSEO(matchedExpertise, resolvedParams.slug);
 
@@ -33,21 +35,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ExpertiseSlugPage({ params }: { params: Promise<{ slug: string }> }) {
   const resolvedParams = await params;
   const match = getMatchedExpertise(resolvedParams.slug);
-  const matchedExpertise = match?.item || "";
-  const matchedCategory = match?.category || "";
-
-  if (!matchedExpertise) {
-    return (
-      <div className="min-h-screen flex items-center justify-center bg-[#EBE9E4] text-[#30261C]">
-        <div className="text-center">
-          <h1 className="text-3xl mb-4 font-medium">Expertise Not Found</h1>
-          <Link href="/expertise" className="text-[#D29E0D] hover:underline">
-            ← Back to Directory
-          </Link>
-        </div>
-      </div>
-    );
-  }
+  if (!match) notFound();
+  const matchedExpertise = match.item;
+  const matchedCategory = match.category;
 
   const categoryDetails = getCategoryDetails(matchedCategory, matchedExpertise);
   const faqs = categoryDetails.faqs;
