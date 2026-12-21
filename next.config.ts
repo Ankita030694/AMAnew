@@ -185,7 +185,7 @@ const nextConfig = {
 
   async rewrites() {
     // Serve /<listing>?page=N from a cacheable route; the public URL stays the same.
-    const pagedListings = ['blog', 'loan-settlement-services', 'directory', 'lawyer-by-city', 'lawyer-by-expertise'];
+    const pagedListings = ['blog', 'loan-settlement-services', 'directory', 'lawyer-by-city'];
     return {
       beforeFiles: pagedListings.map((listing) => ({
         source: `/${listing}`,
@@ -202,6 +202,13 @@ const nextConfig = {
         source: '/:path*',
         has: [{ type: 'host', value: 'amalegalsolutions.com' }],
         destination: 'https://www.amalegalsolutions.com/:path*',
+        permanent: true,
+      },
+
+      // ── /lawyer-by-expertise listing retired with its 68,769 template pages (they return 410) ───
+      {
+        source: '/lawyer-by-expertise',
+        destination: '/expertise',
         permanent: true,
       },
 

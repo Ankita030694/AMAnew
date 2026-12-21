@@ -641,7 +641,6 @@ export async function GET(): Promise<Response> {
     '/services/loan-settlement/karnataka',
     '/unsecured-loan-types',
     '/success-stories',
-    '/lawyer-by-expertise',
     '/loan-settlement-by-bank',
     '/rbi-guidelines-for-recovery-agents-pdf-2026',
     '/can-a-recovery-agent-legally-enter-my-house-without-my-consent',
