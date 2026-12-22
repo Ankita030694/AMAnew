@@ -492,7 +492,7 @@ export default function LoanSettlementAgencyPage() {
                   </p>
                   <h3 className={h3}>Why Borrowers Choose a Law Firm</h3>
                   <p className={para}>
-                    Many defaults do not stay at the negotiation stage. Once a cheque bounce notice, an arbitration notice or a SARFAESI notice arrives, there is a deadline to reply, and only an advocate can represent you in those proceedings. With a law firm as your agency, the negotiation and the legal defence are run together by one team.
+                    Many defaults do not stay at the negotiation stage. Once a cheque bounce notice, an arbitration notice or a SARFAESI notice arrives, there is a deadline to reply, and only an advocate can represent you in those proceedings. With a law firm as your agency, the negotiation and the legal defence are run together by one team. Our <Link href="/loan-settlement-lawyers" className={linkClass}>loan settlement lawyer</Link> page lists the time limit on each notice.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700">
                     For more detail, read our <Link href="/freed-loan-settlement-review-and-legal-alternatives" className={linkClass}>FREED loan settlement review</Link>, the <Link href="/expert-panel-loan-settlement-reviews" className={linkClass}>Expert Panel loan settlement reviews</Link> and our round-up of <Link href="/loan-settlement-company-reviews-2026" className={linkClass}>loan settlement company reviews</Link>.

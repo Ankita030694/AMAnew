@@ -98,6 +98,9 @@ export function getPresetForPath(pathname: string | null): FunnelPreset | null {
     return "payday-loans";
   }
 
+  // 2b. Main loan settlement lawyer page
+  if (path === "/loan-settlement-lawyers") return "settlement-lawyer";
+
   // 3. Comparison & Unregulated Agency Warnings
   if (
     path.includes("best-loan-settlement") || 
@@ -227,6 +230,7 @@ const MANUAL_INLINE_ROUTES = new Set([
   "/loan-settlement-application-in-hindi",
   "/loan-settlement-for-axis-bank",
   "/loan-settlement-for-payday-loans",
+  "/loan-settlement-lawyers",
   "/not-being-paid-fnf-want-to-send-legal-notice",
   "/pay-day-loan-settlement",
   "/rbi-guidelines-for-recovery-agents-pdf-2026",

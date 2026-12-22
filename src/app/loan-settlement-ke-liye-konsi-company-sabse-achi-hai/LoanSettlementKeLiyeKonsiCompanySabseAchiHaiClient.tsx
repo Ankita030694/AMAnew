@@ -1170,7 +1170,7 @@ Details: ${formData.message || "Requesting advocate evaluation for bank/NBFC loa
                     &bull; Loan Settlement Lawyers &amp; Legal Support
                   </Link>
                   <Link
-                    href="/best-lawyer-for-loan-settlement"
+                    href="/loan-settlement-lawyers"
                     className="p-3 bg-gray-50 hover:bg-[#FAF7F0] border border-gray-200 hover:border-[#D2A02A]/50 rounded-xl text-xs font-semibold text-gray-800 hover:text-[#5A4C33] transition-colors block shadow-2xs"
                   >
                     &bull; Best Lawyer for Loan Settlement in India
@@ -1490,7 +1490,7 @@ Details: ${formData.message || "Requesting advocate evaluation for bank/NBFC loa
                   </li>
                   <li>
                     <Link
-                      href="/best-lawyer-for-loan-settlement"
+                      href="/loan-settlement-lawyers"
                       className="text-gray-700 hover:text-[#D2A02A] transition-colors font-medium block"
                     >
                       &bull; Best Lawyer for Loan Settlement in India

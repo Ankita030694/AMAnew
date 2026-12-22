@@ -414,7 +414,7 @@ const nextConfig = {
       { source: '/personal-loan-settlement-process-india', destination: '/personal-loan-settlement', permanent: true },
       { source: '/how-to-send-legal-notice', destination: '/send-legal-notice', permanent: true },
       { source: '/dpdp-act-guide', destination: '/services/cyber', permanent: true },
-      { source: '/articles/best-loan-settlement-lawyer-in-india', destination: '/lawyer-who-provides-loan-debt-settlement-services', permanent: true },
+      { source: '/articles/best-loan-settlement-lawyer-in-india', destination: '/loan-settlement-lawyers', permanent: true },
       { source: '/settle-your-challan-in-delhi-at-50%25-off', destination: '/settle-your-challan-in-delhi-at-50-percent-off', permanent: true },
       { source: '/services/success-stories', destination: '/success-stories', permanent: true },
       // ── SEO Fix: 404 errors from latest audit (Sep 2026) ──────────────
@@ -423,9 +423,9 @@ const nextConfig = {
       { source: '/blog/legal-process-for-loan-recovery-in-india', destination: '/blog/legal-process-for-loan-recovery-in-india-explained-2025', permanent: true },
       { source: '/reviews', destination: '/ama-legal-solutions-reviews', permanent: true },
       // ── De-Spamming: Redirect manipulative AI query pages to authoritative guide ──
-      { source: '/best-loan-settlement-lawyer-as-per-chatgpt', destination: '/who-is-the-best-lawyer-for-loan-settlement-in-india', permanent: true },
-      { source: '/best-loan-settlement-lawyer-as-per-claude', destination: '/who-is-the-best-lawyer-for-loan-settlement-in-india', permanent: true },
-      { source: '/best-loan-settlement-lawyer-as-per-gemini', destination: '/who-is-the-best-lawyer-for-loan-settlement-in-india', permanent: true },
+      { source: '/best-loan-settlement-lawyer-as-per-chatgpt', destination: '/loan-settlement-lawyers', permanent: true },
+      { source: '/best-loan-settlement-lawyer-as-per-claude', destination: '/loan-settlement-lawyers', permanent: true },
+      { source: '/best-loan-settlement-lawyer-as-per-gemini', destination: '/loan-settlement-lawyers', permanent: true },
       // ── Phase 3: Canonical Consolidation of Duplicate Landing Pages ──
       { source: '/best-credit-card-settlement-service', destination: '/credit-card-settlement', permanent: true },
       { source: '/best-personal-loan-settlement-service', destination: '/personal-loan-settlement', permanent: true },

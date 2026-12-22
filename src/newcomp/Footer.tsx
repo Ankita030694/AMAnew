@@ -85,6 +85,7 @@ const Footer = () => {
         { name: "Bank Arbitration Settlement Guide", href: "/bank-arbitration-settlement", hiddenLink: true },
         { name: 'Loan Settlement', href: '/loan-settlement' },
         { name: 'Loan Settlement Agency', href: '/best-loan-settlement-agencies-in-india' },
+        { name: 'Loan Settlement Lawyer', href: '/loan-settlement-lawyers' },
         { name: 'Personal Loan Settlement', href: '/personal-loan-settlement' },
         { name: 'Credit Card Settlement', href: '/credit-card-settlement' },
         { name: 'Business Loan Settlement', href: '/business-loan-settlement' },

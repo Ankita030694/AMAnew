@@ -1487,7 +1487,7 @@ Details: ${formData.message || "Requesting advocate evaluation for payday loan O
                         Banking &amp; Finance Law
                       </Link>
                       <Link
-                        href="/who-is-the-best-lawyer-for-loan-settlement-in-india"
+                        href="/loan-settlement-lawyers"
                         className="p-3 text-center rounded-xl border-2 border-[#D2A02A] text-[#5A4C33] hover:bg-[#D2A02A] hover:text-white transition font-bold text-xs"
                       >
                         Senior Banking Advocates

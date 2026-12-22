@@ -29,6 +29,7 @@ const LAWYER_BY_CITY_LASTMOD = '2026-12-08';
 const STATIC_ROUTE_LASTMOD_OVERRIDES: Record<string, string> = {
   '/loan-settlement': '2026-12-02',
   '/best-loan-settlement-agencies-in-india': '2026-12-08',
+  '/loan-settlement-lawyers': '2026-12-22',
 };
 
 // Reusable slugify function to perfectly match the dynamic route URLs

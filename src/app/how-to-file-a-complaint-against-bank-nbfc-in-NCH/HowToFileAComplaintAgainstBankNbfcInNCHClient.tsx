@@ -1280,7 +1280,7 @@ Details: ${formData.message || "Requesting advocate evaluation for drafting stat
                       ["/best-debt-settlement-company", "Best Debt Settlement Company India"],
                       ["/personal-loan-settlement", "Personal Loan Settlement Services"],
                       ["/credit-card-settlement", "Credit Card Settlement Services"],
-                      ["/best-lawyer-for-loan-settlement", "Best Lawyer for Loan Settlement"],
+                      ["/loan-settlement-lawyers", "Best Lawyer for Loan Settlement"],
                       ["/credit-card-settlement", "Credit Card Debt Settlement"],
                       ["/personal-loan-settlement", "Personal Loan Debt Settlement"],
                       ["/app-loan-settlement-in-september-2026", "App Loan Settlement Legal Process"],

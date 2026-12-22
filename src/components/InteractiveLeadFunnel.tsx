@@ -29,7 +29,8 @@ export type FunnelPreset =
   | "bank-settlement"
   | "employment-salary"
   | "recovery-harassment"
-  | "bank-pl-cc";
+  | "bank-pl-cc"
+  | "settlement-lawyer";
 
 // Big banks / card issuers whose structured settlement process we want leads for
 const BANK_LENDERS: [RegExp, string][] = [
@@ -123,6 +124,10 @@ const URGENCY: Record<FunnelPreset, { headline: string; body: string }> = {
   "bank-settlement": LOAN_DELAY_URGENCY,
   "bank-pl-cc": LOAN_DELAY_URGENCY,
   "best-agencies": LOAN_DELAY_URGENCY,
+  "settlement-lawyer": {
+    headline: "Legal notices run on fixed deadlines",
+    body: "Some notices give you only 10 or 15 days to respond. The earlier we read yours, the more time there is to reply and negotiate.",
+  },
   "payday-loans": {
     headline: "Calls to your contacts don't stop by themselves",
     body: "Loan apps usually keep calling you, your family and your contacts until someone formally responds on your behalf. An advocate's notice is what changes that.",
@@ -342,6 +347,32 @@ const CONFIGS: Record<FunnelPreset, FunnelConfig> = {
     ],
     step3Label: "03. Privileged Contact",
     ctaText: "Get My Settlement Assessment"
+  },
+  "settlement-lawyer": {
+    badge: "Law Firm in Gurugram • Clients Across India",
+    title: "Ask a Loan Settlement Lawyer About Your Case",
+    subtitle: "Tell us what you have received and how much is due. An associate from AMA Legal Solutions will call you back.",
+    source: "Loan Settlement Lawyer Page",
+    // Must stay exactly "Loan Settlement": the CRM lead scorer penalises any other AMA service value
+    serviceRequired: "Loan Settlement",
+    step1Label: "01. Your Situation",
+    step1Title: "What have you received so far?",
+    step1Options: [
+      "Only calls, messages or visits",
+      "Legal, cheque bounce or auto-debit notice",
+      "Arbitration or Lok Adalat notice",
+      "Court, DRT or SARFAESI notice"
+    ],
+    step2Label: "02. Outstanding Amount",
+    step2Title: "Total amount due:",
+    step2Options: [
+      "Under ₹2 Lakhs",
+      "₹2 Lakhs to ₹5 Lakhs",
+      "₹5 Lakhs to ₹15 Lakhs",
+      "Above ₹15 Lakhs"
+    ],
+    step3Label: "03. Contact Details",
+    ctaText: "Get a Call Back"
   },
   "employment-salary": {
     badge: "Employment & Labor Law Practice",

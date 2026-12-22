@@ -1317,7 +1317,7 @@ Details: ${formData.message || "Requesting advocate evaluation for bank/NBFC loa
                   </li>
                   <li>
                     <Link
-                      href="/best-lawyer-for-loan-settlement"
+                      href="/loan-settlement-lawyers"
                       className="text-gray-700 hover:text-[#D2A02A] transition-colors font-medium block"
                     >
                       &bull; Best Lawyer for Loan Settlement in India

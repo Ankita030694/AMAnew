@@ -466,5 +466,71 @@
     "destination": "/loan-settlement",
     "permanent": true,
     "group": "head-loan-settlement"
+  },
+  {
+    "source": "/best-lawyer-for-loan-settlement",
+    "destination": "/loan-settlement-lawyers",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
+  },
+  {
+    "source": "/best-lawyer-who-can-get-you-loan-settlement-india",
+    "destination": "/loan-settlement-lawyers",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
+  },
+  {
+    "source": "/lawyer-who-provides-loan-debt-settlement-services",
+    "destination": "/loan-settlement-lawyers",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
+  },
+  {
+    "source": "/loan-settlement-advocate-near-me",
+    "destination": "/loan-settlement-lawyers",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
+  },
+  {
+    "source": "/top-loan-settlement-lawyers-in-india",
+    "destination": "/loan-settlement-lawyers",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
+  },
+  {
+    "source": "/who-is-the-best-lawyer-for-loan-settlement-in-india",
+    "destination": "/loan-settlement-lawyers",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
+  },
+  {
+    "source": "/who-is-the-best-loan-settlement-lawyer-near-me",
+    "destination": "/loan-settlement-lawyers",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
+  },
+  {
+    "source": "/blog/loan-settlement-lawyers",
+    "destination": "/loan-settlement-lawyers",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
+  },
+  {
+    "source": "/blog/loan-settlement-lawyer-in-india",
+    "destination": "/loan-settlement-lawyers",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
+  },
+  {
+    "source": "/blog/advocate-for-bank-loan-settlement",
+    "destination": "/loan-settlement-lawyers",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
+  },
+  {
+    "source": "/articles/best-loan-settlement-lawyer-in-delhi",
+    "destination": "/lawyer-by-city/delhi",
+    "permanent": true,
+    "group": "loan-settlement-lawyer"
   }
 ]

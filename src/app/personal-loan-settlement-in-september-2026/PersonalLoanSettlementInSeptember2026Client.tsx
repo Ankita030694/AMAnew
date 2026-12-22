@@ -1017,7 +1017,7 @@ export default function PersonalLoanSettlementInSeptember2026Client() {
                       },
                       {
                         title: "Best Lawyer for Loan Settlement",
-                        href: "/best-lawyer-for-loan-settlement",
+                        href: "/loan-settlement-lawyers",
                         desc: "Evaluating legal counsel for high-stakes banking disputes in India.",
                       },
                     ].map((guide) => (
