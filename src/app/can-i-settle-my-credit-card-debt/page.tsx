@@ -526,7 +526,7 @@ export default function CreditCardSettlementPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/received-arbitration-notice-from-bank" className="text-blue-600 hover:text-blue-800 text-sm font-medium hover:underline flex items-start gap-2">
+                    <Link href="/received-arbitration-notice-from-bank-india" className="text-blue-600 hover:text-blue-800 text-sm font-medium hover:underline flex items-start gap-2">
                       <span className="text-[#D2A02A] mt-1">▸</span> What to Do if You Receive an Arbitration Notice
                     </Link>
                   </li>

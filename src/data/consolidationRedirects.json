@@ -538,5 +538,29 @@
     "destination": "/credit-card-settlement",
     "permanent": true,
     "group": "credit-card-settlement"
+  },
+  {
+    "source": "/bank-arbitration-advocate-near-me",
+    "destination": "/bank-arbitration-notice-lawyer-india",
+    "permanent": true,
+    "group": "bank-arbitration-notice"
+  },
+  {
+    "source": "/stop-bank-arbitration-proceedings",
+    "destination": "/bank-arbitration-notice-lawyer-india",
+    "permanent": true,
+    "group": "bank-arbitration-notice"
+  },
+  {
+    "source": "/received-arbitration-notice-from-bank",
+    "destination": "/received-arbitration-notice-from-bank-india",
+    "permanent": true,
+    "group": "bank-arbitration-notice"
+  },
+  {
+    "source": "/what-to-do-after-receiving-arbitration-notice-from-bank",
+    "destination": "/received-arbitration-notice-from-bank-india",
+    "permanent": true,
+    "group": "bank-arbitration-notice"
   }
 ]

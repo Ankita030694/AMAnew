@@ -149,7 +149,7 @@ const relatedLinks = [
   { href: "/what-is-ots", label: "What is a one-time settlement?" },
   { href: "/what-happens-after-bank-issues-recall-notice", label: "Loan recall notice" },
   { href: "/how-to-reply-to-bank-legal-notice-for-personal-loan-default", label: "Reply to a bank legal notice" },
-  { href: "/received-arbitration-notice-from-bank", label: "Arbitration notice from a bank" },
+  { href: "/received-arbitration-notice-from-bank-india", label: "Arbitration notice from a bank" },
   { href: "/does-loan-settlement-affect-cibil-score", label: "Settlement and your CIBIL score" },
   { href: "/loan-settlement-amount-calculator", label: "Settlement amount calculator" },
 ];
@@ -248,7 +248,7 @@ export default function LokAdalatNoticeFromBankPage() {
                     </div>
                   </div>
                   <p className="text-lg leading-relaxed mt-6 text-gray-700">
-                    Do not confuse it with a <Link href="/what-happens-after-bank-issues-recall-notice" className={linkClass}>loan recall notice</Link>, an <Link href="/received-arbitration-notice-from-bank" className={linkClass}>arbitration notice</Link> or a court summons. Those follow different rules and can have strict deadlines.
+                    Do not confuse it with a <Link href="/what-happens-after-bank-issues-recall-notice" className={linkClass}>loan recall notice</Link>, an <Link href="/received-arbitration-notice-from-bank-india" className={linkClass}>arbitration notice</Link> or a court summons. Those follow different rules and can have strict deadlines.
                   </p>
                 </section>
 

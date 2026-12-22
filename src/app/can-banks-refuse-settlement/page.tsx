@@ -593,7 +593,7 @@ export default function CanBanksRefuseSettlement() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/received-arbitration-notice-from-bank" className="text-gray-600 hover:text-[#D2A02A] flex items-center">
+                    <Link href="/received-arbitration-notice-from-bank-india" className="text-gray-600 hover:text-[#D2A02A] flex items-center">
                       <span className="mr-2">›</span> Handling Arbitration Notices
                     </Link>
                   </li>

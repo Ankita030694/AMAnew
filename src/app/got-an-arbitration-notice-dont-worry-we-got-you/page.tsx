@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -275,6 +276,8 @@ export default function ArbitrationNoticePage() {
                     The modern legal landscape in India has shifted significantly in favor of consumer protection. Regulators like the Reserve Bank of India (RBI) and the higher courts are increasingly scrutinizing how lenders use arbitration as a unilateral debt recovery tool. You are not a passive target; you are a party to an agreement with specific rights under the Arbitration and Conciliation Act, 1996. By engaging specialized legal counsel, you transform from a worried recipient into an informed litigant who knows how to challenge procedural flaws and protect their financial future.
                   </p>
                 </section>
+
+                <ArbitrationHelpBox />
 
                 {/* Section: What is an Arbitration Notice? */}
                 <section id="what-is-notice" className="scroll-mt-32">

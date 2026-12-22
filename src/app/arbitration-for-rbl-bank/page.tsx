@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
 
 // 15 FAQs with answers between 40-60 words, starting directly with the answer
 const faqs = [
@@ -309,6 +310,8 @@ export default function RBLArbitrationPage() {
                     Under the direction of Advocate Anuj Anand Malik, founder of AMA Legal Solutions, our specialized banking litigation firm has successfully defended thousands of borrowers facing arbitration. We assist clients in challenging biased arbitrator appointments, stopping predatory recovery agents, and negotiating legally sound compromise settlements that safeguard assets and pave the way for a clean financial future.
                   </p>
                 </section>
+
+                <ArbitrationHelpBox />
 
                 {/* Section 1: What is RBL Bank Arbitration */}
                 <section id="what-is-rbl-bank-arbitration" className="scroll-mt-32 border-t pt-8">

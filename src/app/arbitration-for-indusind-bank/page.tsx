@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
 
 // 15 unique FAQs for IndusInd Bank
 const indusFaqs = [
@@ -337,6 +338,8 @@ export default function IndusIndBankArbitrationPage() {
                   Understanding the difference between secured and unsecured defaults is critical. When dealing with credit card outstanding balances, the dispute revolves around interest calculations and penalties. However, in commercial vehicle loans, IndusInd Bank's primary objective is to repossess the asset (trucks, buses, or luxury cars) and sell it at an auction to minimize losses. In both cases, the bank initiates digital arbitration to create an enforceable legal decree without the delays of regular courts. Borrowers must handle this by demanding a fair appointment process and proposing a realistic compromise before an award is passed.
                 </p>
               </section>
+
+              <ArbitrationHelpBox />
 
               {/* Section 1 */}
               <section id="odr-communication" className="scroll-mt-24 border-t pt-8 space-y-4">

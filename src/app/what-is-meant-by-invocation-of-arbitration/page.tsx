@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
 
 // 12 unique YMYL-compliant FAQs for Invocation of Arbitration
 const invocationFaqs = [
@@ -306,6 +307,8 @@ export default function InvocationArbitrationPage() {
                     In legal terms, to &quot;invoke&quot; is to call upon or put into operation a specific right, rule, or remedy. In the context of dispute resolution, invoking arbitration means that one of the contracting parties is unilaterally exercising their contractual right to have a third-party neutral-the arbitrator-hear and decide the matter. This act signifies that the party has moved beyond discussions and is setting a formal legal process in motion. Once invoked, the parties are bound to submit their arguments and evidence to the arbitrator rather than seeking remedy in a civil court.
                   </p>
                 </section>
+
+                <ArbitrationHelpBox />
 
                 {/* Section 1 */}
                 <section id="contractual-basis" className="scroll-mt-32 border-t pt-8">

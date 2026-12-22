@@ -103,6 +103,9 @@ export function getPresetForPath(pathname: string | null): FunnelPreset | null {
   // 2b. Main loan settlement lawyer page
   if (path === "/loan-settlement-lawyers") return "settlement-lawyer";
 
+  // 2c. Bank arbitration notice lawyer page
+  if (path === "/bank-arbitration-notice-lawyer-india") return "arbitration-notice";
+
   // 3. Comparison & Unregulated Agency Warnings
   if (
     path.includes("best-loan-settlement") || 
@@ -209,6 +212,7 @@ export function getPresetForPath(pathname: string | null): FunnelPreset | null {
 const MANUAL_INLINE_ROUTES = new Set([
   "/",
   "/bajaj-finance-agent-visiting-home",
+  "/bank-arbitration-notice-lawyer-india",
   "/bank-complaint-in-rbi",
   "/best-apps-for-loan-settlement-in-india",
   "/best-apps-for-managing-loan-settlement-offers-in-india",

@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
 
 // JSON-LD Schemas
 const breadcrumbSchema = {
@@ -303,6 +304,8 @@ export default function CanYouIgnoreBankArbitrationNoticePage() {
                     This means the very moment the courier delivers the notice to your registered address and obtains your signature or simply drops it in your mailbox, the legal proceedings have officially started in the eyes of the law. You are legally deemed to be aware of the dispute and the impending hearings. The clock starts counting down from that exact date, usually giving you a limited window of 15 to 30 days to reply, object to the nominated arbitrator, or state your defense. Failing to act within this narrow window granted by Section 21 effectively waives your preliminary rights to object to the proceedings. The bank relies heavily on this statutory provision to ensure that the proceedings move forward swiftly, regardless of your physical presence or participation.
                   </p>
                 </section>
+
+                <ArbitrationHelpBox />
 
                 <section id="can-you-legally-ignore" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Can You Legally Ignore the Arbitration Notice?</h2>

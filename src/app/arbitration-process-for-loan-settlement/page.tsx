@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
 
 // 15 unique YMYL-compliant FAQs for Loan Arbitration
 const loanArbitrationFaqs = [
@@ -315,6 +316,8 @@ export default function LoanArbitrationProcessPage() {
                     For many borrowers, receiving an arbitration notice feels like a dead end. However, when understood properly, the loan arbitration phase is actually a highly strategic window for resolution. Because arbitration places an active legal case on the line, lenders are often far more receptive to negotiating a substantial One-Time Settlement (OTS). Understanding how the timeline works, identifying legal loopholes in the lender's filings, and deploying the right defenses can help you settle your debt for a fraction of what is claimed.
                   </p>
                 </section>
+
+                <ArbitrationHelpBox />
 
                 {/* Step-by-Step Timeline */}
                 <section id="timeline" className="scroll-mt-32 border-t pt-8">

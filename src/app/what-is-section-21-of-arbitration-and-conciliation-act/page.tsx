@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
 
 // 15 unique YMYL-compliant FAQs for Section 21
 const section21Faqs = [
@@ -315,6 +316,8 @@ export default function Section21ArbitrationPage() {
                     This provision holds immense significance for both claimants and respondents. For claimants, the commencement date is the moment the limitation clock stops running on their substantive commercial claims. For respondents, it represents the formal notification of a dispute, ensuring they have an opportunity to participate in the choice of the arbitrator, raise jurisdictional objections, and prepare their defense. Bypassing this procedural gateway or failing to serve a valid notice can invalidate the entire arbitration.
                   </p>
                 </section>
+
+                <ArbitrationHelpBox />
 
                 {/* Section 1 */}
                 <section id="statutory-breakdown" className="scroll-mt-32 border-t pt-8">

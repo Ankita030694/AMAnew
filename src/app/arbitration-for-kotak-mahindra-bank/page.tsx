@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
 
 // 15 unique FAQs for this bank
 const kotakFaqs = [
@@ -310,6 +311,8 @@ export default function KotakArbitrationPage() {
       </p>
     
                 </section>
+
+                <ArbitrationHelpBox />
 
                 {/* Section 1 */}
                 <section id="sec1" className="scroll-mt-32 border-t pt-8">

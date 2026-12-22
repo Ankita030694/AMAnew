@@ -32,6 +32,7 @@ const STATIC_ROUTE_LASTMOD_OVERRIDES: Record<string, string> = {
   '/loan-settlement-lawyers': '2026-12-22',
   '/credit-card-settlement': '2026-12-22',
   '/credit-card-settlement-process-india': '2026-12-22',
+  '/bank-arbitration-notice-lawyer-india': '2026-12-22',
 };
 
 // Reusable slugify function to perfectly match the dynamic route URLs

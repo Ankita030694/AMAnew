@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
 
 // 15 unique FAQs for Yes Bank
 const yesFaqs = [
@@ -309,6 +310,8 @@ export default function YesBankArbitrationPage() {
                     Our team of experienced banking lawyers, led by Advocate Anuj Anand Malik, founder of AMA Legal Solutions, protects borrowers dealing with Yes Bank's legal collection actions. We assist you in submitting official objections to biased sole arbitrators, halting recovery team harassment, and checking the legal authenticity of settlement letters.
                   </p>
                 </section>
+
+                <ArbitrationHelpBox />
 
                 {/* Section 1 */}
                 <section id="sama-odr" className="scroll-mt-32 border-t pt-8">

@@ -31,7 +31,8 @@ export type FunnelPreset =
   | "recovery-harassment"
   | "bank-pl-cc"
   | "settlement-lawyer"
-  | "credit-card";
+  | "credit-card"
+  | "arbitration-notice";
 
 // Big banks / card issuers whose structured settlement process we want leads for
 const BANK_LENDERS: [RegExp, string][] = [
@@ -132,6 +133,10 @@ const URGENCY: Record<FunnelPreset, { headline: string; body: string }> = {
   "settlement-lawyer": {
     headline: "Legal notices run on fixed deadlines",
     body: "Some notices give you only 10 or 15 days to respond. The earlier we read yours, the more time there is to reply and negotiate.",
+  },
+  "arbitration-notice": {
+    headline: "Arbitration runs on fixed time limits",
+    body: "A written challenge to the arbitrator is due within 15 days of learning about the appointment. A challenge to an award is due within 3 months of receiving it.",
   },
   "payday-loans": {
     headline: "Calls to your contacts don't stop by themselves",
@@ -396,6 +401,32 @@ const CONFIGS: Record<FunnelPreset, FunnelConfig> = {
     ],
     step2Label: "02. Outstanding Amount",
     step2Title: "Total amount due:",
+    step2Options: [
+      "Under ₹2 Lakhs",
+      "₹2 Lakhs to ₹5 Lakhs",
+      "₹5 Lakhs to ₹15 Lakhs",
+      "Above ₹15 Lakhs"
+    ],
+    step3Label: "03. Contact Details",
+    ctaText: "Get a Call Back"
+  },
+  "arbitration-notice": {
+    badge: "Law Firm in Gurugram • Clients Across India",
+    title: "Get Your Arbitration Notice Checked",
+    subtitle: "Tell us what you have received and how much the lender claims. An associate from AMA Legal Solutions will call you back.",
+    source: "Arbitration Notice Lawyer Page",
+    // Must stay exactly "Loan Settlement": the CRM lead scorer penalises any other AMA service value
+    serviceRequired: "Loan Settlement",
+    step1Label: "01. Your Notice",
+    step1Title: "What have you received?",
+    step1Options: [
+      "Notice that arbitration will start",
+      "Arbitrator named or hearing date fixed",
+      "Order freezing my bank account",
+      "Award or court recovery notice"
+    ],
+    step2Label: "02. Amount Claimed",
+    step2Title: "Total amount claimed:",
     step2Options: [
       "Under ₹2 Lakhs",
       "₹2 Lakhs to ₹5 Lakhs",

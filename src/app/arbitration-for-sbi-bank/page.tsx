@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
 
 // 15 unique FAQs for State Bank of India (SBI)
 const sbiFaqs = [
@@ -309,6 +310,8 @@ export default function SBIArbitrationPage() {
                     Our team of legal professionals at AMA Legal Solutions, led by Advocate Anuj Anand Malik, regularly assists clients in resolving outstanding SBI debts. We defend you against biased sole arbitrator appointments, represent you at Lok Adalat sessions, and help execute legally binding settlement contracts under RBI parameters.
                   </p>
                 </section>
+
+                <ArbitrationHelpBox />
 
                 {/* Section 1 */}
                 <section id="recovery-channels" className="scroll-mt-32 border-t pt-8">
