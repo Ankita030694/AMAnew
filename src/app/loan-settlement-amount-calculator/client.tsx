@@ -153,10 +153,18 @@ export default function LoanSettlementCalculatorClient() {
   const [lenderType, setLenderType] = useState<string>("private");
   const [paymentMode, setPaymentMode] = useState<string>("lump-sum");
   const [result, setResult] = useState<SettlementCalculationResult | null>(null);
+  const [amountError, setAmountError] = useState(false);
 
   const calculateSettlement = () => {
     const totalDues = principal + interest + penalty;
-    if (totalDues <= 0) return;
+    if (totalDues <= 0) {
+      setAmountError(true);
+      const principalInput = document.getElementById("calc-principal");
+      principalInput?.focus({ preventScroll: true });
+      principalInput?.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    setAmountError(false);
 
     // Base settlement rates on total dues
     let minRate = 0.30;
@@ -370,11 +378,19 @@ export default function LoanSettlementCalculatorClient() {
                               <div>
                                  <label className="block text-xs font-bold text-gray-500 uppercase mb-2">Original Principal Amount (INR)</label>
                                  <input 
+                                    id="calc-principal"
                                     type="number" inputMode="numeric"
-                                    className="w-full px-5 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#D2A02A] outline-none transition-all"
+                                    className={`w-full px-5 py-3 bg-white border rounded-xl focus:ring-2 focus:ring-[#D2A02A] outline-none transition-all ${amountError ? "border-red-400" : "border-gray-200"}`}
                                     placeholder="e.g. 500000"
-                                    onChange={(e) => setPrincipal(Number(e.target.value))}
+                                    aria-invalid={amountError}
+                                    onChange={(e) => {
+                                       setPrincipal(Number(e.target.value));
+                                       setAmountError(false);
+                                    }}
                                  />
+                                 {amountError && (
+                                    <p role="alert" className="text-red-600 text-xs mt-1">Enter your loan amount to see the estimate</p>
+                                 )}
                               </div>
                               <div>
                                  <label className="block text-xs font-bold text-gray-500 uppercase mb-2">Unpaid Interest Accumulation (INR)</label>
@@ -457,12 +473,12 @@ export default function LoanSettlementCalculatorClient() {
                         </div>
 
                         {result && (
-                           <div id="calculator-result" className="mt-10 p-6 md:p-10 bg-[#1a202c] rounded-3xl text-white">
-                              <div className="text-center mb-8 border-b border-white/10 pb-6">
+                           <div id="calculator-result" className="scroll-mt-36 lg:scroll-mt-28 mt-10 -mx-5 px-3 py-5 md:mx-0 md:p-10 bg-[#1a202c] rounded-3xl text-white">
+                              <div className="text-center mb-5 md:mb-8 md:border-b border-white/10 md:pb-6">
                                  <span className="text-[#D2A02A] text-xs font-bold uppercase tracking-widest block mb-2">Target Settlement Output</span>
-                                 <h3 className="text-2xl md:text-3xl font-bold mb-4 text-white">Estimated OTS Compromise Range</h3>
-                                 <div className="text-3xl md:text-5xl font-black text-[#D2A02A] mb-3">
-                                   ₹{result.min.toLocaleString()} – ₹{result.max.toLocaleString()}
+                                 <h3 className="text-xl md:text-3xl font-bold mb-2 md:mb-4 text-white">Estimated OTS Compromise Range</h3>
+                                 <div className="text-2xl md:text-5xl font-black text-[#D2A02A] mb-2 md:mb-3">
+                                   ₹{result.min.toLocaleString("en-IN")} – ₹{result.max.toLocaleString("en-IN")}
                                  </div>
                                  <p className="text-emerald-400 font-semibold text-sm md:text-base">
                                    Expected Haircut (Waiver): {result.waiverMinPercent}% to {result.waiverMaxPercent}% on Total Dues
@@ -484,17 +500,17 @@ export default function LoanSettlementCalculatorClient() {
                               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8 text-center">
                                  <div className="p-4 bg-white/5 rounded-2xl border border-white/10">
                                     <span className="text-xs text-gray-400 uppercase block mb-1">Total Outstanding Claim</span>
-                                    <span className="text-xl font-bold text-white">₹{(principal + interest + penalty).toLocaleString()}</span>
-                                    <span className="text-[11px] text-gray-400 block mt-1">Principal: ₹{principal.toLocaleString()}</span>
+                                    <span className="text-xl font-bold text-white">₹{(principal + interest + penalty).toLocaleString("en-IN")}</span>
+                                    <span className="text-[11px] text-gray-400 block mt-1">Principal: ₹{principal.toLocaleString("en-IN")}</span>
                                  </div>
                                  <div className="p-4 bg-white/5 rounded-2xl border border-white/10">
                                     <span className="text-xs text-[#D2A02A] uppercase block mb-1">One-Shot Lump Sum Target</span>
-                                    <span className="text-xl font-bold text-emerald-400">₹{result.lumpSumMin.toLocaleString()} – ₹{result.lumpSumMax.toLocaleString()}</span>
+                                    <span className="text-xl font-bold text-emerald-400">₹{result.lumpSumMin.toLocaleString("en-IN")} – ₹{result.lumpSumMax.toLocaleString("en-IN")}</span>
                                     <span className="text-[11px] text-gray-400 block mt-1">Single Day OTS Closure</span>
                                  </div>
                                  <div className="p-4 bg-white/5 rounded-2xl border border-white/10">
                                     <span className="text-xs text-gray-400 uppercase block mb-1">Unpaid Interest & Penalty</span>
-                                    <span className="text-xl font-bold text-rose-400">₹{(interest + penalty).toLocaleString()}</span>
+                                    <span className="text-xl font-bold text-rose-400">₹{(interest + penalty).toLocaleString("en-IN")}</span>
                                     <span className="text-[11px] text-emerald-300 block mt-1">Eligible for 70%-100% Waiver</span>
                                  </div>
                               </div>
@@ -502,12 +518,6 @@ export default function LoanSettlementCalculatorClient() {
                               <div className="space-y-3 p-5 bg-black/40 rounded-2xl border border-white/10 text-xs md:text-sm text-gray-300 leading-relaxed">
                                  <p><strong className="text-[#D2A02A]">Regulatory Insight (DPD Analysis):</strong> {result.stageNote}</p>
                                  <p><strong className="text-emerald-400">Lender Dynamics:</strong> {result.lenderNote}</p>
-                              </div>
-
-                              <div className="mt-6 flex flex-col md:flex-row gap-4 justify-center">
-                                 <Link href="tel:+918700343611" className="bg-white/10 border border-white/20 text-white px-8 py-3.5 rounded-full font-bold hover:bg-white/20 transition-all text-center text-sm md:text-base">
-                                   Speak with Advocate (+91-8700343611)
-                                 </Link>
                               </div>
                            </div>
                         )}
