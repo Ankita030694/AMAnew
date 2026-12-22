@@ -32,7 +32,7 @@ const sections = [
 
 const relatedPages = [
   { title: "Personal Loan Settlement Guide", href: "/personal-loan-settlement" },
-  { title: "Credit Card Settlement Process", href: "/credit-card-settlement-process-india" },
+  { title: "Credit Card Settlement Process", href: "/credit-card-settlement" },
   { title: "Stop Recovery Agent Harassment", href: "/loan-recovery-agent-harassment-complaint-online" },
   { title: "CIBIL Score After Settlement", href: "/does-loan-settlement-affect-cibil-score" },
   { title: "One Time Settlement (OTS) Explained", href: "/what-is-ots" },

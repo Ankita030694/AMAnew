@@ -321,10 +321,10 @@ export function getBankSettlementSEO(
   const titles = isCard ? [
     `${cleanBank} Credit Card Settlement | AMA Legal`,
     `Settle ${cleanBank} Credit Card Debt - AMA`,
-    `${cleanBank} Credit Card Relief | Expert Lawyers`,
-    `Best Advocates for ${cleanBank} Card Settlement`,
+    `${cleanBank} Credit Card Relief | AMA Lawyers`,
+    `${cleanBank} Card Settlement Lawyers | AMA Legal`,
     `Resolve ${cleanBank} Card Dues | AMA Legal`,
-    `${cleanBank} Credit Card OTS Scheme | AMA`
+    `${cleanBank} Credit Card OTS Guide | AMA Legal`
   ] : isBank ? [
     `${cleanBank} Loan Settlement | AMA Legal Solutions`,
     `Settle ${cleanBank} Loans | Top Lawyers in India`,
@@ -342,12 +342,12 @@ export function getBankSettlementSEO(
   ];
 
   const descs = isCard ? [
-    `Legal credit card settlement for ${cleanBank}. Resolve outstanding dues, stop harassment, and eliminate late fees with AMA Legal Solutions advocates.`,
-    `Struggling with ${cleanBank} credit card interest traps? Senior banking advocates negotiate One-Time Settlement (OTS) waivers up to 50-70% legally.`,
-    `Facing collection calls for unpaid ${cleanBank} credit cards? Secure legal protection, prevent escalation, and settle directly with AMA Legal.`,
-    `Professional ${cleanBank} credit card debt settlement in India. End agent intimidation, assert RBI borrower guidelines, and obtain official NOC.`,
-    `Resolve ${cleanBank} credit card defaults with full legal backing. Seasoned advocates negotiate lump-sum OTS closures directly with the bank.`,
-    `Legal defense and settlement for ${cleanBank} cards. Challenge compound finance charges and negotiate fair closure with AMA Legal Solutions.`
+    `${cleanBank} credit card settlement explained: when to ask, what RBI rules say and how to check the letter before you pay. By AMA Legal Solutions.`,
+    `Struggling with ${cleanBank} credit card interest? Our advocates negotiate a one-time settlement and check the letter before you pay.`,
+    `Getting calls about unpaid ${cleanBank} credit card dues? Know the RBI rules, reply to notices on time and get any settlement in writing.`,
+    `Settle ${cleanBank} credit card dues with a law firm. Learn the steps, the effect on your credit report and the papers to collect.`,
+    `Behind on a ${cleanBank} credit card? See whether EMIs or a settlement suits you, and get legal help with the bank and any notice.`,
+    `Legal help with ${cleanBank} credit card dues: check the interest and fees charged, reply to notices and get any settlement in writing.`
   ] : isBank ? [
     `Legal loan settlement for ${cleanBank}. Settle personal loans and credit cards with maximum waivers and RBI compliance through AMA Legal Solutions.`,
     `Struggling with ${cleanBank} loan EMIs? Our experienced advocates negotiate directly with the bank for One-Time Settlement (OTS) debt relief.`,
@@ -455,7 +455,7 @@ export function getBankStateSettlementSEO(
 
   const descs = [
     `Settle ${cleanBank} ${itemType.toLowerCase()}s in ${cleanState}. Stop recovery harassment, resolve default legally, and get an NOC with AMA Legal Solutions.`,
-    `Struggling with ${cleanBank} ${itemType.toLowerCase()} debt in ${cleanState}? Our senior advocates negotiate maximum OTS waivers directly with the bank.`,
+    `Struggling with ${cleanBank} ${itemType.toLowerCase()} debt in ${cleanState}? Our advocates negotiate a one-time settlement directly with the bank.`,
     `Facing legal action from ${cleanBank} for ${itemType.toLowerCase()} in ${cleanState}? Get expert defense against notices while settling debt safely.`,
     `Professional ${cleanBank} ${itemType.toLowerCase()} settlement across ${cleanState}. Protect your assets, stop unlawful calls, and secure your NOC.`,
     `Resolve your ${cleanBank} ${itemType.toLowerCase()} default in ${cleanState}. Seasoned banking lawyers negotiate sustainable settlements legally.`,

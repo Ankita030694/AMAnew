@@ -1172,7 +1172,7 @@ export default function MinimumAmountDuePage() {
                       <span>→</span> How to Settle Credit Card Debt
                     </Link>
                     <Link
-                      href="/credit-card-settlement-process-india"
+                      href="/credit-card-settlement"
                       className="text-[#D2A02A] hover:underline flex items-center gap-2"
                     >
                       <span>→</span> Credit Card Settlement Process in India

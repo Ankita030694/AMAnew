@@ -70,6 +70,8 @@ export function getPresetForPath(pathname: string | null): FunnelPreset | null {
   if (path.includes("calculator")) return "calculator";
   if (path.includes("axis-bank") || path.includes("axis")) return "axis-bank";
 
+  if (path === "/credit-card-settlement") return "credit-card";
+
   // 1b. Big-bank credit card & personal loan settlement (structured bank OTS process)
   if (
     (getLenderFromPath(path) && !/arbitration|harass|recovery|agent|payment|billdesk|ifsc/.test(path)) ||
@@ -215,6 +217,8 @@ const MANUAL_INLINE_ROUTES = new Set([
   "/can-company-hold-my-salary-after-resignation",
   "/charities-that-pay-off-debt",
   "/compare-loan-settlement-companies-that-work-with-personal-loans",
+  "/credit-card-settlement",
+  "/credit-card-settlement-process-india",
   "/employer-not-paying-salary-after-resignation",
   "/expert-panel-loan-settlement-reviews",
   "/hdfc-credit-card-payment-billdesk",

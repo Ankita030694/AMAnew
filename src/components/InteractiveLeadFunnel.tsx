@@ -30,7 +30,8 @@ export type FunnelPreset =
   | "employment-salary"
   | "recovery-harassment"
   | "bank-pl-cc"
-  | "settlement-lawyer";
+  | "settlement-lawyer"
+  | "credit-card";
 
 // Big banks / card issuers whose structured settlement process we want leads for
 const BANK_LENDERS: [RegExp, string][] = [
@@ -124,6 +125,10 @@ const URGENCY: Record<FunnelPreset, { headline: string; body: string }> = {
   "bank-settlement": LOAN_DELAY_URGENCY,
   "bank-pl-cc": LOAN_DELAY_URGENCY,
   "best-agencies": LOAN_DELAY_URGENCY,
+  "credit-card": {
+    headline: "Unpaid card dues grow every month",
+    body: "At 3.75% a month, ₹1 lakh of card dues adds about ₹3,750 in interest every month, before late fees and GST.",
+  },
   "settlement-lawyer": {
     headline: "Legal notices run on fixed deadlines",
     body: "Some notices give you only 10 or 15 days to respond. The earlier we read yours, the more time there is to reply and negotiate.",
@@ -325,7 +330,7 @@ const CONFIGS: Record<FunnelPreset, FunnelConfig> = {
   "bank-pl-cc": {
     badge: "Advocate-Led Bank Settlement • Credit Cards & Personal Loans",
     title: "Credit Card & Personal Loan Settlement With Your Bank",
-    subtitle: "Banks follow a structured settlement process. Our advocates negotiate your OTS amount, get a valid settlement letter and NOC, and stop recovery harassment while it happens.",
+    subtitle: "The bank decides whether to settle. Our advocates negotiate the amount, check the settlement letter before you pay and reply to legal notices.",
     source: "Bank PL/CC Intake",
     // Must stay exactly "Loan Settlement": the CRM lead scorer penalises any other AMA service value
     serviceRequired: "Loan Settlement",
@@ -347,6 +352,32 @@ const CONFIGS: Record<FunnelPreset, FunnelConfig> = {
     ],
     step3Label: "03. Privileged Contact",
     ctaText: "Get My Settlement Assessment"
+  },
+  "credit-card": {
+    badge: "Law Firm in Gurugram • Clients Across India",
+    title: "Get Help With Your Credit Card Dues",
+    subtitle: "Tell us how late the payment is and how much is due. An associate from AMA Legal Solutions will call you back.",
+    source: "Credit Card Settlement Page",
+    // Must stay exactly "Loan Settlement": the CRM lead scorer penalises any other AMA service value
+    serviceRequired: "Loan Settlement",
+    step1Label: "01. Your Card",
+    step1Title: "How late is your card payment?",
+    step1Options: [
+      "Not late yet, but I can't pay in full",
+      "Up to 3 months late",
+      "More than 3 months late",
+      "I have received a legal or arbitration notice"
+    ],
+    step2Label: "02. Outstanding Amount",
+    step2Title: "Total due on all your cards:",
+    step2Options: [
+      "Under ₹2 Lakhs",
+      "₹2 Lakhs to ₹5 Lakhs",
+      "₹5 Lakhs to ₹15 Lakhs",
+      "Above ₹15 Lakhs"
+    ],
+    step3Label: "03. Contact Details",
+    ctaText: "Get a Call Back"
   },
   "settlement-lawyer": {
     badge: "Law Firm in Gurugram • Clients Across India",

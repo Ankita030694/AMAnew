@@ -40,7 +40,7 @@ const sections = [
 
 const relatedPages = [
   { title: "Personal Loan Settlement Guide", href: "/personal-loan-settlement" },
-  { title: "Credit Card Settlement Process", href: "/credit-card-settlement-process-india" },
+  { title: "Credit Card Settlement Process", href: "/credit-card-settlement" },
   { title: "Stop Recovery Agent Harassment", href: "/how-do-i-stop-recovery-agent-from-coming-home" },
   { title: "RBI Guidelines for Recovery", href: "/rbi-new-recovery-guidelines-july-2026" },
   { title: "Does Settlement Affect CIBIL?", href: "/does-loan-settlement-affect-cibil-score" },

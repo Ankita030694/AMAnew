@@ -398,7 +398,7 @@ export default function SettleLoansPage() {
                       <strong>Unsecured Personal Loans:</strong> Personal loans from banks or NBFCs that do not require collateral can be negotiated for a lump-sum settlement when financial distress is proven.
                     </li>
                     <li>
-                      <strong>Credit Card Debt Settlement:</strong> Credit card outstanding amounts, with their high compounding interest rates, are highly eligible for <Link href="/credit-card-settlement-process-india" className="text-[#D2A02A] font-medium hover:underline">credit card debt settlement</Link> plans once the account is classified as delinquent.
+                      <strong>Credit Card Debt Settlement:</strong> Credit card outstanding amounts, with their high compounding interest rates, are highly eligible for <Link href="/credit-card-settlement" className="text-[#D2A02A] font-medium hover:underline">credit card debt settlement</Link> plans once the account is classified as delinquent.
                     </li>
                     <li>
                       <strong>Unsecured Business Loans:</strong> Loans obtained by entrepreneurs or small shop owners without assets can be settled if the business has suffered genuine losses.

@@ -3,6 +3,7 @@ import Link from "next/link";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import ResponsiveTable from "@/components/ResponsiveTable";
 
 const SITE = "https://www.amalegalsolutions.com";
 const PAGE_URL = `${SITE}/loan-settlement-lawyers`;
@@ -26,7 +27,7 @@ const SRC = {
   cpc8: "https://www.advocatekhoj.com/library/bareacts/codeofcivilprocedure/orderVIII.php",
   cpc37: "https://www.advocatekhoj.com/library/bareacts/codeofcivilprocedure/orderXXXVII.php",
   drt: "https://www.oquilia.com/news/oquilia-research-rddb-act-section-19-written-statement-30-day-deadline",
-  rbiCompromise: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12513",
+  rbiCompromise: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13145",
   rbiRecovery: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12378",
   rbiOmbudsman: "https://rbi.org.in/Scripts/FAQView.aspx?Id=153",
 };
@@ -285,43 +286,6 @@ const h2 = "text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-5";
 const h3 = "text-base md:text-xl font-bold text-gray-900 mb-3";
 const para = "text-base md:text-lg leading-relaxed mb-4 text-gray-700";
 const list = "list-disc pl-5 space-y-2.5 text-base md:text-lg leading-relaxed text-gray-700";
-/* A real <table> on larger screens; on phones each row stacks as a card so nothing is cut off sideways. */
-const th = "p-4 text-left border-b border-gray-200 text-base font-bold text-gray-900";
-const td =
-  "p-4 align-top border-b border-gray-100 text-base leading-relaxed text-gray-700 max-md:block max-md:border-0 max-md:px-4 max-md:py-1.5 max-md:before:block max-md:before:text-xs max-md:before:font-semibold max-md:before:text-gray-500 max-md:before:content-[attr(data-label)]";
-
-function DataTable({ caption, head, rows, highlightLast = false }: { caption: string; head: string[]; rows: ReactNode[][]; highlightLast?: boolean }) {
-  const lastCol = head.length - 1;
-  return (
-    <div className="md:rounded-lg md:border md:border-gray-200 md:overflow-hidden">
-      <table className="w-full border-collapse max-md:block">
-        <caption className="sr-only">{caption}</caption>
-        <thead className="max-md:sr-only">
-          <tr className="bg-gray-100">
-            {head.map((h, i) => (
-              <th key={h} scope="col" className={`${th} ${highlightLast && i === lastCol ? "bg-[#F6EBD0]" : ""}`}>{h}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody className="max-md:block max-md:space-y-3">
-          {rows.map((cells, r) => (
-            <tr key={r} className="max-md:block max-md:border max-md:border-gray-200 max-md:rounded-xl max-md:overflow-hidden max-md:pb-2">
-              <th scope="row" className="p-4 align-top text-left border-b border-gray-100 text-base font-semibold text-gray-900 md:w-[24%] max-md:block max-md:bg-gray-100 max-md:py-3 max-md:mb-1.5">
-                {cells[0]}
-              </th>
-              {cells.slice(1).map((c, i) => (
-                <td key={i} data-label={head[i + 1]} className={`${td} ${highlightLast && i + 1 === lastCol ? "md:bg-[#FDFAF2] max-md:font-medium max-md:text-gray-900" : ""}`}>
-                  {c}
-                </td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
-
 export default function LoanSettlementLawyerPage() {
   return (
     <>
@@ -395,7 +359,7 @@ export default function LoanSettlementLawyerPage() {
                   <p className={para}>
                     All three can ask the lender for a settlement, and none of them can force one. They differ in what happens once a legal notice arrives.
                   </p>
-                  <DataTable
+                  <ResponsiveTable
                     caption="What you, a settlement agency and a loan settlement lawyer can each do"
                     head={["Task", "On your own", "Settlement agency or app", "Loan settlement lawyer"]}
                     rows={comparison.map((r) => [r.task, r.self, r.agency, r.lawyer])}
@@ -411,7 +375,7 @@ export default function LoanSettlementLawyerPage() {
                   <p className={para}>
                     Find the notice in your hand. The clock starts from the date described in the table, not from the day you find a lawyer.
                   </p>
-                  <DataTable
+                  <ResponsiveTable
                     caption="Time limits for common loan notices in India"
                     head={["Notice", "Your time limit", "What the lawyer does"]}
                     rows={notices.map((n) => [
@@ -457,7 +421,7 @@ export default function LoanSettlementLawyerPage() {
                   <p className={para}>
                     Lenders settle under their own <Src href={SRC.rbiCompromise}>board-approved policy</Src>, so a settlement is the lender&apos;s decision and not a right. Our work is to protect your position while that decision is made, and to get the result in writing.
                   </p>
-                  <DataTable
+                  <ResponsiveTable
                     caption="Stages of a loan settlement handled by AMA Legal Solutions"
                     head={["Stage", "What we do", "What you get"]}
                     rows={steps.map((x) => [x.stage, x.we, x.you])}

@@ -40,7 +40,7 @@ const sections = [
 ];
 
 const relatedPages = [
-  { title: "Loan Settlement Process India", href: "/credit-card-settlement-process-india" },
+  { title: "Loan Settlement Process India", href: "/loan-settlement" },
   { title: "Understanding NPA Guide", href: "/understanding-non-performing-assets-npa-what-happens-next-your-complete-guide" },
   { title: "Is Loan Settlement Illegal?", href: "/is-loan-settlement-illegal-in-india-truth" },
   { title: "Stop Recovery Harassment", href: "/loan-recovery-agent-harassment-complaint-online" },

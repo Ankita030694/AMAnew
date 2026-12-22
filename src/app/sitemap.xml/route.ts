@@ -20,7 +20,7 @@ const LOAN_SERVICES_LASTMOD = '2026-11-11';
 const ARBITRATION_NOTICE_LASTMOD = '2026-09-21';
 const BANK_ROUTES_LASTMOD = '2026-08-17';
 const LOK_ADALAT_LASTMOD = '2026-07-14';
-const CREDIT_CARD_BANKS_LASTMOD = '2026-07-04';
+const CREDIT_CARD_BANKS_LASTMOD = '2026-12-22';
 const SUCCESS_STORIES_LASTMOD = '2026-06-17';
 // City template last changed 2026-12-08 (added the link to the loan settlement agency page)
 const LAWYER_BY_CITY_LASTMOD = '2026-12-08';
@@ -30,6 +30,8 @@ const STATIC_ROUTE_LASTMOD_OVERRIDES: Record<string, string> = {
   '/loan-settlement': '2026-12-02',
   '/best-loan-settlement-agencies-in-india': '2026-12-08',
   '/loan-settlement-lawyers': '2026-12-22',
+  '/credit-card-settlement': '2026-12-22',
+  '/credit-card-settlement-process-india': '2026-12-22',
 };
 
 // Reusable slugify function to perfectly match the dynamic route URLs

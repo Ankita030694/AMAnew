@@ -1,8 +1,6 @@
 import { notFound } from "next/navigation";
 import { creditCardBanks } from "@/data/creditCardBanks";
-import Tier1Template from "./Tier1Template";
-import Tier2Template from "./Tier2Template";
-import Tier3Template from "./Tier3Template";
+import BankSettlementTemplate from "./BankSettlementTemplate";
 import { Metadata } from "next";
 import { getBankSettlementSEO } from "@/lib/seo";
 
@@ -19,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!bank) {
     return {
       title: "Credit Card Settlement | AMA Legal Solutions",
-      description: "Expert legal assistance for credit card settlement in India.",
+      description: "Legal help with credit card settlement in India.",
     };
   }
 
@@ -55,11 +53,5 @@ export default async function BankCreditCardSettlementPage({ params }: { params:
     notFound();
   }
 
-  if (bank.tier === 1) {
-    return <Tier1Template bankName={bank.name} slug={bank.slug} />;
-  } else if (bank.tier === 2) {
-    return <Tier2Template bankName={bank.name} slug={bank.slug} />;
-  } else {
-    return <Tier3Template bankName={bank.name} slug={bank.slug} />;
-  }
+  return <BankSettlementTemplate bank={bank} />;
 }

@@ -731,7 +731,7 @@ export default function CreditCardSettlementPage() {
                       </Link>
                     </li>
                     <li>
-                      <Link href="/credit-card-settlement-process-india" className="text-gray-600 hover:text-[#D2A02A] flex items-center">
+                      <Link href="/credit-card-settlement" className="text-gray-600 hover:text-[#D2A02A] flex items-center">
                         <span className="mr-2">›</span> Settlement Process
                       </Link>
                     </li>

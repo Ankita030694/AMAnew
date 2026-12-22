@@ -36,7 +36,7 @@ const relatedPages = [
   { title: "Demand Notice for Loan Repayment", href: "/demand-notice-for-loan-repayment" },
   { title: "Loan Settlement Letter Format NOC Format", href: "/loan-settlement-letter-format-noc-format" },
   { title: "What is OTS (One Time Settlement)", href: "/what-is-ots" },
-  { title: "Credit Card Settlement Process India", href: "/credit-card-settlement-process-india" },
+  { title: "Credit Card Settlement Process India", href: "/credit-card-settlement" },
   { title: "Legal Notice for Loan Settlement Harassment", href: "/legal-notice-for-loan-settlement-harassment" },
   { title: "Can I settle my loan without a lawyer", href: "/can-i-settle-my-loan-without-a-lawyer" },
 ];

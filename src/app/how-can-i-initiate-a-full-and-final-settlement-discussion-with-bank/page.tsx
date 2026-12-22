@@ -585,7 +585,7 @@ export default function InitiateSettlementPage() {
                   <ul className="space-y-4 text-xs font-bold text-gray-600">
                     <li><Link href="/services/loan-settlement/sbi-bank" className="hover:text-[#D2A02A] flex items-center">→ Settle with SBI</Link></li>
                     <li><Link href="/rbi-new-recovery-guidelines-july-2026" className="hover:text-[#D2A02A] flex items-center">→ RBI Guidelines 2026</Link></li>
-                    <li><Link href="/credit-card-settlement-process-india" className="hover:text-[#D2A02A] flex items-center">→ Credit Card Tips</Link></li>
+                    <li><Link href="/credit-card-settlement" className="hover:text-[#D2A02A] flex items-center">→ Credit Card Tips</Link></li>
                     <li><Link href="/what-is-ots" className="hover:text-[#D2A02A] flex items-center">→ What is OTS?</Link></li>
                   </ul>
                 </div>

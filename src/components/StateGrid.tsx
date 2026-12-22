@@ -8,10 +8,10 @@ export default function StateGrid({ bankName, bankSlug }: { bankName: string, ba
   return (
     <section id="state-directory" className="scroll-mt-32 mt-12 bg-white p-6 md:p-8 rounded-2xl border border-gray-100 shadow-sm">
       <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-2">
-        {bankName} Settlement Services by State
+        {bankName} Credit Card Settlement by State
       </h2>
       <p className="text-gray-600 mb-6 pb-4 border-b border-gray-100">
-        Select your state or union territory below to understand the specific legal framework and local police authorities you can utilize to stop {bankName} harassment.
+        Choose your state or union territory. The RBI rules are the same across India.
       </p>
       
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
