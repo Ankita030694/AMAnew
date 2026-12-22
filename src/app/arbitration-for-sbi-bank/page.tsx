@@ -1,43 +1,43 @@
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
+import ArbitrationTimeLimits from "@/components/ArbitrationTimeLimits";
 
 // 15 unique FAQs for State Bank of India (SBI)
 const sbiFaqs = [
   {
     question: "Can State Bank of India unilaterally nominate a sole arbitrator?",
-    answer: "No. The Supreme Court of India in the Perkins Eastman ruling held that no party with a financial interest in a dispute can unilaterally appoint an arbitrator. SBI must obtain the borrower's written consent, otherwise the appointment is invalid under Section 12(5) of the Arbitration Act."
+    answer: "No. A lender with a stake in the result cannot pick the sole arbitrator on its own. The Supreme Court said so in Perkins Eastman (2019) and again in Bhadra International (January 2026). SBI needs your written agreement, given after the dispute has started, or a court must appoint the arbitrator."
   },
   {
     question: "What is the SBI Rinn Samadhan Scheme?",
-    answer: "The Rinn Samadhan Scheme is a special compromise settlement program introduced by SBI to resolve chronic non-performing assets (NPAs). It offers substantial waivers on accumulated interest, penalties, and legal charges, allowing borrowers to settle accounts with a lump-sum payment."
+    answer: "Rinn Samadhan is a name SBI has used for one-time settlement offers on bad loans. Such offers open for a limited time and have their own conditions. Ask your branch in writing whether a scheme is open now, whether your account qualifies and what the last date is."
   },
   {
     question: "What should I do if I receive an SBI Lok Adalat notice?",
-    answer: "Do not ignore it. A Lok Adalat notice is a court-sponsored opportunity to negotiate a compromise settlement directly with SBI's recovery team in a supervised environment. Attending can help you secure high waiver percentages."
+    answer: "Attend, or send a reply. A Lok Adalat is a chance to agree on a settlement with SBI in front of a neutral panel. You do not have to accept any offer. If there is no agreement, a regular Lok Adalat cannot decide the case against you. A Permanent Lok Adalat is different and can decide some cases, so check the name on the notice."
   },
   {
     question: "Can I settle my SBI credit card or personal loan during active arbitration?",
-    answer: "Yes. SBI regularly settles outstanding debts through a One-Time Settlement (OTS) even while arbitration proceedings are underway. The bank prefers a compromise to avoid protracted court litigation."
+    answer: "Yes, you can ask SBI for a One-Time Settlement (OTS) while the arbitration is going on, and the bank decides whether to accept. SBI credit cards are issued by a separate company, SBI Card, so send any card proposal there and not to your SBI branch."
   },
   {
     question: "How long do SBI arbitration proceedings usually take?",
-    answer: "Under Section 29A of the Arbitration and Conciliation Act, the arbitrator must pass the final award within 12 months from the completion of pleadings. Most SBI cases are resolved in seven to ten months."
+    answer: "Section 29A of the Arbitration Act gives the arbitrator 12 months from the date the claim and the defence are complete. Both sides can agree to add up to six months, and after that only a court can extend it. An award can come much sooner, so do not count on having a year."
   },
   {
     question: "What is the procedure to challenge a final SBI arbitral award?",
-    answer: "You must file a set-aside petition under Section 34 of the Arbitration Act in a civil or commercial court. This challenge must be submitted within 90 days from the date you received the signed copy of the award."
+    answer: "You can apply to the court under Section 34 of the Arbitration Act. The limit is 3 months from the day you receive the signed award, plus up to 30 days if the court accepts your reason for the delay. You also need a separate stay under Section 36 to stop SBI from enforcing the award in the meantime."
   },
   {
     question: "Where are SBI arbitration hearings and Lok Adalat sessions held?",
-    answer: "SBI arbitration hearings may take place online or at designated physical venues in cities like Kolkata or Mumbai. Lok Adalat sessions are conducted at the local district court complex corresponding to your location."
+    answer: "Look at the notice first. An arbitration may be held online or at the city named in your loan agreement. A Lok Adalat notice gives the court complex or office, the date and the time."
   },
   {
     question: "Can SBI file a police case if I fail to pay my EMI?",
-    answer: "No, simple loan default is a civil matter. However, if your repayment cheques or NACH auto-debit mandates bounce, SBI can file a criminal case under Section 138 of the Negotiable Instruments Act."
+    answer: "No. Being unable to repay a loan is a civil matter, and the police cannot arrest you for it. A bounced payment is different. SBI can file a criminal complaint for a bounced cheque under Section 138 of the Negotiable Instruments Act, and for a failed auto-debit under Section 25 of the Payment and Settlement Systems Act."
   },
   {
     question: "What is the function of the arbitrator in SBI debt disputes?",
@@ -45,7 +45,7 @@ const sbiFaqs = [
   },
   {
     question: "Can SBI directly attach my salary or freeze bank accounts?",
-    answer: "No. SBI cannot attach your assets or freeze your accounts directly. The bank must first obtain a final arbitral award or a Lok Adalat consent decree and then file an execution petition under Section 36 in civil court."
+    answer: "Not on its own for accounts at other banks. An arbitrator can pass an interim order under Section 17 of the Arbitration Act, and a court can under Section 9, even before the case ends. After an award, or if you break a settlement recorded by a Lok Adalat, SBI can ask a court to attach your accounts or part of your salary. For money kept with SBI itself, the bank may claim a right of set-off."
   },
   {
     question: "What documentation is required to qualify for an SBI OTS?",
@@ -53,19 +53,19 @@ const sbiFaqs = [
   },
   {
     question: "Does the SBI settlement letter specify the waived amount?",
-    answer: "Yes, the official settlement letter issued by SBI will clearly state the outstanding balance, the waived portion, the final compromise amount, and the payment schedule. Verify it directly with SBI's branch manager."
+    answer: "It should. Check that the letter states the outstanding balance, the waived portion, the final amount and the payment dates. Confirm it with your SBI branch before you pay."
   },
   {
     question: "Can SBI initiate arbitration against a loan guarantor?",
-    answer: "Yes. Under Section 128 of the Indian Contract Act, the guarantor's liability is co-extensive with the borrower. SBI can initiate joint arbitration proceedings against both parties to recover the dues."
+    answer: "It can, if the guarantee or the loan agreement signed by the guarantor has an arbitration clause. Section 128 of the Indian Contract Act makes a guarantor liable to the same extent as the borrower, unless the contract limits it. A guarantor who receives a notice should send a separate reply."
   },
   {
     question: "Is Sama ODR platform legal for SBI disputes?",
-    answer: "Yes, ODR platforms are legal under the Arbitration Act, 1996, provided they comply with principles of natural justice and independent arbitrator appointments."
+    answer: "Yes. Holding an arbitration online is legal. The arbitrator must still be appointed properly, and both sides must get a fair chance to present their case. Using a platform does not fix an arbitrator who was chosen by the bank alone."
   },
   {
     question: "How do I clear my CIBIL score after settling with SBI?",
-    answer: "Rebuild your credit history by obtaining a secured credit card against a fixed deposit. Make regular small purchases and pay the outstanding amount in full monthly to restore your score over 12 to 24 months."
+    answer: "First check that your report shows the settled account correctly. Then pay every remaining EMI and card bill on time and keep card balances low. A small secured credit card against a fixed deposit can help you build a fresh record. There is no fixed time for a score to recover."
   }
 ];
 
@@ -83,7 +83,7 @@ const sbiBreadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "SBI Bank Arbitration Guide",
+      "name": "SBI Bank Arbitration",
       "item": "https://www.amalegalsolutions.com/arbitration-for-sbi-bank"
     }
   ]
@@ -114,7 +114,7 @@ const sbiArticleSchema = {
     }
   },
   "datePublished": "2026-06-12",
-  "dateModified": "2026-06-12"
+  "dateModified": "2026-12-22"
 };
 
 const sbiFaqSchema = {
@@ -156,27 +156,27 @@ const sbiHowToSchema = {
     {
       "@type": "HowToStep",
       "name": "Review the Notice Details",
-      "text": "Carefully read the Lok Adalat summons or arbitration notice to verify the outstanding balance and arbitrator details."
+      "text": "Check whether it is a Lok Adalat notice or an arbitration notice, the amount claimed and the date you must respond by."
     },
     {
       "@type": "HowToStep",
-      "name": "Prepare hard copies of Hardship",
-      "text": "Collect documented proofs of your financial hardship, including termination letters, medical summaries, or business loss audits."
+      "name": "Collect Proof of Hardship",
+      "text": "Collect proof of your financial hardship, such as a termination letter, medical bills or business accounts showing a loss."
     },
     {
       "@type": "HowToStep",
       "name": "Attend the Session",
-      "text": "Present your case before the Lok Adalat panel or submit written objections challenging unilateral arbitrator appointments under Section 12(5)."
+      "text": "At a Lok Adalat, explain what you can pay. In an arbitration, file a written reply and object if the bank alone chose the arbitrator."
     },
     {
       "@type": "HowToStep",
-      "name": "Secure the compromise terms",
-      "text": "Negotiate a compromise OTS, checking that the settlement letter details all waived amounts and payment dates."
+      "name": "Get the Settlement Terms in Writing",
+      "text": "Check that the settlement letter states the waived amount, the final amount and the payment dates."
     },
     {
       "@type": "HowToStep",
-      "name": "Clear the settled sum",
-      "text": "Pay the compromise balance, secure a No Dues Certificate, and verify that the bank has formally withdrawn the case."
+      "name": "Pay the Settled Amount",
+      "text": "Pay the settled amount, get your No Dues Certificate, and check that the case has been withdrawn."
     }
   ]
 };
@@ -240,7 +240,7 @@ export default function SBIArbitrationPage() {
     { id: "harassment-rules", title: "Filing Complaints Against SBI Recovery Agents" },
     { id: "award-objections", title: "How to Object to SBI Arbitral Awards & Summon Orders" },
     { id: "cibil-recovery", title: "Credit Score Restoration After SBI Settlement" },
-    { id: "success-cases", title: "SBI Dispute Resolution Case Studies" },
+    { id: "time-limits", title: "Time Limits for Your Reply" },
     { id: "faqs", title: "Frequently Asked Questions" }
   ];
 
@@ -251,12 +251,13 @@ export default function SBIArbitrationPage() {
 
   return (
     <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiBreadcrumbSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiArticleSchema) }} />
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiFaqSchema) }} />
-      <Script id="legalservice-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiLegalServiceSchema) }} />
-      <Script id="howto-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiHowToSchema) }} />
-      <Script id="person-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiPersonSchema) }} />
+      {/* Plain script tags so the JSON-LD is in the server-rendered HTML */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiBreadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiArticleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiFaqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiLegalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiHowToSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sbiPersonSchema) }} />
 
       <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
         
@@ -268,7 +269,7 @@ export default function SBIArbitrationPage() {
               Dealing with State Bank of India (SBI) Arbitration or Lok Adalats?
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Understand the legal framework of SBI Bank arbitration and Lok Adalat notices. Learn how to settle your outstanding personal loans or credit cards, stop recovery calls, and protect your credit history.
+              Understand SBI arbitration and Lok Adalat notices. Learn how each one works, how to settle a personal loan or credit card, and how to deal with recovery calls.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -301,13 +302,13 @@ export default function SBIArbitrationPage() {
                 <section id="intro" className="scroll-mt-32">
                   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">State Bank of India (SBI) Loan Defaults: Understanding Your Rights</h2>
                   <p className="mb-4">
-                    Unforeseen financial hardships like salary cuts, medical emergencies, or commercial losses can cause honest borrowers to default on their credit card bills, agricultural loans, or personal loans from State Bank of India (SBI). When a default occurs, SBI's collection department takes action to recover the money. To bypass the clogged civil court system, SBI regularly invokes out-of-court recovery options, including online arbitration or referring pre-litigation disputes to Lok Adalats.
+                    A pay cut, a medical emergency or a business loss can leave you behind on a State Bank of India (SBI) loan. SBI can use more than one route to recover the money. Two common ones outside the regular court process are arbitration and the Lok Adalat, and they work very differently.
                   </p>
                   <p className="mb-4">
-                    If you receive a pre-litigation Lok Adalat summons or an online arbitration notice from SBI, ignoring the notice is a severe mistake. Doing so will lead to ex-parte arbitral awards or the Lok Adalat panel recording your non-cooperation. This allows the bank to approach civil courts to attach your wages, freeze accounts, or garnish assets. Taking active steps early enables you to negotiate a compromise One-Time Settlement (OTS) and close the case legally.
+                    An arbitrator can decide the case even if you stay away. A regular Lok Adalat cannot, because it only records a settlement that both sides accept. So check which notice you have received, and reply in either case. Taking part early gives you the chance to discuss a One-Time Settlement (OTS).
                   </p>
                   <p className="mb-4">
-                    Our team of legal professionals at AMA Legal Solutions, led by Advocate Anuj Anand Malik, regularly assists clients in resolving outstanding SBI debts. We defend you against biased sole arbitrator appointments, represent you at Lok Adalat sessions, and help execute legally binding settlement contracts under RBI parameters.
+                    Our team at AMA Legal Solutions, led by Advocate Anuj Anand Malik, helps clients deal with SBI dues. We object to arbitrators the bank chose alone, represent you at Lok Adalat sittings and check settlement papers before you sign.
                   </p>
                 </section>
 
@@ -318,12 +319,12 @@ export default function SBIArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">SBI Recovery Mechanisms: Lok Adalats vs. Arbitration</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    State Bank of India employs two primary out-of-court recovery avenues. For larger personal or business debts, they initiate arbitration proceedings under the 1996 Act. For credit card defaults and small consumer loans, they regularly refer cases to district-level Lok Adalats, which provide a direct, court-guided settlement environment.
+                    Arbitration is a private hearing under the Arbitration and Conciliation Act, 1996. It needs an arbitration clause in your loan agreement, and it ends in a decision called an award. A regular Lok Adalat is a settlement forum. No clause is needed, and nothing is decided unless both sides agree. A Permanent Lok Adalat is different. The <a href="https://api.sci.gov.in/supremecourt/2021/12776/12776_2021_4_1502_35969_Judgement_19-May-2022.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Supreme Court confirmed in 2022</a> that it can decide some disputes when talks fail.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Understanding SBI Lok Adalat Summons</h3>
                   <p className="mb-4 text-gray-700">
-                    Lok Adalats are statutory forums organized under the Legal Services Authorities Act, 1987. They are held inside local district court complexes. When SBI refers a pre-litigation case to a Lok Adalat, it is a formal invitation to reach a mutual compromise. If an agreement is signed, the panel passes a consent decree, which holds the same weight as a civil court decree. There is no appeal allowed against this decree. If you want general guidance on responding to such notices, read our post <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link> for key details.
+                    Lok Adalats are set up under the Legal Services Authorities Act, 1987. If you and SBI agree, the settlement is recorded as an award. It has the same force as a civil court decree and cannot be appealed, so read it carefully before you sign. If there is no agreement in a regular Lok Adalat, no award is made and SBI has to use the courts. Read more in our guide to a <Link href="/lok-adalat-notice-from-bank" className="text-[#D2A02A] hover:underline font-semibold">Lok Adalat notice from a bank</Link>. For arbitration notices, see <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
                   </p>
                 </section>
 
@@ -332,12 +333,12 @@ export default function SBIArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Challenging the Appointed SBI Arbitrator</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    A common issue in SBI arbitration cases is the bank's unilateral appointment of a sole arbitrator from their internal panel. Under Section 12(5) of the Arbitration Act, any arbitrator unilaterally selected by one interested party without the other party's written consent is illegal. Borrowers have the right to challenge this unilateral appointment to ensure a fair and independent trial.
+                    Under Section 12(5) of the <a href="https://indiankanoon.org/doc/1306164/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Arbitration Act</a>, a sole arbitrator chosen by SBI alone is invalid. The only exception is a clear written agreement that you sign after the dispute has started. The clause in your original loan agreement is not enough. You can also object if the person has worked for the bank.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">The Perkins Eastman Precedent</h3>
                   <p className="mb-4 text-gray-700">
-                    The Supreme Court in *Perkins Eastman Architects DPC v. HSCC (India) Ltd.* held that an interested entity cannot appoint an arbitrator unilaterally. This precedent applies directly to SBI debt cases. If you want to understand how this rule applies to personal loan recoveries, refer to <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link> for detailed legal context.
+                    The Supreme Court settled this in <em>Perkins Eastman Architects DPC v. HSCC (India) Ltd.</em> (2019): a party with a stake in the case cannot pick the sole arbitrator. In January 2026, <a href="https://api.sci.gov.in/supremecourt/2025/25327/25327_2025_7_1502_67143_Judgement_05-Jan-2026.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Bhadra International</a> added that attending the hearings does not count as agreeing to the arbitrator. If your dispute is about a personal loan, our <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link> page explains the settlement steps.
                   </p>
                 </section>
 
@@ -346,12 +347,12 @@ export default function SBIArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Navigating the SBI Rinn Samadhan & OTS Process</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    An OTS (One-Time Settlement) is a practical legal route to resolve an SBI debt. Once an account remains unpaid for over 90 days and is classified as a Non-Performing Asset (NPA), the bank is open to compromise settlements. Depending on your financial distress, you can negotiate waivers of 50% to 80% on accumulated interest and penalties under SBI's compromise guidelines.
+                    A One-Time Settlement (OTS) closes the account for less than the total due. SBI usually considers it once the account is a Non-Performing Asset (NPA), which means a payment has been overdue for more than 90 days. There is no fixed waiver percentage, and the bank decides each case.
                   </p>
 
                   <h3 className="The Rinn Samadhan Scheme">The Rinn Samadhan Scheme</h3>
                   <p className="mb-4 text-gray-700">
-                    SBI occasionally launches settlement schemes like *Rinn Samadhan* targeting stressed assets. These public sector initiatives offer predefined compromise parameters. To qualify, you must show proof of genuine financial hardship, such as medical records, business loss audits, or job loss letters. Our advocates draft formal compromise representations to present to SBI's credit committee.
+                    SBI has run limited-period settlement offers under names such as <em>Rinn Samadhan</em>. The terms change each time, so ask your branch what is open now and get the reply in writing. Keep your proof ready: medical records, business accounts showing a loss or a job loss letter.
                   </p>
                   <p className="mb-4 text-gray-700">
                     For a simple explanation of how loan settlements work in Hindi, visit our translation guide <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link>.
@@ -366,12 +367,12 @@ export default function SBIArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Filing Complaints Against SBI Recovery Agents</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    If SBI's third-party recovery agents call your colleagues, use abusive language, or make unannounced home visits at odd hours, they are violating the RBI Fair Practices Code. Borrowers can stop this harassment by filing a formal complaint with SBI's nodal officer, reporting them to the RBI Ombudsman, or sending a cease-and-desist legal notice.
+                    Agents working for SBI must follow RBI's rules. They may contact you only between 8 am and 7 pm. They cannot threaten or abuse you, or harass your relatives, references or co-workers. Complain to SBI in writing first. If it does not resolve the complaint within 30 days, you can go to the RBI Ombudsman.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Your Legal Rights Against Agents</h3>
                   <p className="mb-4 text-gray-700">
-                    Under Reserve Bank guidelines, collection agents can only call you between 8:00 AM and 7:00 PM. They cannot violate your privacy or threaten legal action they cannot take. Defaulters should record calls and preserve text messages as proof. For business or commercial loan defaults, read our specific guide at <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
+                    Save call logs, messages and recordings. <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Updated RBI directions</a> that take effect on 1 January 2027 also require banks to record recovery calls. If the loan is for a business, read our guide on <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
                   </p>
                 </section>
 
@@ -380,12 +381,12 @@ export default function SBIArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">How to Object to SBI Arbitral Awards & Summon Orders</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    If SBI obtains an ex-parte arbitral award against you, you have 90 days to challenge it by filing a petition under Section 34 of the Arbitration Act in a civil court. Common grounds include lack of proper notice of the proceedings or a unilaterally appointed arbitrator. You should also file a Section 36 stay application to block the bank from executing the award.
+                    If SBI already has an award against you, you have 3 months from receiving the signed copy to challenge it under Section 34 of the Arbitration Act. The court can allow up to 30 more days for a good reason. After that, it cannot accept the challenge. Common grounds are that you never received proper notice or that the bank alone chose the arbitrator.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Staying Execution Proceedings</h3>
                   <p className="mb-4 text-gray-700">
-                    A Section 34 petition does not automatically stop SBI from executing the award. You must file a stay application under Section 36(3). Without this stay, the bank's panel lawyers will file an execution petition in court to garnish your salary or freeze accounts. Our legal team represents borrowers in civil courts to obtain stay orders.
+                    Filing the challenge does not stop the bank from enforcing the award. You must ask for a stay separately under Section 36, and the court can ask you to deposit money or give security before it grants one. Until then, SBI can ask a court to attach your accounts or part of your salary.
                   </p>
                 </section>
 
@@ -394,49 +395,22 @@ export default function SBIArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Credit Score Restoration After SBI Settlement</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    Settling an SBI loan harms your credit score because the bank reports the account status as 'Settled' to credit bureaus. This status remains on your credit record for seven years, making it difficult to qualify for unsecured loans. You can rebuild your credit score by getting a secured credit card and paying the bills in full monthly.
+                    After a settlement, SBI reports the account as 'Settled', not 'Closed'. Lenders read this as a loan that was not repaid in full, so new credit can be harder to get while it is on your report. No one can promise a date by which your score will recover. It depends on the rest of your credit history.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Rebuilding Your Score</h3>
                   <p className="mb-4 text-gray-700">
-                    After you receive your No Dues Certificate, verify that SBI reports the 'Settled' status to CIBIL. For credit card settlements, check our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link>.
+                    After you receive your No Dues Certificate, check that your credit report shows the account correctly. If it does not, write to SBI and to the credit bureau. For card dues, see our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link>.
                   </p>
                   <p className="mb-4 text-gray-700">
                     For a step-by-step credit rebuilding program, consult our guide on <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
                   </p>
                 </section>
 
-                {/* Client Success Stories */}
-                <section id="success-cases" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">SBI Dispute Resolution Case Studies</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I received a pre-litigation Lok Adalat notice from SBI regarding a defaulted business/personal loan of 8 Lakhs. I consulted AMA Legal Solutions. Advocate Anuj Anand Malik accompanied me to the Lok Adalat session at the Bhopal court complex. He negotiated a compromise settlement under the bank's ongoing OTS scheme, reducing the final payable amount to 2.4 Lakhs."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">D</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Devendra Kumar</p>
-                          <p className="text-xs text-gray-500">Bhopal, Madhya Pradesh</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "SBI obtained an ex-parte arbitral award against me in Kolkata for a personal loan of 5 Lakhs. They then filed an execution petition in court to attach my properties. AMA Legal Solutions filed a Section 34 petition and obtained an interim stay. Subsequently, they negotiated a settlement at a National Lok Adalat bench for 1.7 Lakhs, resolving my case permanently."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sunita Banerjee</p>
-                          <p className="text-xs text-gray-500">Kolkata, West Bengal</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                {/* Time limits under the Arbitration Act */}
+                <section id="time-limits" className="scroll-mt-32 border-t pt-8">
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Time Limits for an SBI Arbitration Notice</h2>
+                  <ArbitrationTimeLimits lender="SBI" />
                 </section>
 
                 {/* FAQs Section */}
@@ -471,7 +445,7 @@ export default function SBIArbitrationPage() {
                     <h3 className="text-2xl font-bold text-gray-900">Written by Advocate Anuj Anand Malik</h3>
                     <p className="text-sm font-semibold text-gray-600">Founder, AMA Legal Solutions | Banking Law & Loan Settlement Lawyer</p>
                     <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                      Advocate Anuj Anand Malik is a recognized legal consultant and banking lawyer. He has represented thousands of borrowers in debt restructurings, One-Time Settlements (OTS), and arbitration disputes across India. He is a registered advocate with the Bar Council of Delhi, a member of the Indo-American Chamber of Commerce (IACC), and the Mumbai Centre for International Arbitration (MCIA).
+                      Advocate Anuj Anand Malik is a banking lawyer. He represents borrowers in debt restructuring, One-Time Settlements (OTS) and arbitration disputes. He is registered with the Bar Council of Delhi, and is a member of the Indo-American Chamber of Commerce (IACC) and the Mumbai Centre for International Arbitration (MCIA).
                     </p>
                     <div className="flex gap-4">
                       <a href="https://www.linkedin.com/in/iamanujmalik/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:text-[#b88a22] font-semibold text-sm flex items-center">
@@ -503,9 +477,9 @@ export default function SBIArbitrationPage() {
                 {/* Final CTA Block */}
                 <section className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
                   <div className="relative z-10 space-y-4">
-                    <h2 className="text-2xl md:text-4xl font-bold">Struggling with SBI Arbitration?</h2>
+                    <h2 className="text-2xl md:text-4xl font-bold">Need help with an SBI arbitration or Lok Adalat notice?</h2>
                     <p className="text-sm md:text-lg opacity-90 max-w-2xl mx-auto">
-                      Get professional legal protection against recovery harassment and resolve your outstanding loan under RBI guidelines. Talk to our senior advocates today.
+                      Send us the notice and your loan statement. We will tell you which time limits apply and what your options are.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
                       <Link href="/contact">

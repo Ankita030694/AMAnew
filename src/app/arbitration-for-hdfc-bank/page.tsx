@@ -1,43 +1,43 @@
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
+import ArbitrationTimeLimits from "@/components/ArbitrationTimeLimits";
 
 // 15 unique FAQs for this bank
 const hdfcFaqs = [
   {
     "question": "Can HDFC Bank nominate a sole arbitrator unilaterally?",
-    "answer": "No, unilateral nominations violate Section 12(5) of the Arbitration Act. Under the Supreme Court's Perkins Eastman precedent, any sole arbitrator selected exclusively by HDFC Bank without the borrower's written consent is invalid."
+    "answer": "No. HDFC Bank can suggest an arbitrator, but it cannot impose one. A sole arbitrator chosen by one side alone is invalid under Section 12(5) of the Arbitration Act, as the Supreme Court confirmed in January 2026 in the Bhadra International case. Only a clear written agreement that you sign after the dispute has started can cure this."
   },
   {
     "question": "What is the typical waiver percentage for HDFC card settlements?",
-    "answer": "HDFC card settlements generally involve a waiver of 50% to 75% on accumulated interest and penalties. The final compromise sum is usually 25% to 50% of the total outstanding balance."
+    "answer": "There is no fixed percentage. HDFC Bank decides case by case, looking at the type of loan, how long it has been unpaid and your proof of hardship. Be careful with anyone who promises a figure in advance, and get any offer in writing before you pay."
   },
   {
     "question": "Should I ignore a CADRE ODR notice from HDFC Bank?",
-    "answer": "No. If you ignore it, the arbitrator will conduct ex-parte proceedings and issue a binding arbitral award, enabling HDFC to pursue court execution to attach your salary or freeze accounts."
+    "answer": "If you do not respond, the arbitrator can go ahead without you and pass an award. HDFC Bank can then ask a court to enforce it against your bank accounts or part of your salary. Staying silent does not count as admitting the debt, but you can lose the chance to file your defence."
   },
   {
     "question": "Does HDFC Bank accept settlements after arbitration begins?",
-    "answer": "Yes, HDFC Bank remains open to One-Time Settlements (OTS) during active arbitration. Presenting documented proof of financial hardship helps secure a compromise deal."
+    "answer": "Yes. You can ask for a One-Time Settlement (OTS) at any stage, including during arbitration, but HDFC Bank does not have to agree. If it does, get the offer in writing and make sure it says the arbitration will be withdrawn or closed on the agreed terms."
   },
   {
     "question": "How long does HDFC Bank's virtual arbitration take?",
-    "answer": "Under Section 29A of the Arbitration Act, the final award must be delivered within 12 months. Most online cases on Sama or CADRE are resolved in six to nine months."
+    "answer": "Section 29A of the Arbitration Act gives the arbitrator 12 months from the date the claim and the defence are complete. Both sides can agree to add up to six months, and after that only a court can extend it. An award can come much sooner, so do not count on having a year."
   },
   {
     "question": "How do I challenge an HDFC arbitral award in court?",
-    "answer": "You must file a petition under Section 34 of the Arbitration Act in a civil or commercial court within 90 days of receiving the signed award copy."
+    "answer": "File an application under Section 34 of the Arbitration Act within 3 months of receiving the signed award. The court can allow up to 30 more days for a good reason, but no longer. Ask for a stay separately under Section 36, because filing the challenge does not stop HDFC Bank from enforcing the award."
   },
   {
     "question": "Where are the physical seats for HDFC Bank arbitration?",
-    "answer": "While hearings are conducted online, the physical seat of arbitration mentioned in the loan agreements is typically Mumbai, Delhi, or Kolkata."
+    "answer": "Look at the arbitration clause in your loan agreement. It names the seat, which decides the court you would go to. Hearings on an online platform are held by video call."
   },
   {
     "question": "Can I be arrested for defaulting on an HDFC personal loan?",
-    "answer": "No, simple default is a civil dispute. Police do not get involved. However, the bank can file criminal charges under Section 138 of the Negotiable Instruments Act if a repayment cheque or NACH debit bounces."
+    "answer": "No. Being unable to repay a loan is a civil matter, and the police cannot arrest you for it. A bounced payment is different. HDFC Bank can file a criminal complaint for a bounced cheque under Section 138 of the Negotiable Instruments Act, and for a failed auto-debit under Section 25 of the Payment and Settlement Systems Act."
   },
   {
     "question": "What is the role of the arbitrator on Sama ODR?",
@@ -45,7 +45,7 @@ const hdfcFaqs = [
   },
   {
     "question": "Can HDFC Bank freeze my savings accounts directly?",
-    "answer": "No. The bank cannot freeze accounts directly. They must first secure a final arbitral award, file an execution petition under Section 36 in civil court, and obtain a formal attachment order."
+    "answer": "Not by itself at another bank. It needs an order, but that order can come before the case ends. The arbitrator can pass one under Section 17 of the Arbitration Act, and a court can under Section 9. After an award, a court can attach your accounts. For money kept with HDFC Bank itself, it may claim a right of set-off, so check your account terms."
   },
   {
     "question": "What documents should I prepare for an HDFC settlement?",
@@ -57,15 +57,15 @@ const hdfcFaqs = [
   },
   {
     "question": "Can HDFC Bank sue the guarantor in arbitration?",
-    "answer": "Yes, a guarantor is jointly liable with the principal borrower under Section 128 of the Indian Contract Act. HDFC can initiate joint arbitration against both parties."
+    "answer": "Yes, if the guarantor signed an agreement that has an arbitration clause. Under Section 128 of the Indian Contract Act, a guarantor is liable for as much as the borrower, unless the guarantee says otherwise. HDFC Bank can then include both in one case."
   },
   {
     "question": "Is the Sama ODR portal legally recognized in India?",
-    "answer": "Yes, online dispute resolution platforms are legal under the Arbitration and Conciliation Act, 1996, provided they comply with principles of natural justice and independent arbitrator appointments."
+    "answer": "Yes. Holding an arbitration online is legal. The arbitrator must still be appointed properly, and both sides must get a fair chance to present their case. Using a platform does not fix an arbitrator who was chosen by the bank alone."
   },
   {
     "question": "How can I improve my CIBIL score after settling with HDFC Bank?",
-    "answer": "Rebuild your credit history by obtaining a secured credit card against a fixed deposit. Make regular small purchases and pay the outstanding amount in full monthly to restore your score over 12 to 24 months."
+    "answer": "First check that your report shows the settled account correctly. Then pay every remaining EMI and card bill on time and keep card balances low. A small secured credit card against a fixed deposit can help you build a fresh record. There is no fixed time for a score to recover."
   }
 ];
 
@@ -83,7 +83,7 @@ const hdfcBreadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "HDFC Bank Arbitration Info Guide",
+      "name": "HDFC Bank Arbitration",
       "item": "https://www.amalegalsolutions.com/arbitration-for-hdfc-bank"
     }
   ]
@@ -114,7 +114,7 @@ const hdfcArticleSchema = {
     }
   },
   "datePublished": "2026-06-12",
-  "dateModified": "2026-06-12"
+  "dateModified": "2026-12-22"
 };
 
 const hdfcFaqSchema = {
@@ -151,32 +151,32 @@ const hdfcLegalServiceSchema = {
 const hdfcHowToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to Settle HDFC Bank Arbitration Info",
+  "name": "How to Settle an HDFC Bank Loan Under Arbitration",
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Examine the ODR Notice",
-      "text": "Carefully check the arbitration notice sent via the ODR platform to confirm the outstanding balance and arbitrator details."
+      "name": "Review the ODR Notice",
+      "text": "Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it."
     },
     {
       "@type": "HowToStep",
-      "name": "Draft Impartiality Objections",
-      "text": "File a formal response on the portal challenging any unilateral sole arbitrator selection under Section 12(5)."
+      "name": "Submit Impartiality Objections",
+      "text": "If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out."
     },
     {
       "@type": "HowToStep",
-      "name": "Negotiate OTS Agreement",
-      "text": "Submit a compromise settlement proposal based on financial hardship to the bank's recovery division."
+      "name": "Negotiate the OTS",
+      "text": "Send HDFC Bank a written settlement proposal with proof of financial hardship."
     },
     {
       "@type": "HowToStep",
       "name": "Verify the Settlement Letter",
-      "text": "Check that the settlement letter contains authorized signatures, correct waiver percentages, and clean terms."
+      "text": "Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration."
     },
     {
       "@type": "HowToStep",
-      "name": "Clear Payment and Secure NOC",
-      "text": "Pay the compromise balance, secure a No Dues Certificate, and verify withdrawal of the arbitration case."
+      "name": "Clear the Dues and Secure NOC",
+      "text": "Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn."
     }
   ]
 };
@@ -230,23 +230,24 @@ export default function HDFCArbitrationPage() {
     { id: "sec4", title: "Escalating Grievances Against HDFC Recovery Harassment" },
     { id: "sec5", title: "Filing Set-Aside Petitions Against HDFC Awards" },
     { id: "sec6", title: "Restoring Credit Standing After HDFC Settlement" },
-    { id: "stories", title: "HDFC Bank Resolution Case Studies" },
+    { id: "time-limits", title: "Time Limits for Your Reply" },
     { id: "faqs", title: "FAQ Guide" }
   ];
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "HDFC Bank Arbitration Info", href: "/arbitration-for-hdfc-bank" }
+    { label: "HDFC Bank Arbitration", href: "/arbitration-for-hdfc-bank" }
   ];
 
   return (
     <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcBreadcrumbSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcArticleSchema) }} />
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcFaqSchema) }} />
-      <Script id="legalservice-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcLegalServiceSchema) }} />
-      <Script id="howto-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcHowToSchema) }} />
-      <Script id="person-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcPersonSchema) }} />
+      {/* Plain script tags so the JSON-LD is in the server-rendered HTML */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcBreadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcArticleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcFaqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcLegalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcHowToSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hdfcPersonSchema) }} />
 
       <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
         
@@ -258,7 +259,7 @@ export default function HDFCArbitrationPage() {
               Served an HDFC Bank Arbitration Notice or Recovery Demand?
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Understand the legal route to resolve your HDFC personal loan, credit card, or jumbo loan delinquencies. Dispute unilateral sole arbitrators and negotiate a settlement.
+              Understand the legal route to resolve your HDFC personal loan, credit card or jumbo loan dues. Learn how to object to an arbitrator the bank chose alone, and how a settlement works.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -292,22 +293,19 @@ export default function HDFCArbitrationPage() {
                   
       <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Unpaid Dues & HDFC Bank Jumbo Personal Loans</h2>
       <p className="mb-4">
-        Defaulting on high-limit HDFC credit cards (such as Infinia or Regalia), Jumbo/Insta personal loans, or vehicle financing can trigger quick recovery measures. HDFC Bank, as India's premier private banking institution, uses virtual out-of-court dispute mechanisms to resolve retail delinquencies.
+        Missed payments on an HDFC Bank credit card, personal loan, Jumbo or Insta loan, or vehicle loan can lead to a legal notice. If your agreement has an arbitration clause, the bank can take the dispute to a private arbitrator instead of a court.
       </p>
       <p className="mb-4">
-        The bank's legal division refers delinquent accounts to online dispute resolution (ODR) platforms like Sama or CADRE. If you overlook these digital notices delivered via email or SMS, the arbitrator will likely issue an ex-parte award. HDFC can then file execution petitions in court to attach your salary or freeze savings. Contesting the notice is essential to secure a <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
+        The notice may come by email, SMS or WhatsApp, often through an online dispute resolution (ODR) platform such as Sama or CADRE. If you do not respond, the arbitrator can decide the case without you. HDFC Bank can then ask a court to enforce the award against your bank accounts or part of your salary. Replying on time keeps your defence open, and you can still ask for a <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
       </p>
       <p className="mb-4">
         Our dedicated banking lawyers at AMA Legal Solutions, supervised by Advocate Anuj Anand Malik, represent borrowers in HDFC dispute proceedings. We assist in filing objections against unilaterally appointed sole arbitrators, responding to ODR portals, and negotiating compromise settlements.
       </p>
       <p className="mb-4">
-        Large liabilities require experienced negotiation. We ensure that your financial hardships are documented and presented to HDFC's credit committee, maximizing the chances of securing significant waivers on interest and penalty fees.
+        Large balances need careful paperwork. We help you document your hardship, check the bank's calculation and put a realistic proposal to HDFC Bank. The bank decides whether to accept it.
       </p>
       <p className="mb-4">
-        HDFC Bank maintains structured legal cells for handling high-value defaults, particularly on their premium credit cards and large unsecured loans. Understanding how to interact with these cells is critical to securing a compromise.
-      </p>
-      <p className="mb-4">
-        We assist borrowers in compiling detailed hardship dossiers, presenting their case directly to the bank's asset recovery branch to resolve outstanding liabilities through a signed compromise agreement.
+        If both sides agree, the terms should be in a signed settlement letter before you pay anything.
       </p>
     
                 </section>
@@ -319,20 +317,20 @@ export default function HDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Virtual Arbitration: How HDFC Bank Uses ODR Platforms</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        HDFC Bank ODR proceedings are managed virtually on online dispute portals like Sama. Borrowers receive digital summonses containing dashboard links.
+        On an online platform such as Sama, the whole case runs through a website. You receive a link to your case file by email or message.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Understanding the Virtual Dashboard</h3>
       <p className="mb-4 text-gray-700">
-        The Sama portal operates as a digital case manager. HDFC Bank's lawyers upload the claim statement, and the borrower uploads their response. Video conferencing is used for hearings. Failing to appear leads to an ex-parte award, which the bank can execute to freeze your salary. Entering your appearance on the platform is vital. If you want general guidance on responding to such notices, read our post <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link> for key details.
+        HDFC Bank uploads its claim, you upload your reply, and hearings are held by video call. Read the claim line by line and compare it with your own statements. For general guidance on replying, read our post <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        We help clients submit formal replies on Sama, outlining their financial constraints and ensuring they are represented in virtual video hearings to prevent automatic defaults.
+        We help clients prepare a written reply, record objections to the arbitrator and attend the video hearings.
       </p>
       <p className="mb-4 text-gray-700">
-        The ODR portal coordinates all communications. Defaulters must check their registered emails and messages to prevent missing hearings, as the platform has strict compliance timelines.
+        Check your registered email and phone often, including the spam folder. The arbitrator sets the dates for replies and hearings, and missing one can cost you the chance to respond.
       </p>
       <p className="mb-4 text-gray-700">
-        Our team assists in drafting replies to statement of claims, ensuring that your defense is noted and that the arbitrator records all objections before issuing any decisions.
+        Save a copy of everything you upload, with the date.
       </p>
     
                 </section>
@@ -342,20 +340,17 @@ export default function HDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Challenging HDFC's Unilaterally Appointed Arbitrators</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Under Section 12(5) of the Arbitration Act, any arbitrator appointed unilaterally by HDFC Bank without the borrower's written agreement is invalid. This was established by the Supreme Court in the Perkins Eastman precedent.
+        Under Section 12(5) of the <a href="https://indiankanoon.org/doc/1306164/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Arbitration Act</a>, a sole arbitrator chosen by HDFC Bank alone is invalid. The only exception is a clear written agreement that you sign after the dispute has started. The clause in your original loan agreement is not enough.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Supreme Court Precedents</h3>
       <p className="mb-4 text-gray-700">
-        The Supreme Court has made it clear that any individual who has a financial interest in the dispute outcome cannot unilaterally select the judge. Because HDFC is the claimant, their sole nomination of an arbitrator is invalid under Section 12(5). Filing a formal challenge on the portal stalls the proceedings and protects you. For personal loans, you can find more strategies at <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link>.
+        In <em>Perkins Eastman Architects DPC v. HSCC (India) Ltd.</em> (2019), the Supreme Court held that a person with an interest in the result cannot choose the sole arbitrator. In <a href="https://api.sci.gov.in/supremecourt/2025/25327/25327_2025_7_1502_67143_Judgement_05-Jan-2026.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Bhadra International</a> (5 January 2026), it held that such an appointment is invalid from the start, and that taking part in the hearings does not cure it. For the settlement side of an unsecured loan, see <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        By submitting a formal neutrality challenge, we delay the fast-track ODR process, giving you the time and leverage needed to negotiate a compromise. It prevents the bank from rushing an ex-parte award through their own panel.
+        Raise the objection in writing within 15 days of learning who the arbitrator is. Send it to the bank and to the arbitrator, and keep proof of sending. If the arbitrator continues anyway, you can apply to the court under Section 14 to end the appointment.
       </p>
       <p className="mb-4 text-gray-700">
-        HDFC Bank's standard agreements often feature clauses that nominate internal panel arbitrators. Under the Perkins Eastman precedent, we raise statutory objections on the Sama case file to declare these nominations invalid.
-      </p>
-      <p className="mb-4 text-gray-700">
-        This legal defense is highly effective, as it shifts the balance, forcing the bank's recovery panel to reconsider their legal path and open options for a compromise settlement.
+        An objection does not cancel the debt, and it does not stop the case automatically. The bank can start again with a properly appointed arbitrator. What it gives you is a fair hearing, and a ground to challenge an award passed by the wrong person.
       </p>
     
                 </section>
@@ -365,20 +360,20 @@ export default function HDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Negotiating Compromise Settlements for HDFC Cards and Loans</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        A compromise One-Time Settlement (OTS) with HDFC Bank is a practical way to resolve your outstanding liabilities. Once the account is classified as a Non-Performing Asset (NPA), the recovery department is open to compromise deals.
+        A One-Time Settlement (OTS) closes the account for an agreed amount that is lower than the total due. Banks usually consider it once the account is a Non-Performing Asset (NPA), which means a payment has been overdue for more than 90 days. HDFC Bank decides whether to offer one.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Waivers on Interest and Penalties</h3>
       <p className="mb-4 text-gray-700">
-        Borrowers can negotiate waivers of 50% to 75% on accumulated interest and late fees, depending on documented hardships. You must provide salary slips showing pay cuts, employment termination letters, or medical bills to justify the waiver. Our advocates assist clients in presenting their case to HDFC's credit committee to secure signed OTS letters. Check out the translation guide <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link> for Hindi readers, and review our checklist on <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> to verify your letter's validity.
+        There is no fixed waiver percentage, and no one can promise you one. HDFC Bank looks at how long the loan has been unpaid, whether it is secured and the proof you give, such as salary slips showing a pay cut, a termination letter or medical bills. Hindi readers can start with <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link>, and our checklist on the <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> shows what a valid letter must say.
       </p>
       <p className="mb-4 text-gray-700">
-        Compromise settlements on high-value products like HDFC Jumbo loans require approval from senior credit committees. We draft and present these hardship proposals to ensure approval of maximum waiver percentages.
+        High-value products such as Jumbo loans may need approval from a more senior team, so allow time for a decision. Keep an eye on the case dates while you wait, because talks do not pause the arbitration.
       </p>
       <p className="mb-4 text-gray-700">
-        Once a compromise OTS is negotiated, it is critical to receive a signed settlement letter before executing payments. We verify these letters to protect you from fake recovery agent proposals.
+        Do not pay on the strength of a phone call or a WhatsApp message. Wait for a signed settlement letter, confirm it with the bank directly, and pay only into your own loan or card account.
       </p>
       <p className="mb-4 text-gray-700">
-        Our advocates coordinate directly with HDFC's retail asset recovery branch to secure authentic documents, ensuring a clean settlement process.
+        Ask for the letter to cover the arbitration too. It should say that the case will be withdrawn once you pay.
       </p>
     
                 </section>
@@ -388,20 +383,20 @@ export default function HDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Escalating Grievances Against HDFC Recovery Harassment</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Aggressive recovery practices by HDFC collection agents violate the RBI Fair Practices Code. If agents call your reference list, use abusive language, or visit your workplace, you can take action.
+        RBI rules bar recovery agents from using threats or abusive language, and from harassing you, your relatives, your references or your co-workers. They may call or visit only between 8 am and 7 pm. This applies to agents working for HDFC Bank.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Stopping Recovery Harassment</h3>
       <p className="mb-4 text-gray-700">
-        Defaulters can document call logs and recordings as evidence when filing complaints. You can file a formal complaint with the bank's Principal Nodal Officer or the Banking Ombudsman. Our advocates assist in sending legal cease-and-desist notices to stop harassment. For business loan defaults, read our specific guide at <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
+        Keep call logs, messages and recordings. Complain to the bank in writing first. If it does not resolve the complaint within 30 days, you can go to the RBI Ombudsman. For business loan defaults, read our guide on <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        We help you document violations of RBI rules, such as calls at unreasonable hours or contacts with references, and submit formal complaints that compel the recovery cell to cease harassment.
+        <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Updated RBI directions</a> take effect on 1 January 2027. They keep the 8 am to 7 pm limit and require banks to record recovery calls.
       </p>
       <p className="mb-4 text-gray-700">
-        RBI rules explicitly restrict recovery agents from contacting co-workers or references. If you face constant collection calls, our team helps compile the required logs to register a formal complaint with the Banking Ombudsman.
+        A complaint about agents is separate from the debt. It can stop the behaviour, but it does not reduce what you owe or pause the arbitration.
       </p>
       <p className="mb-4 text-gray-700">
-        We handle the legal communication, directing all agency calls to our office, which allows you to focus on your professional and personal life without constant disruptions.
+        We can write to the bank and handle the complaint for you. The bank may still contact you about the loan.
       </p>
     
                 </section>
@@ -411,20 +406,20 @@ export default function HDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Filing Set-Aside Petitions Against HDFC Awards</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        If HDFC Bank has already obtained an ex-parte award, you have 90 days to challenge it by filing a petition under Section 34 of the Arbitration Act in a civil court.
+        If HDFC Bank already has an award against you, you have 3 months from receiving the signed copy to challenge it under Section 34 of the Arbitration Act. The court can allow up to 30 more days for a good reason. After that, it cannot accept the challenge.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Obtaining an Execution Stay</h3>
       <p className="mb-4 text-gray-700">
-        A Section 34 filing does not automatically pause the award. You must file a separate application under Section 36(3) to secure an interim stay. This stay prevents the bank's lawyers from executing the award to attach your salary or freeze accounts. Our team represents clients in civil courts to secure these stays and prevent asset attachment.
+        Filing the challenge does not stop the bank from enforcing the award. You must ask for a stay separately under Section 36, and the court can ask you to deposit money or give security before it grants one.
       </p>
       <p className="mb-4 text-gray-700">
-        Securing a stay under Section 36 is essential; without it, the bank's legal division will proceed with attachment of assets even while your main appeal is pending.
+        Without a stay, the bank can ask a court to attach your bank accounts or other property. Part of your salary is protected by law. Our <Link href="/bank-arbitration-notice-lawyer-india" className="text-[#D2A02A] hover:underline font-semibold">bank arbitration notice lawyer</Link> page explains how much.
       </p>
       <p className="mb-4 text-gray-700">
-        Filing under Section 34 must be done within 90 days. We manage the drafting and filing of these petitions in commercial courts, ensuring all grounds are presented effectively.
+        Common grounds are that you never received proper notice, that you could not present your case, or that the bank alone chose the arbitrator.
       </p>
       <p className="mb-4 text-gray-700">
-        Our advocates represent you in civil hearings, working to secure stay orders to protect your savings and wages from execution.
+        The court looks at how the award was made. It does not hear the whole loan dispute again, so do not wait for this stage to raise your defence.
       </p>
     
                 </section>
@@ -434,20 +429,17 @@ export default function HDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Restoring Credit Standing After HDFC Settlement</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Settling a loan with HDFC will result in a 'Settled' status on your CIBIL report, which remains for seven years.
+        After a settlement, HDFC Bank reports the account as 'Settled', not 'Closed'. Lenders read this as a loan that was not repaid in full, so new credit can be harder to get while it is on your report.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Credit Score Recovery</h3>
       <p className="mb-4 text-gray-700">
-        After paying the settled amount and getting a No Dues Certificate, you can rebuild your score by taking a secured credit card against a fixed deposit, making timely repayments, and maintaining a low credit utilization ratio. For credit card settlements, check our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link> and follow our rebuilding checklist at <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
+        Pay every other EMI and card bill on time and keep card balances low. A small secured credit card against a fixed deposit can help you build a fresh record. For card dues, see our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link>, and follow the checklist in <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        Verify that HDFC Bank updates the credit bureaus within 45 days of receiving the final settlement payment, ensuring your record is updated correctly.
+        Check your credit report a month or two after the final payment. If HDFC Bank has not updated it, write to the bank and to the credit bureau, and attach your No Dues Certificate.
       </p>
       <p className="mb-4 text-gray-700">
-        Using secured cards responsibly is the most effective way to restore creditworthiness. Over 12 to 24 months, consistent repayment history will improve your score.
-      </p>
-      <p className="mb-4 text-gray-700">
-        We help clients verify the final update with credit bureaus, resolving any reporting errors that might keep the account status in active default.
+        There is no fixed timeline for a score to recover. It depends on your other accounts and on how you repay from here.
       </p>
     
                 </section>
@@ -461,74 +453,44 @@ export default function HDFCArbitrationPage() {
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">1</span>
             <div>
               <h4 className="font-bold text-gray-900">Review the ODR Notice</h4>
-              <p className="text-sm text-gray-600">Review the arbitration reference notice sent via Sama ODR to check the outstanding balance and arbitrator details.</p>
+              <p className="text-sm text-gray-600">Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">2</span>
             <div>
               <h4 className="font-bold text-gray-900">Submit Impartiality Objections</h4>
-              <p className="text-sm text-gray-600">File a written objection on Sama contesting the unilateral arbitrator appointment under Section 12(5).</p>
+              <p className="text-sm text-gray-600">If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">3</span>
             <div>
               <h4 className="font-bold text-gray-900">Negotiate the OTS</h4>
-              <p className="text-sm text-gray-600">Submit a compromise settlement proposal based on financial hardship to HDFC's asset recovery branch.</p>
+              <p className="text-sm text-gray-600">Send HDFC Bank a written settlement proposal with proof of financial hardship.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">4</span>
             <div>
               <h4 className="font-bold text-gray-900">Verify the Settlement Letter</h4>
-              <p className="text-sm text-gray-600">Double-check the settlement letter for authorized signatures, correct waiver percentages, and clean terms.</p>
+              <p className="text-sm text-gray-600">Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">5</span>
             <div>
               <h4 className="font-bold text-gray-900">Clear the Dues and Secure NOC</h4>
-              <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and verify that the bank has withdrawn the arbitration case.</p>
+              <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn.</p>
             </div>
           </li>
         </ol>
       </section>
-    
 
-                {/* Client Success Stories */}
-                <section id="stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">HDFC Bank Resolution Case Studies</h2>
-                  
-      <div className="grid md:grid-cols-2 gap-8 mb-12">
-        <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-          <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-          <p className="text-gray-700 italic mb-4 relative z-10">
-            "I was served an online arbitration notice from HDFC Bank via the Sama platform for a personal loan default of 11 Lakhs. The arbitrator was nominated unilaterally by the bank. I approached AMA Legal Solutions. Advocate Anuj Anand Malik filed objections on the platform and represented my financial difficulties. The bank agreed to settle the entire debt for a single payment of 3.8 Lakhs, closing the case."
-          </p>
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">V</div>
-            <div>
-              <p className="font-bold text-gray-900">Vijay Raghvan</p>
-              <p className="text-xs text-gray-500">Chennai, Tamil Nadu</p>
-            </div>
-          </div>
-        </div>
-        <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-          <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-          <p className="text-gray-700 italic mb-4 relative z-10">
-            "HDFC Bank obtained an ex-parte award against me on Sama ODR concerning credit card dues of 7 Lakhs. Their lawyers initiated court execution to attach my bank accounts. AMA Legal Solutions immediately filed a petition under Section 34 of the Arbitration Act and obtained an interim stay. Following this, they negotiated a settlement of 2.2 Lakhs, which I paid to close the account."
-          </p>
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">S</div>
-            <div>
-              <p className="font-bold text-gray-900">Shweta Banerjee</p>
-              <p className="text-xs text-gray-500">Kolkata, West Bengal</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    
+                {/* Time limits under the Arbitration Act */}
+                <section id="time-limits" className="scroll-mt-32 border-t pt-8">
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Time Limits for an HDFC Bank Arbitration Notice</h2>
+                  <ArbitrationTimeLimits lender="HDFC Bank" />
                 </section>
 
                 {/* FAQs Section */}
@@ -563,7 +525,7 @@ export default function HDFCArbitrationPage() {
                     <h3 className="text-2xl font-bold text-gray-900">Written by Advocate Anuj Anand Malik</h3>
                     <p className="text-sm font-semibold text-gray-600">Founder, AMA Legal Solutions | Banking Law & Loan Settlement Lawyer</p>
                     <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                      Advocate Anuj Anand Malik is a recognized legal consultant and banking lawyer. He has represented thousands of borrowers in debt restructurings, One-Time Settlements (OTS), and arbitration disputes across India. He is a registered advocate with the Bar Council of Delhi, a member of the Indo-American Chamber of Commerce (IACC), and the Mumbai Centre for International Arbitration (MCIA).
+                      Advocate Anuj Anand Malik is a banking lawyer. He represents borrowers in debt restructuring, One-Time Settlements (OTS) and arbitration disputes. He is registered with the Bar Council of Delhi, and is a member of the Indo-American Chamber of Commerce (IACC) and the Mumbai Centre for International Arbitration (MCIA).
                     </p>
                     <div className="flex gap-4">
                       <a href="https://www.linkedin.com/in/iamanujmalik/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:text-[#b88a22] font-semibold text-sm flex items-center">
@@ -595,9 +557,9 @@ export default function HDFCArbitrationPage() {
                 {/* Final CTA Block */}
                 <section className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
                   <div className="relative z-10 space-y-4">
-                    <h2 className="text-2xl md:text-4xl font-bold">Struggling with HDFC Bank Arbitration Info?</h2>
+                    <h2 className="text-2xl md:text-4xl font-bold">Need help with an HDFC Bank arbitration notice?</h2>
                     <p className="text-sm md:text-lg opacity-90 max-w-2xl mx-auto">
-                      Get professional legal protection against recovery harassment and resolve your outstanding loan under RBI guidelines. Talk to our senior advocates today.
+                      Send us the notice and your loan statement. We will tell you which time limits apply and what your options are.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
                       <Link href="/contact">

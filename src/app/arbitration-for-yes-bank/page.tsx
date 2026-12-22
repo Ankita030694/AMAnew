@@ -1,43 +1,43 @@
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
+import ArbitrationTimeLimits from "@/components/ArbitrationTimeLimits";
 
 // 15 unique FAQs for Yes Bank
 const yesFaqs = [
   {
     question: "Is a unilateral sole arbitrator appointed by Yes Bank legally valid?",
-    answer: "No. The Supreme Court in the Perkins Eastman judgment established that an interested party cannot unilaterally appoint an arbitrator. Yes Bank must obtain your mutual written agreement, otherwise the appointment is invalid under Section 12(5)."
+    answer: "No. Yes Bank can suggest an arbitrator, but it cannot impose one. A sole arbitrator chosen by one side alone is invalid under Section 12(5) of the Arbitration Act, as the Supreme Court confirmed in January 2026 in the Bhadra International case. Only a clear written agreement that you sign after the dispute has started can cure this."
   },
   {
     question: "What waiver can I expect for a Yes Bank credit card settlement?",
-    answer: "Yes Bank credit card settlements generally yield a waiver of 50% to 75% on outstanding interest and penalties. The final settlement amount ranges from 25% to 50% of the total outstanding dues, depending on the severity of financial hardship."
+    answer: "There is no fixed percentage. Yes Bank decides case by case, looking at the type of loan, how long it has been unpaid and your proof of hardship. Be careful with anyone who promises a figure in advance, and get any offer in writing before you pay."
   },
   {
     question: "What happens if I do not respond to a Sama ODR notice from Yes Bank?",
-    answer: "If you fail to join the Sama ODR proceedings, the arbitrator will conduct ex-parte hearings and issue a binding arbitral award. Yes Bank will then execute this award in court to attach your salary or freeze accounts."
+    answer: "The case continues without you. The arbitrator can pass an award after hearing only the lender, and Yes Bank can ask a court to enforce it, which can include attaching bank accounts or part of your salary. Reply in writing even if you cannot pay right now."
   },
   {
     question: "Can I negotiate a settlement with Yes Bank after arbitration starts?",
-    answer: "Yes. Yes Bank is open to One-Time Settlements (OTS) at any stage of arbitration. Settling saves time and legal costs for both parties, provided you submit authentic financial hardship documentation."
+    answer: "Yes, you can propose a settlement at any time before or after the award. Yes Bank decides whether to accept. Keep replying to the case while you talk, because negotiations do not pause the arbitration."
   },
   {
     question: "What is the timeline for Yes Bank arbitration cases?",
-    answer: "Arbitration proceedings must be completed within 12 months of completing pleadings, as mandated by Section 29A of the Arbitration Act. Most cases wrap up within six to nine months."
+    answer: "Section 29A of the Arbitration Act gives the arbitrator 12 months from the date the claim and the defence are complete. Both sides can agree to add up to six months, and after that only a court can extend it. An award can come much sooner, so do not count on having a year."
   },
   {
     question: "How do I challenge a Yes Bank arbitral award in court?",
-    answer: "You can file a petition under Section 34 of the Arbitration Act in a commercial or civil court to set aside the award. This petition must be submitted within 90 days of receiving the signed award copy."
+    answer: "File an application under Section 34 of the Arbitration Act within 3 months of receiving the signed award. The court can allow up to 30 more days for a good reason, but no longer. Ask for a stay separately under Section 36, because filing the challenge does not stop Yes Bank from enforcing the award."
   },
   {
     question: "Where are virtual hearings conducted for Yes Bank disputes?",
-    answer: "Hearings are conducted online via video conferencing on the Sama platform. The physical venue or seat of arbitration specified in the loan agreement is usually Mumbai or New Delhi."
+    answer: "Look at the arbitration clause in your loan agreement. It names the seat, which decides the court you would go to. Hearings on an online platform are held by video call."
   },
   {
     question: "Can Yes Bank file a criminal complaint for loan defaults?",
-    answer: "No, simple loan default is a civil dispute. However, Yes Bank can initiate criminal proceedings under Section 138 of the Negotiable Instruments Act if a repayment cheque or NACH auto-debit bounces."
+    answer: "Not for the missed payment itself, which is a civil dispute. If a cheque bounces, Yes Bank can file a complaint under Section 138 of the Negotiable Instruments Act. If a NACH auto-debit fails for lack of money, a separate law applies: Section 25 of the Payment and Settlement Systems Act. Do not ignore a demand notice under either law."
   },
   {
     question: "What is the exact role of the arbitrator on Sama ODR?",
@@ -45,7 +45,7 @@ const yesFaqs = [
   },
   {
     question: "Can Yes Bank freeze my accounts directly without a court order?",
-    answer: "No. Yes Bank cannot freeze bank accounts directly. They must first secure a final arbitral award, file an execution petition under Section 36 in civil court, and obtain a formal attachment order."
+    answer: "Yes Bank needs an order to freeze an account you hold elsewhere. An arbitrator can pass an interim order during the case under Section 17, and a court can do so under Section 9, so do not assume you are safe until the final award. Money kept with Yes Bank itself can also be subject to its right of set-off, if your account terms allow it."
   },
   {
     question: "What documents should I prepare for a Yes Bank settlement?",
@@ -57,15 +57,15 @@ const yesFaqs = [
   },
   {
     question: "Can Yes Bank sue the guarantor in arbitration?",
-    answer: "Yes. The liability of a guarantor is co-extensive with the primary borrower under Section 128 of the Indian Contract Act. Yes Bank can initiate arbitration against both parties together."
+    answer: "It can, if the guarantee or the loan agreement signed by the guarantor has an arbitration clause. Section 128 of the Indian Contract Act makes a guarantor liable to the same extent as the borrower, unless the contract limits it. A guarantor who receives a notice should send a separate reply."
   },
   {
     question: "Is the Sama ODR portal legally recognized in India?",
-    answer: "Yes, online dispute resolution platforms are legal under the Arbitration and Conciliation Act, 1996, provided they comply with principles of natural justice and independent arbitrator appointments."
+    answer: "Yes. Holding an arbitration online is legal. The arbitrator must still be appointed properly, and both sides must get a fair chance to present their case. Using a platform does not fix an arbitrator who was chosen by the bank alone."
   },
   {
     question: "How can I improve my CIBIL score after settling with Yes Bank?",
-    answer: "Rebuild your credit history by obtaining a secured credit card against a fixed deposit. Make regular small purchases and pay the outstanding amount in full monthly to restore your score over 12 to 24 months."
+    answer: "Pay all your other loans and cards on time, use only a small part of your card limits, and avoid applying for many loans at once. A secured credit card against a fixed deposit can help. How long it takes depends on the rest of your credit history."
   }
 ];
 
@@ -83,7 +83,7 @@ const yesBreadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Yes Bank Arbitration Guide",
+      "name": "Yes Bank Arbitration",
       "item": "https://www.amalegalsolutions.com/arbitration-for-yes-bank"
     }
   ]
@@ -114,7 +114,7 @@ const yesArticleSchema = {
     }
   },
   "datePublished": "2026-06-12",
-  "dateModified": "2026-06-12"
+  "dateModified": "2026-12-22"
 };
 
 const yesFaqSchema = {
@@ -156,27 +156,27 @@ const yesHowToSchema = {
     {
       "@type": "HowToStep",
       "name": "Examine the ODR Notice",
-      "text": "Carefully check the arbitration notice sent via the Sama platform to confirm the outstanding balance and arbitrator details."
+      "text": "Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it."
     },
     {
       "@type": "HowToStep",
       "name": "Draft Impartiality Objections",
-      "text": "File a formal response on the portal challenging any unilateral sole arbitrator selection under Section 12(5)."
+      "text": "If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out."
     },
     {
       "@type": "HowToStep",
       "name": "Negotiate OTS Agreement",
-      "text": "Submit a compromise settlement proposal based on financial hardship to Yes Bank's recovery division."
+      "text": "Send Yes Bank a written settlement proposal with proof of financial hardship."
     },
     {
       "@type": "HowToStep",
       "name": "Verify the Settlement Letter",
-      "text": "Check that the settlement letter contains authorized signatures, correct waiver percentages, and clean terms."
+      "text": "Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration."
     },
     {
       "@type": "HowToStep",
       "name": "Clear Payment and Secure NOC",
-      "text": "Pay the compromise balance, secure a No Dues Certificate, and verify withdrawal of the arbitration case."
+      "text": "Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn."
     }
   ]
 };
@@ -240,7 +240,7 @@ export default function YesBankArbitrationPage() {
     { id: "harassment-protection", title: "Protecting Yourself Against Harassing Calls" },
     { id: "award-challenge", title: "How to Challenge a Yes Bank Arbitral Award" },
     { id: "cibil-impact", title: "Rebuilding Credit After Settling Dues" },
-    { id: "success", title: "Yes Bank Resolution Case Studies" },
+    { id: "time-limits", title: "Time Limits for Your Reply" },
     { id: "faqs", title: "Common Questions" }
   ];
 
@@ -251,12 +251,13 @@ export default function YesBankArbitrationPage() {
 
   return (
     <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesBreadcrumbSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesArticleSchema) }} />
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesFaqSchema) }} />
-      <Script id="legalservice-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesLegalServiceSchema) }} />
-      <Script id="howto-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesHowToSchema) }} />
-      <Script id="person-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesPersonSchema) }} />
+      {/* Plain script tags so the JSON-LD is in the server-rendered HTML */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesBreadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesArticleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesFaqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesLegalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesHowToSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(yesPersonSchema) }} />
 
       <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
         
@@ -268,7 +269,7 @@ export default function YesBankArbitrationPage() {
               Facing Yes Bank Loan Default or Arbitration Notices?
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Understand the legal framework of Yes Bank arbitration notices via Sama ODR. Learn how to settle your outstanding personal loans or credit cards, stop recovery calls, and protect your credit history.
+              Understand how a Yes Bank arbitration notice works. Learn how to settle personal loan or credit card dues, object to an arbitrator the bank chose alone, and deal with recovery calls.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -301,13 +302,13 @@ export default function YesBankArbitrationPage() {
                 <section id="intro" className="scroll-mt-32">
                   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Navigating Unpaid Dues with Yes Bank</h2>
                   <p className="mb-4">
-                    Defaulting on credit card outstanding balances or personal loans from Yes Bank can happen when you experience unexpected financial challenges, such as salary delays, health emergencies, or business downturns. If you miss your payments, Yes Bank's collection department will try to recover the outstanding balance. They often bypass the slow public court system by initiating online arbitration proceedings, as permitted under the arbitration clause in your loan agreement.
+                    A salary delay, a health emergency or a business downturn can leave you behind on a Yes Bank credit card or personal loan. If your agreement has an arbitration clause, the bank can take the dispute to an arbitrator, often online, instead of a court.
                   </p>
                   <p className="mb-4">
-                    When you receive an online arbitration notice from Yes Bank via the Sama ODR portal, it is crucial not to ignore it. A common mistake is to overlook these digital notices. If you do not appear or defend your case, the arbitrator will proceed ex-parte and issue a binding arbitral award against you. The bank can then file an execution petition in court to attach your salary, freeze your bank accounts, or take possession of your assets. Engaging in the process early gives you the leverage to negotiate a compromise One-Time Settlement (OTS) and resolve the matter legally.
+                    Do not ignore the notice. If you do not reply, the arbitrator can go ahead and pass an award against you. The bank can then ask a court to enforce it against your bank accounts, property or part of your salary. If you take part, you can dispute wrong amounts, object to the arbitrator and still ask for a One-Time Settlement (OTS).
                   </p>
                   <p className="mb-4">
-                    Our team of experienced banking lawyers, led by Advocate Anuj Anand Malik, founder of AMA Legal Solutions, protects borrowers dealing with Yes Bank's legal collection actions. We assist you in submitting official objections to biased sole arbitrators, halting recovery team harassment, and checking the legal authenticity of settlement letters.
+                    Our banking lawyers, led by Advocate Anuj Anand Malik, founder of AMA Legal Solutions, represent borrowers in Yes Bank disputes. We help you object to an arbitrator the bank chose alone, deal with recovery harassment and check whether a settlement letter is genuine.
                   </p>
                 </section>
 
@@ -318,12 +319,12 @@ export default function YesBankArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">How Yes Bank Uses Sama ODR Platform</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    Yes Bank regularly refers outstanding debt disputes to Online Dispute Resolution (ODR) platforms like Sama. You will receive notifications through email, WhatsApp, or SMS with links to the Sama portal. The virtual arbitration platform handles the entire process: the bank files its statement of claim, you submit your reply or objections, and the hearings are conducted via online video calls. It is important to log in and participate in these virtual hearings to present your financial difficulties.
+                    Yes Bank cases may run on an online dispute resolution (ODR) platform such as Sama. The notice comes by email, WhatsApp or SMS with a link to your case file. The bank files its claim, you file your reply and objections, and hearings are held by video call.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Understanding the Digital Procedure</h3>
                   <p className="mb-4 text-gray-700">
-                    Online dispute resolution provides a quick mechanism for lenders. Once the case is registered on Sama, a case manager is appointed. Defaulters receive a notification link to submit their response. The platform facilitates virtual mediation or arbitration. If you need a comprehensive overview of online dispute notices in general, read our article <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link> for detailed steps.
+                    Read the notice carefully, because these platforms also offer mediation. In mediation nothing is decided unless you agree. In arbitration the arbitrator can decide against you. For an overview, read our article <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
                   </p>
                 </section>
 
@@ -332,12 +333,12 @@ export default function YesBankArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Legal Challenges to Unilateral Arbitrators</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    Many borrowers ask if a bank can unilaterally select a sole arbitrator. The answer is no. Under Section 12(5) of the Arbitration Act and the key Supreme Court ruling in Perkins Eastman Architects DPC v. HSCC (India) Ltd., any arbitrator appointed solely by one interested party without the other party's written agreement is invalid. We help clients draft and file formal objections on the ODR portal to challenge the appointment of unilateral arbitrators, forcing the bank to seek mutual consent or approach the High Court.
+                    Check who chose the arbitrator. If Yes Bank picked the person alone, the appointment is invalid under Section 12(5) of the <a href="https://indiankanoon.org/doc/1306164/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Arbitration Act</a>, unless you agreed to it in writing after the dispute started. File the objection in writing within 15 days of finding out, and send it to the bank and the arbitrator.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Supreme Court Judgments</h3>
                   <p className="mb-4 text-gray-700">
-                    The landmark cases of *TRF Ltd. v. Energo Engineering Projects* and *Perkins Eastman Architects* established that an eligible appointer cannot nominate a sole arbitrator unilaterally when they have a financial stake. This principle is heavily utilized to challenge Yes Bank's pre-approved panel appointments. For a detailed study of how this applies to personal loans specifically, you can refer to <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link>.
+                    The Supreme Court first said this in <em>TRF Ltd. v. Energo Engineering Projects</em> (2017) and <em>Perkins Eastman Architects</em> (2019). In <a href="https://api.sci.gov.in/supremecourt/2025/25327/25327_2025_7_1502_67143_Judgement_05-Jan-2026.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Bhadra International</a> (5 January 2026), it held that such an appointment is invalid from the start, and that attending the hearings does not cure it. The debt itself remains, and the bank can start again properly. For the settlement side, see <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link>.
                   </p>
                 </section>
 
@@ -346,15 +347,15 @@ export default function YesBankArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Negotiating a Yes Bank One-Time Settlement (OTS)</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    A One-Time Settlement (OTS) is often the most practical way to close your Yes Bank debt. Once your loan is delinquent for more than 90 days and classified as a Non-Performing Asset (NPA), the bank is open to compromise settlements. Depending on your financial distress, you can negotiate a waiver of 50% to 70% of the total outstanding dues. To succeed, you must submit written proof of your financial crisis, such as medical records, job termination letters, or income tax returns showing a drop in income. We assist borrowers in presenting their hardship files to Yes Bank's settlement committee to secure favorable OTS terms.
+                    In a One-Time Settlement (OTS), Yes Bank agrees to close the account for less than the full amount due. It is the bank's choice, not a right. It normally comes up only after the loan has been overdue for more than 90 days and is classified as a Non-Performing Asset (NPA). There is no fixed waiver percentage. Support your request with medical records, a job termination letter or income tax returns that show a drop in income.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Preparing Your Hardship Case</h3>
                   <p className="mb-4 text-gray-700">
-                    Waivers are never granted automatically. Yes Bank requires comprehensive documentation to justify writing off public funds. We draft formal compromise proposals for our clients, structuring the payment terms in easy-to-manage installments. To read more about what a standard settlement entails in Hinglish/Hindi, visit <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link>.
+                    State what you can pay and by when, and attach the proof. Offer only an amount you can actually arrange, because a missed settlement payment can cancel the offer. For a Hindi explanation, visit <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link>.
                   </p>
                   <p className="mb-4 text-gray-700">
-                    Additionally, make sure you receive a valid and signed settlement agreement on the bank's letterhead. See our detailed checklist on <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> to prevent fake settlement scams.
+                    Wait for a signed settlement letter on the bank's letterhead before you pay. Our checklist on the <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> helps you spot a fake one.
                   </p>
                 </section>
 
@@ -363,12 +364,12 @@ export default function YesBankArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Protecting Yourself Against Harassing Calls</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    Aggressive recovery agents can cause immense stress by calling your friends, family, or visiting your workplace. Under the RBI's Fair Practices Code, recovery agents are strictly prohibited from using abusive language, calling at odd hours, or harassing reference contacts. If you face harassment from Yes Bank recovery teams, you can file a complaint with the bank's principal nodal officer or escalate it to the RBI Ombudsman. Sending a formal cease-and-desist legal notice is another highly effective way to stop recovery harassment.
+                    RBI rules bar recovery agents from using threats or abusive language, and from harassing you, your relatives, your references or your co-workers. They may call or visit only between 8 am and 7 pm. This applies to agents working for Yes Bank. Complain to the bank's nodal officer in writing first. If the bank does not resolve it within 30 days, you can go to the RBI Ombudsman.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Your Rights Under RBI Rules</h3>
                   <p className="mb-4 text-gray-700">
-                    The RBI rules forbid agents from calling before 8:00 AM and after 7:00 PM. They cannot make threats of physical violence or public humilation. Defaulters can document call logs and audio recordings as evidence when filing complaints. For corporate or business loan accounts facing collection pressure, read our business-specific legal guide at <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
+                    Keep call logs, messages and recordings as evidence. <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Updated RBI directions</a> take effect on 1 January 2027 and also require banks to record recovery calls. If the loan is for a business, read our guide on <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
                   </p>
                 </section>
 
@@ -377,12 +378,12 @@ export default function YesBankArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">How to Challenge a Yes Bank Arbitral Award</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    If Yes Bank has already obtained an ex-parte arbitral award against you, you still have legal options. You can challenge the award by filing a petition under Section 34 of the Arbitration Act in a civil court within 90 days of receiving the signed award. Valid grounds include lack of proper notice or a unilaterally appointed arbitrator. Additionally, you should file for a stay under Section 36 to prevent the bank from executing the award and attaching your assets while the court reviews your challenge.
+                    An award in favour of Yes Bank can be challenged under Section 34 of the Arbitration Act within 3 months of the day you receive the signed copy. The court can add up to 30 days if you had a good reason for the delay, and not a day more. Common grounds are that you never received proper notice, that you could not present your case, or that the bank alone chose the arbitrator.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Obtaining an Execution Stay</h3>
                   <p className="mb-4 text-gray-700">
-                    A Section 34 challenge does not automatically pause the execution of an arbitral award. You must file a separate application under Section 36(3) to obtain an interim stay order. Without a stay, the bank's lawyers will approach a civil court to attach bank accounts or salaries. Our advocates represent clients in civil courts to obtain these stays and protect their assets.
+                    The challenge alone does not pause anything. You need a separate application for a stay under Section 36. The court decides the conditions, which can include depositing part of the award amount. Until then, the bank can ask a court to attach your accounts or part of your salary.
                   </p>
                 </section>
 
@@ -391,49 +392,22 @@ export default function YesBankArbitrationPage() {
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Rebuilding Credit After Settling Dues</h2>
                   
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    Settling a loan with Yes Bank will impact your credit score. The bank will report the account as 'Settled' to credit bureaus like CIBIL, which remains on your report for seven years. This makes it difficult to get unsecured loans. However, you can rebuild your credit score by taking a secured credit card against a fixed deposit, making timely repayments, and maintaining a low credit utilization ratio.
+                    A settled Yes Bank account appears as 'Settled' on your credit report. It shows that you paid less than the full amount, and some lenders will turn you down because of it. Pay your other EMIs and card bills on time, and consider a small secured card against a fixed deposit.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Restoring Credit Rating</h3>
                   <p className="mb-4 text-gray-700">
-                    Credit scores recover slowly after a settlement. Borrowers should monitor their CIBIL reports to ensure Yes Bank updates the status of the loan from 'Default' to 'Settled'. For credit card settlement details, read our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link>.
+                    Check your credit report a month or two after the final payment. If Yes Bank has not updated it, write to the bank and to the credit bureau, and attach your No Dues Certificate. For card dues, read our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link>.
                   </p>
                   <p className="mb-4 text-gray-700">
-                    For a structured timeline on boosting your score, consult our manual on <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
+                    For the full steps, read <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
                   </p>
                 </section>
 
-                {/* Client Success Stories */}
-                <section id="success" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Yes Bank Resolution Case Studies</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was served an online arbitration notice from Yes Bank via the Sama platform for a personal loan default of 6.2 Lakhs. The arbitrator was nominated unilaterally by the bank. I approached AMA Legal Solutions. Advocate Anuj Anand Malik filed objections on the platform and represented my financial difficulties. The bank agreed to settle the entire debt for a single payment of 2.1 Lakhs, closing the case."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Karthik Iyer</p>
-                          <p className="text-xs text-gray-500">Pune, Maharashtra</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Yes Bank obtained an ex-parte award against me on Sama ODR concerning credit card dues of 4 Lakhs. Their lawyers initiated court execution to attach my salary. AMA Legal Solutions immediately filed a petition under Section 34 of the Arbitration Act and obtained an interim stay. Following this, they negotiated a settlement of 1.3 Lakhs, which I paid to close the account."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ritu Aggarwal</p>
-                          <p className="text-xs text-gray-500">Noida, Uttar Pradesh</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                {/* Time limits under the Arbitration Act */}
+                <section id="time-limits" className="scroll-mt-32 border-t pt-8">
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Time Limits for a Yes Bank Arbitration Notice</h2>
+                  <ArbitrationTimeLimits lender="Yes Bank" />
                 </section>
 
                 {/* FAQs Section */}
@@ -468,7 +442,7 @@ export default function YesBankArbitrationPage() {
                     <h3 className="text-2xl font-bold text-gray-900">Written by Advocate Anuj Anand Malik</h3>
                     <p className="text-sm font-semibold text-gray-600">Founder, AMA Legal Solutions | Banking Law & Loan Settlement Lawyer</p>
                     <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                      Advocate Anuj Anand Malik is a recognized legal consultant and banking lawyer. He has represented thousands of borrowers in debt restructurings, One-Time Settlements (OTS), and arbitration disputes across India. He is a registered advocate with the Bar Council of Delhi, a member of the Indo-American Chamber of Commerce (IACC), and the Mumbai Centre for International Arbitration (MCIA).
+                      Advocate Anuj Anand Malik is a banking lawyer. He represents borrowers in debt restructuring, One-Time Settlements (OTS) and arbitration disputes. He is registered with the Bar Council of Delhi, and is a member of the Indo-American Chamber of Commerce (IACC) and the Mumbai Centre for International Arbitration (MCIA).
                     </p>
                     <div className="flex gap-4">
                       <a href="https://www.linkedin.com/in/iamanujmalik/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:text-[#b88a22] font-semibold text-sm flex items-center">
@@ -500,9 +474,9 @@ export default function YesBankArbitrationPage() {
                 {/* Final CTA Block */}
                 <section className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
                   <div className="relative z-10 space-y-4">
-                    <h2 className="text-2xl md:text-4xl font-bold">Struggling with Yes Bank Arbitration?</h2>
+                    <h2 className="text-2xl md:text-4xl font-bold">Need help with a Yes Bank arbitration notice?</h2>
                     <p className="text-sm md:text-lg opacity-90 max-w-2xl mx-auto">
-                      Get professional legal protection against recovery harassment and resolve your outstanding loan under RBI guidelines. Talk to our senior advocates today.
+                      Send us the notice and your loan statement. We will tell you which time limits apply and what your options are.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
                       <Link href="/contact">

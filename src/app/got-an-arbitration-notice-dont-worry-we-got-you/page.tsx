@@ -1,32 +1,32 @@
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
+import ArbitrationTimeLimits from "@/components/ArbitrationTimeLimits";
 
 // FAQ data for rendering and Schema
 const faqs = [
   {
     question: "What happens if I ignore a Section 21 arbitration notice from a bank?",
-    answer: "If you ignore a Section 21 arbitration notice, the lender can proceed with a unilateral appointment of an arbitrator. The proceedings will continue ex-parte (in your absence), resulting in an arbitral award for the full claimed debt, interest, and costs. This award is legally binding and can be executed through a civil court to freeze your bank accounts or attach property."
+    answer: "The case continues without you. The arbitrator can pass an award after hearing only the lender, and the bank can ask a court to enforce it, which can include attaching bank accounts or part of your salary. Reply in writing even if you cannot pay right now."
   },
   {
     question: "Can a bank unilaterally appoint a sole arbitrator under Indian law?",
-    answer: "No. Under the Supreme Court of India rulings in TRF Ltd. and Perkins Eastman, a party interested in the dispute's outcome (such as the lending bank) cannot unilaterally appoint a sole arbitrator. Any such unilateral appointment is invalid and can be challenged in the High Court under Section 11 of the Arbitration Act."
+    answer: "No. A lender with a stake in the result cannot pick the sole arbitrator on its own. The Supreme Court said so in Perkins Eastman (2019) and again in Bhadra International (January 2026). A bank needs your written agreement, given after the dispute has started, or a court must appoint the arbitrator."
   },
   {
     question: "Can I challenge an ex-parte arbitration award in court?",
-    answer: "Yes. An ex-parte arbitration award can be challenged by filing a petition under Section 34 of the Arbitration and Conciliation Act, 1996, in a civil court within a strict 90-day window. Valid grounds include lack of proper notice, sole arbitrator bias, or violation of natural justice."
+    answer: "Yes. Apply to the court under Section 34 of the Arbitration Act within 3 months of receiving the signed award. The court can allow up to 30 more days for a good reason. Common grounds are that you never received proper notice, that you could not present your case, or that the lender alone chose the arbitrator."
   },
   {
     question: "What should I do immediately after receiving an arbitration notice in India?",
-    answer: "The first step is to record the exact date and method of receipt. Then, verify the validity of the notice under Section 21 of the Act. Do not consent to any unilaterally proposed arbitrator. Consult a specialized advocate to draft a formal response objecting to jurisdiction or bias within the 30-day response window."
+    answer: "Note the date you received it and how it came. Check who sent it, the amount claimed and whether your loan agreement has an arbitration clause. Then reply in writing. You have 30 days to agree on an arbitrator, and 15 days to object once you know who has been appointed."
   },
   {
     question: "Can I settle the dispute after receiving the arbitration notice?",
-    answer: "Yes, you can negotiate a One-Time Settlement (OTS) even after the arbitration proceedings have commenced. In fact, filing a strong legal response that challenges the arbitrator's bias and highlights RBI guidelines violations often forces banks to offer substantial debt waivers to avoid prolonged litigation."
+    answer: "Yes. You can ask for a One-Time Settlement (OTS) at any stage, but the lender does not have to agree. Keep replying to the case while you talk, because negotiations do not pause it. Get any offer in a signed letter before you pay."
   }
 ];
 
@@ -69,7 +69,8 @@ const articleSchema = {
       "url": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png"
     }
   },
-  "datePublished": "2026-06-12"
+  "datePublished": "2026-06-12",
+  "dateModified": "2026-12-22"
 };
 
 // FAQ Schema
@@ -84,50 +85,6 @@ const faqSchema = {
       "text": faq.answer
     }
   }))
-};
-
-// Review Schema
-const reviewSchema = {
-  "@context": "https://schema.org",
-  "@type": "LegalService",
-  "name": "Arbitration Notice Defense Consultation",
-  "image": "https://www.amalegalsolutions.com/newAssets/logo/ama-white.svg",
-  "description": "Professional arbitration defense services to challenge biased appointments, respond to unfair claims, and negotiate settlements across India.",
-  "brand": {
-    "@type": "Brand",
-    "name": "AMA Legal Solutions"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.6",
-    "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Khanna"
-      },
-      "reviewBody": "I received an arbitration notice from a major bank for a personal loan default. I was terrified of losing my property. AMA Legal Solutions stepped in, challenged the bank's unilateral arbitrator appointment, and negotiated a settlement at 40% of the total amount. They truly had my back!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sangeeta Mehta"
-      },
-      "reviewBody": "Highly professional team. They handled my fintech app arbitration case with so much care. The harassment from recovery agents stopped the moment I hired them. If you get a notice, don't ignore it, just call AMA."
-    }
-  ]
 };
 
 export const metadata = {
@@ -152,20 +109,20 @@ export const metadata = {
 
 export default function ArbitrationNoticePage() {
   const tocSections = [
-    { id: "introduction", title: "Don't Panic: We Have Your Back" },
+    { id: "introduction", title: "Don't Panic: Read the Notice First" },
     { id: "what-is-notice", title: "Understanding the Arbitration Notice" },
     { id: "legal-framework", title: "The Legal Blueprint: Sections 21 & 11" },
     { id: "immediate-steps", title: "Critical First Steps to Take" },
+    { id: "time-limits", title: "Time Limits" },
     { id: "unilateral-appointment", title: "Challenging Biased Arbitrators" },
-    { id: "perils-of-ignoring", title: "Dangers of Ignoring the Notice" },
-    { id: "response-strategy", title: "Drafting a Winning Response" },
+    { id: "perils-of-ignoring", title: "If You Ignore the Notice" },
+    { id: "response-strategy", title: "Drafting Your Response" },
     { id: "process-walkthrough", title: "Arbitration Process Explained" },
     { id: "section-34-challenge", title: "Challenging the Arbitral Award" },
     { id: "leveraging-settlement", title: "Settlement During Arbitration" },
-    { id: "rights-and-protections", title: "Your Rights as a Consumer" },
-    { id: "why-ama-legal", title: "Why Choose AMA Legal Solutions?" },
-    { id: "pan-india-availability", title: "Serving All Cities in India" },
-    { id: "client-testimonials", title: "Real Success Stories" },
+    { id: "rights-and-protections", title: "Your Rights as a Borrower" },
+    { id: "why-ama-legal", title: "How AMA Legal Solutions Helps" },
+    { id: "pan-india-availability", title: "Cities We Serve" },
     { id: "frequently-asked-questions", title: "FAQs on Arbitration" },
   ];
 
@@ -176,10 +133,10 @@ export default function ArbitrationNoticePage() {
 
   return (
     <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      
+      {/* Plain script tags so the JSON-LD is in the server-rendered HTML */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
         {/* Hero Section */}
@@ -194,7 +151,7 @@ export default function ArbitrationNoticePage() {
               Got an Arbitration Notice? <span className="text-[#D2A02A]">Don't Worry, We Got You</span>
             </h1>
             <p className="text-sm md:text-2xl mb-6 md:mb-10 max-w-4xl mx-auto text-gray-200">
-              Stop stressing over legal threats. We specialize in defending your rights against banks and fintech lenders. From challenging biased appointments to negotiating massive debt waivers, we handle everything.
+              We represent borrowers in disputes with banks and fintech lenders. We help you check the notice, object to an arbitrator the lender chose alone, reply to the claim and negotiate a settlement.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -257,23 +214,23 @@ export default function ArbitrationNoticePage() {
                 
                 {/* Section: Introduction */}
                 <section id="introduction" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Don't Panic: We Have Your Back Against Legal Intimidation</h2>
+                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Don't Panic: Read the Notice First</h2>
                   
                   {/* Direct Answer Box for Answer Engines */}
                   <div className="bg-[#f0fdf4] border-l-4 border-[#16a34a] p-5 mb-8 rounded-r-lg">
                     <p className="text-sm md:text-base text-gray-800 font-medium leading-relaxed">
-                      If you received an arbitration notice, do not ignore it. Verify its validity under Section 21 of the Arbitration and Conciliation Act, 1996, challenge any unilateral appointment of an arbitrator, draft a para-wise reply within 30 days, and consult a specialized legal advocate to negotiate a One-Time Settlement (OTS) successfully.
+                      If you received an arbitration notice, do not ignore it. Check who sent it and note the date. Object in writing if the lender alone chose the arbitrator, and file your reply by the date given. You can ask for a One-Time Settlement (OTS) at any stage.
                     </p>
                   </div>
 
                   <p className="text-sm md:text-lg leading-relaxed mb-3 md:mb-6 text-gray-700">
-                    Finding a formal legal document in your mail or inbox with the words 'Arbitration Notice' can be an incredibly jarring experience. For most hardworking people in India, this is the first time they are encountering the complex machinery of private dispute resolution. Whether it is a dispute over an unsecured personal loan, an outstanding credit card balance, or a business contract gone wrong, the psychological weight of a legal threat can be overwhelming. But the most important thing to know is that you are not helpless, and you have substantial legal remedies.
+                    An arbitration notice can be frightening, especially if it is the first legal document you have received. It means the lender wants a private arbitrator to decide the loan dispute. It is not a court order, and nothing has been decided yet. You still have time to check it and respond.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed mb-3 md:mb-6 text-gray-700">
-                    At AMA Legal Solutions, we have spent years dismantling the intimidation tactics that banks and financial institutions use to force borrowers into submission. Arbitration, while a serious legal proceeding, is not a final court decree. It is a structured process that contains numerous statutory protections for the consumer, provided you have the right legal strategy and professional representation in your corner. We focus on securing your rights, stopping the harassment, and finding a clear path to debt resolution.
+                    The law gives you clear protections. The arbitrator must be independent, you must get proper notice, and you must have a fair chance to present your case. At AMA Legal Solutions, we help borrowers use these rights and, where it makes sense, reach a settlement.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700">
-                    The modern legal landscape in India has shifted significantly in favor of consumer protection. Regulators like the Reserve Bank of India (RBI) and the higher courts are increasingly scrutinizing how lenders use arbitration as a unilateral debt recovery tool. You are not a passive target; you are a party to an agreement with specific rights under the Arbitration and Conciliation Act, 1996. By engaging specialized legal counsel, you transform from a worried recipient into an informed litigant who knows how to challenge procedural flaws and protect their financial future.
+                    The rules became clearer in 2026. In January, the Supreme Court held that an arbitrator appointed by one side alone is invalid from the start. In November, the RBI told banks and NBFCs to appoint arbitrators according to the law. Our <Link href="/bank-arbitration-notice-lawyer-india" className="text-[#D2A02A] hover:underline font-semibold">bank arbitration notice lawyer</Link> page lists these rulings with links.
                   </p>
                 </section>
 
@@ -288,10 +245,10 @@ export default function ArbitrationNoticePage() {
                     </p>
                   </div>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    When you sign a loan agreement or credit card application with a bank or a fintech app, there is almost always a clause buried in the fine print. This clause states that any dispute arising out of the agreement will bypass the regular civil courts and instead be decided by a private, neutral third party called an arbitrator. The notice you have received is the formal invocation of that clause, indicating that the lender has decided to pursue a legal claim against you outside the traditional judicial system.
+                    Many loan and credit card agreements have an arbitration clause. It says that disputes will be decided by a private, neutral person called an arbitrator and not by a civil court. The notice means that the lender is now using that clause.
                   </p>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    It is crucial to understand that this notice is not just a standard collection letter. It has severe legal consequences. For instance, it determines the date on which the proceedings officially start for the purposes of the law of limitation. It also sets the stage for the appointment of the private judge (arbitrator) who will decide your case. This is why you must never treat it as junk mail or a simple payment reminder. It is the formal commencement of a legal dispute that requires a strategic reply.
+                    It is more than a payment reminder. Unless you agreed otherwise, the arbitration starts on the date you receive the notice. The time limits for appointing and challenging the arbitrator follow from there, so keep the envelope, email or message as proof of the date.
                   </p>
                 </section>
 
@@ -299,18 +256,18 @@ export default function ArbitrationNoticePage() {
                 <section id="legal-framework" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">The Legal Blueprint: Section 21 and Section 11</h2>
                   <p className="text-sm md:text-lg leading-relaxed mb-4 md:mb-6 text-gray-700">
-                    To effectively defend yourself, you must understand the statutory framework. In India, arbitration is governed by the Arbitration and Conciliation Act, 1996. Two sections of this act are particularly important for anyone who has just received a notice:
+                    In India, arbitration is governed by the Arbitration and Conciliation Act, 1996. Two sections matter most when you have just received a notice:
                   </p>
                   <ul className="list-disc pl-6 space-y-4 text-gray-700 bg-gray-50 p-6 rounded-xl border border-gray-100">
                     <li>
                       <strong className="text-gray-900">Section 21 (Commencement of Proceedings):</strong> Under this section, unless otherwise agreed, the arbitral proceedings in respect of a particular dispute commence on the date on which a request for that dispute to be referred to arbitration is received by the respondent. This is called the Section 21 notice, and the exact date of its receipt is crucial for establishing the timeline of the dispute.
                     </li>
                     <li>
-                      <strong className="text-gray-900">Section 11 (Appointment of Arbitrators):</strong> This is the most contested area in consumer arbitration. If you and the lender cannot agree on who the arbitrator should be, Section 11 allows either party to approach the court (the High Court or the Supreme Court, depending on the case) to appoint a neutral arbitrator. Filing a Section 11 petition is your primary defense against 'kangaroo courts' where the lender tries to appoint its own paid panel to decide your fate.
+                      <strong>Section 11 (Appointment of Arbitrators):</strong> If you and the lender cannot agree on an arbitrator within 30 days, either side can ask the court to appoint one. Section 11 is for appointing an arbitrator. To object to one who has already been named, use Section 13 within 15 days, and Section 14 if the law does not allow that person to act.
                     </li>
                   </ul>
                   <p className="text-lg leading-relaxed mt-6 text-gray-700">
-                    Understanding these sections allows us to build a technical defense. For example, if the notice does not comply with Section 21, the entire proceeding could be potentially invalid. If the bank tries to bypass the court under Section 11, their award could be set aside later. We use these legal levers to put the pressure back on the lenders.
+                    Check both points early. A missing Section 21 notice or a one-sided appointment can be a ground to challenge the award later, but it is safer to object in writing now.
                   </p>
                 </section>
 
@@ -318,7 +275,7 @@ export default function ArbitrationNoticePage() {
                 <section id="immediate-steps" className="scroll-mt-32">
                   <h2 className="text-3xl font-bold text-gray-900 mb-6">Critical First Steps: What to Do in the First 24 Hours</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    The moment you receive the notice, you are on a deadline. Most notices give you 30 days to respond. If you miss this window, the claimant can move to the next stage without your input. Here is exactly what you should do immediately:
+                    You have 30 days to agree on an arbitrator, and the notice may set other dates. Do these four things first:
                   </p>
                   <div className="grid md:grid-cols-2 gap-6 mb-8">
                     <div className="bg-white p-6 rounded-xl border-t-4 border-t-[#D2A02A] shadow-sm">
@@ -331,44 +288,50 @@ export default function ArbitrationNoticePage() {
                     </div>
                     <div className="bg-white p-6 rounded-xl border-t-4 border-t-[#D2A02A] shadow-sm">
                       <h4 className="font-bold text-lg mb-2 text-gray-900">3. Gather the Original Contract</h4>
-                      <p className="text-gray-600">Find the original loan agreement or contract. We need to compare the arbitration clause in that contract with the one invoked in the notice. Even minor discrepancies can be grounds for a legal challenge.</p>
+                      <p className="text-gray-600">Find the original loan agreement. Compare its arbitration clause with the one quoted in the notice, including the seat and the way the arbitrator is to be appointed.</p>
                     </div>
                     <div className="bg-white p-6 rounded-xl border-t-4 border-t-[#D2A02A] shadow-sm">
-                      <h4 className="font-bold text-lg mb-2 text-gray-900">4. Call AMA Legal Solutions</h4>
-                      <p className="text-gray-600">Do not attempt to draft a response yourself. One wrong admission in your reply can cripple your defense. Let our experts review the document and draft a professional, strategic response that protects your interests.</p>
+                      <h4 className="font-bold text-lg mb-2 text-gray-900">4. Get the Reply Checked</h4>
+                      <p className="text-gray-600">You can reply yourself, but ask a lawyer to check it if the amount is large or the claim looks wrong. Be accurate, and do not deny a payment or a signature that you know is yours.</p>
                     </div>
                   </div>
+                </section>
+
+                {/* Time limits under the Arbitration Act */}
+                <section id="time-limits" className="scroll-mt-32">
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Time Limits After a Bank Arbitration Notice</h2>
+                  <ArbitrationTimeLimits lender="a bank or NBFC" />
                 </section>
 
                 {/* Section: Unilateral Appointment */}
                 <section id="unilateral-appointment" className="scroll-mt-32">
                   <h2 className="text-3xl font-bold text-gray-900 mb-6">The Perkins Eastman Shield: Can Lenders Unilaterally Appoint Arbitrators?</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    This is the most critical question we receive from clients who receive an arbitration notice. Many notices state that the bank has already appointed their arbitrator-often a lawyer who exclusively works for them or a retired judge from their own panel-and scheduled the first hearing. Under Indian law, this practice is highly illegal.
+                    Many notices say that an arbitrator has already been appointed. Ask one question first: who chose that person? If the lender chose alone, the appointment is invalid under Section 12(5) of the Arbitration Act, unless you agree to it in writing after the dispute has started.
                   </p>
                   <div className="bg-gray-900 text-white p-6 md:p-10 rounded-2xl mb-8 relative overflow-hidden">
                     <div className="absolute top-0 right-0 p-4 opacity-10 text-6xl">⚖️</div>
                     <h4 className="text-[#D2A02A] font-bold text-2xl mb-4">The Perkins Eastman Judgment & Sole Arbitrator Bias</h4>
                     <p className="text-gray-300 leading-relaxed">
-                      The Supreme Court of India has made it very clear in landmark cases like <strong>TRF Ltd. v. Energo Engineering Projects Ltd.</strong> and the subsequent <strong>Perkins Eastman judgment</strong> (<em>Perkins Eastman Architects DPC v. HSCC (India) Ltd.</em>) that a party who has an interest in the outcome of the dispute cannot unilaterally appoint an arbitrator. In simple terms: The bank cannot choose its own judge.
+                      The Supreme Court held in <em>TRF Ltd. v. Energo Engineering Projects Ltd.</em> (2017) and <em>Perkins Eastman Architects DPC v. HSCC (India) Ltd.</em> (2019) that a party with a stake in the result cannot choose the sole arbitrator. In <a href="https://api.sci.gov.in/supremecourt/2025/25327/25327_2025_7_1502_67143_Judgement_05-Jan-2026.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Bhadra International</a> (January 2026), it held that attending the hearings does not count as agreeing to the appointment.
                     </p>
                     <p className="text-gray-300 leading-relaxed mt-4">
-                      A unilateral appointment of arbitrator is inherently invalid because it creates a clear case of sole arbitrator bias. If you receive a notice where the lender has named their arbitrator without your written consent, you have the right to refuse the appointment and demand that the lender approach the High Court for a neutral, court-appointed arbitrator. We specialize in filing objections to dismantle these invalid appointments across various banks.
+                      If this applies to you, object in writing to the lender and the arbitrator within 15 days of finding out. If the arbitrator continues, you can apply to the court under Section 14. The objection does not cancel the loan. The lender can start again with a properly appointed arbitrator.
                     </p>
                     <p className="text-gray-300 leading-relaxed mt-4">
-                      For instance, if you are dealing with HDFC Bank, you can check our detailed breakdown on <Link href="/arbitration-for-hdfc-bank" className="text-[#D2A02A] hover:underline font-semibold">HDFC Bank Arbitration</Link> to learn about their specific processes and how to secure a settlement. Similarly, if you are dealing with ICICI Bank, check our guide on <Link href="/arbitration-for-icici-bank" className="text-[#D2A02A] hover:underline font-semibold">ICICI Bank Arbitration</Link> to resolve your online ODR case. Additionally, if you have received a notice from Axis Bank, read our guide on <Link href="/arbitration-for-axis-bank" className="text-[#D2A02A] hover:underline font-semibold">Axis Bank Arbitration</Link> to understand your settlement options. Furthermore, if you are dealing with State Bank of India, check our comprehensive guide on <Link href="/arbitration-for-sbi-bank" className="text-[#D2A02A] hover:underline font-semibold">SBI Bank Arbitration</Link> to resolve your dispute. Moreover, if you are facing action from Bajaj Finance, read our dedicated guide on <Link href="/arbitration-for-bajaj-bank" className="text-[#D2A02A] hover:underline font-semibold">Bajaj Finance Arbitration</Link> to stop harassment. If you are dealing with IDFC First Bank, explore our checklist on <Link href="/arbitration-for-idfc-bank" className="text-[#D2A02A] hover:underline font-semibold">IDFC Bank Arbitration</Link> to settle your loan under RBI guidelines. In addition, if you are facing arbitration from Kotak Mahindra Bank, review our step-by-step path on <Link href="/arbitration-for-kotak-mahindra-bank" className="text-[#D2A02A] hover:underline font-semibold">Kotak Mahindra Bank Arbitration</Link> to handle the notice legally. Similarly, if you are dealing with Yes Bank, consult our legal advice on <Link href="/arbitration-for-yes-bank" className="text-[#D2A02A] hover:underline font-semibold">Yes Bank Arbitration</Link> to resolve your dispute. Likewise, if you are facing action from RBL Bank, check our comprehensive guide on <Link href="/arbitration-for-rbl-bank" className="text-[#D2A02A] hover:underline font-semibold">RBL Bank Arbitration</Link> to settle your dues under the law. Additionally, if you are dealing with IndusInd Bank, consult our guide on <Link href="/arbitration-for-indusind-bank" className="text-[#D2A02A] hover:underline font-semibold">IndusInd Bank Arbitration</Link> to settle your dues legally. We break the bank's control over the process instantly.
+                      We have a separate guide for each of these lenders: <Link href="/arbitration-for-hdfc-bank" className="text-[#D2A02A] hover:underline font-semibold">HDFC Bank Arbitration</Link>, <Link href="/arbitration-for-icici-bank" className="text-[#D2A02A] hover:underline font-semibold">ICICI Bank Arbitration</Link>, <Link href="/arbitration-for-axis-bank" className="text-[#D2A02A] hover:underline font-semibold">Axis Bank Arbitration</Link>, <Link href="/arbitration-for-sbi-bank" className="text-[#D2A02A] hover:underline font-semibold">SBI Bank Arbitration</Link>, <Link href="/arbitration-for-bajaj-bank" className="text-[#D2A02A] hover:underline font-semibold">Bajaj Finance Arbitration</Link>, <Link href="/arbitration-for-idfc-bank" className="text-[#D2A02A] hover:underline font-semibold">IDFC Bank Arbitration</Link>, <Link href="/arbitration-for-kotak-mahindra-bank" className="text-[#D2A02A] hover:underline font-semibold">Kotak Mahindra Bank Arbitration</Link>, <Link href="/arbitration-for-yes-bank" className="text-[#D2A02A] hover:underline font-semibold">Yes Bank Arbitration</Link>, <Link href="/arbitration-for-rbl-bank" className="text-[#D2A02A] hover:underline font-semibold">RBL Bank Arbitration</Link> and <Link href="/arbitration-for-indusind-bank" className="text-[#D2A02A] hover:underline font-semibold">IndusInd Bank Arbitration</Link>.
                     </p>
                   </div>
                   <p className="text-lg leading-relaxed text-gray-700">
-                    Why do banks do this? Because they want a 'recovery machine' that rubber stamps their claims without looking at your hardships. They want someone who depends on them for future work to hear the case. By challenging this, we level the playing field. We ensure that your side of the story, the job loss, the medical bills, the unfair interest rates, is heard by someone who is actually fair.
+                    Why does this matter? An arbitrator who depends on the lender for work may not look closely at your side. A neutral arbitrator has to consider your payments, your dispute about the amount and the terms of your agreement.
                   </p>
                 </section>
 
                 {/* Section: Perils of Ignoring */}
                 <section id="perils-of-ignoring" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-6">The Grave Dangers of Ignoring the Notice</h2>
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">What Happens If You Ignore the Notice</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    We understand the temptation. You are already struggling with money, you are being harassed by agents, and now there is more paperwork. It is easy to want to just hide the letter in a drawer and hope it goes away. But in the world of arbitration, silence is seen as consent.
+                    It is tempting to put the letter away when you are already short of money. But the case goes on without you. Your silence does not count as admitting the claim, yet the arbitrator can still decide on the lender's papers.
                   </p>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
                     If you ignore the notice:
@@ -376,48 +339,48 @@ export default function ArbitrationNoticePage() {
                   <ul className="space-y-4 mb-8">
                     <li className="flex items-start">
                       <span className="text-red-600 font-bold mr-3">✘</span>
-                      <p className="text-gray-700"><strong>Ex-Parte Arbitral Award:</strong> The arbitrator can continue the proceedings without you. They will hear only the bank's side and pass an order (award) for the full amount plus massive interest and legal costs. You won't be there to object.</p>
+                      <p className="text-gray-700"><strong>An award without your side:</strong> The arbitrator can hear only the lender and pass an award for the amount claimed, which can include interest and costs.</p>
                     </li>
                     <li className="flex items-start">
                       <span className="text-red-600 font-bold mr-3">✘</span>
-                      <p className="text-gray-700"><strong>Waiver of Rights:</strong> By not responding, you may legally 'waive' your right to object to the arbitrator's jurisdiction or the validity of the arbitration agreement later. You lose your leverage before the fight even starts.</p>
+                      <p className="text-gray-700"><strong>Lost chances to respond:</strong> You can lose the right to file your defence. Some objections also become harder to raise later, so put them in writing now.</p>
                     </li>
                     <li className="flex items-start">
                       <span className="text-red-600 font-bold mr-3">✘</span>
-                      <p className="text-gray-700"><strong>Execution of Arbitral Award:</strong> Once the award is passed, it becomes a decree of the court. The bank can go straight to the execution court to attach your salary, freeze your bank accounts, or put your property up for auction. You won't get a second chance to explain your hardship then.</p>
+                      <p className="text-gray-700"><strong>Enforcement through a court:</strong> The lender can ask a court to attach your bank accounts, property or part of your salary. The court will not decide the loan dispute again at that stage.</p>
                     </li>
                   </ul>
                   <p className="text-lg leading-relaxed text-gray-700 font-bold text-red-700">
-                    Never forget: The bank's greatest wish is that you do nothing. When you don't respond, you make their job 100% easier. When you hire AMA Legal Solutions, you make it 100% harder for them to take your money and your peace.
+                    A short written reply is far better than none. Even if you cannot pay, it puts your dispute about the amount and your objection to the arbitrator on record.
                   </p>
                 </section>
 
                 {/* Section: Response Strategy */}
                 <section id="response-strategy" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Drafting a Winning Response: More Than Just a 'No'</h2>
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Drafting Your Response: What to Include</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    A response to an arbitration notice is your first piece of evidence in the case. It needs to be precise, legalistic, and strategic. At AMA Legal Solutions, our advocates craft responses that do much more than just deny the claim. Our defense strategy includes:
+                    A good reply is short, accurate and complete. Keep proof of when and how you sent it. It should cover these points:
                   </p>
                   <div className="space-y-6">
                     <div className="flex flex-col md:flex-row gap-6 items-start bg-gray-50 p-6 rounded-xl border border-gray-200">
                       <div className="flex-shrink-0 w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white text-xl font-bold">A</div>
                       <div>
-                        <h3 className="text-xl font-bold text-gray-900 mb-2">Jurisdictional Challenges</h3>
-                        <p className="text-gray-700">We analyze if the arbitration clause is even valid. Was the contract properly stamped? Is the dispute even 'arbitrable' under Indian law? Many times, we can kill the case before it even starts on these technical grounds.</p>
+                        <h3 className="text-xl font-bold text-gray-900 mb-2">Whether Arbitration Applies</h3>
+                        <p className="text-gray-700">Check that your agreement has an arbitration clause and that it covers this dispute. For bank debts of ₹20 lakh or more, also check whether the case belongs before the Debts Recovery Tribunal instead.</p>
                       </div>
                     </div>
                     <div className="flex flex-col md:flex-row gap-6 items-start bg-gray-50 p-6 rounded-xl border border-gray-200">
                       <div className="flex-shrink-0 w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white text-xl font-bold">B</div>
                       <div>
                         <h3 className="text-xl font-bold text-gray-900 mb-2">Challenging the Arbitrator</h3>
-                        <p className="text-gray-700">We explicitly refuse to consent to any unilaterally appointed arbitrator. We propose that the parties move the High Court for a neutral appointment, which immediately signals to the bank that you are not an easy target.</p>
+                        <p className="text-gray-700">Say clearly whether you accept the arbitrator. If the lender chose alone, say that you do not agree, and ask for one appointed by both sides or by the court.</p>
                       </div>
                     </div>
                     <div className="flex flex-col md:flex-row gap-6 items-start bg-gray-50 p-6 rounded-xl border border-gray-200">
                       <div className="flex-shrink-0 w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white text-xl font-bold">C</div>
                       <div>
-                        <h3 className="text-xl font-bold text-gray-900 mb-2">Detailed Denial of Calculations</h3>
-                        <p className="text-gray-700">Banks often include 'hidden' charges, excessive penal interest, and flat out wrong calculations in their claims. We demand a forensic statement of accounts and challenge every single rupee that isn't transparently justified.</p>
+                        <h3 className="text-xl font-bold text-gray-900 mb-2">Dispute Over the Amount</h3>
+                        <p className="text-gray-700">Ask for a full statement of the account. List each charge or interest entry you dispute and the reason, and attach proof of your payments.</p>
                       </div>
                     </div>
                   </div>
@@ -427,46 +390,46 @@ export default function ArbitrationNoticePage() {
                 <section id="process-walkthrough" className="scroll-mt-32">
                   <h2 className="text-3xl font-bold text-gray-900 mb-6">The Arbitration Journey: From Notice to Award</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    If the case proceeds, it follows a very specific timeline mandated by the 1996 Act. Knowing this timeline helps you plan your finances and your life without the constant anxiety of the unknown.
+                    A case normally goes through these five stages. The arbitrator sets the dates, and some cases move quickly.
                   </p>
                   <div className="relative border-l-2 border-gray-200 ml-4 md:ml-8 space-y-10">
                     <div className="relative pl-8">
                       <div className="absolute -left-3 top-0 w-6 h-6 bg-[#D2A02A] rounded-full border-4 border-white shadow-sm"></div>
-                      <h4 className="font-bold text-xl text-gray-900">Stage 1: The Notice (Day 1)</h4>
-                      <p className="text-gray-600">The claimant sends the notice invoking arbitration. You have 30 days to respond and agree (or object) to the arbitrator.</p>
+                      <h4 className="font-bold text-xl text-gray-900">Stage 1: The Notice</h4>
+                      <p className="text-gray-600">The lender sends a notice asking for arbitration. You have 30 days to agree on the arbitrator.</p>
                     </div>
                     <div className="relative pl-8">
                       <div className="absolute -left-3 top-0 w-6 h-6 bg-[#D2A02A] rounded-full border-4 border-white shadow-sm"></div>
-                      <h4 className="font-bold text-xl text-gray-900">Stage 2: Constitution of Tribunal (Month 1-2)</h4>
-                      <p className="text-gray-600">The arbitrator is officially appointed and accepts the case. They hold a 'preliminary meeting' to set the schedule for the rest of the case.</p>
+                      <h4 className="font-bold text-xl text-gray-900">Stage 2: Appointing the Arbitrator</h4>
+                      <p className="text-gray-600">Both sides agree on a person, or the court appoints one. If you object to the person named, do it within 15 days of finding out.</p>
                     </div>
                     <div className="relative pl-8">
                       <div className="absolute -left-3 top-0 w-6 h-6 bg-[#D2A02A] rounded-full border-4 border-white shadow-sm"></div>
-                      <h4 className="font-bold text-xl text-gray-900">Stage 3: Pleadings (Month 2-4)</h4>
-                      <p className="text-gray-600">The bank files a 'Statement of Claim.' We file a 'Statement of Defense' and perhaps a 'Counter Claim' if the bank has harassed you or violated RBI rules.</p>
+                      <h4 className="font-bold text-xl text-gray-900">Stage 3: Claim and Defence</h4>
+                      <p className="text-gray-600">The lender files its claim, and you file your defence by the dates set. You can add a claim of your own if you have one.</p>
                     </div>
                     <div className="relative pl-8">
                       <div className="absolute -left-3 top-0 w-6 h-6 bg-[#D2A02A] rounded-full border-4 border-white shadow-sm"></div>
-                      <h4 className="font-bold text-xl text-gray-900">Stage 4: Evidence & Hearings (Month 4-10)</h4>
-                      <p className="text-gray-600">Both sides present documents and witnesses. In most loan cases, this is done through written affidavits and virtual arguments to save costs.</p>
+                      <h4 className="font-bold text-xl text-gray-900">Stage 4: Evidence and Hearings</h4>
+                      <p className="text-gray-600">Both sides file documents. Loan cases are often heard by video call and decided mainly on written papers.</p>
                     </div>
                     <div className="relative pl-8">
                       <div className="absolute -left-3 top-0 w-6 h-6 bg-[#D2A02A] rounded-full border-4 border-white shadow-sm"></div>
-                      <h4 className="font-bold text-xl text-gray-900">Stage 5: The Award (Month 12)</h4>
-                      <p className="text-gray-600">The arbitrator passes a final, written judgment. The law requires this to be done within 12 months of starting the case.</p>
+                      <h4 className="font-bold text-xl text-gray-900">Stage 5: The Award</h4>
+                      <p className="text-gray-600">The arbitrator gives a written decision. The limit is 12 months from the date the claim and the defence are complete, and both sides can agree to add up to six months.</p>
                     </div>
                   </div>
                 </section>
 
                 {/* Section: Section 34 Challenge */}
                 <section id="section-34-challenge" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-6">What if the Order is Unfair? The Section 34 Shield</h2>
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">What If the Award Is Unfair? Challenging It Under Section 34</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    Even after the arbitrator passes an award, you have one more layer of protection. Under Section 34 of the Act, you can approach the civil court to 'set aside' (cancel) the award. You cannot do this just because you don't like the decision, but you can do it if:
+                    You can ask the court to set aside an award under Section 34 within 3 months of receiving it. The court can allow up to 30 more days for a good reason. It will not hear the whole case again, and disagreeing with the result is not enough. Points that can support a challenge include:
                   </p>
                   <ul className="grid md:grid-cols-2 gap-4">
                     <li className="flex items-center bg-gray-50 p-4 rounded-lg border border-gray-100">
-                      <span className="text-[#D2A02A] mr-3 font-bold text-xl">✓</span> Biased Arbitrator
+                      <span className="text-[#D2A02A] mr-3 font-bold text-xl">✓</span> Arbitrator chosen by the lender alone
                     </li>
                     <li className="flex items-center bg-gray-50 p-4 rounded-lg border border-gray-100">
                       <span className="text-[#D2A02A] mr-3 font-bold text-xl">✓</span> Notice not properly served
@@ -475,96 +438,96 @@ export default function ArbitrationNoticePage() {
                       <span className="text-[#D2A02A] mr-3 font-bold text-xl">✓</span> Award violates public policy
                     </li>
                     <li className="flex items-center bg-gray-50 p-4 rounded-lg border border-gray-100">
-                      <span className="text-[#D2A02A] mr-3 font-bold text-xl">✓</span> Fraud or Corruption
+                      <span className="text-[#D2A02A] mr-3 font-bold text-xl">✓</span> Fraud or corruption
                     </li>
                     <li className="flex items-center bg-gray-50 p-4 rounded-lg border border-gray-100">
                       <span className="text-[#D2A02A] mr-3 font-bold text-xl">✓</span> Arbitrator exceeded authority
                     </li>
                     <li className="flex items-center bg-gray-50 p-4 rounded-lg border border-gray-100">
-                      <span className="text-[#D2A02A] mr-3 font-bold text-xl">✓</span> Conflict of interest
+                      <span className="text-[#D2A02A] mr-3 font-bold text-xl">✓</span> No fair chance to present your case
                     </li>
                   </ul>
                   <p className="text-lg leading-relaxed mt-6 text-gray-700">
-                    If we find that the bank used a biased arbitrator or didn't give you a fair chance to present your case, we will not hesitate to move the court and file a <strong>Section 34 challenge</strong>. This often takes months or years in the regular courts, during which time the bank's award is essentially on hold (subject to certain conditions). This delay is a powerful tool to force the bank back to the settlement table.
+                    Filing the challenge does not put the award on hold. You must ask for a stay separately under Section 36, and the court can ask you to deposit money first. Until a stay is granted, the lender can go ahead with enforcement.
                   </p>
                 </section>
 
                 {/* Section: Leveraging Settlement */}
                 <section id="leveraging-settlement" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Using Arbitration to Force a Massive Settlement</h2>
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Settling the Loan During Arbitration</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    This is our core expertise. We don't just fight for the sake of fighting. We use the arbitration process as a massive piece of leverage. Banks want quick recovery. If we make the arbitration difficult, challenge their arbitrator, and file detailed defenses highlighting their violations of RBI rules, the bank quickly realizes that a 'quick win' is impossible.
+                    You can ask for a settlement at any stage of the case, and the lender decides whether to agree. A clear reply and honest proof of hardship help, because they show both what you dispute and what you can pay.
                   </p>
                   <div className="bg-blue-900 text-white p-8 rounded-3xl shadow-xl">
-                    <h3 className="text-2xl font-bold mb-4 text-[#D2A02A]">The Settlement Transformation</h3>
+                    <h3 className="text-2xl font-bold mb-4 text-[#D2A02A]">What a Settlement Looks Like</h3>
                     <p className="text-lg opacity-90 leading-relaxed">
-                      Lenders start by claiming 100% of the dues. When we enter the arena, we shift the conversation from 'How much can we grab' to 'What is the most we can realistically recover.' By aggressively defending the arbitration, we often force banks to offer a <strong>One-Time Settlement (OTS)</strong> where our clients pay as little as 30% to 50% of the total claim. The arbitration notice, which was once a source of terror, becomes the starting point of your financial freedom.
+                      In a <strong>One-Time Settlement (OTS)</strong>, the lender accepts less than the full amount and closes the account. There is no fixed percentage, and no one can promise you one. Get a signed letter with the amount, the payment dates and a line saying that the arbitration will be withdrawn. Your credit report will show the account as 'Settled'.
                     </p>
                   </div>
                 </section>
 
                 {/* Section: Rights and Protections */}
                 <section id="rights-and-protections" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Your Inalienable Rights as an Indian Consumer</h2>
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Your Rights as a Borrower</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    No legal notice can take away your basic human dignity. The RBI has issued strict guidelines for how banks must conduct themselves, even during legal disputes. If you receive an arbitration notice, you still have the right to:
+                    An arbitration notice does not take away your protection against harassment. You still have these rights:
                   </p>
                   <div className="grid md:grid-cols-2 gap-6 mb-8 text-sm md:text-base">
                     <div className="p-5 bg-gray-50 rounded-xl border border-gray-100 shadow-sm">
                       <h5 className="font-bold text-gray-900 mb-2 underline decoration-[#D2A02A] decoration-2">Freedom From Harassment</h5>
-                      <p className="text-gray-600">Recovery agents cannot visit your home or office once you are represented by a lawyer. All communication must happen through us.</p>
+                      <p className="text-gray-600">Recovery agents may call or visit only between 8 am and 7 pm, and they cannot threaten or abuse you. The bank may still contact you about the loan after you hire a lawyer.</p>
                     </div>
                     <div className="p-5 bg-gray-50 rounded-xl border border-gray-100 shadow-sm">
                       <h5 className="font-bold text-gray-900 mb-2 underline decoration-[#D2A02A] decoration-2">Right to Privacy</h5>
-                      <p className="text-gray-600">The bank cannot tell your neighbors, relatives, or boss about the arbitration. That is a violation of your privacy and can be countered legally.</p>
+                      <p className="text-gray-600">Agents cannot harass or shame you in front of your relatives, references or co-workers. Keep messages and call logs, and complain to the lender first.</p>
                     </div>
                     <div className="p-5 bg-gray-50 rounded-xl border border-gray-100 shadow-sm">
                       <h5 className="font-bold text-gray-900 mb-2 underline decoration-[#D2A02A] decoration-2">Right to a Fair Hearing</h5>
-                      <p className="text-gray-600">The arbitrator must hear your evidence and your reasons for default. You cannot be silenced or ignored.</p>
+                      <p className="text-gray-600">The arbitrator must give you a fair chance to present your side, including your reasons for disputing the amount.</p>
                     </div>
                     <div className="p-5 bg-gray-50 rounded-xl border border-gray-100 shadow-sm">
                       <h5 className="font-bold text-gray-900 mb-2 underline decoration-[#D2A02A] decoration-2">Right to Official Records</h5>
-                      <p className="text-gray-600">You are entitled to copies of every document filed by the bank and every order passed by the arbitrator. Total transparency is your right.</p>
+                      <p className="text-gray-600">You are entitled to copies of what the lender files with the arbitrator, and to a signed copy of the award.</p>
                     </div>
                   </div>
                 </section>
 
                 {/* Section: Why AMA Legal */}
                 <section id="why-ama-legal" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Why AMA Legal Solutions is the Best Shield for You</h2>
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">How AMA Legal Solutions Helps</h2>
                   <p className="text-lg leading-relaxed mb-8 text-gray-700">
-                    We aren't just lawyers; we are debt relief specialists who understand the Indian banking system inside out. We have handled thousands of arbitration cases across India, and we know exactly how to push the right buttons to get results.
+                    We are a law firm in Gurugram. We represent borrowers in loan disputes, arbitration and settlement.
                   </p>
                   <div className="grid md:grid-cols-3 gap-8">
                     <div className="group bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
                       <div className="text-5xl mb-6 grayscale group-hover:grayscale-0 transition-all">🎯</div>
-                      <h4 className="text-xl font-bold mb-3 text-gray-900">Laser Focused Defense</h4>
-                      <p className="text-gray-600 text-sm leading-relaxed">We don't use templates. Every response is custom built for your specific financial hardship and the bank's specific errors.</p>
+                      <h4 className="text-xl font-bold mb-3 text-gray-900">A Reply Based on Your Papers</h4>
+                      <p className="text-gray-600 text-sm leading-relaxed">We read your notice, agreement and statements before we write anything.</p>
                     </div>
                     <div className="group bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
                       <div className="text-5xl mb-6 grayscale group-hover:grayscale-0 transition-all">🛑</div>
-                      <h4 className="text-xl font-bold mb-3 text-gray-900">Stop Agent Menace</h4>
-                      <p className="text-gray-600 text-sm leading-relaxed">The calls stop. The visits stop. We become the high wall between you and the aggressive recovery machine.</p>
+                      <h4 className="text-xl font-bold mb-3 text-gray-900">Help With Harassment</h4>
+                      <p className="text-gray-600 text-sm leading-relaxed">We write to the lender, and help you complain to the RBI Ombudsman if agents break the rules.</p>
                     </div>
                     <div className="group bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
                       <div className="text-5xl mb-6 grayscale group-hover:grayscale-0 transition-all">💰</div>
-                      <h4 className="text-xl font-bold mb-3 text-gray-900">Maximum Waivers</h4>
-                      <p className="text-gray-600 text-sm leading-relaxed">Our goal is to save you as much money as possible. We negotiate from a position of legal strength to get you the lowest OTS percentage.</p>
+                      <h4 className="text-xl font-bold mb-3 text-gray-900">Settlement Support</h4>
+                      <p className="text-gray-600 text-sm leading-relaxed">We prepare your proposal and check the settlement letter before you pay. The lender decides the amount.</p>
                     </div>
                   </div>
                 </section>
 
                 {/* Section: Pan India Availability */}
                 <section id="pan-india-availability" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Serving Every Corner of India Virtually and Locally</h2>
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Serving Clients Across India Online</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    Whether you are in a skyscraper in Mumbai or a family farm in Bihar, we are available to help you. Our digital legal platform allows us to serve clients across all 28 states and 8 union territories. Since most arbitration today is conducted through digital means, your location is no longer a barrier to getting the best legal defense in the country.
+                    Our office is in Gurugram. We work with clients across India by phone, email and video call. Many arbitration hearings are also held online, so you may not need to travel.
                   </p>
                   <div className="bg-gray-50 p-8 rounded-2xl border border-gray-200">
-                    <h5 className="font-bold text-lg mb-4 text-center text-gray-700">Comprehensive Presence Across India</h5>
+                    <h5 className="font-bold text-lg mb-4 text-center text-gray-700">Cities We Serve</h5>
                     <div className="h-40 overflow-y-auto pr-4 text-xs md:text-sm text-gray-500 leading-loose scrollbar-thin scrollbar-thumb-[#D2A02A]">
                       <span className="font-bold text-gray-900">Metros & Tier 1:</span> Delhi, Mumbai, Bengaluru, Chennai, Kolkata, Hyderabad, Ahmedabad, Pune. <br/>
-                      <span className="font-bold text-gray-900">Uttar Pradesh:</span> Lucknow, Kanpur, Ghaziabad, Agra, Varanasi, Meerut, Prayagraj, Bareilly, Aligarh, Moradabad, Saharanpur, Gorakhpur, Firozabad, Jhansi, Muzañarnagar. <br/>
+                      <span className="font-bold text-gray-900">Uttar Pradesh:</span> Lucknow, Kanpur, Ghaziabad, Agra, Varanasi, Meerut, Prayagraj, Bareilly, Aligarh, Moradabad, Saharanpur, Gorakhpur, Firozabad, Jhansi, Muzaffarnagar. <br/>
                       <span className="font-bold text-gray-900">Maharashtra:</span> Nagpur, Thane, Nashik, Kalyan-Dombivli, Vasai-Virar, Aurangabad, Navi Mumbai, Solapur, Amravati, Nanded, Kolhapur, Akola, Sangli. <br/>
                       <span className="font-bold text-gray-900">Gujarat:</span> Surat, Vadodara, Rajkot, Bhavnagar, Jamnagar, Junagadh, Gandhinagar, Anand, Bharuch. <br/>
                       <span className="font-bold text-gray-900">South India:</span> Visakhapatnam, Vijayawada, Guntur, Nellore, Kurnool, Rajahmundry, Tirupati, Mysore, Hubli-Dharwad, Mangalore, Belgaum, Gulbarga, Coimbatore, Madurai, Tiruchirappalli, Salem, Tirunelveli, Kochi, Thiruvananthapuram, Kozhikode. <br/>
@@ -573,39 +536,6 @@ export default function ArbitrationNoticePage() {
                       <span className="font-bold text-gray-900">Uttarakhand & HP:</span> Dehradun, Haridwar, Roorkee, Haldwani, Shimla, Dharamshala. <br/>
                       <span className="font-bold text-gray-900">Other States:</span> Jammu, Srinagar, Guwahati, Agartala, Shillong, Imphal, Aizawl, Kohima, Gangtok, Panaji.
                     </div>
-                  </div>
-                </section>
-
-                {/* Section: Client Testimonials */}
-                <section id="client-testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">Trust Earned Through Results</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviewSchema.review.map((rev, index) => (
-                      <div key={index} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-lg relative h-full flex flex-col">
-                        <div className="absolute top-0 right-0 m-6 opacity-10">
-                          <svg className="w-12 h-12 fill-current text-gray-400" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H16.017C14.9124 8 14.017 7.10457 14.017 6V5C14.017 3.89543 14.9124 3 16.017 3H19.017C21.2261 3 23.017 4.79086 23.017 7V15C23.017 18.866 19.883 22 16.017 22H14.017V21ZM1 21L1 18C1 16.8954 1.89543 16 3 16H6C6.55228 16 7 15.5523 7 15V9C7 8.44772 6.55228 8 6 8H3C1.89543 8 1 7.10457 1 6V5C1 3.89543 1.89543 3 3 3H6C8.20914 3 10 4.79086 10 7V15C10 18.866 6.86599 22 3 22H1V21Z"/></svg>
-                        </div>
-                        <div className="flex text-[#D2A02A] mb-4">
-                          {Array.from({ length: 5 }).map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic mb-8 flex-grow leading-relaxed">
-                          "{rev.reviewBody}"
-                        </p>
-                        <div className="flex items-center pt-6 border-t border-gray-100">
-                          <div className="w-12 h-12 bg-gradient-to-tr from-[#D2A02A] to-[#b88a22] rounded-full flex items-center justify-center text-white font-bold mr-4 shadow-md">
-                            {rev.author.name.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900">{rev.author.name}</p>
-                            <p className="text-xs text-gray-500 uppercase tracking-widest">Verified Client Success</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
                   </div>
                 </section>
 
@@ -640,7 +570,7 @@ export default function ArbitrationNoticePage() {
                   <div className="relative z-10 max-w-4xl mx-auto">
                     <h2 className="text-2xl md:text-5xl font-bold mb-6 leading-tight">Your Financial Future Matters More Than a Legal Notice.</h2>
                     <p className="text-base md:text-xl opacity-80 mb-12 font-light leading-relaxed">
-                      Don't let the fear of arbitration steal your sleep. We have helped thousands of families stop harassment, challenge unfair claims, and settle their debts legally and with dignity. Let us show you the way out.
+                      If you have received a notice, start with the dates and the name of the arbitrator. We can review the papers and explain your options.
                     </p>
                     <div className="flex flex-col md:flex-row gap-6 justify-center">
                       <Link href="/contact" className="contents">
@@ -655,11 +585,11 @@ export default function ArbitrationNoticePage() {
                       </a>
                     </div>
                     <div className="mt-12 flex flex-wrap justify-center gap-8 opacity-60 text-xs md:text-sm uppercase tracking-[0.2em]">
-                      <span>100% Legal Protection</span>
+                      <span>Gurugram Office</span>
                       <span>•</span>
-                      <span>RBI Guideline Enforcement</span>
+                      <span>Clients Across India</span>
                       <span>•</span>
-                      <span>Privacy Guaranteed</span>
+                      <span>Open Daily, 10 am to 7:30 pm</span>
                     </div>
                   </div>
                 </section>

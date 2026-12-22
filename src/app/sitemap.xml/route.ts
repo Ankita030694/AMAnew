@@ -17,7 +17,6 @@ export const revalidate = 3600; // Firestore-backed: served from cache, refreshe
 
 const STATIC_ROUTES_LASTMOD = '2026-11-17';
 const LOAN_SERVICES_LASTMOD = '2026-11-11';
-const ARBITRATION_NOTICE_LASTMOD = '2026-09-21';
 const BANK_ROUTES_LASTMOD = '2026-08-17';
 const LOK_ADALAT_LASTMOD = '2026-07-14';
 const CREDIT_CARD_BANKS_LASTMOD = '2026-12-22';
@@ -33,6 +32,23 @@ const STATIC_ROUTE_LASTMOD_OVERRIDES: Record<string, string> = {
   '/credit-card-settlement': '2026-12-22',
   '/credit-card-settlement-process-india': '2026-12-22',
   '/bank-arbitration-notice-lawyer-india': '2026-12-22',
+  '/arbitration-for-hdfc-bank': '2026-12-22',
+  '/arbitration-for-icici-bank': '2026-12-22',
+  '/arbitration-for-sbi-bank': '2026-12-22',
+  '/arbitration-for-axis-bank': '2026-12-22',
+  '/arbitration-for-kotak-mahindra-bank': '2026-12-22',
+  '/arbitration-for-idfc-bank': '2026-12-22',
+  '/arbitration-for-indusind-bank': '2026-12-22',
+  '/arbitration-for-yes-bank': '2026-12-22',
+  '/arbitration-for-bajaj-bank': '2026-12-22',
+  '/arbitration-process-for-loan-settlement': '2026-12-22',
+  '/got-an-arbitration-notice-dont-worry-we-got-you': '2026-12-22',
+  '/credit-card-arbitration-notice-from-bank': '2026-12-22',
+  '/bank-arbitration-settlement': '2026-12-22',
+  '/arbitration-for-rbl-bank': '2026-12-22',
+  '/can-you-ignore-bank-arbitration-notice': '2026-12-22',
+  '/can-you-ignore-bank-arbitration-notice-in-india': '2026-12-22',
+  '/received-arbitration-notice-from-bank-india': '2026-12-22',
 };
 
 // Reusable slugify function to perfectly match the dynamic route URLs
@@ -876,10 +892,6 @@ export async function GET(): Promise<Response> {
   <url>
     <loc>https://www.amalegalsolutions.com/lok-adalat-recovery-of-money</loc>
     <lastmod>${LOK_ADALAT_LASTMOD}</lastmod>
-  </url>
-  <url>
-    <loc>https://www.amalegalsolutions.com/can-you-ignore-bank-arbitration-notice-in-india</loc>
-    <lastmod>${ARBITRATION_NOTICE_LASTMOD}</lastmod>
   </url>
 </urlset>`
 

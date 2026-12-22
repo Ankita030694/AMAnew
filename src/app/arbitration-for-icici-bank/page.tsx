@@ -1,43 +1,43 @@
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
+import ArbitrationTimeLimits from "@/components/ArbitrationTimeLimits";
 
 // 15 unique FAQs for this bank
 const iciciFaqs = [
   {
     "question": "Can ICICI Bank nominate a sole arbitrator unilaterally?",
-    "answer": "No. According to Section 12(5) of the Indian Arbitration Act, a party with a direct financial stake in the dispute cannot select the arbitrator on its own. The Supreme Court established this in the Perkins Eastman ruling."
+    "answer": "No. A lender with a stake in the result cannot pick the sole arbitrator on its own. The Supreme Court said so in Perkins Eastman (2019) and again in Bhadra International (January 2026). ICICI Bank needs your written agreement, given after the dispute has started, or a court must appoint the arbitrator."
   },
   {
     "question": "What waiver ratios can be expected for ICICI credit card balances?",
-    "answer": "For credit cards, ICICI's recovery branch often agrees to settle for 25% to 40% of the total outstanding dues (amounting to a 60% to 75% waiver on interest and penalty fees), depending on your financial hardship."
+    "answer": "ICICI Bank does not publish a fixed waiver, so no one can promise you a figure. The offer depends on how old the default is, whether the loan is secured and the proof of hardship you give. Ask for the exact amount and the payment dates in a signed letter before you pay."
   },
   {
     "question": "What is the consequence of failing to participate in ICICI Sama ODR hearings?",
-    "answer": "If you ignore the Sama ODR dashboard alerts, the proceedings will continue without you. The sole arbitrator will issue a one-sided ex-parte award, which the bank can then execute in court to freeze your accounts."
+    "answer": "The case continues without you. The arbitrator can pass an award after hearing only the lender, and ICICI Bank can ask a court to enforce it, which can include attaching bank accounts or part of your salary. Reply in writing even if you cannot pay right now."
   },
   {
     "question": "Can I reach an out-of-court settlement during active ICICI arbitration?",
-    "answer": "Yes, you can. Lenders like ICICI Bank are open to compromise settlements at any stage, even mid-arbitration, to avoid spending time and money on executing judicial decrees."
+    "answer": "Yes, you can propose a settlement at any time before or after the award. ICICI Bank decides whether to accept. Keep replying to the case while you talk, because negotiations do not pause the arbitration."
   },
   {
     "question": "How long does ICICI Bank's ODR arbitration process take to conclude?",
-    "answer": "Most digital arbitrations handled by Sama are resolved within six to nine months, well within the twelve-month legal timeframe specified by Section 29A of the Arbitration Act."
+    "answer": "It varies from case to case. The legal limit under Section 29A is 12 months, counted from when the claim and defence papers are complete, not from the date of the notice. The arbitrator can decide well before that."
   },
   {
     "question": "Under what conditions can I challenge an ICICI arbitral award in court?",
-    "answer": "You can file a court petition under Section 34 within ninety days of receiving the signed award. Common grounds include lack of proper notice or the illegal unilateral appointment of the arbitrator."
+    "answer": "You can apply to the court under Section 34 of the Arbitration Act. The limit is 3 months from the day you receive the signed award, plus up to 30 days if the court accepts your reason for the delay. You also need a separate stay under Section 36 to stop ICICI Bank from enforcing the award in the meantime."
   },
   {
     "question": "Where are the physical seats for ICICI Bank arbitration disputes?",
-    "answer": "Although the entire process takes place virtually, the physical seat or venue of arbitration mentioned in the loan agreement is usually Mumbai or Delhi."
+    "answer": "Online cases are heard by video call. The legal seat is the city named in your loan agreement, and it decides which court handles any challenge, so check the arbitration clause first."
   },
   {
     "question": "Can I be arrested for defaulting on an ICICI personal loan?",
-    "answer": "No, simple default is a civil dispute. Police do not make arrests for unpaid personal loans. However, if your repayment cheque or NACH auto-debit bounces, ICICI can file a criminal case under Section 138 of the Negotiable Instruments Act."
+    "answer": "Not for the missed payment itself, which is a civil dispute. If a cheque bounces, ICICI Bank can file a complaint under Section 138 of the Negotiable Instruments Act. If a NACH auto-debit fails for lack of money, a separate law applies: Section 25 of the Payment and Settlement Systems Act. Do not ignore a demand notice under either law."
   },
   {
     "question": "What is the primary responsibility of an arbitrator in these cases?",
@@ -45,7 +45,7 @@ const iciciFaqs = [
   },
   {
     "question": "Can ICICI Bank freeze my salary or other savings accounts directly?",
-    "answer": "No. Lenders have no direct authority to freeze your accounts at other banks. They must first get an arbitral award, file an execution petition under Section 36 in civil court, and get a formal attachment order."
+    "answer": "ICICI Bank needs an order to freeze an account you hold elsewhere. An arbitrator can pass an interim order during the case under Section 17, and a court can do so under Section 9, so do not assume you are safe until the final award. Money kept with ICICI Bank itself can also be subject to its right of set-off, if your account terms allow it."
   },
   {
     "question": "What evidence is required to negotiate a lower settlement with ICICI?",
@@ -57,15 +57,15 @@ const iciciFaqs = [
   },
   {
     "question": "Does ICICI Bank proceed against co-borrowers or guarantors?",
-    "answer": "Yes. Under Section 128 of the Indian Contract Act, a guarantor's liability is co-extensive with the primary borrower. ICICI Bank can initiate joint arbitration against both."
+    "answer": "It can, if the guarantee or the loan agreement signed by the guarantor has an arbitration clause. Section 128 of the Indian Contract Act makes a guarantor liable to the same extent as the borrower, unless the contract limits it. A guarantor who receives a notice should send a separate reply."
   },
   {
     "question": "Are virtual ODR proceedings legally binding in India?",
-    "answer": "Yes, online dispute resolution processes are valid under the Arbitration Act, 1996, provided both parties are given a fair opportunity to present their case and the arbitrator is appointed legally."
+    "answer": "Yes, an arbitration can be held online. The platform only provides the technology. The appointment of the arbitrator and the hearing must still follow the Arbitration and Conciliation Act, 1996."
   },
   {
     "question": "How can I repair my credit rating after settling my ICICI credit dues?",
-    "answer": "You can restore your CIBIL rating by taking a secured credit card against a fixed deposit. Make regular small transactions and pay the outstanding amount in full monthly to build a positive payment history."
+    "answer": "Pay all your other loans and cards on time, use only a small part of your card limits, and avoid applying for many loans at once. A secured credit card against a fixed deposit can help. How long it takes depends on the rest of your credit history."
   }
 ];
 
@@ -83,7 +83,7 @@ const iciciBreadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "ICICI Bank Dispute Resolution Guide",
+      "name": "ICICI Bank Arbitration",
       "item": "https://www.amalegalsolutions.com/arbitration-for-icici-bank"
     }
   ]
@@ -114,7 +114,7 @@ const iciciArticleSchema = {
     }
   },
   "datePublished": "2026-06-12",
-  "dateModified": "2026-06-12"
+  "dateModified": "2026-12-22"
 };
 
 const iciciFaqSchema = {
@@ -151,32 +151,32 @@ const iciciLegalServiceSchema = {
 const iciciHowToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to Settle ICICI Bank Dispute Resolution",
+  "name": "How to Settle an ICICI Bank Loan Under Arbitration",
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Examine the ODR Notice",
-      "text": "Carefully check the arbitration notice sent via the ODR platform to confirm the outstanding balance and arbitrator details."
+      "name": "Review the ODR Notice",
+      "text": "Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it."
     },
     {
       "@type": "HowToStep",
-      "name": "Draft Impartiality Objections",
-      "text": "File a formal response on the portal challenging any unilateral sole arbitrator selection under Section 12(5)."
+      "name": "Submit Impartiality Objections",
+      "text": "If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out."
     },
     {
       "@type": "HowToStep",
-      "name": "Negotiate OTS Agreement",
-      "text": "Submit a compromise settlement proposal based on financial hardship to the bank's recovery division."
+      "name": "Negotiate the OTS",
+      "text": "Send ICICI Bank a written settlement proposal with proof of financial hardship."
     },
     {
       "@type": "HowToStep",
       "name": "Verify the Settlement Letter",
-      "text": "Check that the settlement letter contains authorized signatures, correct waiver percentages, and clean terms."
+      "text": "Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration."
     },
     {
       "@type": "HowToStep",
-      "name": "Clear Payment and Secure NOC",
-      "text": "Pay the compromise balance, secure a No Dues Certificate, and verify withdrawal of the arbitration case."
+      "name": "Clear the Dues and Secure NOC",
+      "text": "Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn."
     }
   ]
 };
@@ -230,23 +230,24 @@ export default function ICICIArbitrationPage() {
     { id: "sec4", title: "Stopping Intimidating Calls from ICICI Collection Teams" },
     { id: "sec5", title: "Petitions under Section 34 to Set Aside ICICI Awards" },
     { id: "sec6", title: "Rebuilding Credit Score After ICICI Debt Settlement" },
-    { id: "stories", title: "ICICI Dispute Resolution Case Profiles" },
+    { id: "time-limits", title: "Time Limits for Your Reply" },
     { id: "faqs", title: "Common Legal Inquiries" }
   ];
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "ICICI Bank Dispute Resolution", href: "/arbitration-for-icici-bank" }
+    { label: "ICICI Bank Arbitration", href: "/arbitration-for-icici-bank" }
   ];
 
   return (
     <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciBreadcrumbSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciArticleSchema) }} />
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciFaqSchema) }} />
-      <Script id="legalservice-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciLegalServiceSchema) }} />
-      <Script id="howto-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciHowToSchema) }} />
-      <Script id="person-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciPersonSchema) }} />
+      {/* Plain script tags so the JSON-LD is in the server-rendered HTML */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciBreadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciArticleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciFaqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciLegalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciHowToSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(iciciPersonSchema) }} />
 
       <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
         
@@ -258,7 +259,7 @@ export default function ICICIArbitrationPage() {
               Struggling with ICICI Bank Debt Claims and Arbitration Actions?
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Discover your legal choices when served an ICICI Bank virtual dispute notice. Learn to contest biased tribunals, settle credit card or personal loan balances, and stop phone call harassment.
+              Know your legal choices when ICICI Bank sends you an online arbitration notice. Learn how to object to an arbitrator the bank chose alone, how a settlement works and how to deal with recovery calls.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -292,22 +293,19 @@ export default function ICICIArbitrationPage() {
                   
       <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Default Realities of ICICI Bank Credit Lines</h2>
       <p className="mb-4">
-        Unanticipated financial emergencies can cause honest customers to fall behind on their credit card balances or personal loans with ICICI Bank. When repayments are missed, the private banking institution uses digital recovery systems to recoup the capital. Instead of initiating cases in crowded civil courts, ICICI's legal division refers matters to virtual arbitration.
+        A job loss, an illness or a fall in income can leave you behind on an ICICI Bank credit card or personal loan. If the agreement has an arbitration clause, the bank can take the dispute to a private arbitrator instead of a civil court.
       </p>
       <p className="mb-4">
-        Receiving a digital notice of online dispute resolution (ODR) from ICICI Bank can be intimidating, but understanding the system is crucial. Ignoring warnings sent via SMS or email is risky, as it allows the unilaterally appointed arbitrator to pass an ex-parte award. ICICI's recovery cell can then file execution petitions in civil court to attach your salary or freeze savings. Contesting the notice helps you steer the dispute toward an amicable <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
+        The notice may arrive by SMS, email or WhatsApp, often through an online dispute resolution (ODR) platform. If you ignore it, the arbitrator can decide without hearing you, and ICICI Bank can ask a court to enforce the award against your accounts or part of your salary. A timely reply keeps your defence open, and you can still ask for a <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
       </p>
       <p className="mb-4">
-        Our banking defense advocates at AMA Legal Solutions, directed by Advocate Anuj Anand Malik, represent borrowers in ICICI legal matters. We assist clients in drafting legal objections to unilateral arbitrator choices, responding to virtual summonses, and negotiating compromise settlements that protect their credit rating and assets.
+        Our banking lawyers at AMA Legal Solutions, led by Advocate Anuj Anand Malik, represent borrowers in ICICI Bank matters. We draft objections to an arbitrator the bank chose alone, prepare replies to online notices and negotiate settlements.
       </p>
       <p className="mb-4">
-        We ensure that every step of the negotiation is backed by valid legal representation. We draft detailed rejoinders and represent our clients directly before the bank's recovery teams, protecting their financial interests throughout the legal timeline.
+        We check the bank's figures against your statements and tell you plainly what can be argued and what cannot.
       </p>
       <p className="mb-4">
-        Private banks like ICICI maintain structured compromise settlement programs for different buckets of default. Their legal strategies are highly systematic, meaning borrowers must respond with equal discipline and legal clarity to get waivers.
-      </p>
-      <p className="mb-4">
-        By engaging a professional advocate, you can ensure that your financial hardship is presented to ICICI's credit committee in a structured compromise petition, which significantly improves your settlement odds.
+        If you want to settle, your hardship needs proof. We put it into a written proposal, and ICICI Bank decides whether to accept it.
       </p>
     
                 </section>
@@ -319,20 +317,20 @@ export default function ICICIArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Virtual Summons and Sama ODR Protocols</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        ICICI Bank uses online dispute resolution (ODR) portals, primarily Sama, to resolve outstanding loans. Borrowers receive digital summonses containing links to access the case file.
+        On a platform such as Sama, ICICI Bank's claim and your reply sit in one online case file. You receive the link by email or message.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Case Access and Virtual Representation</h3>
       <p className="mb-4 text-gray-700">
-        The Sama platform serves as a virtual case manager where ICICI Bank uploads its statement of claim. Defaulters must submit their response and participate in video hearings. Failing to appear allows the arbitrator to pass an ex-parte arbitral award, allowing ICICI's recovery team to seek court execution to garnish your income. Entering an appearance on the ODR dashboard ensures your defense is heard. If you want general guidance on responding to such notices, read our post <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link> for key details.
+        The bank uploads its statement of claim, you file a reply, and hearings are held by video call. If you do not take part, the arbitrator can go ahead and pass an award. For general guidance on replying, read our post <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        Virtual hearings require structured legal responses. Our lawyers help prepare written statements that detail the reasons for default, ensuring that the ODR panel is aware of your financial status before any decisions are made.
+        Our lawyers help you prepare a written defence that sets out what you dispute, what you have paid and why you fell behind.
       </p>
       <p className="mb-4 text-gray-700">
-        Once the case link is active, borrowers should audit the statement of claim to identify any discrepancies in principal amounts, interest calculations, or fee applications that are common in credit card disputes.
+        Once the link works, check the claim for mistakes in the principal, the interest and the fees. Compare it with your card or loan statements.
       </p>
       <p className="mb-4 text-gray-700">
-        We assist in submitting electronic objections to claim amounts directly on the portal. This slows down the fast-track ODR process, shifting the leverage back to the borrower.
+        File your objection to any wrong amount on the portal and by email, and keep proof of both.
       </p>
     
                 </section>
@@ -342,20 +340,20 @@ export default function ICICIArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Raising Neutrality Objections Against Panel Nominees</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        The unilateral selection of a sole arbitrator by ICICI Bank violates the core principle of neutrality. Under Section 12(5) of the Arbitration Act, any arbitrator nominated solely by the bank is invalid.
+        Check who chose the arbitrator. If ICICI Bank picked the person alone, the appointment is invalid under Section 12(5) of the <a href="https://indiankanoon.org/doc/1306164/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Arbitration Act</a>, unless you agreed to it in writing after the dispute started.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Challenging ICICI Appointees</h3>
       <p className="mb-4 text-gray-700">
-        In *Perkins Eastman Architects DPC v. HSCC (India) Ltd.*, the Supreme Court ruled that an interested party cannot unilaterally nominate the sole arbitrator. This rule applies to ICICI debt cases. We help clients draft and file formal objections on the ODR dashboard to contest these biased appointments, forcing the bank to seek mutual agreement or petition the High Court. Read more about personal loan default defenses at <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link>.
+        The Supreme Court settled this in <em>Perkins Eastman Architects DPC v. HSCC (India) Ltd.</em> (2019): a party with a stake in the case cannot pick the sole arbitrator. In January 2026, <a href="https://api.sci.gov.in/supremecourt/2025/25327/25327_2025_7_1502_67143_Judgement_05-Jan-2026.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Bhadra International</a> added that attending the hearings does not count as agreeing to the arbitrator. If your dispute is about a personal loan, our <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link> page explains the settlement steps.
       </p>
       <p className="mb-4 text-gray-700">
-        By challenging the appointee, we halt the fast-track ODR process, giving you the time and leverage needed to negotiate a compromise. It prevents the bank from rushing an ex-parte award through their own panel.
+        Put your objection in writing, on the portal and by email, within 15 days of finding out who the arbitrator is. If the case goes on regardless, Section 14 lets you ask the court to end the arbitrator's role.
       </p>
       <p className="mb-4 text-gray-700">
-        Under Section 12(5), the arbitrator's direct or indirect connection to the bank's panel is a strong ground for disqualification. We systematically raise these statutory objections on the portal case file.
+        Be realistic about what this achieves. The loan is still due, and the bank can begin a fresh arbitration in the correct way. The objection protects your right to an independent decision, and it matters later if you need to challenge the award.
       </p>
       <p className="mb-4 text-gray-700">
-        Our advocates are well-versed in the latest Delhi and Bombay High Court rulings on arbitrator neutrality, using these precedents to dismantle unilateral nominations.
+        A 2026 case shows the point. In <a href="https://courtkutchehry.com/judgments/ajazul-haque-khan-vs-icici-bank-limited" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Ajazul Haque Khan v ICICI Bank</a> (Bombay High Court, 7 May 2026), an arbitrator from an online platform picked by the bank had frozen a personal loan borrower's accounts. The order was cancelled with both sides' agreement, after ICICI Bank said it would withdraw that arbitration.
       </p>
     
                 </section>
@@ -365,20 +363,20 @@ export default function ICICIArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Securing Compromise Settlement and Interest Reductions</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        A compromise One-Time Settlement (OTS) with ICICI Bank is a practical way to resolve your outstanding liabilities. Once the account is classified as a Non-Performing Asset (NPA), the recovery department is open to compromise deals.
+        In a One-Time Settlement (OTS), ICICI Bank agrees to close the account for less than the full amount due. It is the bank's choice, not a right. It normally comes up only after the loan has been overdue for more than 90 days and is classified as a Non-Performing Asset (NPA).
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Waivers on Interest and Penalties</h3>
       <p className="mb-4 text-gray-700">
-        Borrowers can negotiate waivers of 50% to 75% on accumulated interest and late fees, depending on documented hardships. You must provide salary slips showing pay cuts, employment termination letters, or medical bills to justify the waiver. Our advocates assist clients in presenting their case to ICICI's credit committee to secure signed OTS letters. Check out the translation guide <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link> for Hindi readers, and review our checklist on <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> to verify your letter's validity.
+        Any reduction depends on your case, so treat a promised percentage as a warning sign. Give ICICI Bank proof of what changed: salary slips showing a pay cut, a termination letter, medical bills or business accounts showing a loss. Our Hindi guide <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link> explains the basics, and you can use our <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> checklist to test the letter you receive.
       </p>
       <p className="mb-4 text-gray-700">
-        We guide you through the process of analyzing the terms of the settlement. An authentic OTS letter from ICICI must feature the official seal, signature of the asset manager, and clearly state that the account is resolved.
+        An ICICI Bank settlement letter should be on the bank's letterhead, signed by an authorised officer, and show your account number, the amount and the payment dates.
       </p>
       <p className="mb-4 text-gray-700">
-        Unsecured credit card dues are particularly eligible for OTS compromise waivers. The bank's credit committee evaluates cases individually, taking into account the duration of default and genuine financial distress.
+        Fake settlement calls are common. Confirm the letter with the bank through its official phone number or branch, and never pay into a personal account or a recovery agent's account.
       </p>
       <p className="mb-4 text-gray-700">
-        We draft structured settlement proposals that present your cash flow limitations effectively, allowing us to secure waivers of interest and penalties under the bank's compromise parameters.
+        Make sure the letter also deals with the arbitration, so that the case does not continue after you have paid.
       </p>
     
                 </section>
@@ -388,20 +386,20 @@ export default function ICICIArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Stopping Intimidating Calls from ICICI Collection Teams</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Unethical recovery practices by ICICI collection agents violate the RBI Fair Practices Code. If agents call your reference list, use abusive language, or visit your workplace, you can take action.
+        Agents working for ICICI Bank must follow RBI's rules. They may contact you only between 8 am and 7 pm. They cannot threaten or abuse you, or harass your relatives, references or co-workers.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Filing Nodal Officer Complaints</h3>
       <p className="mb-4 text-gray-700">
-        Defaulters can document call logs and recordings as evidence when filing complaints. You can file a formal complaint with the bank's Principal Nodal Officer or the Banking Ombudsman. Our advocates assist in sending legal cease-and-desist notices to stop harassment. For business loan defaults, read our specific guide at <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
+        Save the call log, the messages and any recording. Write to the bank's grievance or nodal officer first, and go to the RBI Ombudsman if you get no proper answer within 30 days. If the loan is for a business, see <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        Harassment is a direct violation of consumer rights. We help you draft warning letters to collection agencies, which usually leads to a complete stop of third-party recovery calls and visits.
+        From 1 January 2027, <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">updated RBI directions</a> also require banks to record recovery calls and to tell you which agency they have hired before its first visit.
       </p>
       <p className="mb-4 text-gray-700">
-        Under RBI codes, collection representatives cannot contact your employer, friends, or neighbors regarding your personal debt. We file regulatory complaints to protect your privacy.
+        Remember that a harassment complaint and the arbitration run separately. Reply to the arbitration on time even if your complaint is still open.
       </p>
       <p className="mb-4 text-gray-700">
-        Escalating to ICICI's Principal Nodal Officer requires structured evidence. We assist in compile call timestamps and recording transcripts to ensure the bank acts against violating collection partners.
+        If the first reply does not help, escalate to ICICI Bank's Principal Nodal Officer. List the dates, times and numbers of the calls, and attach recordings or screenshots.
       </p>
     
                 </section>
@@ -411,20 +409,20 @@ export default function ICICIArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Petitions under Section 34 to Set Aside ICICI Awards</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        If ICICI Bank has already obtained an ex-parte award, you have 90 days to challenge it by filing a petition under Section 34 of the Arbitration Act in a civil court.
+        An award in favour of ICICI Bank can be challenged under Section 34 of the Arbitration Act within 3 months of the day you receive the signed copy. The court can add up to 30 days if you had a good reason for the delay, and not a day more.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Obtaining an Execution Stay</h3>
       <p className="mb-4 text-gray-700">
-        A Section 34 filing does not automatically pause the award. You must file a separate application under Section 36(3) to secure an interim stay. This stay prevents the bank's lawyers from executing the award to attach your salary or freeze accounts. Our team represents clients in civil courts to secure these stays and prevent asset attachment.
+        The challenge alone does not pause anything. You need a separate application for a stay under Section 36. The court decides the conditions, which can include depositing part of the award amount.
       </p>
       <p className="mb-4 text-gray-700">
-        Without filing for a stay, the award acts as a court decree. The bank can proceed with attachment of properties or garnish your savings accounts, making immediate legal action critical.
+        Until a stay is granted, the bank can go to court to attach accounts and property. The law shields part of a salary, as explained on our <Link href="/bank-arbitration-notice-lawyer-india" className="text-[#D2A02A] hover:underline font-semibold">bank arbitration notice lawyer</Link> page.
       </p>
       <p className="mb-4 text-gray-700">
-        Our advocates draft petitions under Section 34 based on solid legal grounds, such as lack of proper service of ODR notices, and contest the award in civil courts.
+        You can rely on grounds such as missing or improper notice, no real chance to present your case, or an arbitrator chosen by the bank alone.
       </p>
       <p className="mb-4 text-gray-700">
-        Securing a stay under Section 36(3) is the primary target. This stay pauses all execution proceedings, allowing us to negotiate a compromise settlement with the bank's legal panel.
+        The court will not decide the loan dispute afresh. It checks whether the process was fair and lawful, which is why your earlier written objections matter.
       </p>
     
                 </section>
@@ -434,20 +432,17 @@ export default function ICICIArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Rebuilding Credit Score After ICICI Debt Settlement</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Settling a loan with ICICI will result in a 'Settled' status on your CIBIL report, which remains for seven years.
+        A settled ICICI Bank account appears as 'Settled' on your credit report. It shows that you paid less than the full amount, and some lenders will turn you down because of it.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Rebuilding Your Credit Rating</h3>
       <p className="mb-4 text-gray-700">
-        After paying the settled amount and getting a No Dues Certificate, you can rebuild your score by taking a secured credit card against a fixed deposit, making timely repayments, and maintaining a low credit utilization ratio. For credit card settlements, check our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link> and follow our rebuilding checklist at <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
+        Steady repayment on your other accounts matters most. Our guide on <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link> covers the steps, and <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link> explains what changes for card dues.
       </p>
       <p className="mb-4 text-gray-700">
-        Ensuring that ICICI Bank reports the 'Settled' status correctly is the first step. Any delay in reporting will keep your account in active default, continuing to lower your CIBIL rating.
+        Download your credit report after ICICI Bank issues the No Dues Certificate. If the account still shows an amount due, raise a dispute with the credit bureau and send the bank a copy.
       </p>
       <p className="mb-4 text-gray-700">
-        A settled status on CIBIL is far better than an active default, as it indicates the debt has been closed, allowing you to start rebuilding your credit standing.
-      </p>
-      <p className="mb-4 text-gray-700">
-        We guide clients in obtaining their No Dues Certificate and ensuring that the settlement is correctly updated in CIBIL's database.
+        No one can promise a date by which your score will recover. It depends on the rest of your credit history.
       </p>
     
                 </section>
@@ -461,74 +456,44 @@ export default function ICICIArbitrationPage() {
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">1</span>
             <div>
               <h4 className="font-bold text-gray-900">Review the ODR Notice</h4>
-              <p className="text-sm text-gray-600">Review the arbitration reference notice sent via Sama ODR to check the outstanding balance and arbitrator details.</p>
+              <p className="text-sm text-gray-600">Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">2</span>
             <div>
               <h4 className="font-bold text-gray-900">Submit Impartiality Objections</h4>
-              <p className="text-sm text-gray-600">File a written objection on Sama contesting the unilateral arbitrator appointment under Section 12(5).</p>
+              <p className="text-sm text-gray-600">If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">3</span>
             <div>
               <h4 className="font-bold text-gray-900">Negotiate the OTS</h4>
-              <p className="text-sm text-gray-600">Submit a compromise settlement proposal based on financial hardship to ICICI's asset recovery branch.</p>
+              <p className="text-sm text-gray-600">Send ICICI Bank a written settlement proposal with proof of financial hardship.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">4</span>
             <div>
               <h4 className="font-bold text-gray-900">Verify the Settlement Letter</h4>
-              <p className="text-sm text-gray-600">Double-check the settlement letter for authorized signatures, correct waiver percentages, and clean terms.</p>
+              <p className="text-sm text-gray-600">Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">5</span>
             <div>
               <h4 className="font-bold text-gray-900">Clear the Dues and Secure NOC</h4>
-              <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and verify that the bank has withdrawn the arbitration case.</p>
+              <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn.</p>
             </div>
           </li>
         </ol>
       </section>
-    
 
-                {/* Client Success Stories */}
-                <section id="stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">ICICI Dispute Resolution Case Profiles</h2>
-                  
-      <div className="grid md:grid-cols-2 gap-8 mb-12">
-        <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-          <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-          <p className="text-gray-700 italic mb-4 relative z-10">
-            "I was served an online arbitration notice from ICICI Bank via the Sama platform for a personal loan default of 9.5 Lakhs. The arbitrator was nominated unilaterally by the bank. I approached AMA Legal Solutions. Advocate Anuj Anand Malik filed objections on the platform and represented my financial difficulties. The bank agreed to settle the entire debt for a single payment of 3.2 Lakhs, closing the case."
-          </p>
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">A</div>
-            <div>
-              <p className="font-bold text-gray-900">Amit Sharma</p>
-              <p className="text-xs text-gray-500">Noida, Uttar Pradesh</p>
-            </div>
-          </div>
-        </div>
-        <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-          <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-          <p className="text-gray-700 italic mb-4 relative z-10">
-            "ICICI Bank obtained an ex-parte award against me on Sama ODR concerning credit card dues of 6 Lakhs. Their lawyers initiated court execution to attach my bank accounts. AMA Legal Solutions immediately filed a petition under Section 34 of the Arbitration Act and obtained an interim stay. Following this, they negotiated a settlement of 1.8 Lakhs, which I paid to close the account."
-          </p>
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">D</div>
-            <div>
-              <p className="font-bold text-gray-900">Deepa Rao</p>
-              <p className="text-xs text-gray-500">Hyderabad, Telangana</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    
+                {/* Time limits under the Arbitration Act */}
+                <section id="time-limits" className="scroll-mt-32 border-t pt-8">
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Time Limits for an ICICI Bank Arbitration Notice</h2>
+                  <ArbitrationTimeLimits lender="ICICI Bank" />
                 </section>
 
                 {/* FAQs Section */}
@@ -563,7 +528,7 @@ export default function ICICIArbitrationPage() {
                     <h3 className="text-2xl font-bold text-gray-900">Written by Advocate Anuj Anand Malik</h3>
                     <p className="text-sm font-semibold text-gray-600">Founder, AMA Legal Solutions | Banking Law & Loan Settlement Lawyer</p>
                     <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                      Advocate Anuj Anand Malik is a recognized legal consultant and banking lawyer. He has represented thousands of borrowers in debt restructurings, One-Time Settlements (OTS), and arbitration disputes across India. He is a registered advocate with the Bar Council of Delhi, a member of the Indo-American Chamber of Commerce (IACC), and the Mumbai Centre for International Arbitration (MCIA).
+                      Advocate Anuj Anand Malik is a banking lawyer. He represents borrowers in debt restructuring, One-Time Settlements (OTS) and arbitration disputes. He is registered with the Bar Council of Delhi, and is a member of the Indo-American Chamber of Commerce (IACC) and the Mumbai Centre for International Arbitration (MCIA).
                     </p>
                     <div className="flex gap-4">
                       <a href="https://www.linkedin.com/in/iamanujmalik/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:text-[#b88a22] font-semibold text-sm flex items-center">
@@ -595,9 +560,9 @@ export default function ICICIArbitrationPage() {
                 {/* Final CTA Block */}
                 <section className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
                   <div className="relative z-10 space-y-4">
-                    <h2 className="text-2xl md:text-4xl font-bold">Struggling with ICICI Bank Dispute Resolution?</h2>
+                    <h2 className="text-2xl md:text-4xl font-bold">Need help with an ICICI Bank arbitration notice?</h2>
                     <p className="text-sm md:text-lg opacity-90 max-w-2xl mx-auto">
-                      Get professional legal protection against recovery harassment and resolve your outstanding loan under RBI guidelines. Talk to our senior advocates today.
+                      Send us the notice and your loan statement. We will tell you which time limits apply and what your options are.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
                       <Link href="/contact">

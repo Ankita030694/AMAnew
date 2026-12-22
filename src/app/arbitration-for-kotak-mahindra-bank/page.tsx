@@ -1,43 +1,43 @@
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
+import ArbitrationTimeLimits from "@/components/ArbitrationTimeLimits";
 
 // 15 unique FAQs for this bank
 const kotakFaqs = [
   {
     "question": "Can Kotak Mahindra Bank unilaterally appoint a sole arbitrator?",
-    "answer": "No. Section 12(5) of the Arbitration Act, together with Supreme Court rulings in Perkins Eastman, establishes that any sole arbitrator appointed unilaterally by a bank is invalid unless you give written consent after a dispute arises."
+    "answer": "No. A lender with a stake in the result cannot pick the sole arbitrator on its own. The Supreme Court said so in Perkins Eastman (2019) and again in Bhadra International (January 2026). Kotak Mahindra Bank needs your written agreement, given after the dispute has started, or a court must appoint the arbitrator."
   },
   {
     "question": "Why does Kotak Bank freeze 811 digital accounts after default?",
-    "answer": "Banks often use set-off rights or obtain interim orders to freeze savings accounts (like Kotak 811) to compel recovery. These freezes can be legally contested if they violate basic living needs or lack proper judicial warrants."
+    "answer": "Kotak may claim a right of set-off on money you keep with it, if your account terms allow this. An arbitrator can also order a freeze under Section 17 of the Arbitration Act, and a court can under Section 9. Ask the bank in writing for the reason and a copy of any order. If an arbitrator passed it, you can ask for it to be lifted or appeal to the court."
   },
   {
     "question": "Should I ignore a CADRE ODR notice sent by Kotak Bank?",
-    "answer": "No. CADRE is a legitimate ODR platform, and ignoring the case will enable the arbitrator to issue a binding ex-parte award, allowing Kotak to pursue salary attachments in court."
+    "answer": "No. CADRE is one of the platforms used for online arbitration in India. If you ignore the case, the arbitrator can pass an award without hearing you, and Kotak can ask a court to enforce it against your accounts or part of your salary. First confirm with the bank that the notice is genuine."
   },
   {
-    "question": "What is the typical compromise range for Kotak Prime car loans?",
-    "answer": "Vehicle loans are secured. If repossessed, the car is auctioned, and you are chased for the balance. Settlements for the remaining balance typically range between 40% and 60% of the residual outstanding."
+    "question": "What is the typical settlement range for Kotak Prime car loans?",
+    "answer": "There is no fixed range. A car loan is secured, so the car can be repossessed and sold, and you can be asked to pay any balance that remains. Ask for the sale price and the full account statement first, then discuss the remaining amount."
   },
   {
     "question": "How long does Kotak bank's ODR arbitration take?",
-    "answer": "Under Indian law (Section 29A), arbitrations must be decided within 12 months. Most virtual cases through CADRE or Sama are completed in 6 to 9 months."
+    "answer": "It varies from case to case. The legal limit under Section 29A is 12 months, counted from when the claim and defence papers are complete, not from the date of the notice. The arbitrator can decide well before that."
   },
   {
     "question": "Where can I appeal a biased arbitral award from Kotak?",
-    "answer": "You can file a petition under Section 34 in a civil or commercial court within 90 days of receiving the signed award copy."
+    "answer": "You can apply to the court under Section 34 of the Arbitration Act. The limit is 3 months from the day you receive the signed award, plus up to 30 days if the court accepts your reason for the delay. You also need a separate stay under Section 36 to stop Kotak Mahindra Bank from enforcing the award in the meantime."
   },
   {
     "question": "What is the physical seat for Kotak Mahindra Bank disputes?",
-    "answer": "While the hearings are conducted online, the physical seat of arbitration mentioned in the loan agreement is usually Mumbai or Delhi."
+    "answer": "Online cases are heard by video call. The legal seat is the city named in your loan agreement, and it decides which court handles any challenge, so check the arbitration clause first."
   },
   {
     "question": "Will Kotak file a police complaint if I default on an EMI?",
-    "answer": "No, simple default is a civil dispute. Police do not get involved. However, if your NACH auto-debit bounces, the lender can file a case under Section 138 of the Negotiable Instruments Act."
+    "answer": "Not for the missed payment itself, which is a civil dispute. If a cheque bounces, Kotak Mahindra Bank can file a complaint under Section 138 of the Negotiable Instruments Act. If a NACH auto-debit fails for lack of money, a separate law applies: Section 25 of the Payment and Settlement Systems Act. Do not ignore a demand notice under either law."
   },
   {
     "question": "What is the role of the arbitrator in Kotak dispute cases?",
@@ -45,7 +45,7 @@ const kotakFaqs = [
   },
   {
     "question": "Can Kotak Mahindra Bank freeze my bank accounts directly?",
-    "answer": "No. The lender cannot freeze accounts directly. They must first get an arbitral award, file an execution petition under Section 36 in civil court, and obtain a formal attachment order."
+    "answer": "Kotak Mahindra Bank needs an order to freeze an account you hold elsewhere. An arbitrator can pass an interim order during the case under Section 17, and a court can do so under Section 9, so do not assume you are safe until the final award. Money kept with Kotak Mahindra Bank itself can also be subject to its right of set-off, if your account terms allow it."
   },
   {
     "question": "What documents must I show to get a Kotak waiver?",
@@ -57,15 +57,15 @@ const kotakFaqs = [
   },
   {
     "question": "Can Kotak file arbitration against a guarantor?",
-    "answer": "Yes, a guarantor is jointly liable with the principal borrower under Section 128 of the Indian Contract Act. Kotak can initiate joint arbitration against both parties."
+    "answer": "It can, if the guarantee or the loan agreement signed by the guarantor has an arbitration clause. Section 128 of the Indian Contract Act makes a guarantor liable to the same extent as the borrower, unless the contract limits it. A guarantor who receives a notice should send a separate reply."
   },
   {
     "question": "Is the Sama ODR portal legally recognized in India?",
-    "answer": "Yes, online dispute resolution platforms are legal under the Arbitration and Conciliation Act, 1996, provided they comply with principles of natural justice and independent arbitrator appointments."
+    "answer": "Yes, an arbitration can be held online. The platform only provides the technology. The appointment of the arbitrator and the hearing must still follow the Arbitration and Conciliation Act, 1996."
   },
   {
     "question": "How can I improve my CIBIL score after settling with Kotak?",
-    "answer": "Rebuild your credit history by obtaining a secured credit card against a fixed deposit. Make regular small purchases and pay the outstanding amount in full monthly to restore your score over 12 to 24 months."
+    "answer": "Pay all your other loans and cards on time, use only a small part of your card limits, and avoid applying for many loans at once. A secured credit card against a fixed deposit can help. How long it takes depends on the rest of your credit history."
   }
 ];
 
@@ -83,7 +83,7 @@ const kotakBreadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Kotak Mahindra Arbitration Guide",
+      "name": "Kotak Mahindra Bank Arbitration",
       "item": "https://www.amalegalsolutions.com/arbitration-for-kotak-mahindra-bank"
     }
   ]
@@ -114,7 +114,7 @@ const kotakArticleSchema = {
     }
   },
   "datePublished": "2026-06-12",
-  "dateModified": "2026-06-12"
+  "dateModified": "2026-12-22"
 };
 
 const kotakFaqSchema = {
@@ -151,32 +151,32 @@ const kotakLegalServiceSchema = {
 const kotakHowToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to Settle Kotak Mahindra Arbitration",
+  "name": "How to Settle a Kotak Mahindra Bank Loan Under Arbitration",
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Examine the ODR Notice",
-      "text": "Carefully check the arbitration notice sent via the ODR platform to confirm the outstanding balance and arbitrator details."
+      "name": "Review the ODR Notice",
+      "text": "Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it."
     },
     {
       "@type": "HowToStep",
-      "name": "Draft Impartiality Objections",
-      "text": "File a formal response on the portal challenging any unilateral sole arbitrator selection under Section 12(5)."
+      "name": "Submit Impartiality Objections",
+      "text": "If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out."
     },
     {
       "@type": "HowToStep",
-      "name": "Negotiate OTS Agreement",
-      "text": "Submit a compromise settlement proposal based on financial hardship to the bank's recovery division."
+      "name": "Negotiate the OTS",
+      "text": "Send Kotak Mahindra Bank a written settlement proposal with proof of financial hardship."
     },
     {
       "@type": "HowToStep",
       "name": "Verify the Settlement Letter",
-      "text": "Check that the settlement letter contains authorized signatures, correct waiver percentages, and clean terms."
+      "text": "Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration."
     },
     {
       "@type": "HowToStep",
-      "name": "Clear Payment and Secure NOC",
-      "text": "Pay the compromise balance, secure a No Dues Certificate, and verify withdrawal of the arbitration case."
+      "name": "Clear the Dues and Secure NOC",
+      "text": "Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn."
     }
   ]
 };
@@ -230,23 +230,24 @@ export default function KotakArbitrationPage() {
     { id: "sec4", title: "Protections Against Harassment by Kotak Recovery Agents" },
     { id: "sec5", title: "Section 34 Appeals Against Kotak Awards in Commercial Courts" },
     { id: "sec6", title: "Reclaiming CIBIL Score After Kotak OTS Closure" },
-    { id: "stories", title: "Kotak Bank Arbitration Case Records" },
+    { id: "time-limits", title: "Time Limits for Your Reply" },
     { id: "faqs", title: "Frequently Asked Questions" }
   ];
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Kotak Mahindra Arbitration", href: "/arbitration-for-kotak-mahindra-bank" }
+    { label: "Kotak Mahindra Bank Arbitration", href: "/arbitration-for-kotak-mahindra-bank" }
   ];
 
   return (
     <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakBreadcrumbSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakArticleSchema) }} />
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakFaqSchema) }} />
-      <Script id="legalservice-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakLegalServiceSchema) }} />
-      <Script id="howto-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakHowToSchema) }} />
-      <Script id="person-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakPersonSchema) }} />
+      {/* Plain script tags so the JSON-LD is in the server-rendered HTML */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakBreadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakArticleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakFaqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakLegalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakHowToSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kotakPersonSchema) }} />
 
       <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
         
@@ -258,7 +259,7 @@ export default function KotakArbitrationPage() {
               Facing Kotak Mahindra Bank Debt Claims & Arbitration Notices?
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Learn the legal strategies to deal with Kotak loan defaults. Find out how to object to unilateral arbitral panels, resolve credit card or vehicle loan dues, and handle digital ODR steps.
+              Learn your legal options after a Kotak loan default. Find out how to object to an arbitrator the bank chose alone, how credit card and car loan settlements work, and how to handle an online arbitration notice.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -292,22 +293,19 @@ export default function KotakArbitrationPage() {
                   
       <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Account Freeze & Loan Defaults with Kotak Mahindra</h2>
       <p className="mb-4">
-        Defaulters of Kotak personal loans, commercial credits, or Kotak Prime car loans often face rapid legal recovery operations. The private lender utilizes Online Dispute Resolution (ODR) channels to accelerate recoveries, bypass public court delays, and obtain binding arbitral awards.
+        Missed payments on a Kotak personal loan, credit card, business loan or Kotak Prime car loan can lead to an arbitration notice, if your agreement has an arbitration clause. The case may run on an online dispute resolution (ODR) platform instead of in a court.
       </p>
       <p className="mb-4">
-        A common issue for Kotak borrowers is the sudden freezing of their Kotak 811 savings accounts. This is often done under set-off clauses or interim orders. When a default occurs, the recovery branch registers a case on virtual portals. Ignoring notifications sent on WhatsApp or email allows the arbitrator to pass an ex-parte arbitral award. Once passed, Kotak's legal division can file execution petitions in court to freeze salary accounts permanently. Contest the ODR summons proactively to negotiate a <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
+        Some borrowers first notice the problem when their Kotak 811 savings account is blocked. Two different things can cause this. The bank may be using its right of set-off on money kept with it, or an arbitrator or court may have passed an interim order. Ask Kotak in writing which one it is, and ask for a copy of any order. Do not ignore a notice sent by WhatsApp or email, because the arbitrator can decide the case without you. You can still ask for a <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
       </p>
       <p className="mb-4">
-        Our team of legal professionals at AMA Legal Solutions, led by Advocate Anuj Anand Malik, founder of AMA Legal Solutions, protects borrowers dealing with Kotak's legal collection actions. We help clients challenge unilateral arbitrator selections, stop collection agency harassment, and negotiate lump-sum OTS agreements that safeguard their livelihood and future credit access.
+        Our team at AMA Legal Solutions, led by its founder, Advocate Anuj Anand Malik, represents borrowers in disputes with Kotak Mahindra Bank. We help clients object to arbitrators the bank chose alone, respond to account freezes and negotiate settlements.
       </p>
       <p className="mb-4">
-        We specialize in handling complex accounts where multiple loans are linked. Our goal is to ensure that a single settlement closes all active liabilities with the bank, preventing future disputes or sudden freezes on your linked savings accounts.
+        If you have more than one Kotak loan or account, list them all. A settlement covers only the accounts named in the letter, so check that each one is included.
       </p>
       <p className="mb-4">
-        Kotak's asset recovery branch has strict compliance requirements. Negotiating a compromise requires compiling structured evidence to prove financial hardship, which our advocates manage on behalf of clients.
-      </p>
-      <p className="mb-4">
-        Once the compromise is accepted, we ensure that the bank unfreezes any linked accounts, preventing future collections actions from disrupting your savings.
+        If an account is blocked, ask for the settlement letter to say when it will be released.
       </p>
     
                 </section>
@@ -319,20 +317,20 @@ export default function KotakArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Online Dispute Portals: Navigating Sama and CADRE for Kotak</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Kotak Mahindra Bank regularly uses online dispute resolution (ODR) services, specifically Sama and CADRE, to resolve unpaid debt claims. Summon notices are delivered digitally with case dashboard links.
+        Kotak Mahindra Bank cases may run on an online platform such as Sama or CADRE. The notice carries a link to your case file.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Responding on CADRE or Sama</h3>
       <p className="mb-4 text-gray-700">
-        The digital platforms manage case documents and written replies, and facilitate virtual hearings over video calls. Borrowers must submit their formal replies and register their appearance on the platform. Failing to do so allows the arbitrator to pass an ex-parte arbitral award. Participating in virtual dispute resolution ensures your defense is recorded. For general advice on responding, refer to <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
+        The bank uploads its claim, you file a written reply, and hearings are held by video call. If you do not take part, the arbitrator can pass an award without hearing you. For general advice on responding, refer to <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        Navigating portals like CADRE can be challenging due to strict deadlines for filing replies. We help clients compile their financial documentation and submit structured responses to avoid automatic defaults.
+        The dates for filing a reply can be short. We help clients collect their payment records and file a clear written defence in time.
       </p>
       <p className="mb-4 text-gray-700">
-        Virtual platforms handle communication through registered numbers. Borrowers should monitor their dashboard alerts to check for case updates, as missing a filing date allows the panel to close proceedings.
+        Alerts go to your registered phone number and email. If you have changed either, tell the bank in writing so that you do not miss a hearing.
       </p>
       <p className="mb-4 text-gray-700">
-        We represent borrowers in virtual ODR sessions, ensuring that their objections are noted and that the arbitrator records the dispute values accurately.
+        We represent borrowers in online hearings and make sure their objections are recorded.
       </p>
     
                 </section>
@@ -342,20 +340,17 @@ export default function KotakArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Challenging Unilateral Arbitrators Under Section 12(5)</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        The unilateral selection of a sole arbitrator by Kotak Mahindra Bank violates natural justice. Section 12(5) of the Arbitration Act declares such appointments invalid.
+        Check who chose the arbitrator. If Kotak Mahindra Bank picked the person alone, the appointment is invalid under Section 12(5) of the <a href="https://indiankanoon.org/doc/1306164/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Arbitration Act</a>, unless you agreed to it in writing after the dispute started.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Supreme Court Precedents</h3>
       <p className="mb-4 text-gray-700">
-        In *Perkins Eastman Architects DPC v. HSCC (India) Ltd.*, the Supreme Court held that an interested party cannot unilaterally nominate the sole arbitrator. This applies directly to Kotak's collection practices. We assist clients in drafting and filing formal objections on the ODR dashboard to contest these biased appointments, forcing the bank to seek mutual agreement or petition the High Court. Read more about personal loan default defenses at <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link>.
+        The Supreme Court settled this in <em>Perkins Eastman Architects DPC v. HSCC (India) Ltd.</em> (2019): a party with a stake in the case cannot pick the sole arbitrator. In January 2026, <a href="https://api.sci.gov.in/supremecourt/2025/25327/25327_2025_7_1502_67143_Judgement_05-Jan-2026.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Bhadra International</a> added that attending the hearings does not count as agreeing to the arbitrator. If your dispute is about a personal loan, our <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link> page explains the settlement steps.
       </p>
       <p className="mb-4 text-gray-700">
-        Our advocates represent clients in submitting these challenges directly on Sama or CADRE, forcing the bank's legal team to withdraw the unilateral appointment and seek mutual consent.
+        Put your objection in writing, on the portal and by email, within 15 days of finding out who the arbitrator is. If the case goes on regardless, Section 14 lets you ask the court to end the arbitrator's role.
       </p>
       <p className="mb-4 text-gray-700">
-        Raising objections under Section 12(5) is critical; ignoring this step allows the bank to obtain a binding award that is difficult to challenge later.
-      </p>
-      <p className="mb-4 text-gray-700">
-        We ensure that every objection is backed by relevant case law, creating a strong legal barrier that protects you from biased panel decisions.
+        Be realistic about what this achieves. The loan is still due, and the bank can begin a fresh arbitration in the correct way. The objection protects your right to an independent decision, and it matters later if you need to challenge the award.
       </p>
     
                 </section>
@@ -365,20 +360,20 @@ export default function KotakArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Settling Kotak Credit Cards and Kotak Prime Car Loans</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        A compromise One-Time Settlement (OTS) with Kotak Mahindra Bank is a practical way to resolve your outstanding liabilities. Once the account is classified as a Non-Performing Asset (NPA), the recovery department is open to compromise deals.
+        In a One-Time Settlement (OTS), Kotak Mahindra Bank agrees to close the account for less than the full amount due. It is the bank's choice, not a right. It normally comes up only after the loan has been overdue for more than 90 days and is classified as a Non-Performing Asset (NPA).
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Waiver Ranges and Hardship Proofs</h3>
       <p className="mb-4 text-gray-700">
-        Borrowers can negotiate waivers of 50% to 70% on accumulated interest and penalties by proving financial distress. You must provide salary slips showing pay cuts, employment termination letters, or medical bills to justify the waiver. Our advocates assist clients in presenting their case to Kotak's credit committee to secure signed OTS letters. Check out the translation guide <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link> for Hindi readers, and review our checklist on <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> to verify your letter's validity.
+        Any reduction depends on your case, so treat a promised percentage as a warning sign. Give Kotak Mahindra Bank proof of what changed: salary slips showing a pay cut, a termination letter, medical bills or business accounts showing a loss. Our Hindi guide <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link> explains the basics, and you can use our <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> checklist to test the letter you receive.
       </p>
       <p className="mb-4 text-gray-700">
-        For Kotak Prime car loans, if the vehicle has been repossessed, we negotiate settlements on the residual balance after the vehicle's auction, preventing the bank from pursuing you for the remainder.
+        For a Kotak Prime car loan, the car is security for the loan. If it has already been taken and sold, ask for the sale price and the account statement before you discuss the balance.
       </p>
       <p className="mb-4 text-gray-700">
-        A secured loan default like a car loan requires specialized compromise strategies. We represent clients in negotiations with Kotak's asset resolution cells to obtain maximum waivers on residual balances.
+        Before any repossession, check your agreement for the notice period and the procedure. <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">RBI's directions</a> require the agreement to spell out both.
       </p>
       <p className="mb-4 text-gray-700">
-        Our legal consultants verify the authenticity of settlement letters to ensure that the account is closed in full without any remaining hidden liabilities.
+        When you get a settlement letter, confirm it with the bank directly and pay only into the loan account. The letter should also say that the arbitration will be withdrawn.
       </p>
     
                 </section>
@@ -388,20 +383,20 @@ export default function KotakArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Protections Against Harassment by Kotak Recovery Agents</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Aggressive practices by Kotak collection agents violate the RBI Fair Practices Code. If agents call your reference list, use abusive language, or visit your workplace, you can take action.
+        Agents working for Kotak Mahindra Bank must follow RBI's rules. They may contact you only between 8 am and 7 pm. They cannot threaten or abuse you, or harass your relatives, references or co-workers.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Stopping Recovery Harassment</h3>
       <p className="mb-4 text-gray-700">
-        Defaulters can document call logs and recordings as evidence when filing complaints. You can file a formal complaint with the bank's Principal Nodal Officer or the Banking Ombudsman. Our advocates assist in sending legal cease-and-desist notices to stop harassment. For business loan defaults, read our specific guide at <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
+        Save the call log, the messages and any recording. Write to the bank's grievance or nodal officer first, and go to the RBI Ombudsman if you get no proper answer within 30 days. If the loan is for a business, see <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        Sending a formal cease-and-desist notice is highly effective, as it exposes the collection agency to severe penalties from the RBI if they continue calling reference contacts.
+        From 1 January 2027, <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">updated RBI directions</a> also require banks to record recovery calls and to tell you which agency they have hired before its first visit.
       </p>
       <p className="mb-4 text-gray-700">
-        RBI rules explicitly restrict recovery agents from contacting co-workers or references. If you face constant collection calls, our team helps compile the required logs to register a formal complaint with the Banking Ombudsman.
+        Remember that a harassment complaint and the arbitration run separately. Reply to the arbitration on time even if your complaint is still open.
       </p>
       <p className="mb-4 text-gray-700">
-        We handle the legal communication, directing all agency calls to our office, which allows you to focus on your professional and personal life without constant disruptions.
+        If an agent threatens violence or enters your home without permission, report it to the police as well.
       </p>
     
                 </section>
@@ -411,20 +406,20 @@ export default function KotakArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Section 34 Appeals Against Kotak Awards in Commercial Courts</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        If Kotak Mahindra Bank has already obtained an ex-parte award, you have 90 days to challenge it by filing a petition under Section 34 of the Arbitration Act in a civil or commercial court.
+        An award in favour of Kotak Mahindra Bank can be challenged under Section 34 of the Arbitration Act within 3 months of the day you receive the signed copy. The court can add up to 30 days if you had a good reason for the delay, and not a day more.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Obtaining an Execution Stay</h3>
       <p className="mb-4 text-gray-700">
-        A Section 34 filing does not automatically pause the award. You must file a separate application under Section 36(3) to secure an interim stay. This stay prevents the bank's lawyers from executing the award to attach your salary or freeze accounts. Our team represents clients in civil courts to secure these stays and prevent asset attachment.
+        The challenge alone does not pause anything. You need a separate application for a stay under Section 36. The court decides the conditions, which can include depositing part of the award amount.
       </p>
       <p className="mb-4 text-gray-700">
-        Once the stay is granted, it neutralizes the threat of asset attachment, allowing us to reopen negotiations with Kotak's legal recovery team on equal terms.
+        Until a stay is granted, the bank can go to court to attach accounts and property. The law shields part of a salary, as explained on our <Link href="/bank-arbitration-notice-lawyer-india" className="text-[#D2A02A] hover:underline font-semibold">bank arbitration notice lawyer</Link> page.
       </p>
       <p className="mb-4 text-gray-700">
-        Filing under Section 34 must be done within 90 days. We manage the drafting and filing of these petitions in commercial courts, ensuring all grounds are presented effectively.
+        You can rely on grounds such as missing or improper notice, no real chance to present your case, or an arbitrator chosen by the bank alone.
       </p>
       <p className="mb-4 text-gray-700">
-        Our advocates represent you in civil hearings, working to secure stay orders to protect your savings and wages from execution.
+        The court will not decide the loan dispute afresh. It checks whether the process was fair and lawful, which is why your earlier written objections matter.
       </p>
     
                 </section>
@@ -434,20 +429,17 @@ export default function KotakArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Reclaiming CIBIL Score After Kotak OTS Closure</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Settling a loan with Kotak will result in a 'Settled' status on your CIBIL report, which remains for seven years.
+        A settled Kotak Mahindra Bank account appears as 'Settled' on your credit report. It shows that you paid less than the full amount, and some lenders will turn you down because of it.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Rebuilding Your Credit Rating</h3>
       <p className="mb-4 text-gray-700">
-        After paying the settled amount and getting a No Dues Certificate, you can rebuild your score by taking a secured credit card against a fixed deposit, making timely repayments, and maintaining a low credit utilization ratio. For credit card settlements, check our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link> and follow our rebuilding checklist at <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
+        Steady repayment on your other accounts matters most. Our guide on <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link> covers the steps, and <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link> explains what changes for card dues.
       </p>
       <p className="mb-4 text-gray-700">
-        It is vital to check your CIBIL report 45 to 60 days after the settlement to verify that Kotak has updated the status, ensuring your record is not shown as an active default.
+        Download your credit report after Kotak Mahindra Bank issues the No Dues Certificate. If the account still shows an amount due, raise a dispute with the credit bureau and send the bank a copy.
       </p>
       <p className="mb-4 text-gray-700">
-        Using secured cards responsibly is the most effective way to restore creditworthiness. Over 12 to 24 months, consistent repayment history will improve your score.
-      </p>
-      <p className="mb-4 text-gray-700">
-        We help clients verify the final update with credit bureaus, resolving any reporting errors that might keep the account status in active default.
+        No one can promise a date by which your score will recover. It depends on the rest of your credit history.
       </p>
     
                 </section>
@@ -461,74 +453,44 @@ export default function KotakArbitrationPage() {
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">1</span>
             <div>
               <h4 className="font-bold text-gray-900">Review the ODR Notice</h4>
-              <p className="text-sm text-gray-600">Review the arbitration reference notice sent via Sama ODR to check the outstanding balance and arbitrator details.</p>
+              <p className="text-sm text-gray-600">Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">2</span>
             <div>
               <h4 className="font-bold text-gray-900">Submit Impartiality Objections</h4>
-              <p className="text-sm text-gray-600">File a written objection on Sama contesting the unilateral arbitrator appointment under Section 12(5).</p>
+              <p className="text-sm text-gray-600">If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">3</span>
             <div>
               <h4 className="font-bold text-gray-900">Negotiate the OTS</h4>
-              <p className="text-sm text-gray-600">Submit a compromise settlement proposal based on financial hardship to Kotak's asset recovery branch.</p>
+              <p className="text-sm text-gray-600">Send Kotak Mahindra Bank a written settlement proposal with proof of financial hardship.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">4</span>
             <div>
               <h4 className="font-bold text-gray-900">Verify the Settlement Letter</h4>
-              <p className="text-sm text-gray-600">Double-check the settlement letter for authorized signatures, correct waiver percentages, and clean terms.</p>
+              <p className="text-sm text-gray-600">Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">5</span>
             <div>
               <h4 className="font-bold text-gray-900">Clear the Dues and Secure NOC</h4>
-              <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and verify that the bank has withdrawn the arbitration case.</p>
+              <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn.</p>
             </div>
           </li>
         </ol>
       </section>
-    
 
-                {/* Client Success Stories */}
-                <section id="stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Kotak Bank Arbitration Case Records</h2>
-                  
-      <div className="grid md:grid-cols-2 gap-8 mb-12">
-        <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-          <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-          <p className="text-gray-700 italic mb-4 relative z-10">
-            "I was served an online arbitration notice from Kotak Mahindra Bank via the CADRE platform for a personal loan default of 4 Lakhs. The arbitrator was nominated unilaterally by the bank. I approached AMA Legal Solutions. Advocate Anuj Anand Malik filed objections on the platform and represented my financial difficulties. The bank agreed to settle the entire debt for a single payment of 1.3 Lakhs, closing the case."
-          </p>
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">R</div>
-            <div>
-              <p className="font-bold text-gray-900">Rohan Mehta</p>
-              <p className="text-xs text-gray-500">Gurugram, Haryana</p>
-            </div>
-          </div>
-        </div>
-        <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-          <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-          <p className="text-gray-700 italic mb-4 relative z-10">
-            "Kotak Mahindra Bank obtained an ex-parte award against me on Sama ODR concerning credit card dues of 3.5 Lakhs. Their lawyers initiated court execution to attach my bank accounts. AMA Legal Solutions immediately filed a petition under Section 34 of the Arbitration Act and obtained an interim stay. Following this, they negotiated a settlement of 1.1 Lakhs, which I paid to close the account."
-          </p>
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">N</div>
-            <div>
-              <p className="font-bold text-gray-900">Nisha Goyal</p>
-              <p className="text-xs text-gray-500">New Delhi, Delhi</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    
+                {/* Time limits under the Arbitration Act */}
+                <section id="time-limits" className="scroll-mt-32 border-t pt-8">
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Time Limits for a Kotak Mahindra Bank Arbitration Notice</h2>
+                  <ArbitrationTimeLimits lender="Kotak Mahindra Bank" />
                 </section>
 
                 {/* FAQs Section */}
@@ -563,7 +525,7 @@ export default function KotakArbitrationPage() {
                     <h3 className="text-2xl font-bold text-gray-900">Written by Advocate Anuj Anand Malik</h3>
                     <p className="text-sm font-semibold text-gray-600">Founder, AMA Legal Solutions | Banking Law & Loan Settlement Lawyer</p>
                     <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                      Advocate Anuj Anand Malik is a recognized legal consultant and banking lawyer. He has represented thousands of borrowers in debt restructurings, One-Time Settlements (OTS), and arbitration disputes across India. He is a registered advocate with the Bar Council of Delhi, a member of the Indo-American Chamber of Commerce (IACC), and the Mumbai Centre for International Arbitration (MCIA).
+                      Advocate Anuj Anand Malik is a banking lawyer. He represents borrowers in debt restructuring, One-Time Settlements (OTS) and arbitration disputes. He is registered with the Bar Council of Delhi, and is a member of the Indo-American Chamber of Commerce (IACC) and the Mumbai Centre for International Arbitration (MCIA).
                     </p>
                     <div className="flex gap-4">
                       <a href="https://www.linkedin.com/in/iamanujmalik/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:text-[#b88a22] font-semibold text-sm flex items-center">
@@ -595,9 +557,9 @@ export default function KotakArbitrationPage() {
                 {/* Final CTA Block */}
                 <section className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
                   <div className="relative z-10 space-y-4">
-                    <h2 className="text-2xl md:text-4xl font-bold">Struggling with Kotak Mahindra Arbitration?</h2>
+                    <h2 className="text-2xl md:text-4xl font-bold">Need help with a Kotak Mahindra Bank arbitration notice?</h2>
                     <p className="text-sm md:text-lg opacity-90 max-w-2xl mx-auto">
-                      Get professional legal protection against recovery harassment and resolve your outstanding loan under RBI guidelines. Talk to our senior advocates today.
+                      Send us the notice and your loan statement. We will tell you which time limits apply and what your options are.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
                       <Link href="/contact">

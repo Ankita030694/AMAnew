@@ -1,43 +1,43 @@
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
+import ArbitrationTimeLimits from "@/components/ArbitrationTimeLimits";
 
 // 15 unique FAQs for this bank
 const idfcFaqs = [
   {
     "question": "Can IDFC First Bank appoint an arbitrator unilaterally?",
-    "answer": "No. The Supreme Court in Perkins Eastman held that a party with a financial interest in the outcome cannot unilaterally nominate a sole arbitrator. Mutual written consent or a court order is required under Section 12(5)."
+    "answer": "No. IDFC First Bank can suggest an arbitrator, but it cannot impose one. A sole arbitrator chosen by one side alone is invalid under Section 12(5) of the Arbitration Act, as the Supreme Court confirmed in January 2026 in the Bhadra International case. Only a clear written agreement that you sign after the dispute has started can cure this."
   },
   {
     "question": "What waiver ratios can be expected for IDFC consumer loans?",
-    "answer": "IDFC consumer durable loan settlements typically involve a waiver of 50% to 70% on interest and penalty charges, allowing you to settle for the principal balance."
+    "answer": "There is no fixed percentage. IDFC First Bank decides case by case, looking at the type of loan, how long it has been unpaid and your proof of hardship. Be careful with anyone who promises a figure in advance, and get any offer in writing before you pay."
   },
   {
     "question": "What happens if I ignore the IDFC ODR message on WhatsApp?",
-    "answer": "Ignoring ODR notifications allows the arbitrator to pass an ex-parte arbitral award against you. The bank can then file a court execution petition to freeze savings or attach wages."
+    "answer": "If you do not respond, the arbitrator can go ahead without you and pass an award. IDFC First Bank can then ask a court to enforce it against your bank accounts or part of your salary. Staying silent does not count as admitting the debt, but you can lose the chance to file your defence."
   },
   {
     "question": "Can I settle my IDFC loan after the arbitration process starts?",
-    "answer": "Yes. IDFC First Bank regularly negotiates compromise settlements (OTS) mid-arbitration, preferring a quick settlement to prolonged legal processes."
+    "answer": "Yes. You can ask for a One-Time Settlement (OTS) at any stage, including during arbitration, but IDFC First Bank does not have to agree. If it does, get the offer in writing and make sure it says the arbitration will be withdrawn or closed on the agreed terms."
   },
   {
     "question": "How long does IDFC Bank's Sama ODR arbitration take?",
-    "answer": "Virtual arbitrations are fast-track. They usually conclude in six to nine months, within the twelve-month limit specified under Section 29A of the Arbitration Act."
+    "answer": "Section 29A of the Arbitration Act gives the arbitrator 12 months from the date the claim and the defence are complete. Both sides can agree to add up to six months, and after that only a court can extend it. An award can come much sooner, so do not count on having a year."
   },
   {
     "question": "Where can I appeal an ex-parte award issued to IDFC First?",
-    "answer": "You must file an application under Section 34 of the Arbitration Act in a civil court within 90 days from the date you receive the signed copy of the award."
+    "answer": "File an application under Section 34 of the Arbitration Act within 3 months of receiving the signed award. The court can allow up to 30 more days for a good reason, but no longer. Ask for a stay separately under Section 36, because filing the challenge does not stop IDFC First Bank from enforcing the award."
   },
   {
     "question": "What is the physical seat for IDFC First Bank arbitration?",
-    "answer": "While hearings are conducted online, the physical seat of arbitration mentioned in the loan agreement is usually Chennai or Mumbai."
+    "answer": "Look at the arbitration clause in your loan agreement. It names the seat, which decides the court you would go to. Hearings on an online platform are held by video call."
   },
   {
     "question": "Will IDFC First Bank file a police case if I default on an EMI?",
-    "answer": "No, simple default is a civil dispute. Police do not get involved. However, the bank can initiate criminal proceedings under Section 138 of the Negotiable Instruments Act if a repayment cheque or NACH auto-debit bounces."
+    "answer": "No. Being unable to repay a loan is a civil matter, and the police cannot arrest you for it. A bounced payment is different. IDFC First Bank can file a criminal complaint for a bounced cheque under Section 138 of the Negotiable Instruments Act, and for a failed auto-debit under Section 25 of the Payment and Settlement Systems Act."
   },
   {
     "question": "What is the role of the arbitrator in IDFC dispute cases?",
@@ -45,7 +45,7 @@ const idfcFaqs = [
   },
   {
     "question": "Can IDFC First Bank freeze my bank accounts directly?",
-    "answer": "No. The lender cannot freeze accounts directly. They must first get an arbitral award, file an execution petition under Section 36 in civil court, and obtain a formal attachment order."
+    "answer": "Not by itself at another bank. It needs an order, but that order can come before the case ends. The arbitrator can pass one under Section 17 of the Arbitration Act, and a court can under Section 9. After an award, a court can attach your accounts. For money kept with IDFC First Bank itself, it may claim a right of set-off, so check your account terms."
   },
   {
     "question": "What documents must I show to get an IDFC waiver?",
@@ -57,15 +57,15 @@ const idfcFaqs = [
   },
   {
     "question": "Can IDFC First Bank file arbitration against a guarantor?",
-    "answer": "Yes, a guarantor is jointly liable with the principal borrower under Section 128 of the Indian Contract Act. IDFC can initiate joint arbitration against both parties."
+    "answer": "Yes, if the guarantor signed an agreement that has an arbitration clause. Under Section 128 of the Indian Contract Act, a guarantor is liable for as much as the borrower, unless the guarantee says otherwise. IDFC First Bank can then include both in one case."
   },
   {
     "question": "Is the Sama ODR portal legally recognized in India?",
-    "answer": "Yes, online dispute resolution platforms are legal under the Arbitration and Conciliation Act, 1996, provided they comply with principles of natural justice and independent arbitrator appointments."
+    "answer": "Yes. Holding an arbitration online is legal. The arbitrator must still be appointed properly, and both sides must get a fair chance to present their case. Using a platform does not fix an arbitrator who was chosen by the bank alone."
   },
   {
     "question": "How can I improve my CIBIL score after settling with IDFC First?",
-    "answer": "Rebuild your credit history by obtaining a secured credit card against a fixed deposit. Make regular small purchases and pay the outstanding amount in full monthly to restore your score over 12 to 24 months."
+    "answer": "First check that your report shows the settled account correctly. Then pay every remaining EMI and card bill on time and keep card balances low. A small secured credit card against a fixed deposit can help you build a fresh record. There is no fixed time for a score to recover."
   }
 ];
 
@@ -83,7 +83,7 @@ const idfcBreadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "IDFC First Bank Dispute Resolution Guide",
+      "name": "IDFC First Bank Arbitration",
       "item": "https://www.amalegalsolutions.com/arbitration-for-idfc-bank"
     }
   ]
@@ -114,7 +114,7 @@ const idfcArticleSchema = {
     }
   },
   "datePublished": "2026-06-12",
-  "dateModified": "2026-06-12"
+  "dateModified": "2026-12-22"
 };
 
 const idfcFaqSchema = {
@@ -151,32 +151,32 @@ const idfcLegalServiceSchema = {
 const idfcHowToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to Settle IDFC First Bank Dispute Resolution",
+  "name": "How to Settle an IDFC First Bank Loan Under Arbitration",
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Examine the ODR Notice",
-      "text": "Carefully check the arbitration notice sent via the ODR platform to confirm the outstanding balance and arbitrator details."
+      "name": "Review the ODR Notice",
+      "text": "Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it."
     },
     {
       "@type": "HowToStep",
-      "name": "Draft Impartiality Objections",
-      "text": "File a formal response on the portal challenging any unilateral sole arbitrator selection under Section 12(5)."
+      "name": "Submit Impartiality Objections",
+      "text": "If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out."
     },
     {
       "@type": "HowToStep",
-      "name": "Negotiate OTS Agreement",
-      "text": "Submit a compromise settlement proposal based on financial hardship to the bank's recovery division."
+      "name": "Negotiate the OTS",
+      "text": "Send IDFC First Bank a written settlement proposal with proof of financial hardship."
     },
     {
       "@type": "HowToStep",
       "name": "Verify the Settlement Letter",
-      "text": "Check that the settlement letter contains authorized signatures, correct waiver percentages, and clean terms."
+      "text": "Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration."
     },
     {
       "@type": "HowToStep",
-      "name": "Clear Payment and Secure NOC",
-      "text": "Pay the compromise balance, secure a No Dues Certificate, and verify withdrawal of the arbitration case."
+      "name": "Clear the Dues and Secure NOC",
+      "text": "Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn."
     }
   ]
 };
@@ -230,23 +230,24 @@ export default function IDFCArbitrationPage() {
     { id: "sec4", title: "RBI Fair Practice Violations by IDFC Recovery Agents" },
     { id: "sec5", title: "Staying the Execution of IDFC Arbitral Awards in Civil Courts" },
     { id: "sec6", title: "Credit Score Recovery After IDFC First Settlement" },
-    { id: "stories", title: "IDFC First Debt Resolution Success Stories" },
+    { id: "time-limits", title: "Time Limits for Your Reply" },
     { id: "faqs", title: "Frequently Asked Questions" }
   ];
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "IDFC First Bank Dispute Resolution", href: "/arbitration-for-idfc-bank" }
+    { label: "IDFC First Bank Arbitration", href: "/arbitration-for-idfc-bank" }
   ];
 
   return (
     <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcBreadcrumbSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcArticleSchema) }} />
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcFaqSchema) }} />
-      <Script id="legalservice-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcLegalServiceSchema) }} />
-      <Script id="howto-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcHowToSchema) }} />
-      <Script id="person-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcPersonSchema) }} />
+      {/* Plain script tags so the JSON-LD is in the server-rendered HTML */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcBreadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcArticleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcFaqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcLegalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcHowToSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(idfcPersonSchema) }} />
 
       <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
         
@@ -258,7 +259,7 @@ export default function IDFCArbitrationPage() {
               Struggling with IDFC First Bank Debt Claims & Arbitration Notices?
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Discover your legal options when served an IDFC First Bank digital dispute notice. Learn to contest biased tribunals, settle credit card or personal loan balances, and stop phone call harassment.
+              Know your legal options when IDFC First Bank sends you a digital arbitration notice. Learn how to object to an arbitrator the bank chose alone, how a settlement works and how to deal with recovery calls.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -292,22 +293,19 @@ export default function IDFCArbitrationPage() {
                   
       <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Retail Loan Defaults & IDFC First Digital Credits</h2>
       <p className="mb-4">
-        Borrowers of digital micro-finance, instant personal credits, or electronic device EMI programs from IDFC First Bank often face legal actions. IDFC First Bank utilizes Online Dispute Resolution (ODR) platforms for fast recovery. Understanding your rights is essential to navigate these situations.
+        Missed payments on an IDFC First Bank personal loan, credit card, or a loan for a phone or appliance can lead to a digital arbitration notice. The case may run on an online dispute resolution (ODR) platform.
       </p>
       <p className="mb-4">
-        When an IDFC First account becomes delinquent, the recovery cell initiates digital arbitration. This is based on the arbitration clause present in the digital loan agreement. Ignoring ODR warnings on your mobile can result in an ex-parte award. This allows the bank to approach commercial courts to attach savings accounts or wages. Contesting the ODR notice puts you in a position to negotiate a compromise <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
+        The bank relies on the arbitration clause in the loan agreement you accepted, often on your phone. If you ignore the notice, the arbitrator can pass an award without hearing you. The bank can then ask a court to attach your savings or part of your salary. Replying to the notice keeps your defence open, and you can still ask for a <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
       </p>
       <p className="mb-4">
-        Our team of experienced banking lawyers, led by Advocate Anuj Anand Malik, founder of AMA Legal Solutions, protects borrowers dealing with IDFC First's legal collection actions. We help clients challenge unilateral arbitrator selections, stop collection agency harassment, and negotiate lump-sum OTS agreements that safeguard their livelihood and future credit access.
+        Our banking lawyers, led by Advocate Anuj Anand Malik, founder of AMA Legal Solutions, represent borrowers in IDFC First Bank disputes. We help clients object to arbitrators the bank chose alone, reply to online notices and negotiate settlements.
       </p>
       <p className="mb-4">
-        We specialize in digital dispute resolution. Our advocates have represented borrowers in thousands of digital loan defaults, ensuring that lenders comply with strict regulatory guidelines and do not engage in unauthorized collection practices.
+        Many borrowers never saw the arbitration clause because the agreement was signed digitally. Ask the bank for a copy of your signed agreement and read that clause first.
       </p>
       <p className="mb-4">
-        IDFC First's focus on technology makes their legal division highly efficient. Once an account transitions to default, notices are dispatched via automated channels. Knowing how to interface with their recovery department is essential to stop escalations.
-      </p>
-      <p className="mb-4">
-        We assist in submitting compromise proposals to the bank's retail settlement divisions, ensuring that bounce charges and interest penals are written off under compromise parameters.
+        If you want to settle, we help you send the bank a written proposal with proof of hardship. The bank decides whether to accept it.
       </p>
     
                 </section>
@@ -319,20 +317,20 @@ export default function IDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Electronic Summons: Accessing IDFC Case File on Sama</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        IDFC First Bank uses Online Dispute Resolution (ODR) services, primarily Sama, to adjudicate default claims. Borrowers receive digital summonses containing links to access the online dashboards.
+        IDFC First Bank cases on an online platform such as Sama run through a website. You receive a link to your case file by message or email.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Case Access and Navigation</h3>
       <p className="mb-4 text-gray-700">
-        The Sama portal manages everything: submitting claims, filing replies, and conducting virtual hearings over video calls. Borrowers must enter an appearance on the platform to present their financial defense. Failing to do so allows the arbitrator to pass an ex-parte arbitral award. Participating in virtual dispute resolution ensures your defense is recorded. To learn more about general responses to ODR notices, you can read our guide <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
+        The bank files its claim there, you file your reply, and hearings are held by video call. If you do not take part, the arbitrator can decide without you. To learn more about replying, you can read our guide <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        Once the link is clicked, the dashboard displays the bank's claims. Submitting a formal reply on the Sama portal is critical to challenge any exaggerations of outstanding dues.
+        Open the claim and check every figure against your own payment records. Say in your reply exactly which amounts you dispute.
       </p>
       <p className="mb-4 text-gray-700">
-        The platform tracks all actions. Missing a video conference date allows the arbitrator to close pleadings and issue a final award. Borrowers must verify that their submissions are officially recorded.
+        Check after uploading that your reply shows in the case file, and note the date of every video hearing.
       </p>
       <p className="mb-4 text-gray-700">
-        We help clients draft detailed replies, submit them on the Sama platform, and represent them in hearings to present their hardship case before the ODR panel.
+        We help clients draft the reply and represent them in the hearings.
       </p>
     
                 </section>
@@ -342,20 +340,17 @@ export default function IDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Contesting Independent Nominee Appointments by IDFC First</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Under Section 12(5) of the Arbitration Act, the unilateral appointment of a sole arbitrator by IDFC First Bank is invalid. The Supreme Court in the Perkins Eastman judgment established that an interested party cannot unilaterally select an arbitrator.
+        Under Section 12(5) of the <a href="https://indiankanoon.org/doc/1306164/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Arbitration Act</a>, a sole arbitrator chosen by IDFC First Bank alone is invalid. The only exception is a clear written agreement that you sign after the dispute has started. The clause in your original loan agreement is not enough.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">The Perkins Precedent</h3>
       <p className="mb-4 text-gray-700">
-        The Supreme Court has made it clear that any individual who has a financial interest in the dispute outcome cannot unilaterally select the judge. Because IDFC First is the claimant, their sole nomination of an arbitrator is invalid under Section 12(5). Filing a formal challenge on the portal stalls the proceedings and protects you. For personal loans, you can find more strategies at <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link>.
+        In <em>Perkins Eastman Architects DPC v. HSCC (India) Ltd.</em> (2019), the Supreme Court held that a person with an interest in the result cannot choose the sole arbitrator. In <a href="https://api.sci.gov.in/supremecourt/2025/25327/25327_2025_7_1502_67143_Judgement_05-Jan-2026.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Bhadra International</a> (5 January 2026), it held that such an appointment is invalid from the start, and that taking part in the hearings does not cure it. For the settlement side of an unsecured loan, see <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        By challenging the nominee on the Sama portal, we force the bank's recovery lawyers to either seek mutual agreement or file an application in court, giving us valuable time to negotiate a settlement.
+        Raise the objection in writing within 15 days of learning who the arbitrator is. Send it to the bank and to the arbitrator, and keep proof of sending. If the arbitrator continues anyway, you can apply to the court under Section 14 to end the appointment.
       </p>
       <p className="mb-4 text-gray-700">
-        This objection is a statutory right. Raising the neutrality issue creates a legal block, preventing the bank from obtaining a quick, unchecked award from their internal panel.
-      </p>
-      <p className="mb-4 text-gray-700">
-        Our advocates compile these neutrality challenges based on established high court rulings, creating a strong record for any future civil court appeals.
+        An objection does not cancel the debt, and it does not stop the case automatically. The bank can start again with a properly appointed arbitrator. What it gives you is a fair hearing, and a ground to challenge an award passed by the wrong person.
       </p>
     
                 </section>
@@ -365,20 +360,20 @@ export default function IDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">One-Time Settlement (OTS) for IDFC Consumer Durable Loans</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        A compromise One-Time Settlement (OTS) with IDFC First Bank is a practical way to resolve your outstanding liabilities. Once the account is classified as a Non-Performing Asset (NPA), the recovery department is open to compromise deals.
+        A One-Time Settlement (OTS) closes the account for an agreed amount that is lower than the total due. Banks usually consider it once the account is a Non-Performing Asset (NPA), which means a payment has been overdue for more than 90 days. IDFC First Bank decides whether to offer one.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Submitting Hardship Evidence</h3>
       <p className="mb-4 text-gray-700">
-        Borrowers can negotiate waivers of 50% to 70% on accumulated interest and penalties by proving financial distress. You must provide salary slips showing pay cuts, employment termination letters, or medical bills to justify the waiver. Our advocates assist clients in presenting their case to IDFC's credit committee to secure signed OTS letters. Check out the translation guide <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link> for Hindi readers, and review our checklist on <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> to verify your letter's validity.
+        There is no fixed waiver percentage, and no one can promise you one. IDFC First Bank looks at how long the loan has been unpaid, whether it is secured and the proof you give, such as salary slips showing a pay cut, a termination letter or medical bills. Hindi readers can start with <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link>, and our checklist on the <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> shows what a valid letter must say.
       </p>
       <p className="mb-4 text-gray-700">
-        Settlements of consumer loans or electronic durables usually involve paying off only the principal balance, with the bank writing off all accumulated late fees and auto-debit bounce penalties.
+        On small loans, late fees and bounce charges can be large compared with the loan itself. Ask for a breakup of the claim and dispute any charge that is not in your agreement.
       </p>
       <p className="mb-4 text-gray-700">
-        Once the OTS value is agreed, verify the settlement letter. Fake recovery calls are common, so direct verification with the bank's recovery division is necessary.
+        Do not pay on the strength of a phone call or a WhatsApp message. Wait for a signed settlement letter, confirm it with the bank directly, and pay only into your own loan or card account.
       </p>
       <p className="mb-4 text-gray-700">
-        We assist clients in structuring these compromise agreements, ensuring the waiver percentages are correct and that the settlement is executed in writing.
+        Ask for the letter to cover the arbitration too. It should say that the case will be withdrawn once you pay.
       </p>
     
                 </section>
@@ -388,20 +383,20 @@ export default function IDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">RBI Fair Practice Violations by IDFC Recovery Agents</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Aggressive practices by IDFC collection agents violate the RBI Fair Practices Code. If agents call your reference list, use abusive language, or visit your workplace, you can take action.
+        RBI rules bar recovery agents from using threats or abusive language, and from harassing you, your relatives, your references or your co-workers. They may call or visit only between 8 am and 7 pm. This applies to agents working for IDFC First Bank.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Stopping Recovery Harassment</h3>
       <p className="mb-4 text-gray-700">
-        Defaulters can document call logs and recordings as evidence when filing complaints. You can file a formal complaint with the bank's Principal Nodal Officer or the Banking Ombudsman. Our advocates assist in sending legal cease-and-desist notices to stop harassment. For business loan defaults, read our specific guide at <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
+        Keep call logs, messages and recordings. Complain to the bank in writing first. If it does not resolve the complaint within 30 days, you can go to the RBI Ombudsman. For business loan defaults, read our guide on <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        Under RBI guidelines, agents cannot call reference lists or contacts not listed in the loan agreement. We assist in filing formal complaints to hold collection agencies accountable.
+        <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Updated RBI directions</a> take effect on 1 January 2027. They keep the 8 am to 7 pm limit and require banks to record recovery calls.
       </p>
       <p className="mb-4 text-gray-700">
-        RBI rules explicitly restrict recovery agents from contacting co-workers or references. If you face constant collection calls, our team helps compile the required logs to register a formal complaint with the Banking Ombudsman.
+        A complaint about agents is separate from the debt. It can stop the behaviour, but it does not reduce what you owe or pause the arbitration.
       </p>
       <p className="mb-4 text-gray-700">
-        We handle the legal communication, directing all agency calls to our office, which allows you to focus on your professional and personal life without constant disruptions.
+        We can write to the bank and handle the complaint for you. The bank may still contact you about the loan.
       </p>
     
                 </section>
@@ -411,20 +406,20 @@ export default function IDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Staying the Execution of IDFC Arbitral Awards in Civil Courts</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        If IDFC First has already obtained an ex-parte award, you have 90 days to challenge it by filing a petition under Section 34 of the Arbitration Act in a civil court.
+        If IDFC First Bank already has an award against you, you have 3 months from receiving the signed copy to challenge it under Section 34 of the Arbitration Act. The court can allow up to 30 more days for a good reason. After that, it cannot accept the challenge.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Obtaining an Execution Stay</h3>
       <p className="mb-4 text-gray-700">
-        A Section 34 filing does not automatically pause the award. You must file a separate application under Section 36(3) to secure an interim stay. This stay prevents the bank's lawyers from executing the award to attach your salary or freeze accounts. Our team represents clients in civil courts to secure these stays and prevent asset attachment.
+        Filing the challenge does not stop the bank from enforcing the award. You must ask for a stay separately under Section 36, and the court can ask you to deposit money or give security before it grants one.
       </p>
       <p className="mb-4 text-gray-700">
-        Without a stay, the ex-parte award holds the same weight as a civil court decree. The bank's panel lawyers will file execution petitions to attach your bank accounts immediately.
+        Without a stay, the bank can ask a court to attach your bank accounts or other property. Part of your salary is protected by law. Our <Link href="/bank-arbitration-notice-lawyer-india" className="text-[#D2A02A] hover:underline font-semibold">bank arbitration notice lawyer</Link> page explains how much.
       </p>
       <p className="mb-4 text-gray-700">
-        We represent borrowers in civil courts to obtain these stays, protecting wages and savings accounts from being frozen.
+        Common grounds are that you never received proper notice, that you could not present your case, or that the bank alone chose the arbitrator.
       </p>
       <p className="mb-4 text-gray-700">
-        Once the stay is granted, it neutralizes the threat of asset attachment, allowing us to reopen negotiations with IDFC First's legal recovery team on equal terms.
+        The court looks at how the award was made. It does not hear the whole loan dispute again, so do not wait for this stage to raise your defence.
       </p>
     
                 </section>
@@ -434,20 +429,17 @@ export default function IDFCArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Credit Score Recovery After IDFC First Settlement</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Settling a loan with IDFC First will result in a 'Settled' status on your CIBIL report, which remains for seven years.
+        After a settlement, IDFC First Bank reports the account as 'Settled', not 'Closed'. Lenders read this as a loan that was not repaid in full, so new credit can be harder to get while it is on your report.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Credit Score Recovery</h3>
       <p className="mb-4 text-gray-700">
-        After paying the settled amount and getting a No Dues Certificate, you can rebuild your score by taking a secured credit card against a fixed deposit, making timely repayments, and maintaining a low credit utilization ratio. For credit card settlements, check our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link> and follow our rebuilding checklist at <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
+        Pay every other EMI and card bill on time and keep card balances low. A small secured credit card against a fixed deposit can help you build a fresh record. For card dues, see our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link>, and follow the checklist in <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        Once settled, verify that the bank updates the status of the loan in CIBIL within 45 days. This ensures that the account is marked as settled rather than remaining in active default.
+        Check your credit report a month or two after the final payment. If IDFC First Bank has not updated it, write to the bank and to the credit bureau, and attach your No Dues Certificate.
       </p>
       <p className="mb-4 text-gray-700">
-        A settled status on CIBIL is far better than an active default, as it indicates the debt has been closed, allowing you to start rebuilding your credit standing.
-      </p>
-      <p className="mb-4 text-gray-700">
-        Using secured cards responsibly is the most effective way to restore creditworthiness. Over 12 to 24 months, consistent repayment history will improve your score.
+        There is no fixed timeline for a score to recover. It depends on your other accounts and on how you repay from here.
       </p>
     
                 </section>
@@ -461,74 +453,44 @@ export default function IDFCArbitrationPage() {
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">1</span>
             <div>
               <h4 className="font-bold text-gray-900">Review the ODR Notice</h4>
-              <p className="text-sm text-gray-600">Review the arbitration reference notice sent via Sama ODR to check the outstanding balance and arbitrator details.</p>
+              <p className="text-sm text-gray-600">Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">2</span>
             <div>
               <h4 className="font-bold text-gray-900">Submit Impartiality Objections</h4>
-              <p className="text-sm text-gray-600">File a written objection on Sama contesting the unilateral arbitrator appointment under Section 12(5).</p>
+              <p className="text-sm text-gray-600">If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">3</span>
             <div>
               <h4 className="font-bold text-gray-900">Negotiate the OTS</h4>
-              <p className="text-sm text-gray-600">Submit a compromise settlement proposal based on financial hardship to IDFC First's asset recovery branch.</p>
+              <p className="text-sm text-gray-600">Send IDFC First Bank a written settlement proposal with proof of financial hardship.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">4</span>
             <div>
               <h4 className="font-bold text-gray-900">Verify the Settlement Letter</h4>
-              <p className="text-sm text-gray-600">Double-check the settlement letter for authorized signatures, correct waiver percentages, and clean terms.</p>
+              <p className="text-sm text-gray-600">Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">5</span>
             <div>
               <h4 className="font-bold text-gray-900">Clear the Dues and Secure NOC</h4>
-              <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and verify that the bank has withdrawn the arbitration case.</p>
+              <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn.</p>
             </div>
           </li>
         </ol>
       </section>
-    
 
-                {/* Client Success Stories */}
-                <section id="stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">IDFC First Debt Resolution Success Stories</h2>
-                  
-      <div className="grid md:grid-cols-2 gap-8 mb-12">
-        <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-          <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-          <p className="text-gray-700 italic mb-4 relative z-10">
-            "I was served an online arbitration notice from IDFC First Bank via the Sama platform for a consumer durable loan default of 4.5 Lakhs. The arbitrator was nominated unilaterally by the bank. I approached AMA Legal Solutions. Advocate Anuj Anand Malik filed objections on the platform and represented my financial difficulties. The bank agreed to settle the entire debt for a single payment of 1.4 Lakhs, closing the case."
-          </p>
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">V</div>
-            <div>
-              <p className="font-bold text-gray-900">Vikram Kulkarni</p>
-              <p className="text-xs text-gray-500">Pune, Maharashtra</p>
-            </div>
-          </div>
-        </div>
-        <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-          <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-          <p className="text-gray-700 italic mb-4 relative z-10">
-            "IDFC First Bank obtained an ex-parte award against me on Sama ODR concerning credit card dues of 3 Lakhs. Their lawyers initiated court execution to attach my bank accounts. AMA Legal Solutions immediately filed a petition under Section 34 of the Arbitration Act and obtained an interim stay. Following this, they negotiated a settlement of 95,000, which I paid to close the account."
-          </p>
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">P</div>
-            <div>
-              <p className="font-bold text-gray-900">Pooja Hegde</p>
-              <p className="text-xs text-gray-500">Hyderabad, Telangana</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    
+                {/* Time limits under the Arbitration Act */}
+                <section id="time-limits" className="scroll-mt-32 border-t pt-8">
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Time Limits for an IDFC First Bank Arbitration Notice</h2>
+                  <ArbitrationTimeLimits lender="IDFC First Bank" />
                 </section>
 
                 {/* FAQs Section */}
@@ -563,7 +525,7 @@ export default function IDFCArbitrationPage() {
                     <h3 className="text-2xl font-bold text-gray-900">Written by Advocate Anuj Anand Malik</h3>
                     <p className="text-sm font-semibold text-gray-600">Founder, AMA Legal Solutions | Banking Law & Loan Settlement Lawyer</p>
                     <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                      Advocate Anuj Anand Malik is a recognized legal consultant and banking lawyer. He has represented thousands of borrowers in debt restructurings, One-Time Settlements (OTS), and arbitration disputes across India. He is a registered advocate with the Bar Council of Delhi, a member of the Indo-American Chamber of Commerce (IACC), and the Mumbai Centre for International Arbitration (MCIA).
+                      Advocate Anuj Anand Malik is a banking lawyer. He represents borrowers in debt restructuring, One-Time Settlements (OTS) and arbitration disputes. He is registered with the Bar Council of Delhi, and is a member of the Indo-American Chamber of Commerce (IACC) and the Mumbai Centre for International Arbitration (MCIA).
                     </p>
                     <div className="flex gap-4">
                       <a href="https://www.linkedin.com/in/iamanujmalik/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:text-[#b88a22] font-semibold text-sm flex items-center">
@@ -595,9 +557,9 @@ export default function IDFCArbitrationPage() {
                 {/* Final CTA Block */}
                 <section className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
                   <div className="relative z-10 space-y-4">
-                    <h2 className="text-2xl md:text-4xl font-bold">Struggling with IDFC First Bank Dispute Resolution?</h2>
+                    <h2 className="text-2xl md:text-4xl font-bold">Need help with an IDFC First Bank arbitration notice?</h2>
                     <p className="text-sm md:text-lg opacity-90 max-w-2xl mx-auto">
-                      Get professional legal protection against recovery harassment and resolve your outstanding loan under RBI guidelines. Talk to our senior advocates today.
+                      Send us the notice and your loan statement. We will tell you which time limits apply and what your options are.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
                       <Link href="/contact">

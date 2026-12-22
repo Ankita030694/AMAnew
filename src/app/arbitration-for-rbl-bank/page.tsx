@@ -1,71 +1,71 @@
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
+import ArbitrationTimeLimits from "@/components/ArbitrationTimeLimits";
 
-// 15 FAQs with answers between 40-60 words, starting directly with the answer
+// 15 FAQs, used for the page and the schema
 const faqs = [
   {
     question: "Can RBL Bank appoint an arbitrator unilaterally?",
-    answer: "No, RBL Bank cannot unilaterally appoint an arbitrator. The Supreme Court of India in the Perkins Eastman ruling established that sole arbitrator appointments by interested parties are invalid under Section 12(5) of the Arbitration Act, requiring the mutual written consent of both parties to proceed."
+    answer: "No. A sole arbitrator picked by RBL Bank alone is invalid under Section 12(5) of the Arbitration Act. The Supreme Court confirmed this in January 2026 in the Bhadra International case. The bank needs your clear written agreement, given after the dispute has started, or a court must make the appointment."
   },
   {
     question: "What is the average settlement percentage for RBL loans?",
-    answer: "The average settlement percentage for RBL loans ranges between thirty and fifty percent of the total outstanding dues. The final waiver depends on your documented financial hardship, the type of loan account (secured or unsecured), and the strategic negotiation skills of your legal counsel."
+    answer: "There is no fixed percentage, and no one can promise you a figure. RBL Bank decides each case by looking at the type of loan, how long it has been unpaid and your proof of hardship. Get any offer in writing before you pay."
   },
   {
     question: "Can I ignore an RBL Bank arbitration notice?",
-    answer: "No, you should never ignore an RBL Bank arbitration notice. If you ignore it, the arbitrator will conduct ex-parte proceedings and pass a binding arbitral award against you, which the lender will execute in a civil court to attach your properties, bank accounts, or salary."
+    answer: "It is not safe to. The arbitrator can continue without you and pass an award on the bank's papers alone. RBL Bank can then ask a court to enforce it against your bank accounts, property or part of your salary. Your silence is not an admission of the debt, but you can lose the right to file a defence."
   },
   {
     question: "Does RBL Bank settle loans during active arbitration?",
-    answer: "Yes, RBL Bank settles outstanding loans during active arbitration. The bank's recovery committee prefers a compromise One-Time Settlement (OTS) over prolonged, expensive litigation to recover a portion of the bad debt quickly, provided you submit genuine, documented proof of financial hardship."
+    answer: "It can. You may propose a One-Time Settlement (OTS) at any stage, and RBL Bank decides whether to accept. Keep replying to the case while you talk, because negotiations do not pause it. Ask for a signed letter that says the arbitration will be withdrawn."
   },
   {
     question: "How long does the RBL arbitration process take?",
-    answer: "The RBL arbitration process generally takes six to twelve months to conclude. Under Section 29A of the Arbitration and Conciliation Act, the arbitral tribunal is legally mandated to pass the final arbitral award within twelve months from the date the pleadings are completed."
+    answer: "The arbitrator has 12 months from the date the claim and the defence are complete, under Section 29A of the Arbitration Act. Both sides can agree to add up to six months. After that, only a court can extend the time. An award can also come much earlier."
   },
   {
     question: "Can I appeal against an RBL arbitral award?",
-    answer: "Yes, you can challenge an RBL arbitral award by filing a petition under Section 34 of the Arbitration Act. You must file this set-aside application in a commercial or civil court within ninety days of receiving the signed arbitral award from the arbitrator."
+    answer: "There is no ordinary appeal, but you can ask a court to set the award aside under Section 34 of the Arbitration Act. Apply within 3 months of receiving the signed award. The court can allow up to 30 more days for a good reason. Ask separately for a stay, because the challenge alone does not stop enforcement."
   },
   {
     question: "Where do RBL Bank arbitration hearings take place?",
-    answer: "RBL Bank arbitration hearings typically take place virtually via digital ODR platforms like Sama. The physical seat or venue of arbitration is usually specified in your original loan agreement, which is commonly Mumbai, New Delhi, or Bangalore, depending on your location."
+    answer: "Check the arbitration clause in your loan agreement. It names the seat, which decides the court you would go to. If the case is on an online platform, hearings are held by video call. If a physical hearing is fixed far away, ask in writing for a video hearing."
   },
   {
     question: "Is an RBL credit card settlement possible after arbitration?",
-    answer: "Yes, an RBL credit card settlement is possible even after arbitration has started. Because credit card debt is entirely unsecured consumer credit, the bank's recovery team is highly open to compromise negotiations to recover a lump sum rather than pursuing expensive execution litigation."
+    answer: "Yes, if the bank agrees. Put your proposal in writing with proof of hardship, and keep replying to the case until you have an answer. Make sure the settlement letter covers the arbitration as well as the card account."
   },
   {
     question: "What is the role of an arbitrator in RBL disputes?",
-    answer: "The role of an arbitrator in RBL disputes is to act as an independent, neutral adjudicator who evaluates arguments and evidence submitted by both parties. The arbitrator then passes a legally binding decision, known as an arbitral award, to resolve the debt conflict."
+    answer: "The arbitrator is an independent person who reads the papers from both sides, hears them and decides the claim. The decision is called an award. It is binding, and a court can enforce it once the time to challenge it has passed."
   },
   {
     question: "Will RBL Bank file a criminal case for loan default?",
-    answer: "No, RBL Bank cannot file a criminal case for simple loan default as debt default is a civil matter. Lenders can only file criminal charges under Section 138 of the Negotiable Instruments Act if your repayment cheques or NACH auto-debits bounce."
+    answer: "Not for the missed payment itself, which is a civil matter. If a cheque bounces, the bank can file a criminal complaint under Section 138 of the Negotiable Instruments Act. For a failed auto-debit, the law is Section 25 of the Payment and Settlement Systems Act. Reply to any demand notice you get under either law."
   },
   {
     question: "Can RBL Bank attach my salary after arbitration?",
-    answer: "Yes, RBL Bank can attach your salary after obtaining a final arbitral award, but only by filing an execution petition under Section 36 in a civil court. The court must issue a formal execution order to your employer before any attachment becomes active."
+    answer: "Only through a court. After an award, RBL Bank can apply for enforcement, and the court can order your employer to deduct part of your salary. The first ₹1,000 and two-thirds of the rest are protected by law. The bank cannot give this order to your employer itself."
   },
   {
     question: "What documents do I need to settle an RBL loan?",
-    answer: "You need financial hardship documents to settle an RBL loan, including a job termination letter, medical bills, salary slips showing pay cuts, or bank statements showing low balances. These documents verify your genuine inability to repay the full outstanding amount to the bank."
+    answer: "Collect papers that show why you cannot pay in full. These can be a job termination letter, salary slips that show a pay cut, medical bills, bank statements or accounts that show a business loss. Send copies with your proposal and keep the originals."
   },
   {
     question: "Does an RBL settlement letter mention the waiver?",
-    answer: "Yes, the official RBL settlement letter explicitly details the total waived amount and the final compromise sum. You must verify that the letter is issued on official bank letterhead and contains the signature of an authorized manager before you make any payment."
+    answer: "It should. Check that the letter gives the total due, the amount you will pay, the payment dates and the balance being waived. It should be on the bank's letterhead and signed by an authorised officer. Confirm it with the bank directly before you pay."
   },
   {
     question: "Can a guarantor be sued in RBL arbitration?",
-    answer: "Yes, RBL can initiate arbitration against the guarantor and primary borrower simultaneously. Since the guarantor's liability is co-extensive with the borrower’s under Section 128 of the Indian Contract Act, they are equally responsible for clearing the outstanding loan dues."
+    answer: "Yes, if the guarantor signed an agreement that has an arbitration clause. Under Section 128 of the Indian Contract Act, a guarantor is liable to the same extent as the borrower unless the contract says otherwise. A guarantor who gets a notice should send a separate reply."
   },
   {
     question: "How can I improve my CIBIL score after RBL settlement?",
-    answer: "You can improve your CIBIL score after RBL settlement by obtaining a secured credit card against a fixed deposit. Make small purchases and pay the monthly bill in full on time to rebuild your credit rating within twelve to twenty-four months."
+    answer: "Check first that your report shows the account correctly. Then pay every other EMI and card bill on time and use only a small part of your card limit. A small secured card against a fixed deposit can help. There is no fixed time for a score to recover."
   }
 ];
 
@@ -93,7 +93,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "RBL Bank Arbitration: Loan Settlement Legal Guide",
-  "description": "Facing RBL Bank arbitration? Claim your loan settlement rights today. Stop recovery agent harassment, dispute Sama notices, and protect assets.",
+  "description": "Got an RBL Bank arbitration notice? See your time limits, how to object to an arbitrator the bank chose alone, and how a loan settlement works.",
   "image": "https://www.amalegalsolutions.com/newAssets/bhiya.png",
   "author": {
     "@type": "Person",
@@ -114,7 +114,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2026-06-12",
-  "dateModified": "2026-06-12"
+  "dateModified": "2026-12-22"
 };
 
 const faqSchema = {
@@ -155,28 +155,28 @@ const howToSchema = {
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Analyze the ODR Arbitration Notice",
-      "text": "Carefully examine the online arbitration reference notice sent via Sama or other ODR portals to check claims and arbitrator details."
+      "name": "Review the Arbitration Notice",
+      "text": "Check who sent it, the amount claimed, the arbitrator's name and the date you received it."
     },
     {
       "@type": "HowToStep",
-      "name": "File Written Objections",
-      "text": "Submit a formal written objection on the ODR platform challenging any unilateral arbitrator selection as per Section 12(5)."
+      "name": "Submit Written Objections",
+      "text": "If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out."
     },
     {
       "@type": "HowToStep",
-      "name": "Initiate OTS Negotiations",
-      "text": "Submit a formal compromise proposal accompanied by financial hardship evidence to the RBL Bank settlement committee."
+      "name": "Negotiate OTS Agreement",
+      "text": "Send RBL Bank a written settlement proposal with proof of hardship. Keep replying to the case while you wait."
     },
     {
       "@type": "HowToStep",
-      "name": "Validate the OTS Settlement Letter",
-      "text": "Thoroughly check the official settlement letter for authorized signatures, waiver terms, and a clear payment timeline."
+      "name": "Verify the Settlement Letter",
+      "text": "Check the signature, the exact amount, the payment dates and what the letter says about the arbitration."
     },
     {
       "@type": "HowToStep",
-      "name": "Clear Compromise Amount & Obtain NOC",
-      "text": "Pay the agreed compromise settlement sum, secure the No Dues Certificate, and verify that the bank formally withdraws all pending legal proceedings."
+      "name": "Pay Dues and Obtain NOC",
+      "text": "Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn."
     }
   ]
 };
@@ -197,8 +197,8 @@ const personSchema = {
 };
 
 export const metadata = {
-  title: "RBL Bank Arbitration: Loan Settlement Legal Guide", // exactly 50 characters
-  description: "Facing RBL Bank arbitration? Claim your loan settlement rights today. Stop recovery agent harassment, dispute Sama notices, and protect assets.", // exactly 143 characters
+  title: "RBL Bank Arbitration: Loan Settlement Legal Guide",
+  description: "Got an RBL Bank arbitration notice? See your time limits, how to object to an arbitrator the bank chose alone, and how a loan settlement works.",
   keywords: [
     "loan settlement",
     "rbl bank arbitration",
@@ -215,7 +215,7 @@ export const metadata = {
   },
   openGraph: {
     title: "RBL Bank Arbitration: Loan Settlement Legal Guide",
-    description: "Facing RBL Bank arbitration? Claim your loan settlement rights today. Stop recovery agent harassment, dispute Sama notices, and protect assets.",
+    description: "Got an RBL Bank arbitration notice? See your time limits, how to object to an arbitrator the bank chose alone, and how a loan settlement works.",
     url: 'https://www.amalegalsolutions.com/arbitration-for-rbl-bank',
     siteName: 'AMA Legal Solutions',
     images: [
@@ -240,7 +240,7 @@ export default function RBLArbitrationPage() {
     { id: "is-rbl-loan-arbitration-process-legal", title: "Is RBL Online Arbitration Legal?" },
     { id: "how-to-stop-rbl-recovery-harassment", title: "How to Stop RBL Recovery Harassment?" },
     { id: "how-to-challenge-rbl-arbitral-award", title: "How to Challenge RBL Arbitral Award?" },
-    { id: "success-stories", title: "Success Stories" },
+    { id: "time-limits", title: "Time Limits for Your Reply" },
     { id: "faqs", title: "FAQs" }
   ];
 
@@ -251,12 +251,13 @@ export default function RBLArbitrationPage() {
 
   return (
     <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <Script id="legalservice-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(legalServiceSchema) }} />
-      <Script id="howto-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
-      <Script id="person-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }} />
+      {/* Plain script tags so the JSON-LD is in the server-rendered HTML */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(legalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }} />
 
       <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
         
@@ -268,7 +269,7 @@ export default function RBLArbitrationPage() {
               How to negotiate RBL Bank arbitration loan settlement?
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Understand the legal framework of RBL Bank arbitration notices via Sama ODR. Learn the loan settlement process under RBI rules, stop recovery agent harassment, and challenge unilateral arbitral awards with professional legal representation.
+              Understand how an RBL Bank arbitration notice works, including online cases on Sama. Learn how to object to an arbitrator the bank chose alone, how a loan settlement works and how to deal with recovery calls.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -301,13 +302,13 @@ export default function RBLArbitrationPage() {
                 <section id="introduction" className="scroll-mt-32">
                   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Introduction to RBL Bank Loan Default and Arbitration</h2>
                   <p className="mb-4">
-                    Defaulting on credit obligations is an incredibly stressful experience that thousands of borrowers encounter due to corporate layoffs, severe health emergencies, or unexpected macroeconomic fluctuations. When you default on an RBL Bank personal loan, business loan, credit card, or commercial vehicle debt, the lender's recovery department initiates formal out-of-court dispute resolution procedures. Rather than dragging matters to court, lenders frequently invoke arbitration clauses embedded in standard loan terms.
+                    A job loss, an illness or a slow business can make it hard to keep up with an RBL Bank personal loan, business loan, credit card or vehicle loan. If your agreement has an arbitration clause, the bank can take the dispute to a private arbitrator instead of a court.
                   </p>
                   <p className="mb-4">
-                    Receiving an RBL Bank arbitration notice can feel highly intimidating, but ignoring the formal communication is a major mistake. Lenders utilize arbitration to secure a swift civil decree against you, meaning that taking early action is vital to protect your financial interests. By understanding your consumer rights, you can leverage the arbitration proceedings to negotiate a highly structured <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>, relieving you of massive outstanding dues.
+                    The notice needs a written reply, even if you cannot pay now. If you stay silent, the arbitrator can decide on the bank's papers alone, and a court can enforce that decision. If you take part, you can correct a wrong amount, object to the arbitrator and still ask for a <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
                   </p>
                   <p className="mb-4">
-                    Under the direction of Advocate Anuj Anand Malik, founder of AMA Legal Solutions, our specialized banking litigation firm has successfully defended thousands of borrowers facing arbitration. We assist clients in challenging biased arbitrator appointments, stopping predatory recovery agents, and negotiating legally sound compromise settlements that safeguard assets and pave the way for a clean financial future.
+                    AMA Legal Solutions is a law firm in Gurugram founded by Advocate Anuj Anand Malik. We help borrowers reply to RBL Bank notices, object to an arbitrator the bank chose alone, deal with recovery harassment and check a settlement letter before they pay.
                   </p>
                 </section>
 
@@ -317,22 +318,21 @@ export default function RBLArbitrationPage() {
                 <section id="what-is-rbl-bank-arbitration" className="scroll-mt-32 border-t pt-8">
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">What is RBL Bank arbitration on Sama?</h2>
                   
-                  {/* Direct Answer Paragraph (exactly 50 words) */}
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    RBL Bank arbitration on Sama is an online dispute resolution process initiated to resolve defaulted loan or credit card accounts. Governed by the Arbitration and Conciliation Act, 1996, the lender submits the dispute to the Sama ODR portal, where a neutral arbitrator issues a binding arbitral award.
+                    RBL Bank arbitration on Sama is an online process for deciding a dispute over an unpaid loan or credit card. It runs under the Arbitration and Conciliation Act, 1996. The bank files its claim on the platform, you file your reply, and an arbitrator gives a binding decision called an award.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Unilateral Appointment of Arbitrators by RBL Bank</h3>
                   <p className="mb-4 text-gray-700">
-                    A major point of legal friction in bank recovery is the unilateral appointment of sole arbitrators by financial institutions. Lenders frequently select and appoint an arbitrator from their pre-approved panels without obtaining the explicit written consent of the borrower. This practice, while widely utilized, directly violates Section 12(5) of the Arbitration and Conciliation Act, 1996. The law demands that the arbitrator must remain independent and impartial, which is severely compromised when one interested party holds absolute selection power.
+                    The bank cannot choose the only arbitrator by itself. Section 12(5) of the <a href="https://indiankanoon.org/doc/1306164/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Arbitration Act</a> bars it, unless you agree in writing after the dispute has started. The clause in your loan agreement does not count as that agreement. If the notice already names an arbitrator, find out who chose the person or the platform, and object in writing within 15 days of finding out.
                   </p>
                   <p className="mb-4 text-gray-700">
-                    For a broader overview of how to deal with ODR alerts and arbitrator selections, you can refer to our detailed legal guide on <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link> to build your foundational defense strategies.
+                    For a general walkthrough of the first steps, read our guide <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">How Sama ODR Platform Handles Disputes</h3>
                   <p className="mb-4 text-gray-700">
-                    RBL Bank utilizes government-recognized Online Dispute Resolution (ODR) portals, primarily Sama, to conduct its arbitration proceedings. Borrowers are notified of these actions via digital channels, receiving emails, WhatsApp messages, or SMS links directing them to the portal. The entire dispute is handled virtually-pleadings are uploaded digitally, and hearings are conducted via online video calls. It is vital to enter a formal appearance on these platforms to ensure your objections are recorded.
+                    The notice can come by email, SMS or WhatsApp with a link to your case file. Papers are uploaded online and hearings are held by video call. Read it carefully, because these platforms also offer mediation, where nothing is decided unless you agree. In arbitration, the arbitrator can decide against you. File your objection on the platform and by email, and save proof of both.
                   </p>
                 </section>
 
@@ -340,25 +340,24 @@ export default function RBLArbitrationPage() {
                 <section id="how-does-rbl-loan-settlement-work" className="scroll-mt-32 border-t pt-8">
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">How does RBL loan settlement work?</h2>
                   
-                  {/* Direct Answer Paragraph (exactly 49 words) */}
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    RBL loan settlement works by presenting a financial hardship request to the recovery committee after ninety days of default. Once the account becomes a non-performing asset, you negotiate a compromise waiver, pay thirty to fifty percent of outstanding dues, and obtain a formal No Dues Certificate.
+                    In an RBL loan settlement, the bank agrees to close the account for less than the full amount due. You ask in writing with proof of hardship, the bank decides, and you pay only after you get a signed letter. Then you collect a No Dues Certificate.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Negotiating One-Time Settlement Dues</h3>
                   <p className="mb-4 text-gray-700">
-                    The settlement process begins by opening lines of communication with the bank's asset recovery branch. Once the account defaults for ninety consecutive days, it enters the NPA stage. Instead of dealing with telecallers, you should send a formal request for a One-Time Settlement (OTS). We represent clients in these discussions, bargaining to lower the payable amount to between thirty and fifty percent of the total outstanding dues.
+                    Banks usually consider a One-Time Settlement (OTS) once the loan is a Non-Performing Asset (NPA), which means a payment has been overdue for more than 90 days. There is no fixed waiver percentage, and no one can promise you one. Write to the bank instead of agreeing terms with a telecaller, and offer only what you can actually pay by the date you give.
                   </p>
                   <p className="mb-4 text-gray-700">
-                    For detailed Hindi instructions regarding this transaction, you can read our comprehensive translation guide on <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link>.
+                    If you prefer to read about this in Hindi, see <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link>.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Submitting Financial Hardship Proofs</h3>
                   <p className="mb-4 text-gray-700">
-                    Lenders will not offer significant discounts without proof of genuine hardship. You must compile a comprehensive file containing hardship documentation. This includes official job termination letters, bank statements showing lack of income, medical discharge summaries, or audited financial statements showing business losses. We draft a formal representation letter incorporating these proofs to convince the bank's committee that you are not a willful defaulter.
+                    The bank will want to see why you cannot pay in full. Useful papers include a termination letter, salary slips that show a pay cut, bank statements, medical records, or accounts that show a business loss. Explain your situation honestly and attach copies.
                   </p>
                   <p className="mb-4 text-gray-700">
-                    To make sure your paperwork is correct, check our reference template on <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> to ensure authenticity.
+                    Before you pay, compare the bank's letter with our checklist on the <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link>. Confirm it with RBL Bank directly, and pay only into your own loan or card account.
                   </p>
                 </section>
 
@@ -366,91 +365,87 @@ export default function RBLArbitrationPage() {
                 <section id="does-rbl-arbitration-affect-cibil" className="scroll-mt-32 border-t pt-8">
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Does RBL arbitration affect your CIBIL?</h2>
                   
-                  {/* Direct Answer Paragraph (exactly 50 words) */}
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    Yes, RBL arbitration affects your CIBIL score negatively by reporting the delinquent account as settled to credit bureaus. This settlement transaction lowers your credit score by fifty to one hundred points and remains on your credit history for seven years, restricting future unsecured credit card approvals.
+                    Mostly through the missed payments behind it. RBL Bank reports these to the credit bureaus, and they can lower your score long before any award is made. If you later settle for less than the full amount, the account is reported as 'Settled', and some lenders will turn you down because of it.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Delinquency Reporting During Arbitration</h3>
                   <p className="mb-4 text-gray-700">
-                    The moment you default on your EMIs and the lender initiates arbitration, the delinquency is reported to credit bureaus. This causes an immediate, sharp drop in your CIBIL score. If your credit score falls below 650, you are categorized as high-risk, causing future lenders to reject your credit card or loan applications.
+                    Missed payments are reported whether or not you reply to the notice. Replying does not repair your score, but it gives you a chance to correct a wrong amount before it goes into an award. Check your credit report now, so that you know what the bank has already reported.
                   </p>
                   <p className="mb-4 text-gray-700">
-                    If you are dealing with credit cards specifically, read our legal analysis on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link> to analyze bureau reporting patterns.
+                    For card dues, read our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link>.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">How to Rebuild CIBIL Score After Settlement</h3>
                   <p className="mb-4 text-gray-700">
-                    Once a settlement is completed, the lender updates the credit bureaus, marking the account status as 'Settled'. The settled tag remains visible on your credit history for seven years. This tag indicates that you did not pay your original debt in full. To offset this, you must construct a disciplined credit-building strategy using secured credit cards or fixed deposit-backed loans.
+                    After a settlement, the account shows as 'Settled' and not 'Closed'. It tells other lenders that the loan was not repaid in full. Pay your other EMIs and card bills on time, keep card balances low, and consider a small secured card against a fixed deposit.
                   </p>
                   <p className="mb-4 text-gray-700">
-                    For a step-by-step restoration workflow, consult our guide on <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
+                    The full steps are in our guide on <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
                   </p>
                 </section>
 
                 {/* Section 4: Is RBL Online Arbitration Legal */}
-                <section id="is-yes-bank-loan-arbitration-process-legal" className="scroll-mt-32 border-t pt-8">
+                <section id="is-rbl-loan-arbitration-process-legal" className="scroll-mt-32 border-t pt-8">
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Is RBL online arbitration legal?</h2>
                   
-                  {/* Direct Answer Paragraph (exactly 51 words) */}
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    Yes, RBL online arbitration is legal under the Arbitration and Conciliation Act, 1996. However, if the lender unilaterally appoints the arbitrator without your written consent, the appointment is invalid under Section 12(5) of the Act, giving you grounds to challenge the proceedings in court.
+                    Yes. Holding an arbitration online is legal under the Arbitration and Conciliation Act, 1996. The arbitrator must still be properly appointed, and you must get notice and a fair chance to present your case. Using a platform does not fix an arbitrator who was chosen by the bank alone.
                   </p>
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">Validity Under the Arbitration Act 1996</h3>
                   <p className="mb-4 text-gray-700">
-                    Arbitration is a recognized legal framework under the <a href="https://www.indiacode.nic.in" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Arbitration and Conciliation Act, 1996</a>. The process bypasses standard court backlogs, allowing an independent arbitrator to hear both sides and issue an arbitral award. Once passed, this award is legally binding and has the status of a civil court decree. However, the procedure must strictly follow the principles of natural justice, ensuring both parties have a fair opportunity to present their case.
+                    An award is not a suggestion. Once the time to challenge it has passed, a court can enforce it like its own decree under Section 36 of the <a href="https://indiankanoon.org/doc/1306164/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Arbitration Act</a>. In return, the arbitrator must be independent, treat both sides equally and give you a full chance to present your case.
                   </p>
 
-                  <h3 className="text-lg font-semibold text-gray-900 mb-3">Supreme Court Guidelines on Unilateral Appointments</h3>
+                  <h3 className="text-lg font-semibold text-gray-900 mb-3">Supreme Court Rulings on Unilateral Appointments</h3>
                   <p className="mb-4 text-gray-700">
-                    In landmark judgments such as <em>TRF Ltd. v. Energo Engineering Projects Ltd.</em> and <em>Perkins Eastman Architects DPC v. HSCC (India) Ltd.</em>, the Supreme Court of India ruled that a person who has an interest in the outcome of a dispute cannot unilaterally appoint a sole arbitrator. Since lenders have a direct financial interest, their one-sided appointment of panel arbitrators is invalid under Section 12(5) of the Act. This allows borrowers to challenge the proceedings in court.
+                    In <em>TRF Ltd. v. Energo Engineering Projects Ltd.</em> (2017) and <em>Perkins Eastman Architects DPC v. HSCC (India) Ltd.</em> (2019), the Supreme Court held that someone with an interest in the result cannot choose the sole arbitrator. In <a href="https://api.sci.gov.in/supremecourt/2025/25327/25327_2025_7_1502_67143_Judgement_05-Jan-2026.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Bhadra International</a> (5 January 2026), it held that such an appointment is invalid from the start, and that taking part in the hearings does not cure it. The debt remains, and the bank can start again with a properly appointed arbitrator.
                   </p>
                   <p className="mb-4 text-gray-700">
-                    For specific applications to personal loans, consult our guide on <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link> to explore legal precedents.
+                    If your dispute is about a personal loan, our page on <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link> covers the settlement side.
                   </p>
                 </section>
 
                 {/* Section 5: How to Stop RBL Recovery Harassment */}
-                <section id="how-to-stop-yes-bank-recovery-harassment" className="scroll-mt-32 border-t pt-8">
+                <section id="how-to-stop-rbl-recovery-harassment" className="scroll-mt-32 border-t pt-8">
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">How to stop RBL recovery harassment?</h2>
                   
-                  {/* Direct Answer Paragraph (exactly 50 words) */}
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    You can stop RBL recovery agent harassment by filing an official complaint under the RBI Fair Practices Code. If agents call family, use abusive language, or visit your home unannounced, report them to the bank's nodal officer, the RBI Ombudsman, or send a cease-and-desist legal notice.
+                    Complain to RBL Bank in writing, with proof. RBI rules bar recovery agents from threatening or abusing you, and from harassing your relatives, references or co-workers. If the bank does not resolve the complaint within 30 days, you can go to the RBI Ombudsman.
                   </p>
 
-                  <h3 className="text-lg font-semibold text-gray-900 mb-3">Filing RBI Fair Practices Code Complaints</h3>
+                  <h3 className="text-lg font-semibold text-gray-900 mb-3">How to File the Complaint</h3>
                   <p className="mb-4 text-gray-700">
-                    The <a href="https://www.rbi.org.in" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Reserve Bank of India (RBI)</a> mandates strict guidelines for recovery practices. Collection agents are prohibited from contacting reference contacts, shaming you publicly, using abusive language, or calling outside the hours of 8:00 AM and 7:00 PM. If you face harassment, file a formal complaint with the lender's Principal Nodal Officer. If the issue remains unresolved for thirty days, escalate the matter to the RBI Ombudsman online.
+                    Recovery agents may call or visit only between 8 am and 7 pm. Note the date, time and number of each call, and save messages and recordings. Write to the bank's nodal officer first. <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Updated RBI directions</a> take effect on 1 January 2027. They keep the 8 am to 7 pm limit and require banks to record recovery calls.
                   </p>
 
-                  <h3 className="text-lg font-semibold text-gray-900 mb-3">Sending Cease and Desist Legal Notices</h3>
+                  <h3 className="text-lg font-semibold text-gray-900 mb-3">Sending a Legal Notice About Harassment</h3>
                   <p className="mb-4 text-gray-700">
-                    If the harassment continues, you should send a formal cease-and-desist legal notice to the lender's recovery head and their agency. The notice outlines the specific violations of RBI guidelines and warns of civil and criminal liability for harassment and breach of privacy. This legal action usually prompts lenders to stop aggressive recovery tactics and redirect the matter to formal settlement negotiations.
+                    A lawyer can also send the bank a notice that lists each incident and asks it to act against the agency. The bank may still contact you about the loan. A complaint deals with the behaviour. It does not reduce what you owe or pause the arbitration.
                   </p>
                   <p className="mb-4 text-gray-700">
-                    For business loan defaulters facing harassment, consult our dedicated guide on <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link> to safeguard your commercial assets.
+                    For business loans, see our guide on <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
                   </p>
                 </section>
 
                 {/* Section 6: How to Challenge RBL Arbitral Award */}
-                <section id="how-to-challenge-yes-bank-arbitral-award" className="scroll-mt-32 border-t pt-8">
+                <section id="how-to-challenge-rbl-arbitral-award" className="scroll-mt-32 border-t pt-8">
                   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">How to challenge RBL arbitral awards?</h2>
                   
-                  {/* Direct Answer Paragraph (exactly 51 words) */}
                   <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-                    You can challenge an RBL arbitral award by filing a petition under Section 34 of the Arbitration Act within ninety days in a civil court. Valid grounds include lack of proper hearing notice, biased unilateral arbitrator appointment, or violation of natural justice principles during Sama ODR proceedings.
+                    Apply to a court under Section 34 of the Arbitration Act within 3 months of receiving the signed award. The court can allow up to 30 more days for a good reason, and no more. Common grounds are that you never received proper notice, that you could not present your case, or that the bank alone chose the arbitrator.
                   </p>
 
-                  <h3 className="text-lg font-semibold text-gray-900 mb-3">Filing Section 34 Set-Aside Petitions</h3>
+                  <h3 className="text-lg font-semibold text-gray-900 mb-3">What the Court Looks At Under Section 34</h3>
                   <p className="mb-4 text-gray-700">
-                    Section 34 of the Arbitration and Conciliation Act, 1996, allows you to challenge an arbitral award in a commercial or civil court. The petition must be filed within ninety days of receiving the signed award. Key grounds for set-aside include proof that the arbitrator was unilaterally appointed by the lender, that you were not given proper notice of the arbitrator's appointment, or that the award violates the public policy of India.
+                    The court checks how the award was made. It does not decide the loan dispute again, and disagreeing with the amount is not enough. Keep the envelope or email that shows when the award reached you, because the 3 months run from that day.
                   </p>
 
-                  <h3 className="text-lg font-semibold text-gray-900 mb-3">Obtaining Section 36 Execution Stay Orders</h3>
+                  <h3 className="text-lg font-semibold text-gray-900 mb-3">Asking for a Stay Under Section 36</h3>
                   <p className="mb-4 text-gray-700">
-                    If RBL Bank obtains an ex-parte award (passed in your absence on Sama ODR), they will file an execution petition under Section 36 in a civil court to attach your properties or salary. To prevent this, you must file a stay application alongside your Section 34 petition. The court can grant an interim stay on the execution of the award, protecting your assets while the court reviews your main challenge.
+                    Filing the challenge does not stop RBL Bank from enforcing the award. You must apply for a stay separately, and the court can ask you to deposit money or give security. Without a stay, the bank can ask a court to attach your bank accounts, property or part of your salary. Our <Link href="/bank-arbitration-notice-lawyer-india" className="text-[#D2A02A] hover:underline font-semibold">bank arbitration notice lawyer</Link> page explains how much of a salary is protected.
                   </p>
                 </section>
 
@@ -462,71 +457,44 @@ export default function RBLArbitrationPage() {
                       <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">1</span>
                       <div>
                         <h4 className="font-bold text-gray-900">Review the Arbitration Notice</h4>
-                        <p className="text-sm text-gray-600">Analyze the arbitration reference notice sent via Sama ODR to check the outstanding balance and arbitrator details.</p>
+                        <p className="text-sm text-gray-600">Check who sent it, the amount claimed, the arbitrator's name and the date you received it.</p>
                       </div>
                     </li>
                     <li className="flex gap-4">
                       <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">2</span>
                       <div>
                         <h4 className="font-bold text-gray-900">Submit Written Objections</h4>
-                        <p className="text-sm text-gray-600">File formal objections on Sama contesting any unilateral arbitrator appointment violating Section 12(5).</p>
+                        <p className="text-sm text-gray-600">If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out.</p>
                       </div>
                     </li>
                     <li className="flex gap-4">
                       <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">3</span>
                       <div>
                         <h4 className="font-bold text-gray-900">Negotiate OTS Agreement</h4>
-                        <p className="text-sm text-gray-600">Propose a One-Time Settlement (OTS) representing your financial hardship to RBL's recovery committee.</p>
+                        <p className="text-sm text-gray-600">Send RBL Bank a written settlement proposal with proof of hardship. Keep replying to the case while you wait.</p>
                       </div>
                     </li>
                     <li className="flex gap-4">
                       <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">4</span>
                       <div>
                         <h4 className="font-bold text-gray-900">Verify the Settlement Letter</h4>
-                        <p className="text-sm text-gray-600">Check that the settlement letter contains authorized signatures, correct waiver percentages, and clean terms.</p>
+                        <p className="text-sm text-gray-600">Check the signature, the exact amount, the payment dates and what the letter says about the arbitration.</p>
                       </div>
                     </li>
                     <li className="flex gap-4">
                       <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">5</span>
                       <div>
                         <h4 className="font-bold text-gray-900">Pay Dues and Obtain NOC</h4>
-                        <p className="text-sm text-gray-600">Clear the agreed compromise amount, request a No Dues Certificate, and verify withdrawal of the arbitration case.</p>
+                        <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn.</p>
                       </div>
                     </li>
                   </ol>
                 </section>
 
-                {/* Client Success Stories */}
-                <section id="success-stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I received an online arbitration notice from RBL Bank via Sama ODR for a defaulted personal loan of 4 Lakhs. The arbitrator was appointed unilaterally, and recovery agents were constantly calling my family. I contacted AMA Legal Solutions. Advocate Anuj Anand Malik filed an objection on Sama and negotiated a lump-sum settlement at 35%. The arbitration case was successfully closed."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikas Gupta</p>
-                          <p className="text-xs text-gray-500">Pitampura, New Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "RBL obtained an ex-parte arbitral award on Sama regarding my credit card dues of 6 Lakhs. They then initiated execution proceedings to freeze my account. AMA Legal Solutions stepped in, filed a Section 34 petition in the Gurugram District Court, and secured a stay. Following the court order, they negotiated a one-time settlement of 2 Lakhs, resolving the dispute permanently."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ankita Sen</p>
-                          <p className="text-xs text-gray-500">Gurugram, Haryana</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                {/* Time limits under the Arbitration Act */}
+                <section id="time-limits" className="scroll-mt-32 border-t pt-8">
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Time Limits for an RBL Bank Arbitration Notice</h2>
+                  <ArbitrationTimeLimits lender="RBL Bank" />
                 </section>
 
                 {/* FAQs Section */}
@@ -561,7 +529,7 @@ export default function RBLArbitrationPage() {
                     <h3 className="text-2xl font-bold text-gray-900">Written by Advocate Anuj Anand Malik</h3>
                     <p className="text-sm font-semibold text-gray-600">Founder, AMA Legal Solutions | Banking Law & Loan Settlement Lawyer</p>
                     <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                      Advocate Anuj Anand Malik is a recognized legal consultant and banking lawyer. He has represented thousands of borrowers in debt restructurings, One-Time Settlements (OTS), and arbitration disputes across India. He is a registered advocate with the Bar Council of Delhi, a member of the Indo-American Chamber of Commerce (IACC), and the Mumbai Centre for International Arbitration (MCIA).
+                      Advocate Anuj Anand Malik is a banking lawyer. He represents borrowers in debt restructuring, One-Time Settlements (OTS) and arbitration disputes. He is registered with the Bar Council of Delhi, and is a member of the Indo-American Chamber of Commerce (IACC) and the Mumbai Centre for International Arbitration (MCIA).
                     </p>
                     <div className="flex gap-4">
                       <a href="https://www.linkedin.com/in/iamanujmalik/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:text-[#b88a22] font-semibold text-sm flex items-center">
@@ -593,9 +561,9 @@ export default function RBLArbitrationPage() {
                 {/* Final CTA Block */}
                 <section className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
                   <div className="relative z-10 space-y-4">
-                    <h2 className="text-2xl md:text-4xl font-bold">Struggling with RBL Bank Arbitration?</h2>
+                    <h2 className="text-2xl md:text-4xl font-bold">Need help with an RBL Bank arbitration notice?</h2>
                     <p className="text-sm md:text-lg opacity-90 max-w-2xl mx-auto">
-                      Get professional legal protection against recovery harassment and resolve your outstanding loan under RBI guidelines. Talk to our senior advocates today.
+                      Send us the notice and your loan statement. We will tell you which time limits apply and what your options are.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
                       <Link href="/contact">

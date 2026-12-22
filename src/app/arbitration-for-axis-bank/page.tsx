@@ -1,43 +1,43 @@
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArbitrationHelpBox from "@/components/ArbitrationHelpBox";
+import ArbitrationTimeLimits from "@/components/ArbitrationTimeLimits";
 
 // 15 unique FAQs for this bank
 const axisFaqs = [
   {
     "question": "Can Axis Bank nominate a sole arbitrator unilaterally?",
-    "answer": "No, under Section 12(5) of the Arbitration and Conciliation Act and the Perkins Eastman judgment, unilateral appointment of a sole arbitrator by one interested party is invalid. The bank must obtain your explicit written consent, or apply to court."
+    "answer": "No. Axis Bank can suggest an arbitrator, but it cannot impose one. A sole arbitrator chosen by one side alone is invalid under Section 12(5) of the Arbitration Act, as the Supreme Court confirmed in January 2026 in the Bhadra International case. Only a clear written agreement that you sign after the dispute has started can cure this."
   },
   {
     "question": "What is the typical settlement waiver for Flipkart Axis credit cards?",
-    "answer": "Unsecured card debts like the Flipkart Axis card are often settled with waivers of 50% to 75% on interest, charges, and late fees, depending on your documented financial distress."
+    "answer": "There is no fixed percentage. Axis Bank decides case by case, looking at the type of loan, how long it has been unpaid and your proof of hardship. Be careful with anyone who promises a figure in advance, and get any offer in writing before you pay."
   },
   {
     "question": "What are the risks of ignoring an Axis Bank ODR notice?",
-    "answer": "Ignoring the notice will let the arbitrator issue an ex-parte award. Axis Bank's legal team can then file an execution petition in a local court to seek salary attachment or freeze your savings accounts."
+    "answer": "If you do not respond, the arbitrator can go ahead without you and pass an award. Axis Bank can then ask a court to enforce it against your bank accounts or part of your salary. Staying silent does not count as admitting the debt, but you can lose the chance to file your defence."
   },
   {
     "question": "Can I settle my Axis Bank loan while arbitration is ongoing?",
-    "answer": "Yes, you can negotiate an OTS at any stage before the final award is executed. Banks prefer a lump-sum compromise over pursuing long litigation."
+    "answer": "Yes. You can ask for a One-Time Settlement (OTS) at any stage, including during arbitration, but Axis Bank does not have to agree. If it does, get the offer in writing and make sure it says the arbitration will be withdrawn or closed on the agreed terms."
   },
   {
     "question": "What is the typical timeline for an Axis ODR arbitration?",
-    "answer": "Most digital cases on Sama wrap up within 6 to 9 months, though Section 29A grants a maximum of 12 months from the date pleadings are finalized."
+    "answer": "Section 29A of the Arbitration Act gives the arbitrator 12 months from the date the claim and the defence are complete. Both sides can agree to add up to six months, and after that only a court can extend it. An award can come much sooner, so do not count on having a year."
   },
   {
     "question": "How do I challenge a biased arbitral award issued to Axis Bank?",
-    "answer": "You must file an application under Section 34 of the Arbitration Act in a civil or commercial court within 90 days from the date of receiving the signed award copy."
+    "answer": "File an application under Section 34 of the Arbitration Act within 3 months of receiving the signed award. The court can allow up to 30 more days for a good reason, but no longer. Ask for a stay separately under Section 36, because filing the challenge does not stop Axis Bank from enforcing the award."
   },
   {
     "question": "Where are virtual hearings for Axis Bank disputes conducted?",
-    "answer": "Hearings are conducted online via video links on Sama. The physical seat of arbitration mentioned in the loan agreement is usually Mumbai or Delhi."
+    "answer": "Look at the arbitration clause in your loan agreement. It names the seat, which decides the court you would go to. Hearings on an online platform are held by video call."
   },
   {
     "question": "Will Axis Bank file a police case if I default on an EMI?",
-    "answer": "No, simple loan default is a civil dispute. However, Axis Bank can initiate criminal proceedings under Section 138 of the Negotiable Instruments Act if a repayment cheque or NACH auto-debit bounces."
+    "answer": "No. Being unable to repay a loan is a civil matter, and the police cannot arrest you for it. A bounced payment is different. Axis Bank can file a criminal complaint for a bounced cheque under Section 138 of the Negotiable Instruments Act, and for a failed auto-debit under Section 25 of the Payment and Settlement Systems Act."
   },
   {
     "question": "What is the exact role of the arbitrator on Sama ODR?",
@@ -45,7 +45,7 @@ const axisFaqs = [
   },
   {
     "question": "Can Axis Bank freeze my accounts directly without a court order?",
-    "answer": "No. Axis Bank cannot freeze bank accounts directly. They must first secure a final arbitral award, file an execution petition under Section 36 in civil court, and obtain a formal attachment order."
+    "answer": "Not by itself at another bank. It needs an order, but that order can come before the case ends. The arbitrator can pass one under Section 17 of the Arbitration Act, and a court can under Section 9. After an award, a court can attach your accounts. For money kept with Axis Bank itself, it may claim a right of set-off, so check your account terms."
   },
   {
     "question": "What documents should I prepare for an Axis Bank settlement?",
@@ -57,15 +57,15 @@ const axisFaqs = [
   },
   {
     "question": "Can Axis Bank sue the guarantor in arbitration?",
-    "answer": "Yes. The liability of a guarantor is co-extensive with the primary borrower under Section 128 of the Indian Contract Act. Axis Bank can initiate arbitration against both parties together."
+    "answer": "Yes, if the guarantor signed an agreement that has an arbitration clause. Under Section 128 of the Indian Contract Act, a guarantor is liable for as much as the borrower, unless the guarantee says otherwise. Axis Bank can then include both in one case."
   },
   {
     "question": "Is the Sama ODR portal legally recognized in India?",
-    "answer": "Yes, online dispute resolution platforms are legal under the Arbitration and Conciliation Act, 1996, provided they comply with principles of natural justice and independent arbitrator appointments."
+    "answer": "Yes. Holding an arbitration online is legal. The arbitrator must still be appointed properly, and both sides must get a fair chance to present their case. Using a platform does not fix an arbitrator who was chosen by the bank alone."
   },
   {
     "question": "How can I improve my CIBIL score after settling with Axis Bank?",
-    "answer": "Rebuild your credit history by obtaining a secured credit card against a fixed deposit. Make regular small purchases and pay the outstanding amount in full monthly to restore your score over 12 to 24 months."
+    "answer": "First check that your report shows the settled account correctly. Then pay every remaining EMI and card bill on time and keep card balances low. A small secured credit card against a fixed deposit can help you build a fresh record. There is no fixed time for a score to recover."
   }
 ];
 
@@ -83,7 +83,7 @@ const axisBreadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Axis Bank Arbitration Guide Guide",
+      "name": "Axis Bank Arbitration",
       "item": "https://www.amalegalsolutions.com/arbitration-for-axis-bank"
     }
   ]
@@ -114,7 +114,7 @@ const axisArticleSchema = {
     }
   },
   "datePublished": "2026-06-12",
-  "dateModified": "2026-06-12"
+  "dateModified": "2026-12-22"
 };
 
 const axisFaqSchema = {
@@ -151,32 +151,32 @@ const axisLegalServiceSchema = {
 const axisHowToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to Settle Axis Bank Arbitration Guide",
+  "name": "How to Settle an Axis Bank Loan Under Arbitration",
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Examine the ODR Notice",
-      "text": "Carefully check the arbitration notice sent via the ODR platform to confirm the outstanding balance and arbitrator details."
+      "name": "Review the ODR Notice",
+      "text": "Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it."
     },
     {
       "@type": "HowToStep",
-      "name": "Draft Impartiality Objections",
-      "text": "File a formal response on the portal challenging any unilateral sole arbitrator selection under Section 12(5)."
+      "name": "Submit Impartiality Objections",
+      "text": "If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out."
     },
     {
       "@type": "HowToStep",
-      "name": "Negotiate OTS Agreement",
-      "text": "Submit a compromise settlement proposal based on financial hardship to the bank's recovery division."
+      "name": "Negotiate the OTS",
+      "text": "Send Axis Bank a written settlement proposal with proof of financial hardship."
     },
     {
       "@type": "HowToStep",
       "name": "Verify the Settlement Letter",
-      "text": "Check that the settlement letter contains authorized signatures, correct waiver percentages, and clean terms."
+      "text": "Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration."
     },
     {
       "@type": "HowToStep",
-      "name": "Clear Payment and Secure NOC",
-      "text": "Pay the compromise balance, secure a No Dues Certificate, and verify withdrawal of the arbitration case."
+      "name": "Clear the Dues and Secure NOC",
+      "text": "Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn."
     }
   ]
 };
@@ -230,23 +230,24 @@ export default function AxisArbitrationPage() {
     { id: "sec4", title: "Legal Defenses Against Aggressive Axis Collection Agencies" },
     { id: "sec5", title: "Appealing Axis Arbitral Awards in Civil Courts" },
     { id: "sec6", title: "Restoring CIBIL Rating Following Axis OTS Closure" },
-    { id: "stories", title: "Axis Bank Resolution Success Stories" },
+    { id: "time-limits", title: "Time Limits for Your Reply" },
     { id: "faqs", title: "Frequently Asked Questions" }
   ];
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Axis Bank Arbitration Guide", href: "/arbitration-for-axis-bank" }
+    { label: "Axis Bank Arbitration", href: "/arbitration-for-axis-bank" }
   ];
 
   return (
     <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisBreadcrumbSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisArticleSchema) }} />
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisFaqSchema) }} />
-      <Script id="legalservice-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisLegalServiceSchema) }} />
-      <Script id="howto-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisHowToSchema) }} />
-      <Script id="person-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisPersonSchema) }} />
+      {/* Plain script tags so the JSON-LD is in the server-rendered HTML */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisBreadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisArticleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisFaqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisLegalServiceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisHowToSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(axisPersonSchema) }} />
 
       <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
         
@@ -258,7 +259,7 @@ export default function AxisArbitrationPage() {
               Struggling with Axis Bank Arbitration Notices or Recovery Actions?
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Understand your legal rights when Axis Bank issues a virtual dispute notice. Learn to challenge sole arbitrators, negotiate credit card or personal loan settlements, and stop collection agents.
+              Understand your legal rights when Axis Bank sends an online arbitration notice. Learn how to object to an arbitrator the bank chose alone, and how credit card and personal loan settlements work.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -292,22 +293,19 @@ export default function AxisArbitrationPage() {
                   
       <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Retail Credit Defaults & Axis Bank Overdraft Claims</h2>
       <p className="mb-4">
-        Defaulting on credit accounts with Axis Bank, including personal loans, commercial overdraft facilities, or co-branded cards like the Flipkart Axis credit card, is a scenario faced by many retail borrowers. To expedite collections and avoid the lengthy procedures of public courts, Axis Bank routes default accounts to virtual arbitration.
+        Missed payments on an Axis Bank personal loan, overdraft or credit card, including the Flipkart Axis Bank card, can lead to an arbitration notice. The bank can use this route if your agreement has an arbitration clause.
       </p>
       <p className="mb-4">
-        Receiving a digital notification of virtual arbitration via Sama ODR can trigger concern, but understanding your rights is the key to resolution. Ignoring ODR dashboard notices sent on WhatsApp or email is risky, as it allows the bank to secure an ex-parte arbitral award. Once obtained, Axis Bank's legal team can approach civil courts to freeze savings accounts or garnish wages. By contesting the notice early, you can raise objections and guide the dispute toward a structured <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
+        The notice may reach you by WhatsApp, SMS or email, with a link to an online dispute resolution (ODR) platform such as Sama. If you ignore it, the arbitrator can pass an award after hearing only the bank. Axis Bank can then ask a court to enforce it against your savings or part of your salary. If you reply early, you can raise your objections and still ask for a <Link href="/loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">loan settlement</Link>.
       </p>
       <p className="mb-4">
-        Our team of legal professionals at AMA Legal Solutions, led by Advocate Anuj Anand Malik, founder of AMA Legal Solutions, protects borrowers dealing with Axis Bank's collection processes. We help clients challenge unilaterally nominated sole arbitrators, respond to virtual ODR summonses, and negotiate compromise settlements.
+        Our team at AMA Legal Solutions, led by its founder, Advocate Anuj Anand Malik, represents borrowers in Axis Bank disputes. We help clients object to arbitrators the bank chose alone, reply to online notices and negotiate settlements.
       </p>
       <p className="mb-4">
-        Our experience in handling retail credit disputes allows us to represent you effectively, ensuring that your financial situation is clearly articulated to the bank's asset recovery managers to secure maximum waivers.
+        We look at your statements and your income first. Then we tell you whether to dispute the claim, ask for a settlement or do both.
       </p>
       <p className="mb-4">
-        Co-branded credit cards like the Flipkart Axis card are heavily optimized for consumer spending, often leading to rapid defaults when cash flow changes. The bank routes these defaults systematically to online platforms, requiring prompt legal attention.
-      </p>
-      <p className="mb-4">
-        We assist borrowers in submitting detailed compromise representations to Axis Bank's asset resolution teams, seeking maximum waivers of interest and late fees.
+        Card dues can grow quickly, because interest and late fees keep adding up. Ask Axis Bank for a full statement of the account before you discuss an amount.
       </p>
     
                 </section>
@@ -319,20 +317,20 @@ export default function AxisArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Case Access: Resolving Axis disputes on Sama ODR</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Axis Bank online arbitration is handled on online platforms like Sama. Defaulters receive notifications with custom dashboard links to access the virtual proceedings.
+        Axis Bank cases on an online platform such as Sama run through a website. The notice carries a link to your case file.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Accessing the Virtual Dashboard</h3>
       <p className="mb-4 text-gray-700">
-        The Sama portal acts as a virtual court registry where the bank uploads its statement of claim. Borrowers must submit their written defense and enter appearances. Ignoring the platform enables the arbitrator to pass an ex-parte award, which the bank can execute in court to freeze your salary or savings accounts. Participating in virtual dispute resolution ensures your defense is recorded. To learn more about general responses to ODR notices, you can read our guide <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
+        The bank uploads its statement of claim, you upload your written defence, and hearings are held by video call. If you stay away, the arbitrator can decide on the bank's papers alone. For general guidance, you can read <Link href="/got-an-arbitration-notice-dont-worry-we-got-you" className="text-[#D2A02A] hover:underline font-semibold">got an arbitration notice dont worry we got you</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        We help you compile documentation and submit structured responses on the Sama dashboard to contest the bank's claim values and outline your financial distress.
+        We help you collect your payment records and file a reply that disputes any wrong amount and explains your situation.
       </p>
       <p className="mb-4 text-gray-700">
-        The Sama platform serves as a digital registry where all filings are stored. defautlers must ensure their submissions are recorded on the portal within the specified timeframe to prevent automatic defaults.
+        Check that each document you upload appears in the case file before the date set by the arbitrator, and take a screenshot.
       </p>
       <p className="mb-4 text-gray-700">
-        Our advocates draft professional replies to the statement of claim, uploading them directly to the portal and representing you in virtual video conferences.
+        Our advocates can draft the reply to the claim and represent you in the video hearings.
       </p>
     
                 </section>
@@ -342,20 +340,20 @@ export default function AxisArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Objecting to Unilateral Sole Arbitrators Nominated by Axis</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Unilateral appointments of arbitrators by Axis Bank violate the fundamental principle of neutrality. Under Section 12(5) of the Arbitration Act, any arbitrator appointed solely by one interested party without the other party's written consent is invalid.
+        Under Section 12(5) of the <a href="https://indiankanoon.org/doc/1306164/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Arbitration Act</a>, a sole arbitrator chosen by Axis Bank alone is invalid. The only exception is a clear written agreement that you sign after the dispute has started. The clause in your original loan agreement is not enough.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Objections to Panel Nominees</h3>
       <p className="mb-4 text-gray-700">
-        The Supreme Court in *Perkins Eastman Architects DPC v. HSCC (India) Ltd.* established that an interested entity cannot appoint an arbitrator unilaterally. This precedent applies directly to Axis debt cases. We help clients draft and file formal objections on the ODR portal to challenge the appointment of unilateral arbitrators, forcing the bank to seek mutual consent. For a detailed study of how this applies to personal loans specifically, you can refer to <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link>.
+        In <em>Perkins Eastman Architects DPC v. HSCC (India) Ltd.</em> (2019), the Supreme Court held that a person with an interest in the result cannot choose the sole arbitrator. In <a href="https://api.sci.gov.in/supremecourt/2025/25327/25327_2025_7_1502_67143_Judgement_05-Jan-2026.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Bhadra International</a> (5 January 2026), it held that such an appointment is invalid from the start, and that taking part in the hearings does not cure it. For the settlement side of an unsecured loan, see <Link href="/personal-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">personal loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        Contesting the appointment is a vital legal shield that prevents the bank from rushing a one-sided award, forcing them to negotiate on mutual ground.
+        Raise the objection in writing within 15 days of learning who the arbitrator is. Send it to the bank and to the arbitrator, and keep proof of sending. If the arbitrator continues anyway, you can apply to the court under Section 14 to end the appointment.
       </p>
       <p className="mb-4 text-gray-700">
-        Section 12(5) prevents interested parties from nominating arbitrators from their own panel without written agreement. We file these statutory neutrality challenges directly on the Axis Sama dashboard.
+        An objection does not cancel the debt, and it does not stop the case automatically. The bank can start again with a properly appointed arbitrator. What it gives you is a fair hearing, and a ground to challenge an award passed by the wrong person.
       </p>
       <p className="mb-4 text-gray-700">
-        Our banking defense team leverages established High Court precedents to contest these panel selections, shifting the balance of the dispute in your favor.
+        An Axis Bank case shows how seriously courts take this. In <a href="https://delhihighcourt.nic.in/app/showFileJudgment/PMS30092026FAOC912025_163538.pdf" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Shikha Ghosh v Axis Bank</a> (30 September 2026), the Delhi High Court declared an award against a borrower unenforceable. The same arbitrator had been appointed in 4,155 of the bank's cases. The bank was left free to start again lawfully. The matter was listed again in November 2026, so ask a lawyer for its latest position.
       </p>
     
                 </section>
@@ -365,20 +363,20 @@ export default function AxisArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">OTS Negotiations for Axis Cards and Flipkart Axis Cards</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        A compromise One-Time Settlement (OTS) with Axis Bank is a practical way to resolve your outstanding liabilities. Once the account is classified as a Non-Performing Asset (NPA), the recovery department is open to compromise deals.
+        A One-Time Settlement (OTS) closes the account for an agreed amount that is lower than the total due. Banks usually consider it once the account is a Non-Performing Asset (NPA), which means a payment has been overdue for more than 90 days. Axis Bank decides whether to offer one.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Waivers on Interest and Penalties</h3>
       <p className="mb-4 text-gray-700">
-        Borrowers can negotiate waivers of 50% to 75% on accumulated interest and late fees, depending on documented hardships. You must provide salary slips showing pay cuts, employment termination letters, or medical bills to justify the waiver. Our advocates assist clients in presenting their case to Axis's credit committee to secure signed OTS letters. Check out the translation guide <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link> for Hindi readers, and review our checklist on <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> to verify your letter's validity.
+        There is no fixed waiver percentage, and no one can promise you one. Axis Bank looks at how long the loan has been unpaid, whether it is secured and the proof you give, such as salary slips showing a pay cut, a termination letter or medical bills. Hindi readers can start with <Link href="/loan-settlement-kya-hota-hai" className="text-[#D2A02A] hover:underline font-semibold">loan settlement kya hota hai</Link>, and our checklist on the <Link href="/loan-settlement-letter-from-bank" className="text-[#D2A02A] hover:underline font-semibold">loan settlement letter from bank</Link> shows what a valid letter must say.
       </p>
       <p className="mb-4 text-gray-700">
-        Unsecured credit card dues, including Flipkart Axis card outstanding balances, are highly eligible for lump-sum settlements, with banks often writing off up to 70% of accumulated charges.
+        Credit card dues, including on the Flipkart Axis Bank card, are unsecured, so there is no asset for the bank to sell. That does not mean it has to settle. The bank still decides, and it can continue the arbitration.
       </p>
       <p className="mb-4 text-gray-700">
-        Once the settlement amount is agreed, it is critical to verify the compromise letter. Fake settlement scams are common, so direct coordination with the bank's recovery division is necessary.
+        Do not pay on the strength of a phone call or a WhatsApp message. Wait for a signed settlement letter, confirm it with the bank directly, and pay only into your own loan or card account.
       </p>
       <p className="mb-4 text-gray-700">
-        Our advocates draft and submit formal compromise letters to the bank's credit risk committee, ensuring the waiver terms are recorded and approved.
+        Ask for the letter to cover the arbitration too. It should say that the case will be withdrawn once you pay.
       </p>
     
                 </section>
@@ -388,20 +386,20 @@ export default function AxisArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Legal Defenses Against Aggressive Axis Collection Agencies</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Aggressive recovery practices by Axis collection agents violate the RBI Fair Practices Code. If agents call your reference list, use abusive language, or visit your workplace, you can take action.
+        RBI rules bar recovery agents from using threats or abusive language, and from harassing you, your relatives, your references or your co-workers. They may call or visit only between 8 am and 7 pm. This applies to agents working for Axis Bank.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Stopping Recovery Harassment</h3>
       <p className="mb-4 text-gray-700">
-        Defaulters can document call logs and recordings as evidence when filing complaints. You can file a formal complaint with the bank's Principal Nodal Officer or the Banking Ombudsman. Our advocates assist in sending legal cease-and-desist notices to stop harassment. For business loan defaults, read our specific guide at <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
+        Keep call logs, messages and recordings. Complain to the bank in writing first. If it does not resolve the complaint within 30 days, you can go to the RBI Ombudsman. For business loan defaults, read our guide on <Link href="/business-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">business loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        We help you document violations of RBI rules, such as calls at unreasonable hours or contacts with references, and submit formal complaints that compel the recovery cell to cease harassment.
+        <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:underline font-semibold">Updated RBI directions</a> take effect on 1 January 2027. They keep the 8 am to 7 pm limit and require banks to record recovery calls.
       </p>
       <p className="mb-4 text-gray-700">
-        RBI rules explicitly restrict recovery agents from contacting co-workers or references. If you face constant collection calls, our team helps compile the required logs to register a formal complaint with the Banking Ombudsman.
+        A complaint about agents is separate from the debt. It can stop the behaviour, but it does not reduce what you owe or pause the arbitration.
       </p>
       <p className="mb-4 text-gray-700">
-        We handle the legal communication, directing all agency calls to our office, which allows you to focus on your professional and personal life without constant disruptions.
+        We can write to the bank and handle the complaint for you. The bank may still contact you about the loan.
       </p>
     
                 </section>
@@ -411,20 +409,20 @@ export default function AxisArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Appealing Axis Arbitral Awards in Civil Courts</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        If Axis Bank has already obtained an ex-parte award, you have 90 days to challenge it by filing a petition under Section 34 of the Arbitration Act in a civil court.
+        If Axis Bank already has an award against you, you have 3 months from receiving the signed copy to challenge it under Section 34 of the Arbitration Act. The court can allow up to 30 more days for a good reason. After that, it cannot accept the challenge.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Obtaining an Execution Stay</h3>
       <p className="mb-4 text-gray-700">
-        A Section 34 filing does not automatically pause the award. You must file a separate application under Section 36(3) to secure an interim stay. This stay prevents the bank's lawyers from executing the award to attach your salary or freeze accounts. Our team represents clients in civil courts to secure these stays and prevent asset attachment.
+        Filing the challenge does not stop the bank from enforcing the award. You must ask for a stay separately under Section 36, and the court can ask you to deposit money or give security before it grants one.
       </p>
       <p className="mb-4 text-gray-700">
-        Filing the stay application is crucial; without it, the bank's legal division can proceed with executing the award and freeze savings accounts while the main challenge is reviewed.
+        Without a stay, the bank can ask a court to attach your bank accounts or other property. Part of your salary is protected by law. Our <Link href="/bank-arbitration-notice-lawyer-india" className="text-[#D2A02A] hover:underline font-semibold">bank arbitration notice lawyer</Link> page explains how much.
       </p>
       <p className="mb-4 text-gray-700">
-        Filing under Section 34 must be done within 90 days. We manage the drafting and filing of these petitions in commercial courts, ensuring all grounds are presented effectively.
+        Common grounds are that you never received proper notice, that you could not present your case, or that the bank alone chose the arbitrator.
       </p>
       <p className="mb-4 text-gray-700">
-        Our advocates represent you in civil hearings, working to secure stay orders to protect your savings and wages from execution.
+        The court looks at how the award was made. It does not hear the whole loan dispute again, so do not wait for this stage to raise your defence.
       </p>
     
                 </section>
@@ -434,20 +432,17 @@ export default function AxisArbitrationPage() {
                   
       <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Restoring CIBIL Rating Following Axis OTS Closure</h2>
       <p className="mb-6 font-semibold text-gray-800 bg-gray-50 p-4 border-l-4 border-[#D2A02A]">
-        Settling a loan with Axis Bank will result in a 'Settled' status on your CIBIL report, which remains for seven years.
+        After a settlement, Axis Bank reports the account as 'Settled', not 'Closed'. Lenders read this as a loan that was not repaid in full, so new credit can be harder to get while it is on your report.
       </p>
       <h3 className="text-lg font-semibold text-gray-900 mb-3">Rebuilding Your Credit Rating</h3>
       <p className="mb-4 text-gray-700">
-        After paying the settled amount and getting a No Dues Certificate, you can rebuild your score by taking a secured credit card against a fixed deposit, making timely repayments, and maintaining a low credit utilization ratio. For credit card settlements, check our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link> and follow our rebuilding checklist at <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
+        Pay every other EMI and card bill on time and keep card balances low. A small secured credit card against a fixed deposit can help you build a fresh record. For card dues, see our page on <Link href="/credit-card-settlement" className="text-[#D2A02A] hover:underline font-semibold">credit card settlement</Link>, and follow the checklist in <Link href="/how-to-improve-cibil-score-after-loan-settlement" className="text-[#D2A02A] hover:underline font-semibold">how to improve CIBIL score after loan settlement</Link>.
       </p>
       <p className="mb-4 text-gray-700">
-        We help verify that the bank has updated the credit bureau files, ensuring that your account is reported as 'Settled' to prevent active default marks from continuing to impact your score.
+        Check your credit report a month or two after the final payment. If Axis Bank has not updated it, write to the bank and to the credit bureau, and attach your No Dues Certificate.
       </p>
       <p className="mb-4 text-gray-700">
-        Using secured cards responsibly is the most effective way to restore creditworthiness. Over 12 to 24 months, consistent repayment history will improve your score.
-      </p>
-      <p className="mb-4 text-gray-700">
-        We help clients verify the final update with credit bureaus, resolving any reporting errors that might keep the account status in active default.
+        There is no fixed timeline for a score to recover. It depends on your other accounts and on how you repay from here.
       </p>
     
                 </section>
@@ -461,74 +456,44 @@ export default function AxisArbitrationPage() {
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">1</span>
             <div>
               <h4 className="font-bold text-gray-900">Review the ODR Notice</h4>
-              <p className="text-sm text-gray-600">Review the arbitration reference notice sent via Sama ODR to check the outstanding balance and arbitrator details.</p>
+              <p className="text-sm text-gray-600">Check who sent the notice, the amount claimed, the arbitrator's name and the date you received it.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">2</span>
             <div>
               <h4 className="font-bold text-gray-900">Submit Impartiality Objections</h4>
-              <p className="text-sm text-gray-600">File a written objection on Sama contesting the unilateral arbitrator appointment under Section 12(5).</p>
+              <p className="text-sm text-gray-600">If the bank alone chose the arbitrator, object in writing under Section 12(5) within 15 days of finding out.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">3</span>
             <div>
               <h4 className="font-bold text-gray-900">Negotiate the OTS</h4>
-              <p className="text-sm text-gray-600">Submit a compromise settlement proposal based on financial hardship to Axis's asset recovery branch.</p>
+              <p className="text-sm text-gray-600">Send Axis Bank a written settlement proposal with proof of financial hardship.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">4</span>
             <div>
               <h4 className="font-bold text-gray-900">Verify the Settlement Letter</h4>
-              <p className="text-sm text-gray-600">Double-check the settlement letter for authorized signatures, correct waiver percentages, and clean terms.</p>
+              <p className="text-sm text-gray-600">Check the letter for an authorised signature, the exact amount, the payment dates and what happens to the arbitration.</p>
             </div>
           </li>
           <li className="flex gap-4">
             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold">5</span>
             <div>
               <h4 className="font-bold text-gray-900">Clear the Dues and Secure NOC</h4>
-              <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and verify that the bank has withdrawn the arbitration case.</p>
+              <p className="text-sm text-gray-600">Pay the settled amount, get your No Dues Certificate, and check that the arbitration has been withdrawn.</p>
             </div>
           </li>
         </ol>
       </section>
-    
 
-                {/* Client Success Stories */}
-                <section id="stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Axis Bank Resolution Success Stories</h2>
-                  
-      <div className="grid md:grid-cols-2 gap-8 mb-12">
-        <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-          <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-          <p className="text-gray-700 italic mb-4 relative z-10">
-            "I defaulted on my Axis Bank personal loan of 5.2 Lakhs due to job instability. The bank's legal division initiated virtual arbitration on Sama. Advocate Anuj Anand Malik filed objections on the platform and represented my financial difficulties. The bank agreed to settle the entire debt for a single payment of 1.6 Lakhs, closing the case."
-          </p>
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">N</div>
-            <div>
-              <p className="font-bold text-gray-900">Nilesh Joshi</p>
-              <p className="text-xs text-gray-500">Mumbai, Maharashtra</p>
-            </div>
-          </div>
-        </div>
-        <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-          <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-          <p className="text-gray-700 italic mb-4 relative z-10">
-            "I was facing recovery actions for Flipkart Axis credit card dues of 4 Lakhs. AMA Legal Solutions immediately filed a petition under Section 34 of the Arbitration Act and obtained an interim stay. Following this, they negotiated a settlement of 1.2 Lakhs, which I paid to close the account."
-          </p>
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">P</div>
-            <div>
-              <p className="font-bold text-gray-900">Priyamvada Sen</p>
-              <p className="text-xs text-gray-500">Bengaluru, Karnataka</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    
+                {/* Time limits under the Arbitration Act */}
+                <section id="time-limits" className="scroll-mt-32 border-t pt-8">
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Time Limits for an Axis Bank Arbitration Notice</h2>
+                  <ArbitrationTimeLimits lender="Axis Bank" />
                 </section>
 
                 {/* FAQs Section */}
@@ -563,7 +528,7 @@ export default function AxisArbitrationPage() {
                     <h3 className="text-2xl font-bold text-gray-900">Written by Advocate Anuj Anand Malik</h3>
                     <p className="text-sm font-semibold text-gray-600">Founder, AMA Legal Solutions | Banking Law & Loan Settlement Lawyer</p>
                     <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                      Advocate Anuj Anand Malik is a recognized legal consultant and banking lawyer. He has represented thousands of borrowers in debt restructurings, One-Time Settlements (OTS), and arbitration disputes across India. He is a registered advocate with the Bar Council of Delhi, a member of the Indo-American Chamber of Commerce (IACC), and the Mumbai Centre for International Arbitration (MCIA).
+                      Advocate Anuj Anand Malik is a banking lawyer. He represents borrowers in debt restructuring, One-Time Settlements (OTS) and arbitration disputes. He is registered with the Bar Council of Delhi, and is a member of the Indo-American Chamber of Commerce (IACC) and the Mumbai Centre for International Arbitration (MCIA).
                     </p>
                     <div className="flex gap-4">
                       <a href="https://www.linkedin.com/in/iamanujmalik/" target="_blank" rel="noopener noreferrer" className="text-[#D2A02A] hover:text-[#b88a22] font-semibold text-sm flex items-center">
@@ -595,9 +560,9 @@ export default function AxisArbitrationPage() {
                 {/* Final CTA Block */}
                 <section className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
                   <div className="relative z-10 space-y-4">
-                    <h2 className="text-2xl md:text-4xl font-bold">Struggling with Axis Bank Arbitration Guide?</h2>
+                    <h2 className="text-2xl md:text-4xl font-bold">Need help with an Axis Bank arbitration notice?</h2>
                     <p className="text-sm md:text-lg opacity-90 max-w-2xl mx-auto">
-                      Get professional legal protection against recovery harassment and resolve your outstanding loan under RBI guidelines. Talk to our senior advocates today.
+                      Send us the notice and your loan statement. We will tell you which time limits apply and what your options are.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
                       <Link href="/contact">
