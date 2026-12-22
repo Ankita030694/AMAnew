@@ -104,8 +104,21 @@ const getRelatedBlogs = async (excludeId: string) => {
       ...doc.data()
     })) as unknown as Blog[];
     
-    // Filter out current blog and take top 3
-    return allBlogs.filter(blog => blog.id !== excludeId).slice(0, 3);
+    // Filter out current blog and take top 3.
+    // Send only what the related cards show. `description` is the whole article body
+    // (15-30 KB each); passing it along added about 60 KB of unseen data to every post page.
+    return allBlogs
+      .filter(blog => blog.id !== excludeId)
+      .slice(0, 3)
+      .map((blog): Blog => ({
+        id: blog.id,
+        slug: blog.slug,
+        title: blog.title,
+        subtitle: blog.subtitle,
+        date: blog.date,
+        image: blog.image,
+        description: '',
+      }));
   } catch (error) {
     console.error("Error fetching related blogs:", error);
     return [];

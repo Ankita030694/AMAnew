@@ -144,8 +144,21 @@ const getRelatedArticles = async (excludeId: string) => {
       ...doc.data()
     })) as unknown as Article[];
     
-    // Filter out current article and take top 3
-    return allArticles.filter(article => article.id !== excludeId).slice(0, 3);
+    // Filter out current article and take top 3.
+    // Send only what the related cards show. `description` is the whole article body;
+    // passing it along added tens of KB of unseen data to every article page.
+    return allArticles
+      .filter(article => article.id !== excludeId)
+      .slice(0, 3)
+      .map((article): Article => ({
+        id: article.id,
+        slug: article.slug,
+        title: article.title,
+        subtitle: article.subtitle,
+        date: article.date,
+        image: article.image,
+        description: '',
+      }));
   } catch (error) {
     console.error("Error fetching related articles:", error);
     return [];
