@@ -218,6 +218,22 @@ const nextConfig = {
         destination: '/ama-live',
         permanent: true,
       },
+      // ── Retired 23 Dec 2026: these pages used other companies' names (FREED, Expert Panel) for AMA's own service ───
+      {
+        source: '/get-freed-from-your-loan-with-ama-legal-solutions',
+        destination: '/loan-settlement',
+        permanent: true,
+      },
+      {
+        source: '/settle-your-loans-with-expert-panel-of-lawyer-of-ama-legal-solutions',
+        destination: '/loan-settlement-lawyers',
+        permanent: true,
+      },
+      {
+        source: '/expert-panelist-for-loan-settlement',
+        destination: '/loan-settlement-lawyers',
+        permanent: true,
+      },
       // ── FREED and Expert Panel (23 Dec 2026): duplicate pages merged into one fact sheet each ───
       {
         source: '/expert-panel-loan-settlement',

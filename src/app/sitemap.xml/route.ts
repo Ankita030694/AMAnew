@@ -189,8 +189,6 @@ export async function GET(): Promise<Response> {
     '/loan-settlement-app-with-lowest-charges-in-india',
     '/settle-loans-with-ama-legal-solutions',
     '/loan-settlement-with-ama-legal-solutions',
-    '/settle-your-loans-with-expert-panel-of-lawyer-of-ama-legal-solutions',
-    '/get-freed-from-your-loan-with-ama-legal-solutions',
     '/services-offered-by-ama-legal-solutions',
     '/ama-legal-solutions-reviews',
     '/ama-legal-solutions-sector-57-gurgaon',
