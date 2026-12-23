@@ -1159,7 +1159,7 @@ Details: ${formData.message || "Requesting advocate evaluation for bank/NBFC loa
                     &bull; Loan Settlement Process in Hindi
                   </Link>
                   <Link
-                    href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                    href="/settled-vs-closed-vs-written-off-loan"
                     className="p-3 bg-gray-50 hover:bg-[#FAF7F0] border border-gray-200 hover:border-[#D2A02A]/50 rounded-xl text-xs font-semibold text-gray-800 hover:text-[#5A4C33] transition-colors block shadow-2xs"
                   >
                     &bull; Loan Settlement vs Loan Closure (CIBIL Impact)

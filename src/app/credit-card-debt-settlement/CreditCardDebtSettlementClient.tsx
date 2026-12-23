@@ -802,7 +802,7 @@ export default function CreditCardDebtSettlementClient() {
                       <span className="text-[#D2A02A]">→</span>
                     </Link>
                     <Link
-                      href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                      href="/settled-vs-closed-vs-written-off-loan"
                       className="p-3.5 rounded-xl border border-gray-200 hover:border-[#D2A02A] hover:bg-amber-50/40 transition-all text-xs md:text-sm font-semibold text-gray-800 flex items-center justify-between"
                     >
                       <span>Settlement vs Closure CIBIL Impact</span>

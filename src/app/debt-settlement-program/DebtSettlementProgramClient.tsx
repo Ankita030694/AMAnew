@@ -1079,7 +1079,7 @@ Situation Summary: ${formData.message || "Requesting transparent fixed legal adv
                       &bull; High Value Debt Resolution
                     </Link>
                     <Link
-                      href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                      href="/settled-vs-closed-vs-written-off-loan"
                       className="p-3 bg-gray-50 rounded-xl border border-gray-200 hover:border-[#D2A02A] font-medium text-gray-800 hover:text-[#D2A02A] transition block"
                     >
                       &bull; Settlement vs. Closure CIBIL Impact
@@ -1393,7 +1393,7 @@ Situation Summary: ${formData.message || "Requesting transparent fixed legal adv
                     &bull; Best Debt Settlement Firm
                   </Link>
                   <Link
-                    href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                    href="/settled-vs-closed-vs-written-off-loan"
                     className="block font-medium text-gray-700 hover:text-[#D2A02A] transition"
                   >
                     &bull; Settlement vs. Closure CIBIL Impact

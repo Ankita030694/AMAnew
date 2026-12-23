@@ -1714,7 +1714,7 @@ Details: ${formData.message || "Requesting senior advocate evaluation regarding 
                       </span>
                     </Link>
                     <Link
-                      href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                      href="/settled-vs-closed-vs-written-off-loan"
                       className="p-4 bg-gray-50 hover:bg-[#FAF7F0] border border-gray-200 hover:border-[#D2A02A] rounded-xl transition font-semibold text-gray-800 flex flex-col justify-between"
                     >
                       <span>Loan Settlement vs Closure Impact on CIBIL</span>
@@ -2089,7 +2089,7 @@ Details: ${formData.message || "Requesting senior advocate evaluation regarding 
                     &bull; How to Stop Recovery Agents Harassment Legally
                   </Link>
                   <Link
-                    href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                    href="/settled-vs-closed-vs-written-off-loan"
                     className="block font-semibold text-gray-700 hover:text-[#D2A02A] transition"
                   >
                     &bull; Loan Settlement vs Closure Impact on CIBIL

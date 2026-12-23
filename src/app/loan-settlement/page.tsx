@@ -525,7 +525,7 @@ export default function LoanSettlementPage() {
                     </table>
                   </div>
                   <p className="mb-4">
-                    Related comparisons: <Link href="/loan-settlement-vs-foreclosure" className={linkClass}>loan settlement vs foreclosure</Link>, <Link href="/loan-write-off-vs-loan-settlement" className={linkClass}>loan write-off vs loan settlement</Link> and <Link href="/loan-settlement-vs-repayment" className={linkClass}>loan settlement vs repayment</Link>.
+                    Related comparisons: <Link href="/loan-settlement-vs-foreclosure" className={linkClass}>loan settlement vs foreclosure</Link>, <Link href="/settled-vs-closed-vs-written-off-loan" className={linkClass}>loan write-off vs loan settlement</Link> and <Link href="/loan-settlement-vs-repayment" className={linkClass}>loan settlement vs repayment</Link>.
                   </p>
                 </section>
 

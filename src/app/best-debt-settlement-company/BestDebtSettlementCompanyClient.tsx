@@ -683,7 +683,7 @@ export default function BestDebtSettlementCompanyClient() {
                     CIBIL Score Restoration &amp; Credit Rebuilding Post-Settlement
                   </h2>
                   <p className="text-gray-700 leading-relaxed text-sm md:text-base">
-                    A common concern among commercial borrowers is the long-term credit impact of a compromise settlement. When a loan is settled through a negotiated OTS, credit bureaus—including TransUnion CIBIL, Experian, CRIF High Mark, and Equifax—reflect the account remark as <Link href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil" className="text-[#D2A02A] hover:underline font-semibold">'Settled' rather than 'Closed'</Link>.
+                    A common concern among commercial borrowers is the long-term credit impact of a compromise settlement. When a loan is settled through a negotiated OTS, credit bureaus—including TransUnion CIBIL, Experian, CRIF High Mark, and Equifax—reflect the account remark as <Link href="/settled-vs-closed-vs-written-off-loan" className="text-[#D2A02A] hover:underline font-semibold">'Settled' rather than 'Closed'</Link>.
                   </p>
                   <p className="text-gray-700 leading-relaxed text-sm md:text-base">
                     While a 'Settled' status causes an immediate temporary drop of 60 to 120 points, it halts continuous monthly DPD compounding and completely eliminates legal liability. Borrowers can systematically rebuild their CIBIL score above 750 within 18 to 24 months through a disciplined credit rehabilitation strategy:

@@ -1302,7 +1302,7 @@ Details: ${formData.message || "Requesting transparent legal case evaluation und
                     &bull; Best Debt Settlement Firm
                   </Link>
                   <Link
-                    href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                    href="/settled-vs-closed-vs-written-off-loan"
                     className="block font-medium text-gray-700 hover:text-[#D2A02A] transition"
                   >
                     &bull; Settlement vs. Closure CIBIL Impact

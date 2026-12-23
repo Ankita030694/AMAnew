@@ -1195,7 +1195,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
                   </Link>
 
                   <Link
-                    href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                    href="/settled-vs-closed-vs-written-off-loan"
                     className="p-4 rounded-xl border border-gray-200 hover:border-[#D2A02A] hover:shadow-md transition group bg-[#FAF7F0]/40"
                   >
                     <div className="text-xs font-bold text-[#D2A02A] uppercase tracking-wider mb-1">
@@ -1476,7 +1476,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
                     &bull; Settlement vs. Debt Consolidation
                   </Link>
                   <Link
-                    href="/loan-write-off-vs-loan-settlement"
+                    href="/settled-vs-closed-vs-written-off-loan"
                     className="block font-medium text-gray-700 hover:text-[#D2A02A] transition"
                   >
                     &bull; Settlement vs. Loan Write-Off
@@ -1494,7 +1494,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
                     &bull; Section 138 NI Act Defense
                   </Link>
                   <Link
-                    href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                    href="/settled-vs-closed-vs-written-off-loan"
                     className="block font-medium text-gray-700 hover:text-[#D2A02A] transition"
                   >
                     &bull; CIBIL Impact: Settlement vs Closure

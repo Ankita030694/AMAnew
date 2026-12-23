@@ -1233,7 +1233,7 @@ export default function SettleLoansRepaymentCapacityClient() {
                       },
                       {
                         title: "Difference Between Settlement & Closure",
-                        href: "/difference-between-loan-settlement-and-loan-closure-impact-on-cibil",
+                        href: "/settled-vs-closed-vs-written-off-loan",
                         desc: "The critical differences in credit reporting between a settled loan and a closed loan.",
                       },
                       {

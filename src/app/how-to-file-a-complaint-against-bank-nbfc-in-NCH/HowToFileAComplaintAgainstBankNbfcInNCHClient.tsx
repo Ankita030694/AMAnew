@@ -1246,7 +1246,7 @@ Details: ${formData.message || "Requesting advocate evaluation for drafting stat
                       ["/section-138-cheque-bounce-notice-for-personal-loan", "Section 138 Cheque Bounce Defense"],
                       ["/how-to-remove-a-written-off-status-from-a-credit-report", "Remove Written-Off Status from CIBIL"],
                       ["/one-time-settlement-scheme-for-personal-loan-2026", "One-Time Settlement (OTS) Guide 2026"],
-                      ["/difference-between-loan-settlement-and-loan-closure-impact-on-cibil", "Settlement vs Closure CIBIL Impact"],
+                      ["/settled-vs-closed-vs-written-off-loan", "Settlement vs Closure CIBIL Impact"],
                       ["/what-happens-after-loan-account-becomes-npa", "What Happens After Account Becomes NPA"],
                       ["/nbfc-loan-settlement-in-september-2026", "NBFC Loan Settlement Process 2026"],
                       ["/best-debt-settlement-company", "Best Debt Settlement Company India"],

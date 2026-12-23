@@ -1290,7 +1290,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory and 
                   </Link>
 
                   <Link
-                    href="/loan-write-off-vs-loan-settlement"
+                    href="/settled-vs-closed-vs-written-off-loan"
                     className="p-4 rounded-xl border border-gray-200 hover:border-[#D2A02A] bg-gray-50 hover:bg-white transition shadow-sm group"
                   >
                     <h3 className="font-bold text-sm text-gray-900 group-hover:text-[#D2A02A] transition">

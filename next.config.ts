@@ -218,10 +218,66 @@ const nextConfig = {
         destination: '/ama-live',
         permanent: true,
       },
-      // ── SEO Fix: /difference-between-loan-write-off-and-loan-settlement -> /loan-write-off-vs-loan-settlement ───
+      // ── FREED and Expert Panel (23 Dec 2026): duplicate pages merged into one fact sheet each ───
+      {
+        source: '/expert-panel-loan-settlement',
+        destination: '/expert-panel-loan-settlement-reviews',
+        permanent: true,
+      },
+      {
+        source: '/loan-settlement-services/expert-panel-loan-settlement-review',
+        destination: '/expert-panel-loan-settlement-reviews',
+        permanent: true,
+      },
+      {
+        source: '/loan-settlement-services/expert-panel-loan-settlement',
+        destination: '/expert-panel-loan-settlement-reviews',
+        permanent: true,
+      },
+      {
+        source: '/loan-settlement-services/expert-panel-loan-settlement-review-quora',
+        destination: '/expert-panel-loan-settlement-reviews',
+        permanent: true,
+      },
+      {
+        source: '/loan-settlement-services/expert-panel-loan-settlement-contact-number',
+        destination: '/expert-panel-loan-settlement-reviews',
+        permanent: true,
+      },
+      {
+        source: '/loan-settlement-services/freed-loan-settlement-review',
+        destination: '/freed-loan-settlement-review-and-legal-alternatives',
+        permanent: true,
+      },
+      {
+        source: '/loan-settlement-services/freed-loan-settlement-review-tamil',
+        destination: '/freed-loan-settlement-review-and-legal-alternatives',
+        permanent: true,
+      },
+      {
+        source: '/loan-settlement-services/freed-loan-settlement-review-quora',
+        destination: '/freed-loan-settlement-review-and-legal-alternatives',
+        permanent: true,
+      },
+      // ── Comparison pages (23 Dec 2026): three older pages were merged into two new comparison pages ───
       {
         source: '/difference-between-loan-write-off-and-loan-settlement',
-        destination: '/loan-write-off-vs-loan-settlement',
+        destination: '/settled-vs-closed-vs-written-off-loan',
+        permanent: true,
+      },
+      {
+        source: '/loan-write-off-vs-loan-settlement',
+        destination: '/settled-vs-closed-vs-written-off-loan',
+        permanent: true,
+      },
+      {
+        source: '/difference-between-loan-settlement-and-loan-closure-impact-on-cibil',
+        destination: '/settled-vs-closed-vs-written-off-loan',
+        permanent: true,
+      },
+      {
+        source: '/40L-unsecured-debt-in-india-what-to-do-self-vs-debt-settlement-program',
+        destination: '/loan-settlement-lawyer-vs-company-vs-yourself',
         permanent: true,
       },
 

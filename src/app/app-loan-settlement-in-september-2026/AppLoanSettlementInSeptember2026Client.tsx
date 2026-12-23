@@ -1133,7 +1133,7 @@ Details: ${formData.message || "Requesting advocate evaluation for digital app l
                       ["/loan-recovery-agent-harassment-complaint-online", "Loan Recovery Agent Complaint Online"],
                       ["/section-138-cheque-bounce-notice-for-personal-loan", "Section 138 Cheque Bounce Defense"],
                       ["/how-to-remove-a-written-off-status-from-a-credit-report", "Remove Written-Off Status CIBIL"],
-                      ["/difference-between-loan-settlement-and-loan-closure-impact-on-cibil", "Settlement vs Closure CIBIL Impact"],
+                      ["/settled-vs-closed-vs-written-off-loan", "Settlement vs Closure CIBIL Impact"],
                       ["/one-time-settlement-scheme-for-personal-loan-2026", "One-Time Settlement Scheme 2026"],
                       ["/how-to-check-if-a-loan-settlement-offer-is-genuine-on-digital-platforms", "Check Genuine Digital Settlement Offer"],
                       ["/best-debt-settlement-company", "Best Debt Settlement Company India"],

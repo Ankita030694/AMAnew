@@ -1069,7 +1069,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory for 
                 </ul>
 
                 <p className="text-gray-700 leading-relaxed">
-                  For an exhaustive comparison of credit implications, review our statutory guides on the <Link href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil" className="text-[#D2A02A] hover:text-[#5A4C33] hover:underline font-semibold">difference between loan settlement and closure on CIBIL</Link> and <Link href="/loan-write-off-vs-loan-settlement" className="text-[#D2A02A] hover:text-[#5A4C33] hover:underline font-semibold">loan write-off vs loan settlement</Link>.
+                  For an exhaustive comparison of credit implications, review our statutory guides on the <Link href="/settled-vs-closed-vs-written-off-loan" className="text-[#D2A02A] hover:text-[#5A4C33] hover:underline font-semibold">difference between loan settlement and closure on CIBIL</Link> and <Link href="/settled-vs-closed-vs-written-off-loan" className="text-[#D2A02A] hover:text-[#5A4C33] hover:underline font-semibold">loan write-off vs loan settlement</Link>.
                 </p>
               </section>
 

@@ -831,7 +831,7 @@ export default function WrittenOffCreditReportClient() {
                   </h2>
                   <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                     {[
-                      { title: "Written Off vs. Loan Settlement", href: "/loan-write-off-vs-loan-settlement", desc: "Understand the exact legal difference between a write-off and a settlement — and how each affects your CIBIL score." },
+                      { title: "Written Off vs. Loan Settlement", href: "/settled-vs-closed-vs-written-off-loan", desc: "Understand the exact legal difference between a write-off and a settlement — and how each affects your CIBIL score." },
                       { title: "Can Debt Settlement Be Removed from Credit Report?", href: "/can-debt-settlement-be-removed-from-credit-report", desc: "Legal analysis on whether a settled tag can be deleted or upgraded, and the exact process to do so." },
                       { title: "How Long Does a Settled Tag Stay on My Report?", href: "/how-long-does-a-settled-tag-stay-on-my-report", desc: "The 7-year rule explained, with strategies to neutralize its impact before the period expires." },
                       { title: "How to Improve CIBIL Score After Loan Settlement", href: "/how-to-improve-cibil-score-after-loan-settlement", desc: "Step-by-step roadmap to rebuild your credit score after a settlement or write-off." },
@@ -988,7 +988,7 @@ export default function WrittenOffCreditReportClient() {
                 <h3 className="font-bold text-gray-900 text-sm mb-3 border-b border-gray-100 pb-2">Related Guides</h3>
                 <ul className="space-y-2 text-xs">
                   {[
-                    ["/loan-write-off-vs-loan-settlement", "Write-Off vs Settlement"],
+                    ["/settled-vs-closed-vs-written-off-loan", "Write-Off vs Settlement"],
                     ["/how-to-improve-cibil-score-after-loan-settlement", "Improve CIBIL After Settlement"],
                     ["/bank-complaint-in-rbi", "File RBI Complaint"],
                     ["/can-debt-settlement-be-removed-from-credit-report", "Remove Settled Tag"],

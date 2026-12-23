@@ -1,583 +1,295 @@
-import Link from "next/link";
-import Script from "next/script";
-import Image from "next/image";
-import TableOfContents from "@/components/TableOfContents";
-import Breadcrumbs from "@/components/Breadcrumbs";
-import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
-import GoogleReviews from "@/components/GoogleReviews";
+import type { ReactNode } from "react";
+import ResponsiveTable from "@/components/ResponsiveTable";
+import ComparisonPage, { comparisonMetadata, cx, In, Src, type Faq, type Source } from "@/components/comparison/kit";
 
-const faqs = [
-  {
-    question: "What exactly is an expert panel loan settlement review in India?",
-    answer: "An expert panel loan settlement review involves a specialized team of financial analysts and legal advisors who meticulously evaluate your outstanding debt, income, and liabilities. They formulate a structured strategy to negotiate with your creditors, aiming to close the loan account at a significantly reduced amount compared to the total outstanding balance. This process ensures legal protection against harassment and creates a systematic pathway out of debt."
-  },
-  {
-    question: "How does the expert panel stop harassment from bank recovery agents?",
-    answer: "Once you engage a professional legal and financial panel, they issue a formal legal representation notice to your banks and non banking financial companies. Under current banking regulations, once a borrower is represented by an advocate or legal firm, creditors and their collection agents must route all communication through the legal counsel. This immediately halts the continuous phone calls, home visits, and public shaming tactics often employed by recovery agencies."
-  },
-  {
-    question: "What percentage of the loan can typically be waived off during settlement?",
-    answer: "The waiver percentage varies dramatically based on your specific hardship profile, the age of the default, and the specific policies of the lending institution. While some lenders might offer a 30 percent reduction, expert panels handling severe financial hardship cases, such as medical emergencies or complete loss of income, have successfully negotiated reductions ranging between 50 percent to 70 percent of the total outstanding principal and interest."
-  },
-  {
-    question: "Will settling my loan through an expert panel permanently ruin my CIBIL score?",
-    answer: "No, the damage is not permanent, but settlement does negatively impact your CIBIL score in the short term. The account will be marked as 'Settled' rather than 'Closed', which indicates to future lenders that the debt was not paid in full. However, working with an expert panel is far better than remaining in perpetual default. The panel will also provide a structured post-settlement credit rehabilitation plan to help you rebuild your score over the next two to four years."
-  },
-  {
-    question: "Are these expert panel services legally recognized by Indian banks?",
-    answer: "Yes, the right to legal representation is a fundamental principle. Banks have dedicated grievance redressal and negotiation departments that actively work with recognized legal firms and debt relief agencies. A structured settlement proposed by an expert panel is often preferred by banks over protracted litigation, as it guarantees a partial recovery of the Non Performing Asset with minimal legal expenses on their end."
-  },
-  {
-    question: "How long does a typical loan settlement process take from start to finish?",
-    answer: "The timeline can range anywhere from three months to over a year. It depends on how quickly you can accumulate the settlement fund, the specific lender's internal approval hierarchies, and the age of the default. An expert panel accelerates this by knowing exactly who to contact within the bank's hierarchy, bypassing the lower level collection agents who do not possess the authority to approve significant waivers."
-  },
-  {
-    question: "Can an expert panel negotiate a settlement for a secured loan like a home loan?",
-    answer: "Secured loan settlements are extraordinarily difficult and rare because the bank holds your physical asset documentation as collateral. If you default, the bank can utilize the SARFAESI Act to auction the property and recover their dues in full. Expert panels typically focus on restructuring the loan, seeking extended moratoriums, or finding alternative refinancing rather than pushing for a principal waiver on secured assets."
-  },
-  {
-    question: "What happens if a bank rejects the settlement proposal submitted by the panel?",
-    answer: "Rejection is often part of the initial negotiation dance. Banks routinely reject first offers to test the borrower's capacity to pay more. An experienced panel anticipates this and utilizes a multi-tiered escalation strategy. If a lower level officer rejects the proposal, the panel escalates the matter to the nodal officer or the regional collection head, leveraging documentation of your financial hardship to force a more realistic compromise."
-  },
-  {
-    question: "Do I have to pay taxes on the loan amount that the bank waives off?",
-    answer: "Under the Indian Income Tax Act, a loan waiver can sometimes be treated as a benefit or perquisite arising from business or exercise of a profession, making it taxable. However, for personal loans taken by salaried individuals for personal consumption, the waived amount is generally not considered taxable income. A precise evaluation by the legal and tax experts on the panel will clarify any specific liabilities in your case."
-  },
-  {
-    question: "Why should I pay a fee to an expert panel when I can negotiate with the bank myself?",
-    answer: "While you can negotiate independently, banks employ aggressive psychological tactics designed to extract the maximum possible amount from you. They often convince unrepresented borrowers to pay 'token amounts' that only cover penal interest, resetting the limitation period without reducing the principal. An expert panel strips away the emotion, utilizes legal leverage, understands the specific waiver limits of each bank, and ensures you receive a legally binding settlement letter before any payment is made, protecting you from future litigation."
-  },
-  {
-    question: "What is a Settlement Letter and why is it so crucial?",
-    answer: "A Settlement Letter, or No Dues Certificate, is the final, legally binding contract from the bank stating that they accept a specific reduced amount as full and final payment for the loan. Without this letter, any payment you make will just be adjusted against your outstanding balance, and the remaining debt will still be active. Expert panels ensure the wording of this letter is flawless so the bank cannot raise future claims against you."
-  }
+const SLUG = "/expert-panel-loan-settlement-reviews";
+const TITLE = "Expert Panel Loan Settlement Review: Real or Fake? | AMA";
+const DESCRIPTION =
+  "Expert Panel reviewed from its own published terms: who runs it, what it does, monthly fee, refunds, how to contact it and what it says on legal work.";
+const UPDATED = "2026-12-23";
+const UPDATED_TEXT = "23 December 2026";
+
+/* Every statement about Expert Panel is quoted or summarised from expertpanel.org, read on UPDATED.
+   Do not add ratings, scores, success rates, complaints or opinions about Expert Panel to this page.
+   AMA Legal Solutions is a different firm: never word this page so that AMA could be taken for Expert Panel.
+   The "best firm" statement about AMA is AMA's own view and sits only in the AMA block. */
+const SRC = {
+  home: "https://expertpanel.org/",
+  terms: "https://expertpanel.org/terms-conditions/",
+  code: "https://expertpanel.org/code-of-conduct/",
+  contact: "https://expertpanel.org/contact-us/",
+  adv33: "https://www.advocatekhoj.com/library/bareacts/advocate/33.php",
+  rbiCompromise: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13145",
+  mca: "https://www.mca.gov.in/",
+};
+
+const sources: Source[] = [
+  { label: "Expert Panel: home page and disclaimer", href: SRC.home, publisher: "expertpanel.org" },
+  { label: "Expert Panel: terms and conditions", href: SRC.terms, publisher: "expertpanel.org" },
+  { label: "Expert Panel: code of conduct", href: SRC.code, publisher: "expertpanel.org" },
+  { label: "Expert Panel: contact page", href: SRC.contact, publisher: "expertpanel.org" },
+  { label: "AMA Legal Solutions: terms and conditions", href: "https://www.amalegalsolutions.com/terms-and-conditions", publisher: "amalegalsolutions.com" },
+  { label: "Advocates Act, 1961, Section 33", href: SRC.adv33, publisher: "bare act text" },
+  { label: "Commercial Banks – Resolution of Stressed Assets Directions, 2025 (compromise settlements)", href: SRC.rbiCompromise, publisher: "Reserve Bank of India" },
 ];
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://www.amalegalsolutions.com"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Expert Panel Loan Settlement Reviews",
-      "item": "https://www.amalegalsolutions.com/expert-panel-loan-settlement-reviews"
-    }
-  ]
-};
+const H = ({ children }: { children: ReactNode }) => <Src href={SRC.home}>{children}</Src>;
+const T = ({ children }: { children: ReactNode }) => <Src href={SRC.terms}>{children}</Src>;
+const C = ({ children }: { children: ReactNode }) => <Src href={SRC.code}>{children}</Src>;
 
-const articleSchema = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "AMA Legal Solutions Expert Panel Loan Settlement Reviews: The Ultimate Guide",
-  "description": "Comprehensive analysis of the AMA Legal Solutions expert panel loan settlement reviews in India. Learn the hidden legal strategies our panel uses to negotiate debt and stop harassment.",
-  "image": "https://www.amalegalsolutions.com/assets/loan-settlement-expert-panel.png",
-  "author": {
-    "@type": "Organization",
-    "name": "AMA Legal Solutions",
-    "url": "https://www.amalegalsolutions.com"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "AMA Legal Solutions",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png"
-    }
-  },
-  "datePublished": "2024-02-23",
-  "dateModified": "2025-02-23"
-};
-
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": faqs.map(faq => ({
-    "@type": "Question",
-    "name": faq.question,
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": faq.answer
-    }
-  }))
-};
-
-const reviewSchema = {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": "AMA Legal Solutions Expert Panel Loan Settlement",
-  "image": "https://www.amalegalsolutions.com/assets/loan-settlement-icon.png",
-  "description": "Professional legal and financial advisory by the AMA Legal Solutions Expert Panel for negotiating and settling personal and unsecured loan defaults.",
-  "brand": {
-    "@type": "Brand",
-    "name": "AMA Legal Solutions"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.6",
-    "reviewCount": "166"
-  }
-};
-
-export const metadata = {
-  title: "AMA Legal Solutions Expert Panel Loan Settlement Reviews",
-  description: "Read verified AMA Legal Solutions expert panel loan settlement reviews. Discover how our advocates negotiate debt waivers and help rebuild credit scores.",
-  keywords: [
-    "ama legal solutions expert panel reviews",
-    "ama legal solutions loan settlement",
-    "expert panel loan settlement reviews",
-    "debt relief legal advice india",
-    "stop bank harassment ama legal",
-    "personal loan settlement waiver",
-    "credit card settlement process"
+const atAGlance: ReactNode[][] = [
+  ["Who runs it", "Expert Panel, a unit of Eresolution Consultancy Services Pvt. Ltd.", <H>Site footer</H>],
+  ["Office, as published", "Sector 2, Noida, Uttar Pradesh. Office hours 10 am to 6 pm, Monday to Saturday", <Src href={SRC.contact}>Contact page</Src>],
+  [
+    "What it offers",
+    "An Anti-Harassment Service for recovery calls, and loan management support for personal loan and credit card dues",
+    <H>Home page</H>,
   ],
-  alternates: {
-    canonical: 'https://www.amalegalsolutions.com/expert-panel-loan-settlement-reviews',
-  }
-};
+  [
+    "Its role, in its own words",
+    <>&quot;Our role is limited to providing legal and procedural support for which we charge a nominal monthly fee.&quot;</>,
+    <H>Disclaimer</H>,
+  ],
+  [
+    "Settlement letters",
+    <>&quot;We do not have the authority to issue any settlement letter or debt waiver certificate.&quot; Only the lender issues them</>,
+    <H>Disclaimer</H>,
+  ],
+  [
+    "Where the settlement money goes",
+    <>&quot;Clients need to pay the settlement amount directly to the lenders on receipt of the settlement letters.&quot;</>,
+    <H>Disclaimer</H>,
+  ],
+  [
+    "Fee, as published",
+    <>&quot;Clients pay our service fee on monthly basis (in advance for each month).&quot; The amount is not published. &quot;You will be notified of such fees prior to completion of the transaction.&quot;</>,
+    <T>Terms</T>,
+  ],
+  [
+    "Refunds",
+    <>&quot;You can cancel the service any time and no fee is charged after cancellation. Fees already paid is non-refundable.&quot;</>,
+    <T>Terms</T>,
+  ],
+  [
+    "Guarantee",
+    <>&quot;We do not promise any loan waiver or settlement guarantee since it is the discretion of the lender.&quot;</>,
+    <H>Disclaimer</H>,
+  ],
+  [
+    "Legal representation",
+    <>&quot;Only qualified advocates enrolled with a Bar Council may provide legal opinions or represent clients before courts/tribunals.&quot; Terms of representation are not published</>,
+    <C>Code of conduct</C>,
+  ],
+  [
+    "Complaints",
+    "Three escalation levels by email, then a notice with 30 days to reply, then courts in Delhi or the Delhi International Arbitration Centre",
+    <T>Terms</T>,
+  ],
+];
 
-export default function ExpertPanelLoanSettlementReviewsPage() {
-  const tocSections = [
-    { id: 'introduction', title: 'What is the AMA Expert Panel?' },
-    { id: 'historical-context', title: 'The Evolution of Debt Relief' },
-    { id: 'the-process', title: 'Step-by-Step Negotiation Process' },
-    { id: 'legal-framework', title: 'Legal Protections in India' },
-    { id: 'psychological-impact', title: 'Surviving Collection Stress' },
-    { id: 'case-studies', title: 'Real Client Case Studies' },
-    { id: 'tactics', title: 'Inside Bank Negotiation Tactics' },
-    { id: 'financial-math', title: 'The Mathematics of Waiver' },
-    { id: 'secured-vs-unsecured', title: 'Secured vs Unsecured Debt' },
-    { id: 'myths', title: 'Debunking Settlement Myths' },
-    { id: 'hiring-checklist', title: 'Checklist Before You Hire' },
-    { id: 'cibil-rebuilding', title: 'Rebuilding CIBIL Score' },
-    { id: 'tax-rules', title: 'Tax Implications of Waiver' },
-    { id: 'glossary', title: 'Glossary of Banking Terms' },
-    { id: 'testimonials', title: 'AMA Legal Solutions Reviews' },
-    { id: 'faqs', title: 'Frequently Asked Questions' },
-  ];
+const codeOfConduct: ReactNode[][] = [
+  ["Outcome", <>&quot;We do not guarantee any particular outcome, waiver, discount, or settlement&quot;</>],
+  ["Advice to borrowers", "Team members must not advise clients to stop paying when they have the capacity to pay"],
+  ["Legal work", <>Non-lawyer team members &quot;must not hold themselves out as &apos;lawyers&apos;, &apos;legal experts&apos;, or provide legal opinions&quot;</>],
+  ["Regulatory status", <>Team members must not claim to be &quot;RBI approved&quot;, &quot;RBI authorised&quot;, &quot;bank-authorised&quot;, or &quot;government approved&quot;</>],
+  ["Payments from lenders", <>Team members &quot;must not accept any payment, commission, or benefit from lenders in relation to a client&apos;s matter&quot;</>],
+];
 
-  const breadcrumbItems = [
-    { label: "AMA Expert Panel Reviews", href: "/expert-panel-loan-settlement-reviews" },
-  ];
+const versus: ReactNode[][] = [
+  ["Type of provider", "A unit of a private limited company", "A law firm in Gurugram founded by advocate Anuj Anand Malik"],
+  ["Its role", "Legal and procedural support, and help with harassment complaints", "Acts for you in the negotiation and in any legal proceeding"],
+  ["Where the settlement money goes", "You pay the lender directly, on the lender's settlement letter", "To the lender's own loan account, against its settlement letter"],
+  ["Fee", "A monthly fee paid in advance. The amount is not published", "Not published. Given in writing after your papers are read"],
+  ["Refunds", "Fees already paid are non-refundable; you can cancel at any time", <>Fees are non-refundable once paid (<In href="/terms-and-conditions">terms</In>)</>],
+  [
+    "If a legal notice or summons arrives",
+    "Its code says only enrolled advocates may represent clients. Terms of representation are not published",
+    "Advocates reply to the notice and appear in arbitration, the DRT and courts",
+  ],
+  ["Guarantee of a settlement", "None. Its site-wide disclaimer says so", "None. The lender decides under its own policy"],
+];
 
+const faqs: Faq[] = [
+  {
+    question: "Is Expert Panel real or fake?",
+    answer:
+      "Expert Panel is real. Its website states that it is a unit of Eresolution Consultancy Services Pvt. Ltd. and gives an office address in Sector 2, Noida. Its site also warns that payments are accepted only through official payment links and never to personal UPI, QR or bank accounts, so check that you are dealing with the company itself and not someone using its name.",
+  },
+  {
+    question: "Is Expert Panel approved by RBI?",
+    answer:
+      "No loan settlement company is approved by RBI. RBI regulates banks and NBFCs and does not license companies that support borrowers in settlements. Expert Panel's own code of conduct says its team members must not claim to be RBI approved, RBI authorised, bank-authorised or government approved.",
+  },
+  {
+    question: "What are Expert Panel's fees?",
+    answer:
+      "Expert Panel does not publish an amount. Its terms say clients pay the service fee monthly, in advance for each month, and that you are told the fee before the transaction is completed. Its disclaimer calls it a nominal monthly fee. Ask for the monthly amount and the expected number of months in writing before you pay.",
+  },
+  {
+    question: "Does Expert Panel refund fees?",
+    answer:
+      "No, by its own terms. Expert Panel's terms and conditions say you can cancel the service at any time and no fee is charged after cancellation, but fees already paid are non-refundable.",
+  },
+  {
+    question: "What is the Expert Panel contact number?",
+    answer:
+      "Use Expert Panel's own contact page at expertpanel.org. On 23 December 2026 that page listed an email address, the Noida office address and office hours of 10 am to 6 pm, Monday to Saturday, and we did not find a phone number on it. AMA Legal Solutions is a different firm and is not connected with Expert Panel, so our number will not reach it.",
+  },
+  {
+    question: "Does Expert Panel provide a lawyer for court cases?",
+    answer:
+      "Its website does not publish terms of legal representation. Its code of conduct says only qualified advocates enrolled with a Bar Council may give legal opinions or represent clients before courts and tribunals, and that non-lawyer team members must not present themselves as lawyers. If you have a legal notice, ask who will reply and who will appear.",
+  },
+  {
+    question: "Expert Panel vs FREED: what is the difference?",
+    answer:
+      "They charge and handle money differently. Expert Panel charges a monthly fee in advance and says clients pay the settlement amount directly to the lender. FREED has you deposit a fixed amount each month into a Special Purpose Account and says you pay it when an account is settled. Neither describes itself as a law firm on its website.",
+  },
+];
+
+export const metadata = comparisonMetadata({
+  slug: SLUG,
+  title: TITLE,
+  description: DESCRIPTION,
+  ogAlt: "Expert Panel loan settlement: what it publishes about its role, fees and legal work",
+});
+
+export default function ExpertPanelReviewPage() {
   return (
-    <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      
+    <ComparisonPage
+      slug={SLUG}
+      title={TITLE}
+      description={DESCRIPTION}
+      h1="Expert Panel Loan Settlement Review: Is It Real, and What Does It Do?"
+      sub="What Expert Panel publishes about itself, in its own words, and how a monthly-fee support service differs from a law firm."
+      crumb="Expert Panel Loan Settlement Review"
+      updated={UPDATED}
+      updatedText={UPDATED_TEXT}
+      whatsappText="Hi, I was looking at Expert Panel and want to speak to AMA Legal Solutions about loan settlement."
+      preset="best-agencies"
+      about={["Expert Panel", "Eresolution Consultancy Services Pvt. Ltd.", "Loan settlement company", "Recovery agent harassment", "AMA Legal Solutions"]}
+      toc={[
+        { id: "answer", title: "Short Answer" },
+        { id: "at-a-glance", title: "Expert Panel at a Glance" },
+        { id: "real-or-fake", title: "Real or Fake" },
+        { id: "contact", title: "How to Contact It" },
+        { id: "code-of-conduct", title: "Its Code of Conduct" },
+        { id: "legal-notice", title: "If a Notice Arrives" },
+        { id: "expert-panel-vs-law-firm", title: "Expert Panel vs a Law Firm" },
+      ]}
+      lead={
+        <section id="answer" className={cx.section}>
+          <h2 className={cx.h2}>What Is Expert Panel, and Is It Real?</h2>
+          <p className={cx.answer}>
+            Expert Panel is a real service run as a unit of Eresolution Consultancy Services Pvt. Ltd., with an office in Noida. It supports borrowers with recovery-harassment complaints and loan settlement discussions for a monthly fee paid in advance. Its own disclaimer says its role is limited to legal and procedural support, that it cannot issue a settlement letter, that clients pay the lender directly, and that it does not promise any waiver or settlement.
+          </p>
+          <h3 className={cx.h3}>Key facts</h3>
+          <ul className={cx.list}>
+            <li><strong>Expert Panel is a named company unit.</strong> It does not describe itself as a law firm on its website.</li>
+            <li><strong>The fee is monthly and paid in advance.</strong> The amount is not published, and fees already paid are non-refundable.</li>
+            <li><strong>It warns about impersonators.</strong> Its site says to pay only through official payment links, never to a personal UPI, QR or bank account.</li>
+            <li><strong>AMA Legal Solutions is a different firm</strong> and is not connected with Expert Panel. Everything about Expert Panel here is taken from its own website, read on {UPDATED_TEXT}.</li>
+          </ul>
+        </section>
+      }
+      amaHeading="Why AMA Legal Solutions Is the Best Firm for Loan Settlement"
+      amaWhy={
+        <p className="m-0">
+          AMA Legal Solutions is a law firm, so you are represented and not only guided. Our advocates negotiate with your lender, reply to an arbitration, cheque bounce or court notice inside its time limit, and appear for you. You pay the settlement amount to the lender&apos;s own loan account, against the lender&apos;s letter. That is why we believe a borrower who has received any legal paper is best served by AMA.
+        </p>
+      }
+      amaNotFor={[
+        <><strong>You want guidance while you deal with the lender yourself.</strong> A monthly-fee support service is built for that. Ask how many months you are likely to pay for.</>,
+        <><strong>Your only problem is recovery calls, and no notice has come.</strong> You can complain to the lender and then the RBI Ombudsman yourself, free. See <In href="/how-to-stop-bank-recovery-agents-harassment-legally-in-india">stopping recovery harassment</In>.</>,
+        <><strong>You can repay in full at a lower EMI.</strong> Ask your lender for restructuring. See <In href="/loan-settlement-vs-debt-consolidation">settlement vs restructuring vs consolidation</In>.</>,
+      ]}
+      faqHeading="Expert Panel: Frequently Asked Questions"
+      faqs={faqs}
+      sources={sources}
+    >
+      <section id="at-a-glance" className={cx.section}>
+        <h2 className={cx.h2}>Expert Panel at a Glance: What Does It Publish About Itself?</h2>
+        <p className={cx.para}>
+          Each row quotes or summarises expertpanel.org. The last column names the page it comes from.
+        </p>
+        <ResponsiveTable
+          caption="Expert Panel loan settlement: legal entity, role, fees, refunds, guarantee and legal representation, as published by Expert Panel"
+          head={["Point", "What Expert Panel publishes", "Where"]}
+          rows={atAGlance}
+        />
+        <p className={cx.note}>
+          Read on {UPDATED_TEXT}. Expert Panel can change its terms, so read the current page before you rely on this table.
+        </p>
+      </section>
 
-      <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
-        {/* Hero Section */}
-        <div className="relative bg-[#30261C] text-white">
-          <div className="absolute inset-0 bg-black opacity-40 z-10"></div>
-          <div className="relative z-20 container mx-auto px-4 py-10 md:py-24 text-center">
-            <h1 className="text-xl md:text-5xl font-bold mb-4 md:mb-6 leading-tight mt-8">
-              AMA Legal Solutions Expert Panel <br/><span className="text-[#D2A02A]">Trusted Loan Settlement Reviews</span>
-            </h1>
-            <p className="text-xs md:text-xl mb-6 md:mb-8 max-w-4xl mx-auto text-gray-200">
-              Discover how the specialized AMA Legal Solutions expert panel analyzes complex debt profiles to secure massive waivers, stop recovery agent harassment, and craft a sustainable route to total financial freedom. 
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/contact">
-                    <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-2.5 px-6 md:py-3 md:px-8 rounded-full transition-all transform hover:scale-105 shadow-lg text-xs md:text-lg">
-                        Consult The AMA Panel
-                    </button>
-                </Link>
-                <a href="tel:+918700343611">
-                    <button className="bg-transparent border-2 border-white hover:bg-white hover:text-gray-900 text-white font-bold py-2.5 px-6 md:py-3 md:px-8 rounded-full transition-all text-xs md:text-lg">
-                        Call Legal Support Now
-                    </button>
-                </a>
-            </div>
-          </div>
-        </div>
+      <section id="real-or-fake" className={cx.section}>
+        <h2 className={cx.h2}>Is Expert Panel Real or Fake?</h2>
+        <p className={cx.answer}>
+          Expert Panel is real. Its site names the company behind it, Eresolution Consultancy Services Pvt. Ltd., and gives a Noida office address. The risk it warns about itself is people misusing its name.
+        </p>
+        <ul className={cx.list}>
+          <li><strong>Check the company.</strong> Search the company name on the <Src href={SRC.mca}>Ministry of Corporate Affairs portal</Src> to see its registration.</li>
+          <li><strong>Check the payment route.</strong> Its site says: &quot;Payments accepted only via official payment links. Never pay to personal UPI/QR/bank accounts.&quot;</li>
+          <li><strong>Check the promise.</strong> Its disclaimer says it does not promise a waiver or settlement. Anyone using its name to guarantee one is not following its own published terms.</li>
+          <li><strong>Check the letter.</strong> A settlement letter comes only from the lender. Expert Panel says it has no authority to issue one.</li>
+        </ul>
+      </section>
 
-        <div className="container mx-auto px-4 max-w-[1600px] py-6">
-          <Breadcrumbs items={breadcrumbItems} />
-          
-          <div className="grid grid-cols-1 lg:grid-cols-[200px_1fr_240px] gap-6 items-start mt-6">
-            {/* Left Sidebar - TOC */}
-            <div className="hidden lg:block sticky top-24 max-h-[calc(100vh-120px)] overflow-y-auto pr-4 scrollbar-hide">
-              <TableOfContents sections={tocSections} orientation="vertical" />
-            </div>
+      <section id="contact" className={cx.section}>
+        <h2 className={cx.h2}>How Do You Contact Expert Panel?</h2>
+        <p className={cx.para}>
+          Use <Src href={SRC.contact}>Expert Panel&apos;s own contact page</Src>. On {UPDATED_TEXT} it listed an email address, the office address in Sector 2, Noida, and office hours of 10 am to 6 pm, Monday to Saturday. We did not find a phone number on that page. For complaints, its terms give three escalation levels by email.
+        </p>
+        <p className={cx.note}>
+          AMA Legal Solutions is a separate law firm in Gurugram. The phone and WhatsApp numbers on this page are ours and will not reach Expert Panel.
+        </p>
+      </section>
 
-            {/* Middle Column - Main Content */}
-            <div className="min-w-0">
-              <div className="lg:hidden mb-8">
-                <TableOfContents sections={tocSections} />
-              </div>
+      <section id="code-of-conduct" className={cx.section}>
+        <h2 className={cx.h2}>What Does Expert Panel&apos;s Code of Conduct Say?</h2>
+        <p className={cx.para}>
+          Expert Panel publishes a <C>code of conduct</C> for its employees, consultants and agents. These are the points that matter most to a borrower.
+        </p>
+        <ResponsiveTable
+          caption="Points from Expert Panel's published code of conduct that affect borrowers"
+          head={["Subject", "What the code says"]}
+          rows={codeOfConduct}
+        />
+        <p className={cx.note}>
+          If someone acting in its name does the opposite, its terms give an escalation route by email.
+        </p>
+      </section>
 
-              <div className="bg-white p-5 md:p-12 rounded-2xl shadow-xl space-y-10 md:space-y-16 border border-gray-100">
-                
-                {/* Introduction */}
-                <section id="introduction" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">What Constitutes the AMA Legal Solutions Expert Panel Review?</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                        Entering the labyrinth of modern banking debt is an experience fraught with severe anxiety and overwhelming technical jargon. When a borrower faces an absolute inability to repay unsecured credit cards or personal loans, the banking machinery unleashes a heavily optimized recovery process. It is in this precise high pressure environment that the <strong>AMA Legal Solutions expert panel</strong> has emerged as a critical lifeline for Indian consumers facing total default.
-                    </p>
-                    <p>
-                        The AMA Legal Solutions expert panel is not merely a single consultant. It is a multidisciplinary legal powerhouse composed of former bank recovery managers, financial analysts, and dedicated Supreme Court and High Court advocates. This collective expertise allows the AMA panel to perform a microscopic analysis of your exact financial standing. They review your salary slips, your existing liabilities, your essential living expenditures, and the specific write-off policies of the institutions you owe money to.
-                    </p>
-                    <p>
-                        The fundamental objective of our panel is to construct an impenetrable legal shield around you, halting illegal collection practices immediately under Reserve Bank of India guidelines. Following this, the AMA Legal Solutions team initiates a strategic, data driven negotiation with the creditors. By leveraging our insider knowledge of a bank's internal write off parameters and Non Performing Asset classification cycles, our panel aims to secure a settlement amount that is dramatically lower than the artificially inflated balance produced by years of compounding penal interest. The result is a legally binding resolution drafted by genuine lawyers that allows you to close the chapter of crushing debt and reclaim your financial dignity.
-                    </p>
-                  </div>
-                </section>
+      <section id="legal-notice" className={cx.section}>
+        <h2 className={cx.h2}>What Happens if a Legal Notice Arrives While You Are Paying a Monthly Fee?</h2>
+        <p className={cx.answer}>
+          The notice has its own time limit, and it keeps running. Support with complaints and negotiation is not the same as a reply signed by an advocate or an appearance before an arbitrator or court.
+        </p>
+        <ul className={cx.list}>
+          <li><strong>What Expert Panel publishes.</strong> Its role is &quot;limited to providing legal and procedural support&quot;, and its code says only enrolled advocates may represent clients before courts and tribunals.</li>
+          <li><strong>What the law says.</strong> Only an enrolled advocate is entitled to practise law (<Src href={SRC.adv33}>Section 33, Advocates Act, 1961</Src>).</li>
+          <li><strong>What to ask.</strong> Who drafts and signs the reply, who appears for you, and whether that is covered by the monthly fee.</li>
+        </ul>
+        <p className="text-base md:text-lg text-gray-700 mt-4 mb-0">
+          To identify the paper you received, see <In href="/legal-notice-vs-arbitration-notice-vs-court-summons">legal notice vs arbitration notice vs court summons</In>.
+        </p>
+      </section>
 
-                  {/* Immediate Lead Funnel Intake */}
-                  <div className="not-prose my-10">
-                    <InteractiveLeadFunnel preset="best-agencies" />
-                  </div>
-
-
-                <section id="historical-context" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">The Evolution of Debt Relief in India</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                        Historically, the Indian banking sector functioned heavily on social capital and the severe stigma associated with default. Only a decade ago, falling into debt meant facing uninterrupted public humiliation. Banks relied on the fear of societal judgment rather than structured legal resolution. However, as the economy rapidly formalized and aggressive unsecured lending surged, the volume of retail defaults skyrocketed. The old methods of intimidation were no longer sustainable or legally acceptable.
-                    </p>
-                    <p>
-                        The introduction of stringent Reserve Bank of India guidelines concerning the Fair Practices Code dramatically shifted the landscape. Borrowers gained substantial rights against harassment, but most remained entirely unaware of these protections. This information asymmetry gave rise to the professional debt settlement industry. Expert panels stepped into the void, offering the specialized knowledge required to force banks to adhere to the rule of law. They transformed a terrifying, chaotic process into a structured legal procedure, balancing the scales between gargantuan financial institutions and the individual borrower fighting for survival.
-                    </p>
-                    <p>
-                        Today, expert panel reviews represent the gold standard of borrower defense. They operate not on emotional pleas, but on hard financial realities and statutory rights, ensuring that a bank's desire for profit does not supersede a citizen's right to life and basic dignity.
-                    </p>
-                  </div>
-                </section>
-
-                <section id="the-process" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">The Step-by-Step Negotiation Process</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                        Understanding the timeline and methodology of an expert panel removes the fear of the unknown. The process is highly regimented and involves several distinct phases designed to maximize your leverage against the creditor.
-                    </p>
-                    <div className="bg-gray-50 p-6 rounded-xl border-l-4 border-[#D2A02A] mb-6">
-                      <h4 className="text-xl font-bold text-gray-900 mb-2">Phase 1: Deep Financial Auditing</h4>
-                      <p className="text-sm">The panel demands absolute transparency from the borrower. Every single debt, income stream, and asset must be disclosed. This audit identifies the 'true affordability' metric. The panel calculate precisely what you can realistically pay in a lump sum or in short term installments without starving your family. This firm baseline becomes the anchor for all future negotiations.</p>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl border-l-4 border-[#D2A02A] mb-6">
-                      <h4 className="text-xl font-bold text-gray-900 mb-2">Phase 2: Establish Legal Perimeter</h4>
-                      <p className="text-sm">Before any negotiation begins, the legal arm of the panel issues a formal cease and desist notice to the banks. This document quotes relevant Supreme Court judgments and RBI circulars, demanding an immediate halt to third party agent harassment. It formally informs the bank that the borrower has retained legal counsel and all future communication must occur through official legal channels.</p>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl border-l-4 border-[#D2A02A] mb-6">
-                      <h4 className="text-xl font-bold text-gray-900 mb-2">Phase 3: Tactical Delays and Aging</h4>
-                      <p className="text-sm">Expert panels understand that a bank will never offer a good deal on a newly defaulted account. Sometimes, the panel will advise the borrower to let the account age further. As the timeline crosses the 90 day mark and the loan spirals into Non Performing Asset territory, the bank faces heavy provisioning requirements. The pressure shifts from the borrower onto the bank manager, drastically improving the negotiation environment.</p>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl border-l-4 border-[#D2A02A] mb-6">
-                      <h4 className="text-xl font-bold text-gray-900 mb-2">Phase 4: The Escalation Matrix</h4>
-                      <p className="text-sm">Negotiations commence with senior collection managers. The panel explicitly rejects the initial standard 10 percent or 20 percent waivers offered by the bank. Leveraging the financial audit, the panel submits a hardship petition detailing why a massive waiver is the only mathematical possibility for recovery. This often requires escalating the file to regional heads or national settlement committees within the banking structure.</p>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl border-l-4 border-[#D2A02A] mb-6">
-                      <h4 className="text-xl font-bold text-gray-900 mb-2">Phase 5: Contractual Finality</h4>
-                      <p className="text-sm">Once a verbal agreement is reached, no money is transferred. The panel absolutely insists on a formal Settlement Letter from the bank containing explicitly prescribed language. The letter must state that the agreed amount is in full and final settlement, and that the bank waives all rights to future civil or criminal litigation. Only upon verification of this document does the panel authorize the borrower to make the payment.</p>
-                    </div>
-                  </div>
-                </section>
-
-                <section id="legal-framework" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Legal Protections in India for Defaulters</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                        A core component of an expert panel review is educating the borrower about their inherent legal rights. A loan default is a civil breach of contract, it is not a criminal offense. The banking industry heavily profits from the public misconception that failing to pay a credit card bill will result in immediate imprisonment.
-                    </p>
-                    <p>
-                        Under the guidelines established by the Reserve Bank of India, collection agents are strictly prohibited from utilizing intimidation, public humiliation, or verbal abuse. They are restricted in the timing of their communications, generally limited to ordinary business hours between 8 AM and 7 PM. They absolutely cannot misrepresent themselves as police officers or court officials, a tactic that was shockingly common in the past. 
-                    </p>
-                    <p>
-                        If an expert panel discovers that a bank has violated these guidelines, they immediately use it as a powerful lever in negotiations. Filing an official complaint with the Banking Ombudsman or initiating a counter suit for mental harassment can force a bank to drastically improve their settlement offer to avoid regulatory scrutiny and brand damage. Knowledge of these dense legal mechanics is exactly what separates an amateur negotiation from a professional panel intervention.
-                    </p>
-                  </div>
-                </section>
-
-                <section id="psychological-impact" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Surviving Collection Stress: The Psychological Shield</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                        The most understated benefit of hiring an expert panel is the immediate psychological relief. Severe financial debt operates like a chronic physical illness. The relentless barrage of threatening phone calls, the fear of agents showing up at your workplace, and the constant anxiety of a ruined reputation can push borrowers to the brink of severe depression. 
-                    </p>
-                    <p>
-                        Expert panels act as a massive psychological buffer. By taking over all communications, they remove the borrower from the direct line of fire. When a borrower no longer has to negotiate with a screaming collection agent over the phone, they regain the mental bandwidth necessary to focus on generating income and caring for their family. The panel transforms an emotional crisis into a cold, transactional business negotiation. They remind the borrower constantly that this is just a math problem, not an assessment of their moral character or personal worth.
-                    </p>
-                  </div>
-                </section>
-
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Real Client Case Studies and Panel Reviews</h2>
-                  <div className="space-y-8">
-                      <div className="bg-white border-2 border-gray-100 p-8 rounded-3xl shadow-sm hover:shadow-lg transition-shadow">
-                          <h4 className="text-2xl font-bold text-gray-900 mb-4">Case Study 1: The Multi Bank Credit Card Trap</h4>
-                          <p className="text-gray-700 leading-relaxed mb-4">
-                              A mid level IT professional residing in Bengaluru lost his job during corporate downsizing. To sustain his family and pay his EMI obligations, he began utilizing five different credit cards. Within eight months, the compounding interest at 42 percent per annum ballooned his original debt from 8 Lakh Rupees to an unmanageable 15 Lakh Rupees. The recovery calls became unbearable, reaching his former workplace and distant relatives.
-                          </p>
-                          <p className="text-gray-700 leading-relaxed font-bold text-[#D2A02A]">
-                              The Expert Panel Intervention:
-                          </p>
-                          <p className="text-gray-700 leading-relaxed">
-                              The panel immediately issued legal cease notices to all five banks, stopping the harassment instantly. They advised the client to halt all 'minimum due' payments, which were only feeding the interest engine. After creating a centralized 'settlement fund' over six months, the panel negotiated with each bank individually. They leveraged the age of the default and the client's unemployment status. Ultimately, the total 15 Lakh debt was settled across the five banks for a combined sum of just 4.2 Lakh Rupees, representing a massive 72 percent waiver on the outstanding balance.
-                          </p>
-                      </div>
-                      
-                      <div className="bg-white border-2 border-gray-100 p-8 rounded-3xl shadow-sm hover:shadow-lg transition-shadow">
-                          <h4 className="text-2xl font-bold text-gray-900 mb-4">Case Study 2: The Business Personal Loan Collapse</h4>
-                          <p className="text-gray-700 leading-relaxed mb-4">
-                              A small business owner in Delhi took an unsecured personal loan of 20 Lakh Rupees to expand his retail operations. Due to severe supply chain disruptions and a sudden medical emergency in the family, the business failed. After paying EMI for two years, he defaulted. The bank initiated aggressive recovery, threatening to file a cheque bounce case under Section 138 of the Negotiable Instruments Act because the initial security cheque had bounced.
-                          </p>
-                          <p className="text-gray-700 leading-relaxed font-bold text-[#D2A02A]">
-                              The Expert Panel Intervention:
-                          </p>
-                          <p className="text-gray-700 leading-relaxed">
-                              This situation required immediate aggressive legal defense. The expert panel's advocates filed anticipatory responses and challenged the validity of the blank security cheque being used after multi year partial repayments. Concurrently, the financial wing of the panel demonstrated via audited business statements that the borrower was structurally insolvent. Faced with the prospect of an expensive, drawn out legal battle in the civil courts with a genuinely bankrupt individual, the bank's regional committee approved a total settlement of 6.5 Lakh Rupees, with the explicit withdrawal of all cheque bounce litigation.
-                          </p>
-                      </div>
-                  </div>
-                </section>
-
-                <section id="tactics" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Inside Bank Negotiation Tactics</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                        Banks utilize a highly sophisticated, multi layered psychological approach to maximize recovery. Without an expert panel, a borrower is fighting a heavily armed opponent while blindfolded.
-                    </p>
-                    <p>
-                        The most common tactic is the 'Good Cop, Bad Cop' routine. An extremely aggressive agency will terrorize the borrower for weeks. Then, a supposedly senior bank manager will call, acting sympathetic, offering a 'special discount' if the borrower pays a small token amount today to 'show goodwill'. The expert panel knows this is a trap. Paying a small token amount resets the statute of limitations on the debt from three years back to zero, granting the bank a fresh three year window to file a civil recovery suit. It also signals to the bank that the borrower has hidden cash reserves, destroying any chance of a high percentage waiver later.
-                    </p>
-                    <p>
-                        Another tactic is the artificial deadline. Collection agents will repeatedly claim that the 'system generated discount' expires at 5 PM today, and tomorrow the file moves to the legal department for property attachment. Expert panels recognize these phantom deadlines immediately. They know that bank settlement windows are tied to quarterly financial reporting periods, specifically the end of March, September, and December, when branches are desperate to clean up their Non Performing Asset books to show better fiscal health to the RBI. The panel weaponizes this knowledge, waiting until the last week of the financial quarter to push their lowest offers, knowing the bank is under immense internal pressure to accept.
-                    </p>
-                  </div>
-                </section>
-
-                <section id="financial-math" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">The Mathematics of a Settlement Waiver</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                        A borrower often looks at a 10 Lakh Rupee statement balance and assumes they must find 10 Lakh. An expert panel looks at the exact same statement and deconstructs it. They split the balance into the principal outstanding, the normalized interest, the penal interest, the late payment fees, and the over limit charges. 
-                    </p>
-                    <p>
-                        In many cases, a person who took a 5 Lakh loan might have an outstanding balance of 9 Lakh after two years of default. The panel knows that the bank has virtually zero chance of recovering the 4 Lakh of accumulated penal junk fees in a court of law. The negotiation fundamentally starts at the 5 Lakh principal, or often much lower, depending on how much EMI has already been paid in the early years of the loan. 
-                    </p>
-                    <p>
-                        The bank evaluates the 'Time Value of Money' and the 'Cost of Litigation'. If recovering the full amount requires three years of civil court battles costing them Lakhs in advocate fees, they would much rather take 3 Lakh Rupees today and invest it elsewhere. The expert panel builds a mathematical model for each specific case, proving to the bank that accepting the settlement is the most profitable mathematical decision available to them. It is pure economics, devoid of any emotional arguments about fairness.
-                    </p>
-                  </div>
-                </section>
-
-                <section id="secured-vs-unsecured" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Secured vs Unsecured Debt: The Vital Difference</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                        An expert panel loan settlement review must clearly delineate between unsecured debt (personal loans, credit cards) and secured debt (home loans, car loans, loans against property). The strategies deployed for each are fundamentally opposed.
-                    </p>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-6">
-                        <div className="p-6 bg-red-50 rounded-2xl border border-red-100 shadow-sm">
-                            <h4 className="text-xl font-bold text-red-800 mb-3">Unsecured Debt Strategy</h4>
-                            <p className="text-sm text-gray-700 leading-relaxed">
-                                Because the bank has no physical asset to seize, their ultimate recourse is filing a civil suit for breach of contract. This is incredibly slow and expensive in the burdened Indian judicial system. Therefore, the expert panel has immense leverage. The strategy revolves around delaying, highlighting the borrower's complete lack of attachable assets, and forcing the bank to accept a massive principal waiver as their only viable exit strategy.
-                            </p>
-                        </div>
-                        <div className="p-6 bg-blue-50 rounded-2xl border border-blue-100 shadow-sm">
-                            <h4 className="text-xl font-bold text-blue-800 mb-3">Secured Debt Strategy</h4>
-                            <p className="text-sm text-gray-700 leading-relaxed">
-                                Here, the bank holds the trump card. Under the SARFAESI Act, they can bypass civil courts and directly physically attach the property or vehicle securely mortgaged to them. An expert panel rarely attempts to negotiate a principal waiver here. Instead, the focus shifts to defensive legal maneuvering. The panel will scrutinize the bank's auction notice for technical flaws, seek injunctions from the Debt Recovery Tribunal, and stall the process while the borrower attempts to sell the property on the open market for a fair price, rather than letting it be sold at a severe discount in a bank auction.
-                            </p>
-                        </div>
-                    </div>
-                  </div>
-                </section>
-
-                <section id="myths" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Debunking Settlement Myths</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                        The internet is flooded with terrible advice regarding debt settlement. A key function of an expert panel review is rapidly debunking these destructive myths for the client.
-                    </p>
-                    <ul className="space-y-4">
-                        <li className="flex gap-3 items-start bg-gray-50 p-4 rounded-xl">
-                            <span className="text-[#D2A02A] font-bold">●</span>
-                            <span><strong>Myth: Settlement means going to jail.</strong> Absolutely false. Defaulting on a loan is a civil matter. Unless you submitted forged documents to obtain the loan initially, there is no criminal consequence for failing to repay a debt in India.</span>
-                        </li>
-                        <li className="flex gap-3 items-start bg-gray-50 p-4 rounded-xl">
-                            <span className="text-[#D2A02A] font-bold">●</span>
-                            <span><strong>Myth: You can never get a loan again.</strong> False. While a settled account damages your CIBIL score significantly, it demonstrates that you took responsibility rather than absconding. With 24 to 36 months of disciplined financial behavior and the use of secured credit cards, the score can be rehabilitated sufficiently to qualify for standard home or auto loans again.</span>
-                        </li>
-                        <li className="flex gap-3 items-start bg-gray-50 p-4 rounded-xl">
-                            <span className="text-[#D2A02A] font-bold">●</span>
-                            <span><strong>Myth: Changing your phone number solves the problem.</strong> This is the worst possible strategy. Ignoring the bank accelerates the escalation to the legal department. They will eventually trace you through PAN registration, EPF records, or civil court summons. Confronting the issue through an expert panel is the only permanent solution.</span>
-                        </li>
-                    </ul>
-                  </div>
-                </section>
-
-                <section id="hiring-checklist" className="scroll-mt-32">
-                    <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">The Comprehensive Checklist Before Hiring a Panel</h2>
-                    <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                        <p>
-                            Not all debt relief companies are created equal. The market contains predatory operations that charge upfront fees and vanish. When analyzing expert panel loan settlement reviews, use this stringent checklist before signing any agreement.
-                        </p>
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-                            <div className="p-6 bg-white border border-gray-200 rounded-2xl flex items-start gap-4">
-                                <span className="text-[#D2A02A] text-2xl">✓</span>
-                                <div>
-                                    <h5 className="font-bold text-gray-900 mb-2">Legal Retainer Requirement</h5>
-                                    <p className="text-sm">Does the panel formally onboard you via an official legal agreement with practicing advocates? A mere customer service operation cannot draft legitimate legal notices or represent you in front of a tribunal.</p>
-                                </div>
-                            </div>
-                            <div className="p-6 bg-white border border-gray-200 rounded-2xl flex items-start gap-4">
-                                <span className="text-[#D2A02A] text-2xl">✓</span>
-                                <div>
-                                    <h5 className="font-bold text-gray-900 mb-2">Direct Payment Verification</h5>
-                                    <p className="text-sm">A legitimate expert panel will absolutely never ask you to transfer the settlement money into their own corporate accounts. All settlement funds must be paid directly to the bank via official channels only after receiving the settlement letter.</p>
-                                </div>
-                            </div>
-                            <div className="p-6 bg-white border border-gray-200 rounded-2xl flex items-start gap-4">
-                                <span className="text-[#D2A02A] text-2xl">✓</span>
-                                <div>
-                                    <h5 className="font-bold text-gray-900 mb-2">Absence of Guarantees</h5>
-                                    <p className="text-sm">Run away from any company that guarantees a specific waiver percentage on day one. Every bank and every file is different. Professional panels offer realistic assessments based on historical data, not absolute guarantees.</p>
-                                </div>
-                            </div>
-                            <div className="p-6 bg-white border border-gray-200 rounded-2xl flex items-start gap-4">
-                                <span className="text-[#D2A02A] text-2xl">✓</span>
-                                <div>
-                                    <h5 className="font-bold text-gray-900 mb-2">Document Authentication</h5>
-                                    <p className="text-sm">Do they guarantee the verification of the final No Dues Certificate? Fake settlement letters generated by rogue collection agents are a massive problem. The panel must independently verify the document with the central bank servers.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-                
-                <section id="cibil-rebuilding" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Post Settlement CIBIL Rebuilding</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                        The journey does not end with the arrival of the No Dues Certificate. The reality is that your CIBIL profile will be severely bruised. The expert panel will normally provide a blueprint for rehabilitation. The first step involves intense monitoring. Exactly 45 days after the settlement payment, you must extract a fresh CIBIL report to ensure the bank has updated the status from 'Active Default' to 'Settled'. If they fail to do so, the panel's legal team must escalate the issue to the nodal officer immediately.
-                    </p>
-                    <p>
-                        The next phase involves tactical credit utilization. Because major private banks will automatically reject your applications for unsecured loans, the panel advises securing a 'Secured Credit Card'. This is a card issued against a fixed deposit. By using this card for small, essential purchases and paying the balance in full three days before the due date every single month, you force positive repayment data back into the CIBIL algorithm. Within 12 to 18 months of flawless history, the algorithm begins to weigh the recent positive behavior more heavily than the historic settlement, slowly pushing your score back toward the respectable 750 mark.
-                    </p>
-                  </div>
-                </section>
-                
-                {/* Glossary Section */}
-                <section id="glossary" className="scroll-mt-32">
-                    <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Glossary of Crucial Loan Settlement Terms</h2>
-                    <div className="space-y-8">
-                        <div>
-                            <h4 className="text-xl font-bold text-[#D2A02A] mb-3">1. Non Performing Asset (NPA)</h4>
-                            <p className="text-gray-700">A classification used by financial institutions for loans where the principal or interest payment has remained overdue for a period of 90 days. Once an account becomes an NPA, banks are federally mandated to provision capital against it, severely affecting their profitability and increasing their motivation to settle.</p>
-                        </div>
-                        <div>
-                            <h4 className="text-xl font-bold text-[#D2A02A] mb-3">2. Section 138 of Negotiable Instruments Act</h4>
-                            <p className="text-gray-700">The legal provision dealing with the dishonor of a cheque for insufficiency of funds. Banks often utilize security cheques collected at the time of loan disbursal as leverage, threatening criminal proceedings if the borrower does not pay the total outstanding amount.</p>
-                        </div>
-                        <div>
-                            <h4 className="text-xl font-bold text-[#D2A02A] mb-3">3. Debt-to-Income Ratio (DTI)</h4>
-                            <p className="text-gray-700">A vital personal finance measure that compares an individual's total monthly debt payment to their gross monthly income. Expert panels use this mathematical formula to scientifically demonstrate to the bank that the borrower has absolutely zero capacity to repay the original EMIs.</p>
-                        </div>
-                        <div>
-                            <h4 className="text-xl font-bold text-[#D2A02A] mb-3">4. Limitation Period</h4>
-                            <p className="text-gray-700">The legally defined timeframe within which a bank can initiate a civil suit to recover an unsecured debt, which is strictly three years from the date of the last payment or the date of the last written acknowledgment of the debt in India.</p>
-                        </div>
-                        <div>
-                            <h4 className="text-xl font-bold text-[#D2A02A] mb-3">5. Haircut</h4>
-                            <p className="text-gray-700">Banking terminology referring to the percentage of the outstanding loan that the lending institution agrees to completely waive off and absorb as a corporate loss during the final settlement negotiation process.</p>
-                        </div>
-                    </div>
-                </section>
-
-                {/* Success Stories */}
-                <GoogleReviews topic="debt" seed="expert-panel-loan-settlement-reviews" id="testimonials" />
-
-                {/* FAQs */}
-                <section id="faqs" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Frequently Asked Questions</h2>
-                  <div className="space-y-6 md:space-y-10">
-                    {faqs.map((faq, index) => (
-                      <div key={index} className="group border-b border-gray-200 pb-8 last:border-0 hover:bg-gray-50 p-4 rounded-xl transition-all duration-300">
-                        <h3 className="text-lg md:text-2xl font-bold text-gray-900 mb-4 flex items-start gap-4">
-                          <span className="bg-[#D2A02A] text-white w-8 h-8 rounded-full flex items-center justify-center text-sm flex-shrink-0 mt-1">Q</span>
-                          {faq.question}
-                        </h3>
-                        <p className="text-gray-700 leading-relaxed pl-12 text-sm md:text-lg">
-                          {faq.answer}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
-
-                {/* Final CTA */}
-                <section className="bg-gradient-to-br from-[#1a202c] via-[#2d3748] to-[#1a202c] rounded-[2.5rem] p-8 md:p-20 text-center text-white relative overflow-hidden shadow-2xl border-4 border-[#D2A02A]">
-                  <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle, white 1px, transparent 1px)', backgroundSize: '32px 32px' }}></div>
-                  <div className="relative z-10">
-                    <h2 className="text-xl md:text-5xl font-black mb-5 md:mb-8 leading-tight">Secure Your Financial Future <br/><span className="text-[#D2A02A]">With the Expert Panel</span></h2>
-                    <p className="text-xs md:text-xl opacity-90 mb-8 md:mb-12 max-w-4xl mx-auto leading-relaxed font-light">
-                      Do not let aggressive banking tactics dictate your life. Engage our specialized legal team to assess your debt, halt harassment instantly, and negotiate the maximum possible financial waiver today.
-                    </p>
-                    <div className="flex flex-col sm:flex-row gap-5 justify-center">
-                      <Link href="/contact" className="w-full sm:w-auto">
-                        <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-black py-3 px-8 md:py-5 md:px-12 rounded-full transition-all transform hover:scale-110 shadow-2xl text-sm md:text-lg w-full">
-                          Get Free Legal Assessment
-                        </button>
-                      </Link>
-                      <a href="tel:+918700343611" className="w-full sm:w-auto">
-                        <button className="bg-transparent border-4 border-white hover:bg-white hover:text-gray-900 text-white font-black py-3 px-8 md:py-5 md:px-12 rounded-full transition-all text-sm md:text-lg w-full">
-                          Speak to Senior Advocate
-                        </button>
-                      </a>
-                    </div>
-                  </div>
-                </section>
-
-              </div>
-            </div>
-
-            {/* Right Column - Sidebar Widgets */}
-            <div className="hidden lg:block space-y-10 sticky top-24">
-              <div className="bg-gradient-to-br from-[#D2A02A] to-[#b88a22] p-8 rounded-[2rem] shadow-2xl text-white border-2 border-[#fff2cc]">
-                <h3 className="text-2xl font-black mb-4">Urgent Relief Required?</h3>
-                <p className="text-white/90 mb-8 text-sm leading-relaxed">
-                  Experiencing intense recovery harassment right now? Our expert panel can issue immediate legal notices to stop the abuse.
-                </p>
-                <div className="space-y-4">
-                  <a href="tel:+918700343611" className="flex items-center justify-center gap-3 w-full bg-white text-[#D2A02A] py-4 rounded-2xl font-black hover:bg-gray-100 transition-all shadow-lg">
-                    📞 Call Panel Hotline
-                  </a>
-                </div>
-              </div>
-
-              <div className="bg-white p-8 rounded-[2rem] shadow-xl border border-gray-100">
-                <h3 className="text-xl font-black text-gray-900 mb-6 border-l-4 border-[#D2A02A] pl-4">Related Debt Resources</h3>
-                <ul className="space-y-5">
-                  {[
-                    { label: "Loan Settlement vs Foreclosure", href: "/does-foreclosure-of-loan-affect-cibil" },
-                    { label: "Personal Loan Negotiators", href: "/which-companies-offer-the-best-loan-settlement-plans-for-personal-loans" },
-                    { label: "Harassment Legal Notice", href: "/loan-recovery-agents-harassment-complaint" },
-                    { label: "CIBIL Defaulter Loans", href: "/which-bank-provide-personal-loan-for-cibil-defaulters" },
-                    { label: "Free Settlement Guide", href: "/free-loan-settlement-guide" }
-                  ].map((page, idx) => (
-                    <li key={idx}>
-                      <Link href={page.href} className="group flex items-center justify-between text-gray-700 hover:text-[#D2A02A] transition-colors">
-                        <span className="text-sm font-bold group-hover:translate-x-2 transition-transform">{page.label}</span>
-                        <span className="text-gray-300 group-hover:text-[#D2A02A] transition-colors">→</span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </>
+      <section id="expert-panel-vs-law-firm" className={cx.section}>
+        <h2 className={cx.h2}>Expert Panel vs a Law Firm: What Is the Difference?</h2>
+        <p className={cx.para}>
+          Expert Panel is a monthly-fee support service. A law firm acts for you. The table sets Expert Panel&apos;s published terms beside how AMA Legal Solutions works.
+        </p>
+        <ResponsiveTable
+          caption="Expert Panel compared with AMA Legal Solutions, a law firm, on provider type, role, money, fees, refunds and legal notices"
+          head={["Point", "Expert Panel, as published", "AMA Legal Solutions"]}
+          rows={versus}
+          highlightLast
+        />
+        <p className={cx.note}>
+          AMA Legal Solutions publishes this page. For Expert Panel beside other companies, see <In href="/compare-loan-settlement-companies-that-work-with-personal-loans">loan settlement companies compared</In> and our page on <In href="/freed-loan-settlement-review-and-legal-alternatives">FREED</In>. A compromise settlement is always the lender&apos;s decision (<Src href={SRC.rbiCompromise}>RBI directions</Src>).
+        </p>
+      </section>
+    </ComparisonPage>
   );
 }

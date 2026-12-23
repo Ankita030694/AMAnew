@@ -1085,7 +1085,7 @@ Details: ${formData.message || "Requesting advocate evaluation for NBFC loan com
                       ["/how-to-file-complaint-rbi-ombudsman-online", "File Online RBI Ombudsman Complaint"],
                       ["/bajaj-finance-agent-visiting-home", "Bajaj Finance Agent Home Visit Defense"],
                       ["/how-to-stop-bank-recovery-agents-harassment-legally-in-india", "Stop Recovery Agent Harassment Legally"],
-                      ["/difference-between-loan-settlement-and-loan-closure-impact-on-cibil", "Settlement vs Closure CIBIL Impact"],
+                      ["/settled-vs-closed-vs-written-off-loan", "Settlement vs Closure CIBIL Impact"],
                       ["/what-happens-after-loan-account-becomes-npa", "What Happens After Account Becomes NPA"],
                       ["/section-138-cheque-bounce-notice-for-personal-loan", "Section 138 Cheque Bounce Defense"],
                       ["/one-time-settlement-scheme-for-personal-loan-2026", "One-Time Settlement Scheme 2026"],

@@ -1399,7 +1399,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
                   </Link>
 
                   <Link
-                    href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                    href="/settled-vs-closed-vs-written-off-loan"
                     className="p-4 rounded-xl border border-gray-200 hover:border-[#D2A02A] hover:shadow-md transition group bg-[#FAF7F0]/40"
                   >
                     <div className="text-xs font-bold text-[#D2A02A] uppercase tracking-wider mb-1">

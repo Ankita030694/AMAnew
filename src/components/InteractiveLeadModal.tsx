@@ -57,6 +57,19 @@ export function isUtilityPath(pathname: string | null): boolean {
   );
 }
 
+/* Comparison pages built on src/components/comparison/kit.tsx. Each embeds its own inline form. */
+const COMPARISON_ROUTES = new Set([
+  "/loan-settlement-lawyer-vs-company-vs-yourself",
+  "/settled-vs-closed-vs-written-off-loan",
+  "/loan-settlement-vs-debt-consolidation",
+  "/credit-card-minimum-due-vs-emi-vs-balance-transfer-vs-settlement",
+  "/legal-notice-vs-arbitration-notice-vs-court-summons",
+  "/arbitration-vs-lok-adalat-vs-drt-vs-civil-court",
+  "/section-25-pssa-vs-section-138-ni-act-loan-recovery",
+  "/sarfaesi-vs-drt",
+  "/lien-vs-freeze-vs-hold-on-bank-account",
+]);
+
 /**
  * Maps all SEO, pSEO, blog, and service pages to their tailored legal funnel preset.
  * Utility and administrative routes strictly return null.
@@ -67,6 +80,11 @@ export function getPresetForPath(pathname: string | null): FunnelPreset | null {
 
   // 1. Exact & High-Priority Specific Matches
   if (path === "/" || path === "") return "homepage";
+
+  // 1a. Comparison pages ("X vs Y"): all use the settlement lawyer form, except the credit card one
+  if (path === "/credit-card-minimum-due-vs-emi-vs-balance-transfer-vs-settlement") return "bank-pl-cc";
+  if (COMPARISON_ROUTES.has(path.endsWith("/") ? path.slice(0, -1) : path)) return "settlement-lawyer";
+  if (path.startsWith("/freed-loan-settlement-review-and-legal-alternatives") || path.startsWith("/expert-panel-loan-settlement-reviews")) return "best-agencies";
   if (path.includes("calculator")) return "calculator";
   if (path.includes("axis-bank") || path.includes("axis")) return "axis-bank";
 
@@ -210,6 +228,15 @@ export function getPresetForPath(pathname: string | null): FunnelPreset | null {
 }
 
 const MANUAL_INLINE_ROUTES = new Set([
+  "/loan-settlement-lawyer-vs-company-vs-yourself",
+  "/settled-vs-closed-vs-written-off-loan",
+  "/loan-settlement-vs-debt-consolidation",
+  "/credit-card-minimum-due-vs-emi-vs-balance-transfer-vs-settlement",
+  "/legal-notice-vs-arbitration-notice-vs-court-summons",
+  "/arbitration-vs-lok-adalat-vs-drt-vs-civil-court",
+  "/sarfaesi-vs-drt",
+  "/lien-vs-freeze-vs-hold-on-bank-account",
+  "/section-25-pssa-vs-section-138-ni-act-loan-recovery",
   "/",
   "/bajaj-finance-agent-visiting-home",
   "/bank-arbitration-notice-lawyer-india",
@@ -225,6 +252,7 @@ const MANUAL_INLINE_ROUTES = new Set([
   "/credit-card-settlement-process-india",
   "/employer-not-paying-salary-after-resignation",
   "/expert-panel-loan-settlement-reviews",
+  "/freed-loan-settlement-review-and-legal-alternatives",
   "/hdfc-credit-card-payment-billdesk",
   "/hdfc-credit-card-settlement-department-contact-number",
   "/hdfc-credit-card-settlement-percentage",

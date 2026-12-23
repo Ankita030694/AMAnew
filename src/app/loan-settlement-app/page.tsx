@@ -571,8 +571,8 @@ export default function LoanSettlementAppPage() {
                     <Link href="/loan-settlement-application" className="flex items-center bg-gray-50 p-4 rounded-lg hover:bg-gray-100 transition-colors border border-gray-100">
                       <span className="text-[#D2A02A] mr-3 font-bold">→</span> Official Loan Settlement Application
                     </Link>
-                    <Link href="/expert-panel-loan-settlement" className="flex items-center bg-gray-50 p-4 rounded-lg hover:bg-gray-100 transition-colors border border-gray-100">
-                      <span className="text-[#D2A02A] mr-3 font-bold">→</span> Our Expert Panel for Debt Resolution
+                    <Link href="/expert-panel-loan-settlement-reviews" className="flex items-center bg-gray-50 p-4 rounded-lg hover:bg-gray-100 transition-colors border border-gray-100">
+                      <span className="text-[#D2A02A] mr-3 font-bold">→</span> Expert Panel Loan Settlement Review
                     </Link>
                   </div>
                 </section>

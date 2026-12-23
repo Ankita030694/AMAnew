@@ -1139,7 +1139,7 @@ export default function SettleLoansAfterFailedDebtConsolidationClient() {
                       },
                       {
                         title: "Loan Settlement vs. Closure Impact on CIBIL",
-                        href: "/difference-between-loan-settlement-and-loan-closure-impact-on-cibil",
+                        href: "/settled-vs-closed-vs-written-off-loan",
                         desc: "Understand the score differences and how to convert a settled tag to closed.",
                       },
                       {
@@ -1394,7 +1394,7 @@ export default function SettleLoansAfterFailedDebtConsolidationClient() {
                   {[
                     ["/settle-loans-when-your-monthly-debt-payments-cross-your-repayment-capacity", "Debt Payments Exceed Capacity"],
                     ["/how-to-remove-a-written-off-status-from-a-credit-report", "Remove Written-Off CIBIL Tag"],
-                    ["/loan-write-off-vs-loan-settlement", "Write-Off vs Loan Settlement"],
+                    ["/settled-vs-closed-vs-written-off-loan", "Write-Off vs Loan Settlement"],
                     ["/how-to-stop-bank-recovery-agents-harassment-legally-in-india", "Stop Recovery Agents Legally"],
                     ["/bank-complaint-in-rbi", "File RBI Ombudsman Complaint"],
                     ["/one-time-settlement-scheme-for-personal-loan-2026", "One Time Settlement Scheme 2026"],

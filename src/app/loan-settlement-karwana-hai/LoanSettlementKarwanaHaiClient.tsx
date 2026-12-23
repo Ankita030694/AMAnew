@@ -995,7 +995,7 @@ Details: ${formData.message || "Requesting advocate evaluation for bank/NBFC loa
                     </h3>
                   </Link>
                   <Link
-                    href="/difference-between-loan-settlement-and-loan-closure-impact-on-cibil"
+                    href="/settled-vs-closed-vs-written-off-loan"
                     className="p-4 rounded-xl border border-gray-200 bg-white hover:border-[#D2A02A] hover:shadow-md transition-all block group"
                   >
                     <span className="text-xs font-bold text-[#D2A02A] uppercase tracking-wider block mb-1">
