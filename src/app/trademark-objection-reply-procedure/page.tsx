@@ -75,21 +75,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Mehta"
-      },
-      "reviewBody": "Received a Section 11 objection. AMA Legal Solutions drafted a brilliant reply focusing on phonetic differences. My mark was accepted in 2 weeks!"
-    }
-  ]
+  }
 };
 
 export const metadata = {

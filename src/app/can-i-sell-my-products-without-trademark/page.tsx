@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -45,34 +46,6 @@ const faqs = [
   {
     question: "Is it worth selling under a brand name if I don't plan to register it?",
     answer: "It is generally not advisable to build a brand that you do not intend to protect. As your business grows, its most valuable asset will be its reputation (brand equity). If you don't own the trademark, you are essentially building a house on a rented land where the owner can kick you out at any time. Registration is a small investment for the long-term security of your business."
-  }
-];
-
-// Visual Review Snippets Data
-const reviews = [
-  {
-    id: 1,
-    author: "Vikram Singh",
-    rating: 5,
-    text: "I was selling on Amazon for two years without a trademark until a competitor hijacked my listing. AMA Legal Solutions helped me register my brand and take down the fake sellers. Their advice was spot on.",
-    date: "2024-01-15",
-    location: "Bangalore"
-  },
-  {
-    id: 2,
-    author: "Sneha Kapoor",
-    rating: 5,
-    text: "Excellent legal support. They explained the risks of selling without a trademark very clearly. Now my brand is registered and I feel much more secure about my business expansion.",
-    date: "2024-01-20",
-    location: "Mumbai"
-  },
-  {
-    id: 3,
-    author: "Amit Verma",
-    rating: 5,
-    text: "Professional and knowledgeable. I had a complex issue where a big company sent me a notice for a name I was using for 5 years. The team at AMA proved my prior use and saved my business.",
-    date: "2023-12-10",
-    location: "Delhi"
   }
 ];
 
@@ -155,19 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(r => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": r.rating.toString()
-    },
-    "author": {
-      "@type": "Person",
-      "name": r.author
-    },
-    "reviewBody": r.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -580,33 +541,7 @@ export default function SellWithoutTrademarkPage() {
                 </section>
 
                 {/* Reviews Section - Visible UI */}
-                <section id="reviews" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-black text-gray-900 mb-10 tracking-tight uppercase">What Our Clients Say</h2>
-                   <div className="grid md:grid-cols-3 gap-6">
-                      {reviews.map((r) => (
-                        <div key={r.id} className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between">
-                           <div>
-                              <div className="flex text-amber-400 mb-3">
-                                {[...Array(r.rating)].map((_, i) => (
-                                  <span key={i}>★</span>
-                                ))}
-                              </div>
-                              <p className="text-gray-700 text-sm italic mb-4">"{r.text}"</p>
-                           </div>
-                           <div className="border-t pt-4">
-                              <p className="font-bold text-gray-900 text-sm">{r.author}</p>
-                              <div className="flex justify-between text-xs text-gray-500 mt-1">
-                                 <span>{r.location}</span>
-                                 <span>{r.date}</span>
-                              </div>
-                           </div>
-                        </div>
-                      ))}
-                   </div>
-                   <div className="mt-8 text-center">
-                      <p className="text-sm text-gray-500">Overall Rating: <span className="font-bold text-gray-900">4.6/5</span> based on 166 Google reviews</p>
-                   </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="can-i-sell-my-products-without-trademark" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

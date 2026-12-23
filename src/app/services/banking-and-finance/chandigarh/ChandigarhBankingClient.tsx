@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -79,34 +80,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Vikram Singh",
-      },
-      reviewBody:
-        "AMA Legal Solutions helped us set up our Wealth Management firm in Sector 17. Their understanding of SEBI regulations and local compliance was impressive.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Priya Sharma",
-      },
-      reviewBody:
-        "We needed guidance on NBFC compliance for our startup in IT Park. The team at AMA Legal provided clear, actionable advice and handled all our ROC filings efficiently.",
-    },
-  ],
 };
 
 export default function ChandigarhBankingClient() {
@@ -524,37 +497,7 @@ export default function ChandigarhBankingClient() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from the Tri-City</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "AMA Legal Solutions helped us set up our Wealth Management firm in Sector 17. Their understanding of SEBI regulations and local compliance was impressive. They guided us through the entire RIA registration process seamlessly."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Singh</p>
-                          <p className="text-sm text-gray-500">Sector 17, Chandigarh</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We needed guidance on NBFC compliance for our startup in IT Park. The team at AMA Legal provided clear, actionable advice and handled all our ROC filings efficiently. Their proactive approach saved us from potential penalties."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Priya Sharma</p>
-                          <p className="text-sm text-gray-500">IT Park, Chandigarh</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-banking-and-finance-chandigarh" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />
@@ -564,7 +507,7 @@ export default function ChandigarhBankingClient() {
                   <div className="relative z-10">
                     <h2 className="text-3xl md:text-5xl font-bold mb-6">Start Your Financial Journey in Chandigarh</h2>
                     <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto">
-                      Partner with the Tri-City's most trusted banking and finance legal consultants.
+                      Partner with our banking and finance legal consultants.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                       <Link href="/contact">

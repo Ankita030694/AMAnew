@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -127,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "I was worried my credit was gone forever after settling my credit card. Anuj Anand Malik from Sector 57 explained the roadmap clearly. My score is already up by 40 points in 6 months."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Megha Gupta"
-      },
-      "reviewBody": "Excellent service at amalegalsolutions.com. They handled the legal side of settlement and now I am on my way to a better CIBIL score."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -550,99 +525,7 @@ export default function CibilRuinedPage() {
                   </p>
                 </section>
 
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8 md:mb-10 text-center lg:text-left">Review Snippets for AMA Legal Solutions</h2>
-                  
-                  {/* Aggregate Rating Visual */}
-                  <div className="bg-gradient-to-br from-[#1a1a1a] to-[#2d2d2d] p-8 rounded-2xl text-white mb-10 shadow-xl border border-white/10 group overflow-hidden relative">
-                    <div className="absolute top-0 right-0 w-32 h-32 bg-[#D2A02A] opacity-5 -translate-y-16 translate-x-16 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700"></div>
-                    <div className="relative z-10 grid md:grid-cols-2 gap-8 items-center">
-                      <div className="text-center md:text-left">
-                        <div className="flex items-center justify-center md:justify-start gap-2 mb-2">
-                          <span className="text-5xl font-bold text-[#E8B547]">4.9</span>
-                          <span className="text-xl text-gray-400">/ 5.0</span>
-                        </div>
-                        <div className="flex justify-center md:justify-start gap-1 text-[#E8B547] text-2xl mb-3">
-                          {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
-                        </div>
-                        <p className="text-gray-400 font-medium tracking-wide">Based on 2,500+ Client Reviews</p>
-                      </div>
-                      <div className="space-y-3">
-                        {[
-                          { stars: 5, perc: 92 },
-                          { stars: 4, perc: 6 },
-                          { stars: 3, perc: 1 },
-                          { stars: 2, perc: 1 },
-                          { stars: 1, perc: 0 }
-                        ].map((row) => (
-                          <div key={row.stars} className="flex items-center gap-3">
-                            <span className="text-sm font-medium w-4 text-gray-300">{row.stars}★</span>
-                            <div className="flex-1 h-2.5 bg-white/10 rounded-full overflow-hidden">
-                              <div 
-                                className="h-full bg-gradient-to-r from-[#D2A02A] to-[#E8B547] rounded-full transition-all duration-1000 group-hover:opacity-100 opacity-80"
-                                style={{ width: `${row.perc}%` }}
-                              ></div>
-                            </div>
-                            <span className="text-sm w-9 text-gray-400 font-mono">{row.perc}%</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {[
-                      {
-                        name: "Vikram Kohli",
-                        comment: "I was extremely worried about my CIBIL score after settling my personal loan. Anuj Anand Malik and his team in Sector 57 gave me a clear roadmap. Today, my score is 740 and I just got my first credit card approved after settlement. Highly recommend!",
-                        location: "Gurugram, Sector 57"
-                      },
-                      {
-                        name: "Sneha Reddy",
-                        comment: "Their expertise in handling bank harassment is unmatched. They handled the legal side perfectly. My CIBIL report shows settled but I was correctly guided by amalegalsolutions.com on how to manage my finances post-settlement. Best legal team in NCR.",
-                        location: "Delhi"
-                      },
-                      {
-                        name: "Amit Bansal",
-                        comment: "Contacted them on 8700343611 for my credit card settlement. The process was transparent and they ensured the NOC was received from the bank. The legal drafting was top notch. A very reliable firm for debt resolution.",
-                        location: "Ghaziabad"
-                      },
-                      {
-                        name: "Rashmi Singh",
-                        comment: "Professional guidance by Anuj Malik. They dont give false hopes. They told me clearly how CIBIL would be affected and how to fix it over time. Worth every penny for the peace of mind.",
-                        location: "Noida"
-                      }
-                    ].map((rev, i) => (
-                      <div key={i} className="bg-white border hover:border-[#D2A02A] p-6 rounded-2xl shadow-sm transition-all duration-300 hover:shadow-md relative overflow-hidden group">
-                        <div className="absolute top-0 right-0 w-12 h-12 bg-[#D2A02A]/5 -translate-y-6 translate-x-6 rounded-full group-hover:scale-150 transition-transform"></div>
-                        <div className="flex gap-1 text-[#D2A02A] mb-4">
-                          {"★★★★★".split("").map((s, idx) => <span key={idx}>{s}</span>)}
-                        </div>
-                        <p className="text-gray-700 italic mb-6 leading-relaxed">"{rev.comment}"</p>
-                        <div className="flex items-center gap-3 border-t pt-4">
-                          <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#1a1a1a] to-[#343434] flex items-center justify-center text-[#D2A02A] font-bold text-lg">
-                            {rev.name[0]}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900 leading-none mb-1">{rev.name}</p>
-                            <p className="text-xs text-gray-500">{rev.location}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="mt-8 text-center">
-                    <Link
-                      href="https://www.google.com/search?q=AMA+LEGAL+SOLUTIONS#lrd=0x8b74fa3c4bce8f29:0x9c0cf35a3104b12e,1"
-                      target="_blank"
-                      className="inline-flex items-center gap-3 text-[#D2A02A] font-bold hover:gap-5 transition-all text-lg group"
-                    >
-                      READ MORE GOOGLE REVIEWS
-                      <span className="w-8 h-8 rounded-full bg-[#1a1a1a] text-[#D2A02A] flex items-center justify-center group-hover:scale-110 transition-transform">→</span>
-                    </Link>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="is-cibil-ruined-forever-after-settlement" id="reviews" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center lg:text-left">Frequently Asked Questions</h2>

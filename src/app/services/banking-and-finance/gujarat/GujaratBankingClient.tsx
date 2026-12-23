@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const GujaratBankingClient = () => {
   const tocSections = [
@@ -310,68 +311,7 @@ const GujaratBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  Client Reviews from Gujarat
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Registering an NBFC in Ahmedabad is tough, but AMA Legal Solutions made it smooth. They handled the RBI queries regarding our capital source professionally. Highly recommended."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">P</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Patel Brothers</p>
-                        <p className="text-sm text-gray-500">Directors, PB Finvest, Rajkot</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We wanted to set up a unit in GIFT City. Their team guided us through the IFSCA regulations and tax benefits. They are true experts in corporate finance law."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">A</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Ankit Shah</p>
-                        <p className="text-sm text-gray-500">CEO, FinTech Solutions, Gandhinagar</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "The Money Lenders License process was confusing until we met them. They sorted our paperwork and got the license from the Mamlatdar office in Surat quickly."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">V</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Vijay Desai</p>
-                        <p className="text-sm text-gray-500">Proprietor, Desai Finance</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "They handled our SARFAESI case in DRT Ahmedabad efficiently. We recovered possession of a factory in Sanand GIDC within 6 months."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">M</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Mehul Jhaveri</p>
-                        <p className="text-sm text-gray-500">Authorized Officer, Cooperative Bank</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-gujarat" id="testimonials" />
 
               {/* FAQs */}
               <FaqSection />

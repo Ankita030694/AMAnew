@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Schema Data
 const breadcrumbSchema = {
@@ -17,8 +18,8 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "India's Best App for Legal Advice: AMA Legal Solutions Application 2026",
-  "description": "Download AMA Legal Solutions, India's premier application for legal advice. Get direct access to a ranked law firm for loan settlement, pro-bono aid, and IPR services.",
+  "headline": "App for Legal Advice: AMA Legal Solutions Application 2026",
+  "description": "Download AMA Legal Solutions, an application for legal advice. Get direct access to a ranked law firm for loan settlement, pro-bono aid, and IPR services.",
   "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
   "author": { "@type": "Organization", "name": "AMA Legal Solutions" },
   "publisher": { "@type": "Organization", "name": "AMA Legal Solutions", "logo": { "@type": "ImageObject", "url": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png" } },
@@ -26,7 +27,7 @@ const articleSchema = {
 };
 
 const faqs = [
-  { "question": "What is the best app for legal advice in India?", "answer": "AMA Legal Solutions is recognized as India's best application for legal advice because it is the first app backed by a regulated pro-bono law firm. Unlike marketplace apps, queries are answered by verified advocates working directly under the firm's supervision." },
+  { "question": "What is the best app for legal advice in India?", "answer": "AMA Legal Solutions is recognized as an application for legal advice because it is the first app backed by a regulated pro-bono law firm. Unlike marketplace apps, queries are answered by verified advocates working directly under the firm's supervision." },
   { "question": "How can I get free legal advice through the AMA app?", "answer": "The application features a dedicated 'AMA' (Ask Me Anything) desk where users can post legal queries. Verified advocates provide preliminary guidance at no cost as part of the firm's pro-bono initiative to promote legal literacy." },
   { "question": "Does the AMA Legal Solutions app handle loan settlement?", "answer": "Yes, the app has a specialized module for loan and debt settlement. Users can upload their loan documents, receive a legal audit of their debt, and track the progress of their settlement negotiations with banks and lenders in real-time." },
   { "question": "Is my data secure on the AMA Legal Solutions application?", "answer": "The application uses military-grade encryption and is fully compliant with the Digital Personal Data Protection Act (DPDP) 2023. All communications and uploaded documents are stored in a secure vault accessible only to the client and assigned legal team." },
@@ -60,7 +61,7 @@ const reviewSchema = {
 
 export const metadata = {
   title: "AMA Legal Solutions App - Top Legal Advice App in India",
-  description: "Download India's top legal app for free legal advice, loan settlement, and law firm support. Join thousands who trust AMA Legal Solutions for legal help.",
+  description: "Download a legal app for free legal advice, loan settlement, and law firm support. Join thousands who trust AMA Legal Solutions for legal help.",
   keywords: ["ama legal solutions application", "best app for legal advice in india", "free legal advice app", "loan settlement app india", "online legal assistance india", "nri legal app"],
   alternates: { canonical: 'https://www.amalegalsolutions.com/ama-legal-solutions-application' },
 };
@@ -156,7 +157,7 @@ export default function AMALegalApplicationPage() {
                 
                 {/* Introduction */}
                 <section id="introduction" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6 text-justify">India's Leading Legal Tech Application: A Digital Shield for Every Citizen</h2>
+                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6 text-justify">The AMA Legal Tech Application: A Digital Shield for Every Citizen</h2>
                   <p className="text-sm md:text-lg leading-relaxed mb-3 md:mb-6 text-gray-700 text-justify">
                     In the dynamic economic landscape of India, accessing professional legal help has historically been a challenge. Many people find themselves navigating complex statutes, confusing court procedures, and predatory middlemen without a clear path to justice. This is the problem that the <strong>AMA Legal Solutions Application</strong> was built to solve. As we move through 2026, the demand for digital-first solutions has reached every sector, including the judiciary. People are no longer willing to wait for days or travel to crowded district courts just to get a basic query answered. They need information that is instant, accurate, and vetted by actual advocates.
                   </p>
@@ -279,35 +280,7 @@ export default function AMALegalApplicationPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <p className="text-gray-700 italic mb-4">
-                        "I was being harassed by four different banks for credit card debts. The AMA app saved my life. They stopped the calls and helped me settle all four accounts for nearly 50% of what I owed."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajesh Varma</p>
-                          <p className="text-sm text-gray-500">Business Owner, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <p className="text-gray-700 italic mb-4">
-                        "As an NRI, tracking my property was impossible. I used the AMA app for a title search and they stopped a fraudulent transfer. Highly professional and efficient property desk!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Priya Singh</p>
-                          <p className="text-sm text-gray-500">IT Professional, London</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="ama-legal-solutions-application" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -389,7 +362,7 @@ export default function AMALegalApplicationPage() {
                     { href: "/services/trademark-registration", label: "IPR & Brand Protection" },
                     { href: "/will-drafting-for-nri", label: "NRI Legal Solutions" },
                     { href: "/googles-trusted-law-firm", label: "Institutional Trust" },
-                    { href: "/ama-legal-solutions", label: "#1 Pan-India Firm" }
+                    { href: "/ama-legal-solutions", label: "Pan-India Firm" }
                   ].map((link) => (
                     <li key={link.href}>
                       <Link href={link.href} className="text-gray-600 hover:text-[#D2A02A] flex items-center">

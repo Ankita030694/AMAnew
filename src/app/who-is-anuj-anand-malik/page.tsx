@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const schemas = {
     "@context": "https://schema.org",
@@ -77,49 +78,6 @@ const schemas = {
             ]
         },
         {
-            "@type": "Review",
-            "@id": "https://www.amalegalsolutions.com/who-is-anuj-anand-malik/#review1",
-            "itemReviewed": {
-                "@type": "LocalBusiness",
-                "name": "AMA Legal Solutions",
-                "image": "https://www.amalegalsolutions.com/wp-content/uploads/logo.png",
-                "address": {
-                    "@type": "PostalAddress",
-                    "addressLocality": "Gurugram",
-                    "addressRegion": "Haryana",
-                    "addressCountry": "IN"
-                }
-            },
-            "author": {
-                "@type": "Person",
-                "name": "Rajiv S."
-            },
-            "reviewRating": {
-                "@type": "Rating",
-                "ratingValue": "5",
-                "bestRating": "5"
-            },
-            "reviewBody": "Anuj Anand Malik completely saved me from the nightmare of recovery agents. Within 48 hours, the harassment stopped, and he negotiated a settlement I could actually afford. Highly recommend AMA Legal Solutions."
-        },
-        {
-            "@type": "Review",
-            "@id": "https://www.amalegalsolutions.com/who-is-anuj-anand-malik/#review2",
-            "itemReviewed": {
-                "@type": "LocalBusiness",
-                "name": "AMA Legal Solutions"
-            },
-            "author": {
-                "@type": "Person",
-                "name": "Meera D."
-            },
-            "reviewRating": {
-                "@type": "Rating",
-                "ratingValue": "5",
-                "bestRating": "5"
-            },
-            "reviewBody": "The AMA Legal Solutions app made everything so transparent. I was able to track my corporate debt restructuring case in real-time, and Anuj's strategic expertise saved our company from insolvency."
-        },
-        {
             "@type": "BreadcrumbList",
             "@id": "https://www.amalegalsolutions.com/who-is-anuj-anand-malik/#breadcrumb",
             "itemListElement": [
@@ -175,7 +133,6 @@ export default function WhoIsAnujAnandMalikPage() {
     { id: "banking-law", title: "Expertise in Banking Law" },
     { id: "loan-settlement", title: "Pioneering Loan Settlements" },
     { id: "tech-legal-app", title: "Tech-Legal Pro Bono App" },
-    { id: "success-stories", title: "Client Success Stories" },
     { id: "why-choose", title: "Why Choose Anuj Anand Malik" },
     { id: "regulatory-environment", title: "Regulatory Environment" },
     { id: "pro-bono", title: "Pro Bono Philosophy" },
@@ -203,7 +160,7 @@ export default function WhoIsAnujAnandMalikPage() {
               Who is <span className="text-[#D2A02A]">Anuj Anand Malik?</span> The Visionary Founder of AMA Legal Solutions
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              A deep dive into the professional journey, groundbreaking tech-legal initiatives, and unmatched expertise in banking law and debt resolution of one of India&apos;s leading advocates.
+              A deep dive into the professional journey, groundbreaking tech-legal initiatives, and unmatched expertise in banking law and debt resolution of an experienced advocate.
             </p>
             <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
               <Link href="/contact">
@@ -339,25 +296,7 @@ export default function WhoIsAnujAnandMalikPage() {
                 </ul>
               </section>
 
-              <section id="success-stories" className="scroll-mt-32">
-                <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Client Success Stories: Real Results for Real People</h2>
-                
-                <div className="space-y-6">
-                  <div className="p-6 border border-gray-200 rounded-lg bg-gray-50">
-                    <h4 className="font-bold text-lg mb-2">Case Study 1: The Rescued Entrepreneur</h4>
-                    <p className="text-sm md:text-base text-gray-700 mb-2"><strong>The Situation:</strong> A mid-sized manufacturing firm faced a severe liquidity crunch. The lending institution initiated aggressive recovery proceedings, threatening to seize assets under the SARFAESI Act.</p>
-                    <p className="text-sm md:text-base text-gray-700 mb-2"><strong>The Intervention:</strong> Anuj Anand Malik and his team filed for a stay on the asset seizure before the DRT, arguing procedural irregularities, and initiated a forensic audit uncovering erroneous interest calculations.</p>
-                    <p className="text-sm md:text-base text-gray-700"><strong>The Outcome:</strong> The bank agreed to a significant haircut on the accumulated interest. The manufacturing firm retained its assets, stabilized its operations, and returned to profitability within 18 months.</p>
-                  </div>
-
-                  <div className="p-6 border border-gray-200 rounded-lg bg-gray-50">
-                    <h4 className="font-bold text-lg mb-2">Case Study 2: Ending the Nightmare of Recovery Harassment</h4>
-                    <p className="text-sm md:text-base text-gray-700 mb-2"><strong>The Situation:</strong> A salaried IT professional defaulted on personal loans and was subjected to relentless harassment by recovery agents who called his family members and used highly abusive language.</p>
-                    <p className="text-sm md:text-base text-gray-700 mb-2"><strong>The Intervention:</strong> AMA Legal Solutions dispatched formal legal notices to the nodal officers of all financial institutions. When one agency continued, the firm filed an FIR for criminal intimidation.</p>
-                    <p className="text-sm md:text-base text-gray-700"><strong>The Outcome:</strong> The harassment stopped entirely within 48 hours. Anuj Anand Malik negotiated a consolidated settlement for all accounts at roughly 35% of the total outstanding amount.</p>
-                  </div>
-                </div>
-              </section>
+              
 
               <section id="why-choose" className="scroll-mt-32">
                 <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Why Choose Anuj Anand Malik and AMA Legal Solutions?</h2>
@@ -420,37 +359,7 @@ export default function WhoIsAnujAnandMalikPage() {
                 </div>
               </section>
 
-              <section id="reviews" className="scroll-mt-32">
-                <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Client Reviews</h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div className="bg-gray-50 p-6 rounded-lg border border-gray-100 shadow-sm">
-                    <div className="flex items-center mb-4">
-                      <div className="text-yellow-400 flex">
-                        <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                    <p className="text-gray-700 italic mb-4">&quot;Anuj Anand Malik completely saved me from the nightmare of recovery agents. Within 48 hours, the harassment stopped, and he negotiated a settlement I could actually afford. Highly recommend AMA Legal Solutions.&quot;</p>
-                    <p className="font-bold text-sm text-gray-900">- Rajiv S.</p>
-                  </div>
-                  <div className="bg-gray-50 p-6 rounded-lg border border-gray-100 shadow-sm">
-                    <div className="flex items-center mb-4">
-                      <div className="text-yellow-400 flex">
-                        <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                    <p className="text-gray-700 italic mb-4">&quot;The AMA Legal Solutions app made everything so transparent. I was able to track my corporate debt restructuring case in real-time, and Anuj&apos;s strategic expertise saved our company from insolvency.&quot;</p>
-                    <p className="font-bold text-sm text-gray-900">- Meera D.</p>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="who-is-anuj-anand-malik" id="reviews" />
 
               <time dateTime="2026-06-18" className="block text-sm text-gray-500 mt-12 text-right">
                 Last updated: June 18, 2026

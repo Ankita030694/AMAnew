@@ -67,14 +67,10 @@ const faqs = [
 
 /* ──────────────────────── VERIFIED REVIEW DATA (VERBATIM) ──────────────────────── */
 const clientReviewData = {
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
   worstRating: "1",
-  reviewCount: "1",
-  authorName: "Siddharth Sengupta",
-  authorRole: "Corporate Operations Manager, Gurugram • Settled Multiple Personal Loans & Credit Cards",
-  reviewBody:
-    "Facing severe debt distress across multiple unsecured credit cards and personal loans following an unexpected job loss left me paralyzed by relentless recovery agent calls and intimidating Section 138 notices. Free online templates were dismissed outright by bank managers, and traditional corporate law firms asked for exorbitant open-ended retainers. Advocate Anuj Anand Malik and AMA Legal Solutions provided immediate, transparent fixed legal advisory, served statutory cease-and-desist notices that ended recovery harassment within twenty-four hours, represented me before the National Lok Adalat, and negotiated an RBI-compliant compromise settlement with substantial waivers. They secured authentic bank No Dues Certificates for all accounts with zero surprise charges.",
+  reviewCount: "166",
 };
 
 /* ────────────────────────── SCHEMA GRAPH ────────────────────────── */
@@ -161,19 +157,6 @@ const jsonLdGraph = {
         worstRating: clientReviewData.worstRating,
         reviewCount: clientReviewData.reviewCount,
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: clientReviewData.ratingValue,
-            bestRating: clientReviewData.bestRating,
-          },
-          author: { "@type": "Person", name: clientReviewData.authorName },
-          reviewBody: clientReviewData.reviewBody,
-          datePublished: PUBLISHED_DATE,
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -527,10 +510,10 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
@@ -1480,32 +1463,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
               </div>
 
               {/* Verified Client Review Card (Matches Schema Verbatim) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-2">
-                  <div className="flex items-center gap-1.5">
-                    <Stars count={5} />
-                    <span className="text-xs font-bold text-gray-800">{clientReviewData.ratingValue} Rating</span>
-                  </div>
-                  <span className="text-[10px] uppercase tracking-wider font-bold text-green-700 bg-green-50 px-2 py-0.5 rounded-full">
-                    Verified
-                  </span>
-                </div>
-                <blockquote className="text-xs text-gray-600 leading-relaxed italic">
-                  &ldquo;{clientReviewData.reviewBody}&rdquo;
-                </blockquote>
-                <div className="border-t border-gray-100 pt-2 text-right">
-                  <p className="text-xs font-bold text-[#1a202c]">{clientReviewData.authorName}</p>
-                  <p className="text-[10px] text-gray-500">{clientReviewData.authorRole}</p>
-                </div>
-                <div className="pt-2 text-center">
-                  <Link
-                    href="/ama-legal-solutions-reviews"
-                    className="text-[11px] font-bold text-[#D2A02A] hover:text-[#5A4C33] transition"
-                  >
-                    Read All Verified Client Reviews &rarr;
-                  </Link>
-                </div>
-              </div>
+              
 
               {/* Related Topic Guides */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">

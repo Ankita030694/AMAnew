@@ -3,6 +3,7 @@ import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaStar, FaQuoteLeft } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -119,7 +120,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Trademark Registration Services: Protect Your Brand Identity",
-  "description": "Expert trademark registration, objection reply, and hearing services. Secure your brand name with India's top IP lawyers.",
+  "description": "Expert trademark registration, objection reply, and hearing services. Secure your brand name with our IP lawyers.",
   "image": "https://www.amalegalsolutions.com/services/4.png",
   "author": {
     "@type": "Organization",
@@ -167,69 +168,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Mehta"
-      },
-      "reviewBody": "We received a Section 9 objection for our startup's logo. AMA Legal Solutions drafted a brilliant reply citing relevant case laws. The objection was waived without a hearing!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Zara Qureshi"
-      },
-      "reviewBody": "Their trademark public search is very thorough. They identified a conflicting mark in Class 35 that we missed. Saved us from a costly rebranding later."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Das"
-      },
-      "reviewBody": "The hearing for our objection was handled professionally. We got our registration in 12 months."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Verma"
-      },
-      "reviewBody": "Best service for trademark renewal. They tracked the deadline and filed everything on time."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Simple, transparent, and legally sound. Highly recommend for any startup."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -324,7 +263,7 @@ export default function TrademarkRegistrationPage() {
               Complete <span className="text-[#bf9848]">Trademark Registration</span> & Legal Protection
             </h1>
             <p className="text-lg md:text-2xl mb-8 md:mb-10 max-w-3xl mx-auto text-gray-300">
-              From detailed public searches to winning high-stakes objection hearings. We are India's premier IP law firm dedicated to safeguarding your brand identity against infringement and copycats.
+              From detailed public searches to winning high-stakes objection hearings. We are an IP law firm dedicated to safeguarding your brand identity against infringement and copycats.
             </p>
             <Link href="/contact">
               <button className="bg-[#bf9848] hover:bg-[#9e7d3a] text-white font-bold py-3 px-8 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-base md:text-lg border border-[#bf9848]">
@@ -500,7 +439,7 @@ export default function TrademarkRegistrationPage() {
                       If the written reply is not accepted, the Registrar schedules a <strong>Trademark Hearing</strong>. This is the "Troubleshooter" phase where expert advocacy is non-negotiable.
                     </p>
                     <p>
-                       Our attorneys appear before the tribunal (physically or virtually) to present oral arguments. We bring case law binders, evidence affidavits, and persuasive legal logic to the table. We have a high success rate in converting hearing matters into "Accepted" or "Advertised" status by effectively distinguishing your mark from citations.
+                       Our attorneys appear before the tribunal (physically or virtually) to present oral arguments. We bring case law binders, evidence affidavits, and persuasive legal logic to the table. We have experience in converting hearing matters into "Accepted" or "Advertised" status by effectively distinguishing your mark from citations.
                     </p>
                   </div>
                 </section>
@@ -671,30 +610,7 @@ export default function TrademarkRegistrationPage() {
                 </section>
 
                 {/* Client Reviews */}
-                <section id="client-reviews" className="scroll-mt-24 md:scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                        <FaQuoteLeft className="text-4xl text-[#bf9848] opacity-20 absolute top-4 left-4" />
-                        <div className="flex items-center mb-4 relative z-10">
-                          <div className="flex text-[#bf9848] text-sm">
-                            {[...Array(5)].map((_, i) => (
-                              <FaStar key={i} />
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">"{review.reviewBody}"</p>
-                        <div className="font-bold text-gray-900 flex items-center">
-                          <div className="w-8 h-8 bg-[#0d1b2a] rounded-full flex items-center justify-center text-white text-xs mr-3">
-                            {review.author.name.charAt(0)}
-                          </div>
-                          {review.author.name}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-trademark-registration" id="client-reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-24 md:scroll-mt-32">
@@ -719,7 +635,7 @@ export default function TrademarkRegistrationPage() {
                   <div className="relative z-10">
                     <h2 className="text-xl md:text-5xl font-bold mb-3 md:mb-6">Protect Your Intellectual Property Today</h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto">
-                      Don't leave your brand vulnerable. Secure your rights with India's most trusted IP legal experts.
+                      Don't leave your brand vulnerable. Secure your rights with our IP legal experts.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
                       <Link href="/contact">

@@ -209,39 +209,7 @@ const reviewSchema = {
     "bestRating": "5",
     "worstRating": "1",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "name": "Easy and effective",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewBody": "I was hesitant at first, but AMA Legal Solutions made the process so easy. Their legal notice to my former employer resolved my unpaid salary dispute in record time. Excellent service!"
-    },
-    {
-      "@type": "Review",
-      "name": "Professional and fast",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Khanna"
-      },
-      "reviewBody": "Professional, fast, and effective. The legal notice they drafted for my cheque bounce case was precise and powerful. Highly recommend AMA Legal Solutions for any legal matters."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -753,7 +721,7 @@ export default function LegalNoticePage() {
                         As we move into 2026, the adoption of technology in the Indian legal sector is accelerating. We are at the forefront of this change, using digital tracking and online consultations to make legal services more accessible than ever. Whether you are in a Tier 1 city or a remote village, our legal notice service is just a click or a call away. We believe that everyone deserves the protection of the law, and we are committed to making that a reality for our clients.
                     </p>
                     <p>
-                        In conclusion, the decision to send a legal notice is a decision to take control. It is a decision to stop waiting and start acting. It is a decision to protect your interests, your assets, and your peace of mind. With AMA Legal Solutions by your side, you can take this step with confidence, knowing that you have the support of India's finest legal minds. We invite you to explore our services further and join the thousands of satisfied clients who have achieved justice through our professional legal solutions.
+                        In conclusion, the decision to send a legal notice is a decision to take control. It is a decision to stop waiting and start acting. It is a decision to protect your interests, your assets, and your peace of mind. With AMA Legal Solutions by your side, you can take this step with confidence, knowing that you have the support of our legal minds. We invite you to explore our services further and join the thousands of satisfied clients who have achieved justice through our professional legal solutions.
                     </p>
                 </section>
 
@@ -765,7 +733,7 @@ export default function LegalNoticePage() {
                   <div className="relative z-10 max-w-3xl mx-auto">
                     <h2 className="text-2xl md:text-3xl font-bold mb-4 leading-tight">Take Control of Your Legal Future Today</h2>
                     <p className="text-base md:text-lg opacity-80 mb-8 font-light">
-                      Do not let your rights be violated or your disputes drain your life's energy. Send a professional legal notice with India's most trusted legal team and take the first step toward a successful resolution.
+                      Do not let your rights be violated or your disputes drain your life's energy. Send a professional legal notice with our legal team and take the first step toward a successful resolution.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                       <Link href="/contact">
@@ -820,8 +788,8 @@ export default function LegalNoticePage() {
                       <span className="font-black text-gray-900">36 Hrs</span>
                     </div>
                     <div className="flex justify-between items-center border-b border-gray-50 pb-4">
-                      <span className="text-gray-500 font-medium">Pan-India Network</span>
-                      <span className="font-black text-gray-900">500+ Cities</span>
+                      <span className="text-gray-500 font-medium">Open</span>
+                      <span className="font-black text-gray-900">7 Days a Week</span>
                     </div>
                     <div className="flex justify-between items-center">
                       <span className="text-gray-500 font-medium">Client Satisfaction</span>

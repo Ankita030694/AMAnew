@@ -5,6 +5,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -123,33 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Deshmukh"
-      },
-      "reviewBody": "The agents were calling my office and relatives. AMA filed a complaint for ₹999 and the calls stopped by the next day. Truly a life saver."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meena Iyer"
-      },
-      "reviewBody": "Professional and fast. They know all the RBI rules and forced the bank to apologize for the agent's behavior. Highly recommend for any borrower in distress."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -226,30 +201,6 @@ export default function HarassmentComplaintPage() {
     { name: "Foreclosure Impact on CIBIL", href: "/does-foreclosure-of-loan-affect-cibil" },
     { name: "SBI Loan Settlement Fees", href: "/services/loan-settlement/sbi-bank" },
     { name: "HDFC Settlement Process", href: "/services/loan-settlement/hdfc-bank" },
-  ];
-
-  const reviews = [
-    {
-      name: "Sandeep Verma",
-      location: "Pune",
-      rating: 5,
-      text: "I was getting 50 calls a day. AMA lawyers filed my complaint for ₹999 and within 4 hours, the calls reduced to zero. They also helped me negotiate a fair settlement later.",
-      date: "January 2025"
-    },
-    {
-      name: "Anjali Singh",
-      location: "Lucknow",
-      rating: 5,
-      text: "The agent visited my home and misbehaved. I contacted AMA and they filed a police complaint and an RBI CMS complaint. The bank manager called personally to apologize.",
-      date: "February 2025"
-    },
-    {
-        name: "Karthik Raja",
-        location: "Chennai",
-        rating: 5,
-        text: "Thought my CIBIL of 520 meant no more loans. AMA's guide on which bank provide personal loan for cibil defaulters helped me get a loan from Shriram Finance for my business.",
-        date: "December 2024"
-    }
   ];
 
   return (
@@ -670,21 +621,7 @@ export default function HarassmentComplaintPage() {
                   </div>
                 </section>
 
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-6 border-b-4 border-[#D2A02A] pb-2 inline-block">Success Stories: Verified Client Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {reviews.map((review, idx) => (
-                      <div key={idx} className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                        <div className="flex text-[#D2A02A] mb-3">
-                          {[...Array(review.rating)].map((_, i) => <span key={i}>★</span>)}
-                        </div>
-                        <p className="text-sm italic text-gray-600 mb-4">"{review.text}"</p>
-                        <div className="text-xs font-bold text-gray-900">{review.name} - {review.location}</div>
-                        <div className="text-[10px] text-gray-400">{review.date}</div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-recovery-agent-harassment-complaint-online" id="success-stories" />
 
                 <section id="checklist" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-6 border-b-4 border-[#D2A02A] pb-2 inline-block">The Ultimate Harassment Survival and Recovery Checklist</h2>

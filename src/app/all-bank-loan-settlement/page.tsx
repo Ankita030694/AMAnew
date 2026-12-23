@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -114,48 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajat Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I had unsecured loans from four different banks totaling over 40 lakhs. The recovery agents were making my life miserable. AMA Legal Solutions stepped in and negotiated an all bank loan settlement that saved me over 20 lakhs. Their process is transparent and highly professional."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The team guided me through the complex legal process map for settling my credit cards across three major banks. They handled the recall notices and ensured I received a genuine NOC from each bank. I am finally debt free."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Arun Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very knowledgeable lawyers. They explained the eligibility criteria clearly and helped me understand why I needed to wait for the 90 days DPD mark. Excellent service overall."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -530,26 +490,7 @@ export default function AllBankLoanSettlementPage() {
               </section>
 
               
-              <section id="reviews" className="scroll-mt-32">
-                <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Client Reviews on Our Settlement Expertise</h2>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  {reviewSchema.review.map((review, index) => (
-                    <div key={index} className="bg-gray-50 border border-gray-100 p-6 rounded-xl shadow-sm flex flex-col justify-between">
-                      <div>
-                        <div className="flex text-[#D2A02A] mb-3">
-                          {[...Array(parseInt(review.reviewRating.ratingValue))].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path fillRule="evenodd" clipRule="evenodd" d="M12 17.27l6.18 3.73-1.64-7.03 5.46-4.73-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73-1.64 7.03L12 17.27z"/></svg>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic text-sm mb-4">"{review.reviewBody}"</p>
-                      </div>
-                      <div className="font-bold text-gray-900 pt-4 border-t border-gray-200">
-                        {review.author.name}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="all-bank-loan-settlement" id="reviews" />
 
             </article>
 
@@ -569,7 +510,7 @@ export default function AllBankLoanSettlementPage() {
                 <h3 className="text-center font-bold text-xl text-gray-900 mb-1">Anuj Anand Malik</h3>
                 <p className="text-center text-[#D2A02A] font-medium text-sm mb-4">Lead Settlement Advocate</p>
                 <div className="text-sm text-gray-600 leading-relaxed space-y-3">
-                  <p>With over a decade of experience in financial jurisprudence, Anuj has successfully mediated thousands of complex settlement cases against India's top lending institutions.</p>
+                  <p>With over a decade of experience in financial jurisprudence, Anuj has successfully mediated thousands of complex settlement cases against lending institutions.</p>
                   <p>His expertise lies in protecting borrowers from predatory recovery tactics and ensuring legally binding, heavily discounted closures for severe debt portfolios.</p>
                 </div>
                 <Link href="/contact" className="mt-6 block text-center bg-gray-900 hover:bg-black text-white font-semibold py-2 px-4 rounded-lg transition-colors text-sm">

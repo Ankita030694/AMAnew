@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { canonicalSettlementBanks } from "@/data/canonicalSettlementBanks";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -134,33 +135,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ramesh Reddy"
-      },
-      "reviewBody": "I was facing severe harassment from loan apps. AMA Legal Solutions helped me file a complaint with the Hyderabad Cyber Crime cell and settled my loans legally. Best lawyers in Hyderabad."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Srinivas Rao"
-      },
-      "reviewBody": "My business in Kukatpally took a hit, and I couldn't pay my OD. The team at AMA handled the bank negotiations perfectly and saved me from losing my property. Highly recommended."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -502,44 +477,14 @@ export default function HyderabadLoanSettlementPage() {
                     </div>
                     <div className="p-6 rounded-xl bg-gray-50 hover:bg-[#fff9e6] transition-colors">
                       <div className="text-4xl mb-4">📉</div>
-                      <h3 className="font-bold text-xl mb-2">High Success Rate</h3>
-                      <p className="text-gray-600">We have successfully settled crores of rupees in debt for thousands of clients in Telangana.</p>
+                      <h3 className="font-bold text-xl mb-2">Advocate-Led Negotiation</h3>
+                      <p className="text-gray-600">Our advocates negotiate with banks and NBFCs for borrowers in Telangana and put every settlement in writing.</p>
                     </div>
                   </div>
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Hyderabad</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was facing severe harassment from loan apps. My contacts were being messaged. AMA Legal Solutions helped me file a complaint with the Hyderabad Cyber Crime cell and settled my loan principal. They saved my reputation."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ramesh Reddy</p>
-                          <p className="text-sm text-gray-500">Software Engineer, Gachibowli</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My textile business in Koti took a hit post-Covid. I couldn't pay my Overdraft. The team at AMA handled the bank negotiations involved in the DRT process perfectly and saved me from losing my property/factory. Highly recommended."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Srinivas Rao</p>
-                          <p className="text-sm text-gray-500">Business Owner, Koti</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-hyderabad" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -40,7 +41,7 @@ const faqs = [
   },
   {
     question: "What makes AMA Legal Solutions different from other law firms?",
-    answer: "What sets us apart is our client-centric approach and commitment to transparency. Unlike many firms that may treat you as just another case file, we prioritize personalized attention. We combine deep legal knowledge with practical problem-solving strategies. Our high success rate and positive client testimonials reflect our dedication to excellence."
+    answer: "What sets us apart is our client-centric approach and commitment to transparency. Unlike many firms that may treat you as just another case file, we prioritize personalized attention. We combine deep legal knowledge with practical problem-solving strategies. Our Google reviews reflect our dedication to excellence."
   },
   {
     question: "How can I check the status of my ongoing case with your firm?",
@@ -121,33 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Khanna"
-      },
-      "reviewBody": "Excellent legal support! AMA Legal Solutions handled my property dispute in Noida with great professionalism. Their team helped me get my possession back from the builder."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewBody": "I highly recommend AMA Legal Solutions for corporate matters. They drafted our startup contracts and handled compliance perfectly. Best law firm in Gurugram."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -299,7 +274,7 @@ export default function DelhiNcrLawFirmPage() {
                     <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
                       <h3 className="text-xl font-bold text-[#D2A02A] mb-3">Proven Track Record</h3>
                       <p className="text-gray-700">
-                        We have a high success rate in litigation and dispute resolution. Our strategic approach has helped countless clients achieve favorable judgments and settlements.
+                        We have experience in litigation and dispute resolution. Our strategic approach has helped countless clients achieve favorable judgments and settlements.
                       </p>
                     </div>
                     <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
@@ -589,19 +564,7 @@ export default function DelhiNcrLawFirmPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="client-testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-6">What Our Clients Say</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl relative">
-                      <p className="text-gray-700 italic mb-4">"I was facing a very difficult time with a property dispute. The team at AMA Legal Solutions was extremely supportive. They explained everything clearly and won the case for me. I am very grateful."</p>
-                      <p className="font-bold text-gray-900">- Rajesh Kumar, Delhi</p>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl relative">
-                      <p className="text-gray-700 italic mb-4">"Professional and efficient. We hired them for our company incorporation and trademark work. They handled everything seamlessly. Highly recommended for startups."</p>
-                      <p className="font-bold text-gray-900">- Anjali Verma, Gurugram</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="delhi-ncr-law-firm" id="client-testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

@@ -122,48 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sanjay Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Finding a genuine debt relief agency was hard until I found AMA Legal Solutions. They provided a quick loan settlement without any exorbitant upfront fees and guided me through the RBI guidelines seamlessly."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Kapoor"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Their step-by-step process is transparent and highly professional. They successfully negotiated my unsecured debts and helped me avoid the predatory traps of unregulated debt settlement companies."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very legitimate service. The minimum debt threshold was clear, and they didn't make false promises. The No Dues Certificate was obtained smoothly."
-    }
-  ]
+  }
 };
 
 export const metadata = {

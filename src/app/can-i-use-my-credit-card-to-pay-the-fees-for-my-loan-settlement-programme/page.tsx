@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -101,27 +102,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Rahul Verma" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "I was about to put a huge settlement fee on my remaining credit card. The legal experts here stopped me and explained the compound interest trap. They structured a completely affordable direct payment plan instead."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Sneha Patil" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "Very professional and transparent. They outlined all the hidden costs of using debt to pay for debt resolution and provided a much safer alternative that actually worked."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Arjun Nair" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5" },
-      "reviewBody": "They identified exactly how my bank was categorizing payments and saved me from a massive cash advance penalty. Highly recommended for navigating the complex financial hurdles."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -392,38 +373,7 @@ export default function CreditCardForSettlementFeesPage() {
                 </section>
                 
                 {/* Reviews Section */}
-                <section className="mt-16 bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-inner">
-                  <h2 className="text-2xl font-bold text-center mb-8 text-gray-900">Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="text-yellow-400 flex">
-                          {'★★★★★'.split('').map((star, i) => <span key={i}>{star}</span>)}
-                        </div>
-                      </div>
-                      <p className="text-gray-700 text-sm mb-4 italic">"I was about to put a huge settlement fee on my remaining credit card. The legal experts here stopped me and explained the compound interest trap. They structured a completely affordable direct payment plan instead."</p>
-                      <p className="font-bold text-gray-900 text-sm">- Rahul Verma</p>
-                    </div>
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="text-yellow-400 flex">
-                          {'★★★★★'.split('').map((star, i) => <span key={i}>{star}</span>)}
-                        </div>
-                      </div>
-                      <p className="text-gray-700 text-sm mb-4 italic">"Very professional and transparent. They outlined all the hidden costs of using debt to pay for debt resolution and provided a much safer alternative that actually worked."</p>
-                      <p className="font-bold text-gray-900 text-sm">- Sneha Patil</p>
-                    </div>
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="text-yellow-400 flex">
-                          {'★★★★'.split('').map((star, i) => <span key={i}>{star}</span>)}<span className="text-gray-300">★</span>
-                        </div>
-                      </div>
-                      <p className="text-gray-700 text-sm mb-4 italic">"They identified exactly how my bank was categorizing payments and saved me from a massive cash advance penalty. Highly recommended for navigating the complex financial hurdles."</p>
-                      <p className="font-bold text-gray-900 text-sm">- Arjun Nair</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="can-i-use-my-credit-card-to-pay-the-fees-for-my-loan-settlement-programme" />
 
               </div>
             </article>

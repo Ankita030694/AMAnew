@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Lok Adalat Recovery of Money: Legal Process & Rights",
@@ -341,44 +342,7 @@ export default function LokAdalatPage() {
 <p className="mb-4">When you arrive at the venue, you will likely see a massive crowd. The environment is less formal than a traditional courtroom. You will sit across from the bank's recovery managers and their legal counsel. The judge will facilitate the conversation, but the actual negotiation happens directly between you and the bank.</p></p>
                 </section>
 
-                <section id="success-stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">I received a notice for an unpaid credit card debt. The lawyers at AMA Legal Solutions guided me through the entire Lok Adalat process and helped me negotiate a waiver that saved my family from financial ruin. Highly recommended for banking issues.</p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">V</div>
-                          <div>
-                            <p className="font-bold text-gray-900">Vikram Singh</p>
-                            <p className="text-xs text-gray-500">Delhi, India</p>
-                          </div>
-                        </div>
-                      </div>
-<div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">The prospect of attending a hearing was terrifying, but Advocate Anuj Anand Malik explained my rights clearly. We rejected an unfair bank offer in Lok Adalat and successfully negotiated a better One-Time Settlement later. Their strategic advice is absolutely top-notch.</p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">P</div>
-                          <div>
-                            <p className="font-bold text-gray-900">Priya Sharma</p>
-                            <p className="text-xs text-gray-500">Gurugram, Haryana</p>
-                          </div>
-                        </div>
-                      </div>
-<div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">After my business failed, I had multiple loan defaults. The team represented me effectively during the pre-litigation stage, ensuring the Lok Adalat award was fair and strictly adhered to RBI guidelines. They provided immense relief during a very stressful time.</p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">R</div>
-                          <div>
-                            <p className="font-bold text-gray-900">Rahul Verma</p>
-                            <p className="text-xs text-gray-500">Noida, Uttar Pradesh</p>
-                          </div>
-                        </div>
-                      </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="lok-adalat-recovery-of-money" id="success-stories" />
 
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">
                   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions (FAQs)</h2>

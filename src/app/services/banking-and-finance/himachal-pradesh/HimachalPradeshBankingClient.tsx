@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const HimachalPradeshBankingClient = () => {
   const tocSections = [
@@ -374,68 +375,7 @@ const HimachalPradeshBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  What Our Clients in Himachal Say
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We struggled for months to get our Nidhi Company registered due to compliance issues. AMA Legal Solutions streamlined the entire process. Their knowledge of local and central laws is impressive."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">V</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Vikram Singh</p>
-                        <p className="text-sm text-gray-500">Director, Shimla Hills Nidhi Ltd.</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "As a Microfinance NGO, we needed guidance on JLG documentation. The team provided us with watertight contracts that have significantly improved our recovery rates in the hill districts."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">P</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Priya Sharma</p>
-                        <p className="text-sm text-gray-500">Secretary, Him Vikas Sanstha</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Their expertise in DRT litigation is impressive. We engaged them for a high-value recovery case involving a default in the hospitality sector, and they secured a favorable order."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Rahul Verma</p>
-                        <p className="text-sm text-gray-500">Regional Manager, Public Sector Bank</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We wanted to start a private finance business but were worried about the legalities. They helped us get the Money Lenders License from the DC office. Professional and reliable."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">A</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Amit Kapoor</p>
-                        <p className="text-sm text-gray-500">Proprietor, Kapoor Finance</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-himachal-pradesh" id="testimonials" />
 
               {/* Why Choose Us */}
               <section id="why-choose-us" className="scroll-mt-32">

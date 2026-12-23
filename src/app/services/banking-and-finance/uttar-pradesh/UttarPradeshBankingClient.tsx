@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -79,34 +80,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Amit Gupta",
-      },
-      reviewBody:
-        "AMA Legal Solutions provided exceptional guidance for our fintech startup in Noida. Their understanding of digital lending regulations and RBI compliance is top-notch.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Suresh Yadav",
-      },
-      reviewBody:
-        "We received excellent support for securing ODOP finance for our brassware export unit in Moradabad. The team helped us navigate the subsidy schemes and bank documentation effortlessly.",
-    },
-  ],
 };
 
 export default function UttarPradeshBankingClient() {
@@ -467,37 +440,7 @@ export default function UttarPradeshBankingClient() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Uttar Pradesh</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "AMA Legal Solutions provided exceptional guidance for our fintech startup in Noida. Their understanding of digital lending regulations and RBI compliance is top-notch. They helped us scale with confidence."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Amit Gupta</p>
-                          <p className="text-sm text-gray-500">Noida, Uttar Pradesh</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We received excellent support for securing ODOP finance for our brassware export unit in Moradabad. The team helped us navigate the subsidy schemes and bank documentation effortlessly."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Suresh Yadav</p>
-                          <p className="text-sm text-gray-500">Moradabad, Uttar Pradesh</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-banking-and-finance-uttar-pradesh" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />
@@ -507,7 +450,7 @@ export default function UttarPradeshBankingClient() {
                   <div className="relative z-10">
                     <h2 className="text-3xl md:text-5xl font-bold mb-6">Start Your Financial Journey in UP</h2>
                     <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto">
-                      Partner with the state's most trusted banking and finance legal consultants.
+                      Partner with our banking and finance legal consultants.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                       <Link href="/contact">

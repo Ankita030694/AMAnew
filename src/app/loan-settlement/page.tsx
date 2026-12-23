@@ -767,13 +767,13 @@ export default function LoanSettlementPage() {
                 <h3 className="text-lg font-bold text-gray-900 mb-4">Firm Trust Signals</h3>
                 <div className="space-y-4">
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">1800+</p>
-                    <p className="text-gray-500 text-xs">Settlements Resolved Successfully</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">4.6</p>
+                    <p className="text-gray-500 text-xs">Google Rating (out of 5)</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">40%</p>
-                    <p className="text-gray-500 text-xs">Average Debt Reduction Achieved</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">166</p>
+                    <p className="text-gray-500 text-xs">Reviews on Google</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">

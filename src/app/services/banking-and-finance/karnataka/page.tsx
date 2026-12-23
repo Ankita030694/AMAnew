@@ -99,60 +99,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Anand Rao",
-      },
-      reviewBody:
-        "As a Fintech startup in Indiranagar, we needed help with RBI's Digital Lending Guidelines. AMA Legal Solutions audited our entire app flow and user agreements. Highly recommended for tech-savvy legal advice.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Deepa Reddy",
-      },
-      reviewBody:
-        "They helped us register our NBFC-MFI in record time. The team in Bengaluru is very knowledgeable about the local money lending compliances and RBI nodal officer interactions.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Srinivas Gowda",
-      },
-      reviewBody:
-        "We engaged them for a complex SARFAESI matter involving industrial land in Peenya. They handled the DM application and physical possession seamlessly.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Kiran Kumar",
-      },
-      reviewBody:
-        "Best legal firm for Nidhi Company registration in Mysore. They guided us on the NDH-4 filing and membership norms clearly.",
-    },
-  ],
 };
 
 export default function KarnatakaBankingPage() {

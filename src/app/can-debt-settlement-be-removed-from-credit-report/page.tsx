@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaChartLine, FaEraser, FaHistory, FaBuilding } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -161,33 +162,7 @@ export default function DebtSettlementRemovalGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Credit Report Remediation Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Arun V." },
-        "reviewBody": "AMA Legal Solutions helped me change my 'Settled' status to 'Closed' in just 45 days. My score jumped by 60 points!",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Meera S." },
-        "reviewBody": "Professional and transparent. They handled the bank negotiations perfectly.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh K." },
-        "reviewBody": "I thought I was stuck with the settled tag forever. The legal way works best.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "4" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya M." },
-        "reviewBody": "Highly recommended for anyone looking to fix their credit history legally.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -484,25 +459,7 @@ export default function DebtSettlementRemovalGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Turning the Tide</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I had three settled credit cards from 2021. My home loan was rejected twice. AMA Legal Solutions helped me negotiate a final pay off for the waived amounts. Within three months, all accounts were marked as 'Closed' and I finally got my home loan approved. Their legal approach is the only thing that actually works."
-                  </p>
-                  <p className="font-bold text-sm">Vikram S., Bengaluru</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "CIBIL was showing an account as 'Settled' even though I had paid everything. The bank wasn't listening. AMA sent a formal legal notice citing the CIC Act. The bank updated the records in fifteen days and even sent a written apology. Highly professional team."
-                  </p>
-                  <p className="font-bold text-sm">Anjali P., Pune</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="can-debt-settlement-be-removed-from-credit-report" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

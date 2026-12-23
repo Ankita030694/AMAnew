@@ -4,6 +4,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -152,33 +153,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewBody": "Extremely smooth process. They handled our complex trademark objection at the Dwarka office with high professionalism. Highly recommended for startups."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Gupta"
-      },
-      "reviewBody": "The team at AMA Legal Solutions is very knowledgeable about the Delhi registry. They helped me secure my brand name within months."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -498,7 +473,7 @@ export default function TrademarkDelhiPage() {
                 <section id="documents" className="scroll-mt-32">
                    <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">The Compliance Checklist: Documents You Need</h2>
                    <p className="text-sm md:text-lg leading-relaxed mb-6 text-gray-700">
-                    To maintain a high success rate at the <strong>Trademark Registry Dwarka</strong>, we require high-quality scans of the following. Improper documentation is the #1 reason for "Formalities Check Fail" status.
+                    To avoid objections at the <strong>Trademark Registry Dwarka</strong>, we require high-quality scans of the following. Improper documentation is the #1 reason for "Formalities Check Fail" status.
                    </p>
                    <ul className="grid md:grid-cols-2 gap-4">
                     <li className="flex items-start bg-gray-50 p-4 rounded-xl border border-gray-100">
@@ -612,7 +587,7 @@ export default function TrademarkDelhiPage() {
 
                 {/* Why Choose Us */}
                 <section id="why-choose-us" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Why AMA Legal is Delhi's Premier IPR Firm</h2>
+                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Why Clients Choose AMA Legal for IPR Work</h2>
                    <p className="text-sm md:text-lg leading-relaxed mb-10 text-gray-700 font-light">
                     Selecting the right representative for your IP matters is a critical business decision. Amidst a sea of filing agents, AMA Legal Solutions offers the security of a full-service law firm with specialized expertise in the <strong>New Delhi Trademark Office</strong> operations.
                    </p>
@@ -636,39 +611,7 @@ export default function TrademarkDelhiPage() {
                 </section>
 
                 {/* Testimonials - Matching Loan Settlement Style Perfectly */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-lg md:text-2xl font-bold text-gray-900 mb-6 text-center uppercase tracking-widest">Success Stories from the Delhi Registry</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-3 left-3 opacity-10">"</div>
-                      <p className="text-gray-700 italic mb-5 relative z-10 text-xs md:text-sm leading-relaxed font-light">
-                        "I was struggling with a complex trademark objection for my tech company. The examiner had cited three similar marks. AMA's team in Delhi handled the Dwarka hearing so professionally, distinguishing our mark perfectly. We got our registration certificate within 3 months of the hearing. Best team in Delhi!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 font-black text-lg mr-3 shadow-inner">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-[10px]">Siddharth Verma</p>
-                          <p className="text-[9px] text-[#D2A02A] font-black uppercase tracking-widest">Tech Founder, Delhi</p>
-                          <div className="flex text-yellow-400 text-[9px] mt-1">★★★★★</div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-3 left-3 opacity-10">"</div>
-                      <p className="text-gray-700 italic mb-5 relative z-10 text-xs md:text-sm leading-relaxed font-light">
-                        "Smooth, transparent, and incredibly fast. They helped me get an MSME certificate first, saving me 50% on government fees for my apparel brand. The tracking on their status app is super helpful for busy entrepreneurs. They made the Trademark Office process feel like a breeze."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 font-black text-lg mr-3 shadow-inner">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-[10px]">Ananya Gupta</p>
-                          <p className="text-[9px] text-[#D2A02A] font-black uppercase tracking-widest">Fashion Designer, Gurugram</p>
-                          <div className="flex text-yellow-400 text-[9px] mt-1">★★★★★</div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="trademark-registration-office-delhi" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

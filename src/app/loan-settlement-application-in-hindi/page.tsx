@@ -127,69 +127,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "अजय कुमार"
-      },
-      "reviewBody": "मुझे हिंदी में आवेदन लिखने में बहुत मदद मिली। AMA लीगल सॉल्यूशंस की टीम ने मेरा पर्सनल लोन बहुत अच्छे से सेटल कराया।"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "संगीता देवी"
-      },
-      "reviewBody": "बैंक वाले मुझे बहुत परेशान कर रहे थे। यहाँ के वकीलों ने न केवल उत्पीड़न रुकवाया बल्कि मेरा सेटलमेंट भी कराया।"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "विजय शर्मा"
-      },
-      "reviewBody": "बहुत ही सरल और स्पष्ट जानकारी। आवेदन का प्रारूप बहुत काम आया। धन्यवाद!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "राजेश गुप्ता"
-      },
-      "reviewBody": "मेरे क्रेडिट कार्ड का बकाया बहुत बढ़ गया था। AMA लीगल सॉल्यूशंस ने 50 प्रतिशत की छूट दिलवाई।"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "निर्मला सिंह"
-      },
-      "reviewBody": "इतने कम समय में इतना बेहतरीन परिणाम। मैं सभी को इनकी सेवा लेने की सलाह देती हूँ।"
-    }
-  ]
+  }
 };
 
 export const metadata = {

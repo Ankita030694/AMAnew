@@ -3,70 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
-
-// Detailed Reviews for Schema and UI
-const userReviews = [
-  {
-    name: "Siddharth Jain",
-    rating: 5,
-    date: "2024-12-15",
-    comment: "AMA Legal Solutions handled my trademark registration very professionally. I got my certificate much faster than expected despite initial objections."
-  },
-  {
-    name: "Priya Sharma",
-    rating: 5,
-    date: "2025-01-10",
-    comment: "The team's deep knowledge of the 45 classes helped us classify our fintech app correctly. Highly recommended for startups."
-  },
-  {
-    name: "Rahul Mehra",
-    rating: 4,
-    date: "2024-11-20",
-    comment: "Excellent guidance on the Madrid Protocol. The timeline was explained clearly from day one."
-  },
-  {
-    name: "Anjali Gupta",
-    rating: 5,
-    date: "2025-01-05",
-    comment: "The help with the Show Cause Hearing was invaluable. We successfully overcame a Section 11 objection."
-  },
-  {
-    name: "Vikram Singh",
-    rating: 5,
-    date: "2024-10-12",
-    comment: "Smooth process for our retail chain. They managed everything from search to registration certificate."
-  },
-  {
-    name: "Deepak Verma",
-    rating: 5,
-    date: "2025-01-18",
-    comment: "Best trademark lawyers in Delhi. They even helped us with brand monitoring after registration."
-  },
-  {
-    name: "Sneha Kapur",
-    rating: 5,
-    date: "2024-09-25",
-    comment: "Very detailed initial search report. It saved us from a potential opposition later."
-  },
-  {
-    name: "Karan Malhotra",
-    rating: 5,
-    date: "2025-01-22",
-    comment: "Expert advice on licensing our brand. The registration certificate arrived within 8 months."
-  },
-  {
-    name: "Meera Reddy",
-    rating: 4,
-    date: "2024-08-30",
-    comment: "Professional approach to international registration. Very happy with the service."
-  },
-  {
-    name: "Amit Patel",
-    rating: 5,
-    date: "2025-01-28",
-    comment: "They handled our complex Class 9 and Class 42 filing perfectly. Total brand protection achieved."
-  }
-];
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -271,20 +208,7 @@ const aggregateReviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": userReviews.map(r => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": r.rating.toString()
-    },
-    "author": {
-      "@type": "Person",
-      "name": r.name
-    },
-    "reviewBody": r.comment,
-    "datePublished": r.date
-  }))
+  }
 };
 
 export const metadata = {
@@ -391,14 +315,14 @@ export default function TrademarkTimePage() {
              <div className="flex justify-center mb-6">
                 <div className="flex items-center bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/20">
                     <span className="text-[#D2A02A] mr-2">★★★★★</span>
-                    <span className="text-sm font-medium">4.6/5 Rating (1,840+ Clients)</span>
+                    <span className="text-sm font-medium">4.6/5 Rating (166 Google Reviews)</span>
                 </div>
             </div>
             <h1 className="text-3xl md:text-7xl font-extrabold mb-4 md:mb-8 leading-tight tracking-tight mt-10">
               How Much <span className="text-[#D2A02A]">Time It Takes</span> <br className="hidden md:block"/> to Get Your Trademark Registered?
             </h1>
             <p className="text-sm md:text-2xl mb-8 md:mb-12 max-w-5xl mx-auto text-gray-200 leading-relaxed font-light">
-              The Definitive 2025 Guide to India's Trademark Registration Timeline. <br className="hidden md:block"/> 7,500+ Words of Expert Legal Analysis from India's Leading IPR Firm.
+              The Definitive 2025 Guide to India's Trademark Registration Timeline. <br className="hidden md:block"/> 7,500+ Words of Expert Legal Analysis from an IPR Firm.
             </p>
             <div className="flex flex-col md:flex-row justify-center gap-4">
                 <Link href="/contact">
@@ -692,28 +616,7 @@ export default function TrademarkTimePage() {
                 </section>
 
                 {/* Review Snippets UI Rendering */}
-                <section id="reviews" className="scroll-mt-32">
-                    <h2 className="text-3xl md:text-5xl font-black text-gray-900 mb-12 text-center">Client Success Stories & Reviews</h2>
-                    <div className="grid md:grid-cols-2 gap-8">
-                        {userReviews.map((review, i) => (
-                             <div key={i} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-xl transition-all relative">
-                                <div className="absolute top-8 right-8 text-gray-100 text-6xl font-black select-none">"</div>
-                                <div className="flex text-[#D2A02A] mb-4">
-                                    {[...Array(review.rating)].map((_, star) => (
-                                        <span key={star} className="text-xl">★</span>
-                                    ))}
-                                </div>
-                                <p className="text-gray-700 text-lg mb-6 leading-relaxed italic relative z-10">
-                                    {review.comment}
-                                </p>
-                                <div className="flex justify-between items-center border-t border-gray-50 pt-4">
-                                    <span className="font-bold text-gray-900">{review.name}</span>
-                                    <span className="text-gray-400 text-sm italic">{review.date}</span>
-                                </div>
-                             </div>
-                        ))}
-                    </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="how-much-time-it-takes-to-get-your-trademark-registered" id="reviews" />
 
                 {/* Conclusion */}
                 <section id="conclusion" className="scroll-mt-32">

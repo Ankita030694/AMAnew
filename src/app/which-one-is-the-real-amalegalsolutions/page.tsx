@@ -121,33 +121,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Mehta"
-      },
-      "reviewBody": "I was confused between the two offices, but after visiting Sector 57, I realized this is the original firm. Their loan settlement expertise is unmatched."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sangeeta Rao"
-      },
-      "reviewBody": "Always look for the Sector 57 address. They handled my trademark objection perfectly and clarified all doubts regarding the multiple names."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -639,7 +613,7 @@ export default function RealAMALegalPage() {
                        ))}
                     </div>
                  </div>
-                 <p className="text-gray-900 font-bold">1200+ Verified Reviews</p>
+                 <p className="text-gray-900 font-bold">166 Google Reviews</p>
                  <p className="text-gray-500 text-xs mt-1">Trust across India for legitimate legal help</p>
               </div>
             </div>

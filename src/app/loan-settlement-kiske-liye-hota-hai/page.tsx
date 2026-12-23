@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -114,35 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was unsure if I qualified for a settlement after losing my job. The team at AMA Legal Solutions reviewed my financials and successfully negotiated a 40 percent settlement on my unsecured personal loan."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Kavita Reddy"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very clear guidance on the criteria. I almost made the mistake of trying to settle early, but they advised me on the right DPD timing which saved my negotiation."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -439,31 +412,7 @@ export default function LoanSettlementEligibilityPage() {
                   </div>
                 </section>
 
-                <section id="client-reviews" className="scroll-mt-32 mt-12 mb-8">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 border-b border-gray-200 pb-2">Client Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div className="bg-white p-6 rounded-xl border border-[#D2A02A] shadow-sm">
-                      <div className="flex items-center mb-4">
-                        <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 font-bold text-xl mr-3">S</div>
-                        <div>
-                          <h4 className="font-bold text-gray-900">Suresh Gupta</h4>
-                          <div className="flex text-[#D2A02A]">★★★★★</div>
-                        </div>
-                      </div>
-                      <p className="text-sm text-gray-600 italic">"I was unsure if I qualified for a settlement after losing my job. The team at AMA Legal Solutions reviewed my financials and successfully negotiated a 40 percent settlement on my unsecured personal loan."</p>
-                    </div>
-                    <div className="bg-white p-6 rounded-xl border border-[#D2A02A] shadow-sm">
-                      <div className="flex items-center mb-4">
-                        <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 font-bold text-xl mr-3">K</div>
-                        <div>
-                          <h4 className="font-bold text-gray-900">Kavita Reddy</h4>
-                          <div className="flex text-[#D2A02A]">★★★★</div>
-                        </div>
-                      </div>
-                      <p className="text-sm text-gray-600 italic">"Very clear guidance on the criteria. I almost made the mistake of trying to settle early, but they advised me on the right DPD timing which saved my negotiation."</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-kiske-liye-hota-hai" id="client-reviews" />
               </article>
             </main>
 

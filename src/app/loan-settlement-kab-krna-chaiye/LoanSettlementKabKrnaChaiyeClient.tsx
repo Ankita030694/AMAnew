@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -63,26 +64,6 @@ const faqs = [
     question: "Loan settlement complete hone par kaunse legal documents aur CIBIL updates lene chaiye?",
     answer:
       "Upon full payment of the mutually agreed compromise amount, the borrower must secure a formal, board-sanctioned No Dues Certificate (NDC) or No Objection Certificate (NOC) printed on bank letterhead bearing the authorized officer's physical or digital seal. The lender is statutorily obligated to cancel all active electronic NACH mandates on the National Payments Corporation of India (NPCI) portal, withdraw any pending court complaints, and return any pledged security cheques. Furthermore, under the Credit Information Companies (Regulation) Act, 2005 (CICRA), the credit institution must transmit updated account records to CIBIL, Equifax, Experian, and CRIF High Mark within thirty days, accurately reporting the balance as zero.",
-  },
-];
-
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    id: "rev-1",
-    authorName: "Vikram Malhotra",
-    authorLocation: "Manufacturing Operations Head, Pune • September 2026",
-    reviewRating: 5,
-    reviewBody:
-      "When my industrial supply business suffered severe setbacks, my personal loan and credit card EMIs quickly surpassed my disposable income. I was wondering loan settlement kab krna chaiye and made the initial mistake of trying generic online draft letters, which the bank completely ignored while third-party agents began showing up at my residence. Traditional corporate law firms quoted prohibitive hourly retainers that were impossible for my situation. AMA Legal Solutions provided an advocate-led fixed advisory model with total transparency. Advocate Anuj Anand Malik intervened immediately with statutory Cease-and-Desist notices that stopped the harassment in its tracks. Once my accounts reached the 90-day NPA milestone, their team negotiated directly with the bank credit committee under RBI compromise guidelines, securing a clean One-Time Settlement and an authentic No Dues Certificate without hidden legal fees.",
-  },
-  {
-    id: "rev-2",
-    authorName: "Deepika Sen",
-    authorLocation: "Senior IT Business Analyst, Bengaluru • August 2026",
-    reviewRating: 5,
-    reviewBody:
-      "I was caught in an exhausting debt cycle with multiple unsecured personal loans after severe medical treatments in my family. When Section 25 PSSA NACH bounce notices and arbitration letters arrived, I panicked about what to do and when to settle. Advocate Anuj Anand Malik and the team at AMA Legal Solutions analyzed my debt profile, drafted comprehensive statutory legal replies, and represented me throughout the institutional negotiation. Their transparent fixed legal advisory model eliminated any fear of runaway legal costs. They structured an enforceable settlement under RBI compromise norms, dismissed the pending court complaints, and ensured my credit bureau files were updated with authentic zero-balance discharge letters.",
   },
 ];
 
@@ -163,19 +144,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating.toString(),
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: rev.authorLocation.includes("September")
-          ? "2026-09-08"
-          : "2026-08-25",
-      })),
     },
     {
       "@type": "Organization",
@@ -557,34 +525,34 @@ Details: ${formData.message || "Requesting senior advocate evaluation regarding 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">👥</span> 10,000+
+                  <span className="text-[#D2A02A]">👥</span> 7 Days
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Borrowers Legally Protected
+                  Open Every Week, 10 AM to 7:30 PM
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⚖️</span> 25,000+
+                  <span className="text-[#D2A02A]">⚖️</span> Gurugram
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Banking &amp; Debt Cases Handled
+                  Office in Sector 57
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">📜</span> 40+ Years
+                  <span className="text-[#D2A02A]">📜</span> Advocate-Led
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Combined Courtroom Experience
+                  Banking and Debt Matters
                 </p>
               </div>
             </div>
@@ -1610,47 +1578,7 @@ Details: ${formData.message || "Requesting senior advocate evaluation regarding 
                 </section>
 
                 {/* ══ Reviews Section (Matching blog/[slug] lines 600-634) ══ */}
-                <section id="reviews" className="scroll-mt-32 border-t border-gray-200 pt-12">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Reviews</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {clientReviews.map((review) => (
-                      <div
-                        key={review.id}
-                        className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative"
-                      >
-                        <div className="text-4xl text-[#D2A02A] opacity-20 absolute top-4 left-4 font-serif font-black select-none">
-                          &ldquo;
-                        </div>
-                        <div className="relative z-10">
-                          <div className="flex items-center mb-4">
-                            <div className="flex text-yellow-400 mr-2">
-                              <Stars count={review.reviewRating} />
-                            </div>
-                            <span className="font-bold text-gray-900">
-                              {review.reviewRating}.0
-                            </span>
-                          </div>
-                          <p className="text-gray-700 italic mb-4 text-sm leading-relaxed">
-                            &ldquo;{review.reviewBody}&rdquo;
-                          </p>
-                          <div className="flex items-center">
-                            <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 mr-3 font-bold text-sm">
-                              👤
-                            </div>
-                            <div>
-                              <p className="font-bold text-gray-900 text-sm">
-                                {review.authorName}
-                              </p>
-                              <p className="text-xs text-gray-500">
-                                {review.authorLocation}
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-kab-krna-chaiye" id="reviews" />
 
                 {/* ══ FAQs Section (Matching blog/[slug] lines 636-662) ══ */}
                 <section id="faqs" className="scroll-mt-32 border-t border-gray-200 pt-12">
@@ -1937,21 +1865,8 @@ Details: ${formData.message || "Requesting senior advocate evaluation regarding 
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
                     Trusted with a{" "}
                     <strong className="text-[#D2A02A] font-bold">
-                      4.7 Google Rating
-                    </strong>
-                    , over{" "}
-                    <strong className="text-[#D2A02A] font-bold">
-                      10,000+ Clients Served
-                    </strong>
-                    ,{" "}
-                    <strong className="text-[#D2A02A] font-bold">
-                      25,000+ Cases Handled
-                    </strong>
-                    , and more than{" "}
-                    <strong className="text-[#D2A02A] font-bold">
-                      40+ Years of Experience
-                    </strong>{" "}
-                    in providing strategic legal defense and debt resolution
+                      4.6 Google Rating
+                    </strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, providing strategic legal defense and debt resolution
                     across India.
                   </p>
 

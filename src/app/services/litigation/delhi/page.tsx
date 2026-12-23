@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -153,33 +154,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Khanna"
-      },
-      "reviewBody": "AMA Legal Solutions handled my commercial suit in the Delhi High Court with exceptional skill. Their understanding of the Commercial Courts Act and swift action helped me recover my dues quickly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Singh"
-      },
-      "reviewBody": "I was facing a false matrimonial case in Saket Court. The team at AMA provided strong defense and guided me through the mediation process. Highly recommended for family law matters."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -591,37 +566,7 @@ export default function DelhiLitigationPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="client-success" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was involved in a complex trademark dispute where a competitor was copying my brand. AMA Legal Solutions filed a suit in the Delhi High Court IP Division and secured an ex-parte injunction within 3 days. Their speed was incredible."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ankit Verma</p>
-                          <p className="text-sm text-gray-500">Founder, TechStart Solutions</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My tenant in South Delhi had stopped paying rent and refused to vacate. Other lawyers said it would take 10 years. AMA's team used the correct provisions of the Transfer of Property Act and got me an eviction order in 18 months."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Mrs. Gupta</p>
-                          <p className="text-sm text-gray-500">Landlord, Greater Kailash</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-litigation-delhi" id="client-success" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

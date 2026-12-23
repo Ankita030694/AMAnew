@@ -23,7 +23,7 @@ export default function BestDebtSettlementCompanyClient() {
     { id: "bank-wise-haircut-matrix", title: "Bank-Wise Haircut & Settlement Waiver Matrix" },
     { id: "judicial-defense-138-25", title: "Defense Against Section 138 NI Act & Section 25 PSS Act" },
     { id: "post-settlement-cibil-recovery", title: "CIBIL Score Restoration & Credit Rebuilding" },
-    { id: "why-ama-legal-solutions", title: "Why AMA Legal Solutions Ranks #1 in India" },
+    { id: "why-ama-legal-solutions", title: "Why Choose AMA Legal Solutions" },
     { id: "more-legal-guides", title: "More Legal Debt Relief Guides" },
     { id: "statutory-references", title: "Statutory References & Regulatory Authorities" },
     { id: "frequently-asked-questions", title: "Frequently Asked Questions" },
@@ -88,13 +88,10 @@ export default function BestDebtSettlementCompanyClient() {
   ];
 
   const clientReviewData = {
-    ratingValue: "5.0",
-    bestRating: "5",
-    reviewCount: "1",
-    authorName: "Rajeev Verma",
-    authorTitle: "Commercial Director, Retail Logistics • Settled ₹32.4 Lakhs in Unsecured Loans",
-    reviewBody: "Choosing AMA Legal Solutions as our debt settlement company was the best decision my family made during our acute financial crisis. After a severe supply chain downturn, I had accumulated over ₹32 Lakhs in personal loans and credit cards across four major private banks, leading to relentless recovery agent harassment and legal threats under Section 138. Advocate Anuj Anand Malik and his senior legal team took control of all lender communication immediately, issued formal anti-harassment notices, and represented me before the Lok Adalat. They successfully negotiated a comprehensive 65% waiver across all accounts, and I received genuine, verified bank No Dues Certificates within four months. Their legal shielding and transparency are unparalleled in India."
-  };
+  ratingValue: "4.6",
+  bestRating: "5",
+  reviewCount: "166",
+};
 
   const schemaData = {
     "@context": "https://schema.org",
@@ -144,7 +141,7 @@ export default function BestDebtSettlementCompanyClient() {
         "@id": "https://www.amalegalsolutions.com/best-debt-settlement-company",
         "url": "https://www.amalegalsolutions.com/best-debt-settlement-company",
         "name": "Best Debt Settlement Company in India | AMA Legal Solutions",
-        "description": "India's premier advocate-led debt settlement company. Stop recovery agent harassment, negotiate 40%–75% waivers under RBI compromise frameworks, and secure authentic bank No Dues Certificates.",
+        "description": "An advocate-led debt settlement company. Stop recovery agent harassment, negotiate 40%–75% waivers under RBI compromise frameworks, and secure authentic bank No Dues Certificates.",
         "speakable": {
           "@type": "SpeakableSpecification",
           "cssSelector": ["h1", "#quick-answer"]
@@ -167,7 +164,7 @@ export default function BestDebtSettlementCompanyClient() {
         "@id": "https://www.amalegalsolutions.com/best-debt-settlement-company#product",
         "name": "Commercial Debt Settlement Legal Services",
         "image": "https://www.amalegalsolutions.com/images/og/best-debt-settlement-company.png",
-        "description": "India's top-rated advocate-led debt settlement company for unsecured personal loans, credit card debt, and MSME credit resolution. Halt recovery harassment, negotiate One Time Settlements (OTS), and secure genuine No Dues Certificates.",
+        "description": "An advocate-led debt settlement company for unsecured personal loans, credit card debt, and MSME credit resolution. Halt recovery harassment, negotiate One Time Settlements (OTS), and secure genuine No Dues Certificates.",
         "brand": {
           "@type": "Organization",
           "name": "AMA Legal Solutions"
@@ -177,19 +174,6 @@ export default function BestDebtSettlementCompanyClient() {
           "ratingValue": clientReviewData.ratingValue,
           "bestRating": clientReviewData.bestRating,
           "reviewCount": clientReviewData.reviewCount
-        },
-        "review": {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5.0",
-            "bestRating": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": clientReviewData.authorName
-          },
-          "reviewBody": clientReviewData.reviewBody
         }
       },
       {
@@ -259,7 +243,7 @@ export default function BestDebtSettlementCompanyClient() {
           <div className="container mx-auto px-4 max-w-7xl relative z-10 text-center">
             <div className="inline-flex items-center gap-2 bg-[#D2A02A]/20 border border-[#D2A02A]/40 text-[#f3cf7a] text-xs md:text-sm font-semibold px-4 py-1.5 rounded-full mb-6 uppercase tracking-wider backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-[#D2A02A] animate-pulse"></span>
-              India's Premier Advocate-Led Debt Settlement &amp; Legal Defense Practice
+              Advocate-Led Debt Settlement &amp; Legal Defense Practice
             </div>
 
             <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-6 leading-tight tracking-tight max-w-5xl mx-auto">
@@ -300,7 +284,7 @@ export default function BestDebtSettlementCompanyClient() {
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl mb-1.5 text-[#D2A02A]">🔍</div>
                 <div className="text-base md:text-lg font-bold text-gray-900">Verified Insights</div>
-                <p className="text-xs md:text-sm text-gray-600 font-medium mt-0.5">15,000+ Borrowers Represented</p>
+                <p className="text-xs md:text-sm text-gray-600 font-medium mt-0.5">Open 7 Days a Week</p>
               </div>
 
               <div className="flex flex-col items-center justify-center p-2 pt-4 md:pt-2">
@@ -716,24 +700,24 @@ export default function BestDebtSettlementCompanyClient() {
                 {/* ================= SECTION 10: WHY AMA LEGAL SOLUTIONS ================= */}
                 <section id="why-ama-legal-solutions" className="scroll-mt-32 space-y-4">
                   <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#5A4C33]">
-                    Why AMA Legal Solutions Ranks #1 for Debt Settlement in India
+                    Why Choose AMA Legal Solutions for Debt Settlement in India
                   </h2>
                   <p className="text-gray-700 leading-relaxed text-sm md:text-base">
-                    AMA Legal Solutions is India's leading advocate-led debt resolution practice, combining high-stakes banking litigation experience with deep institutional negotiation expertise. Over the past decade, our legal practice has successfully resolved thousands of stressed loan portfolios, shielding clients from unlawful harassment and delivering verified, legally binding One Time Settlements.
+                    AMA Legal Solutions is an advocate-led debt resolution practice, combining high-stakes banking litigation experience with deep institutional negotiation expertise. Our legal practice works on stressed loan accounts, shielding clients from unlawful harassment and negotiating legally binding One Time Settlements.
                   </p>
 
                   <div className="grid sm:grid-cols-3 gap-4 my-6 text-center">
                     <div className="p-5 rounded-2xl bg-amber-50/50 border border-[#D2A02A]/30">
-                      <div className="text-2xl sm:text-3xl font-extrabold text-[#5A4C33] mb-1">₹150+ Cr</div>
-                      <div className="text-xs font-bold text-gray-700 uppercase tracking-wider">Unsecured Debt Settled</div>
+                      <div className="text-2xl sm:text-3xl font-extrabold text-[#5A4C33] mb-1">4.6</div>
+                      <div className="text-xs font-bold text-gray-700 uppercase tracking-wider">Google Rating (out of 5)</div>
                     </div>
                     <div className="p-5 rounded-2xl bg-amber-50/50 border border-[#D2A02A]/30">
-                      <div className="text-2xl sm:text-3xl font-extrabold text-[#5A4C33] mb-1">15,000+</div>
-                      <div className="text-xs font-bold text-gray-700 uppercase tracking-wider">Borrowers Protected</div>
+                      <div className="text-2xl sm:text-3xl font-extrabold text-[#5A4C33] mb-1">166</div>
+                      <div className="text-xs font-bold text-gray-700 uppercase tracking-wider">Reviews on Google</div>
                     </div>
                     <div className="p-5 rounded-2xl bg-amber-50/50 border border-[#D2A02A]/30">
-                      <div className="text-2xl sm:text-3xl font-extrabold text-[#5A4C33] mb-1">58% Avg.</div>
-                      <div className="text-xs font-bold text-gray-700 uppercase tracking-wider">Principal &amp; Interest Haircut</div>
+                      <div className="text-2xl sm:text-3xl font-extrabold text-[#5A4C33] mb-1">7 Days</div>
+                      <div className="text-xs font-bold text-gray-700 uppercase tracking-wider">Open Every Week</div>
                     </div>
                   </div>
                 </section>
@@ -929,12 +913,12 @@ export default function BestDebtSettlementCompanyClient() {
                     </div>
                     <div className="text-left">
                       <div className="text-lg sm:text-xl font-extrabold text-gray-900 tracking-tight">AMA Legal Solutions</div>
-                      <div className="text-xs text-gray-500 font-medium">India's Premier Legal Advisory &amp; Litigation Practice</div>
+                      <div className="text-xs text-gray-500 font-medium">Legal Advisory &amp; Litigation Practice</div>
                     </div>
                   </div>
 
                   <p className="text-xs sm:text-sm text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                    AMA Legal Solutions is India's premier legal advisory, delivering senior advocate representation across banking litigation, debt settlement, commercial arbitration, corporate compliance, and consumer dispute resolution.
+                    AMA Legal Solutions is a legal advisory, delivering senior advocate representation across banking litigation, debt settlement, commercial arbitration, corporate compliance, and consumer dispute resolution.
                   </p>
 
                   <div className="pt-2">
@@ -997,35 +981,7 @@ export default function BestDebtSettlementCompanyClient() {
               </div>
 
               {/* Client Reviews UI Block (Exact Match with Schema) */}
-              <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-200 relative overflow-hidden">
-                <div className="flex items-center justify-between mb-3">
-                  <span className="text-xs font-bold uppercase tracking-wider text-gray-500">Verified Client Review</span>
-                  <span className="bg-amber-100 text-[#5A4C33] text-[11px] font-bold px-2.5 py-0.5 rounded-full">
-                    5.0 Google Rating
-                  </span>
-                </div>
-
-                <div className="flex items-center gap-2 mb-3">
-                  <div className="flex text-[#D2A02A] text-base tracking-widest">
-                    ★★★★★
-                  </div>
-                  <span className="text-gray-900 font-extrabold text-sm">5.0 / 5.0</span>
-                </div>
-
-                <blockquote className="text-gray-700 italic text-xs sm:text-sm leading-relaxed mb-4">
-                  "{clientReviewData.reviewBody}"
-                </blockquote>
-
-                <div className="flex items-center gap-3 pt-3 border-t border-gray-100">
-                  <div className="w-9 h-9 rounded-full bg-[#5A4C33] text-[#D2A02A] flex items-center justify-center font-bold text-sm">
-                    {clientReviewData.authorName.charAt(0)}
-                  </div>
-                  <div>
-                    <div className="font-bold text-gray-900 text-xs sm:text-sm">{clientReviewData.authorName}</div>
-                    <div className="text-[11px] text-gray-500">{clientReviewData.authorTitle}</div>
-                  </div>
-                </div>
-              </div>
+              
 
               {/* RBI Compliance Badge Box */}
               <div className="bg-gray-50 p-5 rounded-2xl border border-gray-200 text-xs text-gray-600 space-y-2">

@@ -114,35 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Finding the right lawyer was crucial for my case. AMA Legal Solutions provided unparalleled expertise in handling my complex debt situation. Their 5-step vetting framework gave me the confidence to trust them, and they delivered by stopping the relentless calls from my bank within a week."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Meera Iyer"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was hesitant to hire legal counsel initially, but their transparent fee structure and deep knowledge of RBI regulations made the choice easy. They drafted the protective legal notices precisely and guided me through the entire settlement timeline without any false promises."
-    }
-  ]
+  }
 };
 
 export const metadata = {

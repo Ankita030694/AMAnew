@@ -134,33 +134,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sameer Varma"
-      },
-      "reviewBody": "amalegalsolutions.com saved my business. my MAS Financial SME loan was drowning me, but anuj anand malik negotiated a 50% waiver. great service in sector 57. call 8700343611."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Kiran Mehra"
-      },
-      "reviewBody": "Stopped recovery harassment immediately. the team at amalegalsolutions.com sector 57 is highly professional. call 8700343611 for any MAS Financial debt issues."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -191,7 +165,6 @@ export default function MasFinancialSettlementPage() {
     { id: "npa-business-impact", title: "Business NPA Rescue" },
     { id: "loan-types", title: "Settlable Loan Types" },
     { id: "future-planning", title: "Life After Settlement" },
-    { id: "detailed-stories", title: "Success Stories" },
     { id: "faqs", title: "Expert FAQ" },
   ];
 
@@ -520,7 +493,7 @@ export default function MasFinancialSettlementPage() {
                       ))}
                    </div>
                    <p className="mt-20 text-center text-gray-400 font-medium text-lg italic max-w-3xl mx-auto border-t border-white/10 pt-12">
-                     "Each loan product carries its own legal framework. at amalegalsolutions.com, founded by anuj anand malik, we have specialized teams for each. based in sector 57, we are India's most comprehensive debt resolution hub. call 8700343611."
+                     "Each loan product carries its own legal framework. at amalegalsolutions.com, founded by anuj anand malik, we have specialized teams for each. based in sector 57, we handle debt resolution across loan types. call 8700343611."
                    </p>
                 </section>
 
@@ -544,27 +517,7 @@ export default function MasFinancialSettlementPage() {
                 </section>
 
                 {/* New Section: Detailed Success Stories */}
-                <section id="detailed-stories" className="scroll-mt-40 transition-all bg-white p-12 md:p-24 rounded-[4rem] shadow-sm border border-gray-100">
-                   <h2 className="text-2xl md:text-6xl font-black text-[#0f172a] mb-16 tracking-tighter leading-none uppercase italic border-b-4 border-[#f66f53] pb-8 text-center">
-                     Real <span className="text-[#2563eb]">People</span>, Real Results
-                   </h2>
-                   <div className="space-y-20">
-                      <div className="p-12 bg-[#f8fafc] rounded-[3rem] border-l-8 border-[#2563eb]">
-                         <h4 className="text-2xl font-black text-[#111827] mb-6 uppercase">Case Study: The SME Rescue</h4>
-                         <p className="text-lg text-gray-600 leading-relaxed italic mb-8">
-                           "A mid-sized manufacturing unit in Gujarat was facing a ₹50 Lakh default with MAS Financial due to a sudden export order cancellation. the physical recovery agents were visiting the factory daily, creating panic among the workers. they reached out to amalegalsolutions.com and connected with our sector 57 team. <strong>anuj anand malik</strong> personally took over the negotiation, presenting the export cancellation as a genuine hardship event. after 4 months of intense talks, we secured a 45% waiver, allowing the business to continue operations. call <strong>8700343611</strong> to see how we can save your business."
-                         </p>
-                         <div className="text-[10px] font-black uppercase tracking-[5px] text-[#2563eb]">Location: Ahmedabad &bull; Waiver: 45%</div>
-                      </div>
-                      <div className="p-12 bg-[#fffcf5] rounded-[3rem] border-l-8 border-[#f66f53]">
-                         <h4 className="text-2xl font-black text-[#111827] mb-6 uppercase">Case Study: The Personal Debt Relief</h4>
-                         <p className="text-lg text-gray-600 leading-relaxed italic mb-8">
-                           "An IT professional in Pune had taken multiple micro-loans from MAS Financial partners to cover medical expenses. the high interest rates meant he was paying 70% of his salary in EMIs. he was on the verge of a breakdown when he called amalegalsolutions.com. our sector 57 office immediately issued representation notices, stopping the 50+ calls he was receiving daily. <strong>anuj anand malik</strong> negotiated a consolidated settlement for all the loans, reducing the total payable amount by 55%. today, he is debt-free and rebuilding his life. call <strong>8700343611</strong> for your own debt-free journey."
-                         </p>
-                         <div className="text-[10px] font-black uppercase tracking-[5px] text-[#2563eb]">Location: Pune &bull; Waiver: 55%</div>
-                      </div>
-                   </div>
-                </section>
+                
 
                 {/* 9. Intelligence FAQs */}
                 <section id="faqs" className="scroll-mt-40 transition-all">
@@ -690,7 +643,7 @@ export default function MasFinancialSettlementPage() {
                 <div className="p-10 bg-[#0f172a] rounded-[2rem] text-white shadow-2xl space-y-10 border-l-[12px] border-[#f66f53]">
                    <h5 className="text-[#2563eb] font-black uppercase tracking-[0.5em] text-[10px]">Lead Counsel</h5>
                    <p className="text-4xl font-black italic tracking-tighter leading-none text-white">Anuj Anand <br/>Malik</p>
-                   <p className="text-sm opacity-60 leading-relaxed font-bold border-l-2 border-[#2563eb] pl-4 italic">India's most trusted voice in borrower rights and debt resolution in <strong>sector 57</strong>.</p>
+                   <p className="text-sm opacity-60 leading-relaxed font-bold border-l-2 border-[#2563eb] pl-4 italic">A voice in borrower rights and debt resolution in <strong>sector 57</strong>.</p>
                    <div className="pt-10 border-t border-white/5 opacity-20 text-[9px] uppercase tracking-[0.5em] font-black">
                       AMALEGALSOLUTIONS.COM
                    </div>

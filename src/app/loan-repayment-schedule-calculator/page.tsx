@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LoanRepaymentCalculator from "@/newcomp/LoanRepaymentCalculator";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -107,61 +108,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "This guide completely changed how I view my personal loan. Understanding the exact breakdown of principal and interest helped me plan my prepayments effectively and save thousands of rupees in the long run."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was totally confused about how amortization worked until I read this page. The manual calculation formulas and the step-by-step checklist are incredibly detailed and easy to follow. A must-read for anyone taking a loan."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amit Deshmukh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very comprehensive information. The comparison table comparing prepayment against increasing monthly installments was exactly what I needed to make an informed financial decision."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priyanka Singh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent resource for understanding loan mechanics. The clear explanation of legal rights regarding repayment schedules provided great peace of mind. Highly recommended reading."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -524,24 +471,7 @@ export default function LoanRepaymentScheduleCalculatorPage() {
                 </section>
 
                 {/* Reviews Section Implementation */}
-                <section className="mt-12 pt-12 border-t border-gray-200">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 text-center">User Reviews and Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-white p-6 rounded-xl shadow border border-gray-100">
-                        <div className="flex items-center justify-between mb-4">
-                          <span className="font-bold text-gray-900">{review.author.name}</span>
-                          <div className="flex text-[#D2A02A]">
-                            {[...Array(parseInt(review.reviewRating.ratingValue))].map((_, i) => (
-                              <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic">"{review.reviewBody}"</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-repayment-schedule-calculator" />
 
               </div>
             </article>

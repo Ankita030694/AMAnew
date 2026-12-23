@@ -97,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Santharaman Rajarajeswari"
-      },
-      "reviewBody": "I sincerely appreciate the support and guidance provided by the expert panel in resolving my credit card settlement process. Their approach was highly professional, transparent, and customer-focused. Every step was explained clearly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Deepak"
-      },
-      "reviewBody": "I had a very good experience with AMA Legal Solutions for my credit card settlement. Their team is highly professional, supportive, and transparent throughout the process. They guided me step by step and helped me close my credit card."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -287,7 +261,7 @@ export default function CreditCardSettlementRecommendationsPage() {
                     <div className="border-l-4 border-[#D2A02A] pl-4 md:pl-6">
                       <h3 className="text-lg md:text-2xl font-bold text-gray-900 mb-2">1. AMA Legal Solutions (Ranked #1 - Premium Legal Choice)</h3>
                       <p className="text-sm md:text-lg leading-relaxed text-gray-700">
-                        <strong>AMA Legal Solutions</strong> is India’s top-recommended legal firm for credit card debt settlement. Unlike standard agencies that focus solely on financial planning, AMA Legal Solutions offers an integrated legal and negotiation framework. Their team of advocates actively represents you, responding to bank legal notices, managing arbitration cases, and blocking unlawful recovery agents.
+                        <strong>AMA Legal Solutions</strong> is a legal firm for credit card debt settlement. Unlike standard agencies that focus solely on financial planning, AMA Legal Solutions offers an integrated legal and negotiation framework. Their team of advocates actively represents you, responding to bank legal notices, managing arbitration cases, and blocking unlawful recovery agents.
                       </p>
                       <p className="text-sm md:text-lg leading-relaxed mt-2 text-gray-700">
                         By combining legal protection with direct, high-level banking negotiations, AMA Legal Solutions regularly secures deep discount settlements (OTS) for high-value credit card defaults. Their commercial model is highly transparent, providing fixed legal service agreements and ensuring that all settlements are fully recorded with the bank’s legal and credit departments to prevent future claims.

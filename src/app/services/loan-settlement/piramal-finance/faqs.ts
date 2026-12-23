@@ -57,6 +57,6 @@ export const faqs = [
     },
     {
         question: "Why should I choose AMA Legal Solutions?",
-        answer: "We are experts in debt settlement with a high success rate. We understand the legal tactics used by NBFCs like Piramal and use our legal standing to protect you from harassment while securing the best possible financial deal."
+        answer: "We are a law firm that works on debt settlement. We understand the legal tactics used by NBFCs like Piramal and use our legal standing to protect you from harassment while securing the best possible financial deal."
     }
 ];

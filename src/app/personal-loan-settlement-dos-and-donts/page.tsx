@@ -114,22 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajiv Khanna"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Following these exact dos and donts saved me from signing a disastrous agreement. The legal guidance ensured my settlement was officially recorded without any hidden penalties."
-    }
-  ]
+  }
 };
 
 export const metadata = {

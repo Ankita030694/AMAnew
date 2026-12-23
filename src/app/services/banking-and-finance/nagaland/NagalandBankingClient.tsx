@@ -6,6 +6,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const NagalandBankingClient = () => {
   const tocSections = [
@@ -350,68 +351,7 @@ const NagalandBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  Client Reviews from Nagaland
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "I applied for a CMMFI loan for my food processing unit in Dimapur. The paperwork and DLIC process were overwhelming. AMA Legal Solutions helped me organize my documents, prepare the DPR, and get the subsidy approved smoothly."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">A</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Akum Jamir</p>
-                        <p className="text-sm text-gray-500">Entrepreneur, Dimapur</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We are a private finance firm in Kohima. We needed the Money Lenders License to operate legally and avoid police harassment. They guided us through the Deputy Commissioner's office procedures and drafted our loan agreements."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">T</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Temjen Ao</p>
-                        <p className="text-sm text-gray-500">Director, Hill Finance</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "My hotel project in Kohima was stalled due to land collateral issues with the bank. Their legal opinion on Article 371A and the structure of a tripartite agreement helped convince the bank manager to sanction the loan."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">K</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Kevi Rengma</p>
-                        <p className="text-sm text-gray-500">Hotelier, Kohima</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We had a complex recovery case in DRT Guwahati. Since we are based in Mokokchung, travelling was hard. They represented us effectively in Guwahati, handling all the filings and arguments."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">L</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Limasunep</p>
-                        <p className="text-sm text-gray-500">Businessman, Mokokchung</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-nagaland" id="testimonials" />
 
               {/* FAQs */}
               <FaqSection />

@@ -1,47 +1,9 @@
 import Link from "next/link";
+import GoogleReviews from "@/components/GoogleReviews";
 import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
-
-// Review Data
-const reviews = [
-  {
-    name: "Vikram Singhania",
-    position: "CEO, TechFlow Solutions",
-    rating: 5,
-    text: "Securing our trademark across 12 countries was a daunting thought. AMA Legal Solutions made it look easy. Their deep understanding of the Madrid Protocol and local laws in China and the US saved us months of work. Highly professional team.",
-    source: "Google Reviews"
-  },
-  {
-    name: "Sarah Jenkins",
-    position: "Global Brand Manager, Luxe Beauty",
-    rating: 5,
-    text: "We were facing trademark squatters in the EU. The legal team at AMA helped us file oppositions and secure our brand rights. Their strategy for international validity is second to none.",
-    source: "LinkedIn"
-  },
-  {
-    name: "Arjun Mehta",
-    position: "Founder, Organic Harvest",
-    rating: 5,
-    text: "Excellent service for international filings. They explained the costs and timelines clearly. We now have protection in the US, UK, and Australia thanks to their expert guidance.",
-    source: "Trustpilot"
-  },
-  {
-    name: "Chen Wei",
-    position: "Director, Global Trade Corp",
-    rating: 4,
-    text: "Navigating the first to file system in China was tricky. AMA worked with local agents to ensure our registration was prioritized. Great communication throughout the process.",
-    source: "Direct Feedback"
-  },
-  {
-    name: "Priya Das",
-    position: "Legal Counsel, FinTech Innovations",
-    rating: 5,
-    text: "The best law firm for IP in India. They handled our WIPO application seamlessly. The depth of their research into conflicting marks in foreign jurisdictions was impressive.",
-    source: "Clutch"
-  }
-];
 
 // Expanded FAQ data (20 Questions)
 const faqs = [
@@ -232,11 +194,6 @@ const contentSections = [
 
       In terms of timelines, the Madrid Protocol has a strict "guillotine" rule. National offices must notify WIPO of any refusal within 12 or 18 months. If they fail to do so, the trademark is deemed protected in that country automatically. National filings can take anywhere from six months (in efficient jurisdictions like the UK) to several years (in countries with large backlogs). Patience and long term planning are essential components of global brand management.
     `
-  },
-  {
-    id: "reviews",
-    title: "What Our Clients Say About Global Brand Expansion",
-    content: "At AMA Legal Solutions, we take pride in helping Indian businesses become global leaders. Here are some testimonials from clients who have secured their trademarks internationally with our help."
   }
 ];
 
@@ -326,14 +283,8 @@ export default function InternationalTrademarkPage() {
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
-      "reviewCount": reviews.length + 835
-    },
-    "review": reviews.map(rev => ({
-      "@type": "Review",
-      "author": { "@type": "Person", "name": rev.name },
-      "reviewRating": { "@type": "Rating", "ratingValue": rev.rating },
-      "reviewBody": rev.text
-    }))
+      "reviewCount": "166"
+    }
   };
 
   return (
@@ -432,36 +383,10 @@ export default function InternationalTrademarkPage() {
                     </div>
                   )}
 
-                  {/* Review Snippets scaled down */}
-                  {section.id === "reviews" && (
-                    <div className="grid md:grid-cols-2 gap-6 mt-10">
-                      {reviews.map((rev, i) => (
-                        <div key={i} className="bg-white p-8 rounded-2xl border border-gray-50 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
-                          <div className="flex text-[#D2A02A] mb-4 gap-1">
-                            {[...Array(5)].map((_, s) => (
-                              <svg key={s} className={`w-4 h-4 ${s < rev.rating ? 'fill-current' : 'text-gray-200'}`} viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                              </svg>
-                            ))}
-                          </div>
-                          <p className="text-gray-600 italic mb-6 relative z-10 text-base leading-relaxed">
-                            {rev.text}
-                          </p>
-                          <div className="flex items-center gap-3">
-                            <div className="w-10 h-10 bg-gradient-to-br from-[#D2A02A] to-[#F5C842] rounded-full flex items-center justify-center text-white font-bold text-lg uppercase">
-                              {rev.name[0]}
-                            </div>
-                            <div>
-                              <p className="font-bold text-[#111] text-sm">{rev.name}</p>
-                              <p className="text-xs text-gray-400">{rev.position}</p>
-                            </div>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                </section>
+                  </section>
               ))}
+
+              <GoogleReviews topic="trademark" seed="is-trademark-internationally-valid" id="reviews" />
 
               {/* FAQs Section scaled down */}
               <section id="faqs" className="scroll-mt-28">

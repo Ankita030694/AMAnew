@@ -101,33 +101,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Shah"
-      },
-      "reviewBody": "Detailed and precise information about HDFC credit card settlement steps. Following this process saved me from harassment."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Kunal Sharma"
-      },
-      "reviewBody": "Excellent guide on getting the written settlement letter before paying HDFC Bank. Saved me from being cheated by collection agents."
-    }
-  ]
+  }
 };
 
 export const metadata = {

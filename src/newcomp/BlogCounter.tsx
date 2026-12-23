@@ -45,7 +45,7 @@ const StatCounter = ({ label, value, isGoogle = false }: { label: string; value:
     return (
       <div ref={ref} className="flex flex-col items-center min-w-[60px]">
         <div className="text-[#30261C] font-sans text-[24px] md:text-[42px] font-medium text-center flex items-center justify-center gap-2">
-          <span className="leading-none flex items-center h-[24px] md:h-[42px]">4.7</span>
+          <span className="leading-none flex items-center h-[24px] md:h-[42px]">{value}</span>
           <div className="w-6 h-6 md:w-8 md:h-8 flex items-center justify-center">
             <svg viewBox="0 0 24 24" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
               <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
@@ -88,10 +88,9 @@ const StatCounter = ({ label, value, isGoogle = false }: { label: string; value:
 
 const BlogCounter = () => {
   const stats = [
-    { label: "Google Rating", value: "4.7", isGoogle: true },
-    { label: "Clients Served", value: "10000+" },
-    { label: "Cases Handled", value: "25000+" },
-    { label: "Years of Experience", value: "40+" },
+    { label: "Google Rating", value: "4.6", isGoogle: true },
+    { label: "Reviews on Google", value: "166" },
+    { label: "Days Open Each Week", value: "7" },
   ];
 
   return (

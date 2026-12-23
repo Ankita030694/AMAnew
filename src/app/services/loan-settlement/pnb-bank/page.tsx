@@ -8,6 +8,7 @@ import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUnivers
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
 import SettlementLetterGuide from "@/components/SettlementLetterGuide";
 import BankSettlementFacts from "@/components/BankSettlementFacts";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Breadcrumb Schema
 const breadcrumbSchema = {
@@ -80,33 +81,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Kumar"
-      },
-      "reviewBody": "My MSME loan with PNB was in NPA for 2 years. AMA Legal Solutions helped me settle it under the Special OTS scheme. Saved 40% on the total dues."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajinder Singh"
-      },
-      "reviewBody": "I had a KCC loan issue. The lawyers represented me in the Lok Adalat and got a very fair settlement. Highly professional team."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -610,41 +585,7 @@ export default function PNBLoanSettlementPage() {
           </div>
 
           {/* Testimonials */}
-          <div id="testimonials" className="container mx-auto px-4 py-20 max-w-6xl scroll-mt-32">
-            <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Success Stories</h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-red-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "My MSME loan with PNB was in NPA for 2 years. AMA Legal Solutions helped me settle it under the Special OTS scheme. Saved 40% on the total dues."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-[#A20416] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                    S
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Suresh Kumar</p>
-                    <p className="text-sm text-gray-500">Ludhiana</p>
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-red-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "I had a KCC loan issue. The lawyers represented me in the Lok Adalat and got a very fair settlement. Highly professional team."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-[#FFC72C] rounded-full flex items-center justify-center text-[#A20416] font-bold text-xl mr-4">
-                    R
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Rajinder Singh</p>
-                    <p className="text-sm text-gray-500">Amritsar</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <GoogleReviews topic="debt" seed="services-loan-settlement-pnb-bank" id="testimonials" />
 
 
           <SettlementLetterGuide bank="PNB" domains={["pnb.bank.in", "pnb.co.in"]} note="If you settle through the e-OTS portal, the sanction letter and NOC are generated on the portal itself after payment. For a settlement negotiated through the branch, the letter comes from the branch or the office that sanctioned it." />

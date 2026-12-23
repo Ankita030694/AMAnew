@@ -108,48 +108,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "After paying my bank, the CIBIL status was not updated for months. AMA Legal Solutions helped me verify my settlement status legally and forced the bank to correct the bureau report within two weeks."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Agarwal"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was confused about how to track my No Dues Certificate. The clear timeline and step by step guidance provided by the legal team saved me from hidden recovery actions."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ravi Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Their systematic approach to validating a loan settlement status is unparalleled. They ensure you do not just pay the money, but actually get the legal closure you deserve."
-    }
-  ]
+  }
 };
 
 const legalServiceSchema = {
@@ -557,13 +516,13 @@ export default function CheckLoanSettlementStatusPage() {
                 <h3 className="text-lg font-bold text-gray-900 mb-4">Firm Trust Signals</h3>
                 <div className="space-y-4">
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">1800+</p>
-                    <p className="text-gray-500 text-xs">Settlements Resolved Successfully</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">4.6</p>
+                    <p className="text-gray-500 text-xs">Google Rating (out of 5)</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">40%</p>
-                    <p className="text-gray-500 text-xs">Average Debt Reduction Achieved</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">166</p>
+                    <p className="text-gray-500 text-xs">Reviews on Google</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">

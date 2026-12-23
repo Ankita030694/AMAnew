@@ -23,6 +23,7 @@ import {
   FaPassport,
   FaUserInjured
 } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -129,21 +130,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Mathew Thomas"
-      },
-      "reviewBody": "I am an NRI working in Dubai. I had a loan with Federal Bank in Kerala. When I lost my job, I couldn't pay. AMA Legal Solutions handled the settlement remotely. I didn't have to travel to India even once."
-    }
-  ]
+  }
 };
 
 export default function FederalBankLoanSettlementPage() {
@@ -283,26 +270,7 @@ export default function FederalBankLoanSettlementPage() {
                     </li>
                   </ul>
                 </div>
-                <div className="w-full md:w-1/3 bg-white p-6 rounded-2xl shadow-xl border-t-4 border-[#F7A800]">
-                  <h3 className="text-xl font-bold mb-4 text-[#00488E]">Case Study: NRI in Dubai</h3>
-                  <p className="text-gray-600 mb-4 italic text-sm">
-                    "Client X, working in Dubai, lost his job and couldn't pay his personal loan in Kerala. Federal Bank started calling his elderly parents in India."
-                  </p>
-                  <div className="space-y-3">
-                    <div className="flex items-center bg-blue-50 p-3 rounded-lg">
-                      <div className="w-8 h-8 bg-[#00488E] rounded-full flex items-center justify-center text-white font-bold mr-3 flex-shrink-0">1</div>
-                      <p className="text-xs font-medium text-gray-800">We issued a legal notice to stop harassment of parents.</p>
-                    </div>
-                    <div className="flex items-center bg-blue-50 p-3 rounded-lg">
-                      <div className="w-8 h-8 bg-[#00488E] rounded-full flex items-center justify-center text-white font-bold mr-3 flex-shrink-0">2</div>
-                      <p className="text-xs font-medium text-gray-800">We proved his job loss with termination letters.</p>
-                    </div>
-                    <div className="flex items-center bg-blue-50 p-3 rounded-lg">
-                      <div className="w-8 h-8 bg-[#00488E] rounded-full flex items-center justify-center text-white font-bold mr-3 flex-shrink-0">3</div>
-                      <p className="text-xs font-medium text-gray-800">Settled the ₹15L loan for ₹6.5L (43%).</p>
-                    </div>
-                  </div>
-                </div>
+                
               </div>
             </div>
 
@@ -554,41 +522,7 @@ export default function FederalBankLoanSettlementPage() {
             </div>
 
             {/* Testimonials Section */}
-            <div id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                  <div className="text-6xl text-blue-100 absolute top-4 left-4">"</div>
-                  <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                    "I was stuck in Dubai with no job and a loan in Kerala. AMA Legal Solutions handled everything. I settled my 10 Lakh loan for 4.5 Lakhs without flying back."
-                  </p>
-                  <div className="flex items-center">
-                    <div className="w-12 h-12 bg-[#00488E] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                      M
-                    </div>
-                    <div>
-                      <p className="font-bold text-gray-900">Mathew Thomas</p>
-                      <p className="text-sm text-gray-500">Ex-NRI, Dubai</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                  <div className="text-6xl text-blue-100 absolute top-4 left-4">"</div>
-                  <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                    "My KCC loan was a burden after the floods. The bank was not listening. AMA Legal Solutions helped me prove my crop loss and got a huge interest waiver."
-                  </p>
-                  <div className="flex items-center">
-                    <div className="w-12 h-12 bg-[#F7A800] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                      R
-                    </div>
-                    <div>
-                      <p className="font-bold text-gray-900">Ramesh K.</p>
-                      <p className="text-sm text-gray-500">Farmer, Palakkad</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-federal-bank" id="testimonials" />
 
             {/* FAQ Section */}
             <div id="faqs" className="mb-16 scroll-mt-32">

@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -128,33 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Kavita Ranganathan"
-      },
-      "reviewBody": "Understanding exactly how to register fssai licence was incredibly daunting before partnering closely with AMA Legal Solutions. They handled my complex documentation flawlessly and I received the official certificate rapidly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewBody": "If you are thoroughly confused regarding how to register fssai licence for a massive manufacturing setup, these brilliant legal professionals are your absolute answer. Flawless nationwide assistance and astonishing transparency."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -579,37 +554,7 @@ export default function FssaiRegisterPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Starting a cloud kitchen was daunting, but AMA Legal Solutions handled my FSSAI Basic registration so smoothly. Got my number in just 10 days and on-boarded on Swiggy immediately!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Kavita Ranganathan</p>
-                          <p className="text-sm text-gray-500">Home Baker, Chennai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Our manufacturing unit required a Central FSSAI License due to our interstate operations. The team at AMA navigated the complex scrutiny phase effortlessly. Highly professional experts."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Siddharth Verma</p>
-                          <p className="text-sm text-gray-500">MD, Food Processing Unit, Gurugram</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-to-register-fssai-licence" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

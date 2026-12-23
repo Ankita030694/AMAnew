@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -128,33 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Aniket Deshmukh"
-      },
-      "reviewBody": "My previous employer was holding 3 months of salary. AMA Legal Solutions sent a strong legal notice and I got my full payment within 15 days."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sanjana Rao"
-      },
-      "reviewBody": "Highly professional lawyers. They helped me with my gratuity and leave encashment which the company refused to pay initially."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -653,27 +628,7 @@ export default function FnfLegalNoticePage() {
                   </p>
                 </section>
 
-                <section id="case-studies" className="scroll-mt-32">
-                   <h2 className="text-2xl md:text-4xl font-extrabold text-gray-900 mb-6 md:mb-10 leading-snug">
-                    AMA Success Stories: How We Helped Employees
-                  </h2>
-                  <div className="grid md:grid-cols-2 gap-10">
-                    <div className="bg-[#fff9e6] p-10 rounded-3xl border border-yellow-100 relative shadow-sm">
-                        <div className="text-4xl mb-6">💼</div>
-                        <p className="text-xl text-gray-800 italic mb-8">
-                            "I worked for a mid sized software firm in Noida for 4 years. They refused to pay 2 months of salary and leave encashment, citing market loss. AMA Legal Solutions sent a notice to the Managing Director. Within 10 days, my full dues were credited."
-                        </p>
-                        <p className="font-extrabold text-[#D2A02A] text-lg uppercase tracking-wider">Arun K., Software Architect</p>
-                    </div>
-                    <div className="bg-[#f0f9fd] p-10 rounded-3xl border border-blue-100 relative shadow-sm">
-                        <div className="text-4xl mb-6">👩‍💼</div>
-                        <p className="text-xl text-gray-800 italic mb-8">
-                            "My former company wouldn't release my gratuity even after 6 years of service. The lawyers at AMA took up my case and represented me before the Controlling Authority. I received my gratuity with 9 percent interest."
-                        </p>
-                        <p className="font-extrabold text-blue-600 text-lg uppercase tracking-wider">Meghna S., HR Manager</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="not-being-paid-fnf-want-to-send-legal-notice" id="case-studies" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-2xl md:text-4xl font-extrabold text-gray-900 mb-10 md:mb-16 leading-tight border-b-4 border-[#D2A02A] pb-4 inline-block">

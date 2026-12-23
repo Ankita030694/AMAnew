@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -121,37 +122,11 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Found AMA Legal Solutions when searching for loan settlement near me in Delhi. They handled my personal loan settlement with precision. The savings were beyond my expectations."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Iyer"
-      },
-      "reviewBody": "Excellent service for credit card settlement in Mumbai. They stopped the calls from recovery agents immediately. Highly professional team of lawyers."
-    }
-  ]
+  }
 };
 
 export const metadata = {
-  title: "Loan Settlement Near Me | #1 Debt Relief Services in India",
+  title: "Loan Settlement Near Me | Debt Relief Services in India",
   description: "Searching for loan settlement near me? AMA Legal Solutions provides expert debt relief and legal protection across all Indian cities. Settle today.",
   keywords: [
     "loan settlement near me",
@@ -625,7 +600,7 @@ export default function LoanSettlementNearMePage() {
                      </a>
                      <div className="pt-4 border-t border-gray-50">
                         <p className="text-[10px] text-gray-400 font-mono uppercase">Avg. Savings: 45% - 65%</p>
-                        <p className="text-[10px] text-gray-400 font-mono uppercase">Cases Settled: 15,000+</p>
+                        <p className="text-[10px] text-gray-400 font-mono uppercase">Google Reviews: 166</p>
                      </div>
                   </div>
                </div>
@@ -724,59 +699,7 @@ export default function LoanSettlementNearMePage() {
 
         {/* State-Wise Client Reviews */}
         <section className="bg-gray-50 py-20 px-4 border-t border-gray-100">
-          <div className="max-w-[1400px] mx-auto text-center">
-            <h2 className="text-3xl md:text-5xl font-extrabold text-gray-950 mb-4">What Our Clients Say Across India</h2>
-            <p className="text-lg text-gray-700 mb-14 max-w-3xl mx-auto">Real feedback from real people in every state who trusted AMA Legal Solutions for their debt relief.</p>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                { name: "Rajesh Verma", state: "Delhi", rating: 5, text: "I was getting 15 calls a day from recovery agents. AMA Legal Solutions stopped all of it within 48 hours. Settled my 12 Lakh personal loan for 5.5 Lakhs. Truly grateful." },
-                { name: "Sneha Patil", state: "Maharashtra", rating: 5, text: "Living in Mumbai, the cost of living made my credit card debt spiral. AMA negotiated a settlement that saved me over 4 Lakhs. Very professional team." },
-                { name: "Arjun Reddy", state: "Telangana", rating: 5, text: "From Hyderabad, I was skeptical about online legal services. But AMA proved me wrong. They settled my HDFC loan in just 4 months. Highly recommended." },
-                { name: "Kavitha Nair", state: "Kerala", rating: 5, text: "Being in Kochi, I thought I would need a local lawyer. AMA handled everything digitally. My education loan settlement was smooth and stress-free." },
-                { name: "Amit Sharma", state: "Uttar Pradesh", rating: 5, text: "From Lucknow, I reached out to AMA after losing my job. They helped me settle two personal loans and one credit card debt. I am debt-free now." },
-                { name: "Pooja Desai", state: "Gujarat", rating: 5, text: "In Ahmedabad, finding a good settlement firm was difficult. AMA stood out with their transparency. No hidden charges, clear communication, and great results." },
-                { name: "Suresh Kumar", state: "Tamil Nadu", rating: 5, text: "Chennai based IT professional here. After a layoff, my EMIs piled up. AMA settled my Axis Bank personal loan for 40% of the outstanding. Life-changing." },
-                { name: "Manpreet Kaur", state: "Punjab", rating: 5, text: "From Ludhiana, my family business took a hit. AMA helped settle our business loan with SBI. The lawyers were empathetic and fought hard for us." },
-                { name: "Debashish Roy", state: "West Bengal", rating: 5, text: "Kolkata resident. I was facing SARFAESI proceedings. AMA's legal team intervened and negotiated an OTS that saved my property. Cannot thank them enough." },
-                { name: "Pradeep Joshi", state: "Rajasthan", rating: 5, text: "From Jaipur, I had defaulted on multiple loans. AMA created a consolidated strategy and settled all my debts one by one. Very methodical approach." },
-                { name: "Ravi Shankar", state: "Bihar", rating: 5, text: "Living in Patna, I was not sure if a Delhi-based firm could help me. AMA proved that geography does not matter. They handled my ICICI settlement remotely." },
-                { name: "Meera Iyer", state: "Karnataka", rating: 5, text: "Bangalore IT sector layoffs hit me hard. Had 3 active personal loans. AMA settled all three within 6 months. Their negotiation skills are top-notch." },
-                { name: "Sanjay Tiwari", state: "Madhya Pradesh", rating: 5, text: "From Indore, I found AMA online. They settled my Kotak Mahindra personal loan and stopped constant agent visits to my home. Very responsive team." },
-                { name: "Anita Devi", state: "Jharkhand", rating: 5, text: "Ranchi based teacher. Medical bills forced me into debt. AMA settled my loan with genuine care. They understood my hardship and fought accordingly." },
-                { name: "Vikash Gupta", state: "Haryana", rating: 5, text: "From Gurugram, recovery agents were visiting my office. AMA sent a legal notice and everything stopped. My HDFC credit card debt was settled for less than half." },
-                { name: "Lakshmi Pillai", state: "Andhra Pradesh", rating: 5, text: "Visakhapatnam resident. AMA settled my husband's business loan after his health issues. They were compassionate and got us a fair deal from the bank." },
-                { name: "Nitin Pandey", state: "Chhattisgarh", rating: 5, text: "From Raipur, I had a Bajaj Finance loan that was becoming unmanageable. AMA negotiated it down significantly. Very knowledgeable about banking laws." },
-                { name: "Fatima Sheikh", state: "Odisha", rating: 4, text: "Bhubaneswar based professional. AMA handled my credit card settlement with care. The process took 5 months but the savings were worth the wait." },
-                { name: "Arun Prakash", state: "Uttarakhand", rating: 5, text: "Dehradun resident. Lost income during the pandemic. AMA helped me settle two loans and guided me on rebuilding my CIBIL score. Excellent service." },
-                { name: "Gurpreet Singh", state: "Chandigarh", rating: 5, text: "AMA's team is truly professional. They settled my personal loan and credit card dues in Chandigarh without me having to visit any office. All online." },
-                { name: "Bhaskar Das", state: "Assam", rating: 5, text: "From Guwahati, I was worried about finding good legal help for my loan issues. AMA proved that quality legal services can reach even the Northeast." },
-                { name: "Swati Jain", state: "Goa", rating: 5, text: "Small business owner in Panaji. After tourism collapsed, my business loan became a burden. AMA settled it fairly and helped me get back on my feet." },
-                { name: "Ramesh Yadav", state: "Himachal Pradesh", rating: 5, text: "From Shimla, distance was my concern. But AMA handled everything through calls and emails. My PNB loan settlement was done smoothly." },
-                { name: "Pankaj Mishra", state: "Sikkim", rating: 5, text: "Even in Gangtok, AMA provided top-quality service. They settled my personal loan and the entire process was transparent from start to finish." },
-              ].map((review, i) => (
-                <div key={i} className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm text-left hover:shadow-md transition-shadow">
-                  <div className="flex items-center gap-1 mb-3">
-                    {Array.from({ length: review.rating }).map((_, si) => (
-                      <span key={si} className="text-[#D2A02A] text-sm">★</span>
-                    ))}
-                    {Array.from({ length: 5 - review.rating }).map((_, si) => (
-                      <span key={si} className="text-gray-300 text-sm">★</span>
-                    ))}
-                  </div>
-                  <p className="text-gray-700 text-sm leading-relaxed mb-4 italic">"{review.text}"</p>
-                  <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 bg-[#D2A02A]/10 text-[#D2A02A] font-bold rounded-full flex items-center justify-center text-sm">
-                      {review.name.charAt(0)}
-                    </div>
-                    <div>
-                      <p className="text-gray-900 font-bold text-sm">{review.name}</p>
-                      <p className="text-gray-500 text-xs">{review.state}</p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
+          <GoogleReviews topic="debt" seed="loan-settlement-near-me" />
         </section>
       </div>
     </>

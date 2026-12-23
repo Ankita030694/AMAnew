@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaHandshake, FaChartLine, FaFileSignature, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -170,33 +171,7 @@ export default function OTSLegalAssistance() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "OTS Legal Negotiation Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit K." },
-        "reviewBody": "AMA Legal Solutions helped me settle my 15 lakh business loan for just 4 lakhs. The team handled all the calls from the bank and got me a genuine settlement letter.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya M." },
-        "reviewBody": "I was struggling with credit card debt for years. AMA negotiated an OTS that I could finally afford. Professional and highly recommended for anyone in debt.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Suresh B." },
-        "reviewBody": "Their knowledge of the new RBI guidelines is impressive. They caught a fake settlement offer from an agency and saved me from losing 2 lakhs.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Meena G." },
-        "reviewBody": "The best part was that the harassment stopped the moment I signed up with them. They are truly the best OTS legal assistance providers in India.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -522,25 +497,7 @@ export default function OTSLegalAssistance() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Real Success Stories: Reclaiming Lives</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I had 4 credit cards and a personal loan with a total debt of 22 lakhs. I was suicidal due to the constant harassment. AMA Legal Solutions stepped in, stopped the calls within 24 hours, and settled everything for a total of 6.5 lakhs. I am finally breathing again."
-                  </p>
-                  <p className="font-bold text-sm">Rajesh V., Pune</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My business failed during the lockdown and my bank was threatening to auction my shop. AMA found legal loopholes in their SARFAESI notice and forced them to the negotiation table. We settled for 40% of the dues and I kept my shop. They are literal lifesavers."
-                  </p>
-                  <p className="font-bold text-sm">Sunita R., Bangalore</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="one-time-settlement-ots-legal-assistance" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

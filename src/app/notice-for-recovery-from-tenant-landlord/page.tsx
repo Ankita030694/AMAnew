@@ -158,33 +158,7 @@ export default function TenantRecoveryGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Tenant Recovery Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Excellent service. They helped me recover 6 months of unpaid rent from a difficult tenant within 3 months."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Kapoor" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Professional and fast. The legal notice they drafted was so strong that the tenant vacated the property immediately."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Highly recommended for property owners in Delhi. They understand the local Rent Control Act perfectly."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sanjay Mehra" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Great team. They handled my commercial property eviction with absolute professionalism. Worth every rupee."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

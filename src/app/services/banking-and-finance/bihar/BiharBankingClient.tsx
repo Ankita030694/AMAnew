@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const BiharBankingClient = () => {
   const tocSections = [
@@ -348,68 +349,7 @@ const BiharBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  Client Reviews from Bihar
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We wanted to register an NBFC in Patna. The process seemed impossible with the strict RBI scrutiny. AMA Legal Solutions guided us through the 'fund flow' documentation and we got our CoR within 5 months."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Ravi Shankar Prasad</p>
-                        <p className="text-sm text-gray-500">Director, Patliputra Finvest Pvt Ltd</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Their knowledge of the Bihar Money Lenders Act saved us. We were operating informally and facing issues. They helped us get a license from the Circle Officer in Muzaffarpur, legalizing our business."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">A</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Amit Kumar</p>
-                        <p className="text-sm text-gray-500">Proprietor, Kumar Finance</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Best lawyers for DRT Patna cases. They handled our SARFAESI matter professionally and helped us recover a bad loan of ₹45 Lakhs from a defaulting rice mill owner."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">S</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Suresh Jha</p>
-                        <p className="text-sm text-gray-500">Branch Manager, Pvt Sector Bank</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We set up a Nidhi Company in Gaya. The AMA team handled everything from RoC incorporation to NDH-4 filing. Very professional service."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">M</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Md. Aslam</p>
-                        <p className="text-sm text-gray-500">Director, Gaya Mutual Benefits</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-bihar" id="testimonials" />
 
               {/* FAQs */}
               <FaqSection />

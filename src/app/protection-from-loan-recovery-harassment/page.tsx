@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // JSON-LD Schemas
 const breadcrumbSchema = {
@@ -123,21 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Neha Gupta" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "AMA Legal Solutions stepped in and sent a strict legal notice. The calls stopped entirely. Their guidance saved my career."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Karan Malhotra" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "They helped me file the cyber complaints and handled the legal side flawlessly. I cannot thank them enough for their protection."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -556,32 +543,7 @@ export default function ProtectionFromHarassmentPage() {
                   </section>
 
                   {/* Reviews Section */}
-                  <section id="reviews" className="mt-16 scroll-mt-32 pt-10 border-t-2 border-gray-100">
-                    <h2 className="text-3xl font-extrabold text-gray-900 mb-8 text-center">Client Testimonials</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                      {reviewSchema.review.map((rev, index) => (
-                        <article key={index} className="bg-gradient-to-br from-white to-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-lg transition-all transform hover:-translate-y-1 relative">
-                          <div className="absolute top-6 right-6 text-gray-200">
-                            <svg className="w-10 h-10" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" /></svg>
-                          </div>
-                          <div className="relative z-10">
-                            <div className="flex items-center mb-6">
-                              <div className="w-14 h-14 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-2xl mr-4 shadow-md">
-                                {rev.author.name.charAt(0)}
-                              </div>
-                              <div>
-                                <h4 className="font-bold text-gray-900 text-lg">{rev.author.name}</h4>
-                                <div className="flex text-yellow-400 text-sm mt-1">
-                                  {"★".repeat(parseInt(rev.reviewRating.ratingValue))}{"☆".repeat(5 - parseInt(rev.reviewRating.ratingValue))}
-                                </div>
-                              </div>
-                            </div>
-                            <p className="text-gray-700 italic leading-relaxed text-lg">"{rev.reviewBody}"</p>
-                          </div>
-                        </article>
-                      ))}
-                    </div>
-                  </section>
+                  <GoogleReviews topic="debt" seed="protection-from-loan-recovery-harassment" id="reviews" />
 
                 </div>
               </div>

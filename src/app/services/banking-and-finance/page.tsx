@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -147,33 +148,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Malhotra"
-      },
-      "reviewBody": "Exceptional service for my corporate debt restructuring. The team at AMA Legal Solutions is highly knowledgeable about RBI regulations and banking laws."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Reddy"
-      },
-      "reviewBody": "They helped me resolve a complicated SARFAESI matter and saved my property from auction. Best banking lawyers in Delhi NCR."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -492,37 +467,7 @@ export default function BankingFinancePage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We were facing a severe crisis with our business loan and the bank had issued a possession notice for our factory. AMA Legal Solutions obtained a stay order from the DRT and helped us restructure the loan. Their expertise saved our business."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Malhotra</p>
-                          <p className="text-sm text-gray-500">Director, Manufacturing Unit, Noida</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was falsely accused in a cheque bounce case by a vendor. The team at AMA Legal Solutions fought my case brilliantly in the magistrate court and got me acquitted. They are truly the best banking lawyers."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Suresh Reddy</p>
-                          <p className="text-sm text-gray-500">Business Owner, Hyderabad</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-banking-and-finance" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -547,7 +492,7 @@ export default function BankingFinancePage() {
                   <div className="relative z-10">
                     <h2 className="text-xl md:text-5xl font-bold mb-4 md:mb-6">Secure Your Financial Future Today</h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto">
-                      Don't let legal complications jeopardize your assets. Consult with India's top banking and finance lawyers for expert guidance.
+                      Don't let legal complications jeopardize your assets. Consult with our banking and finance lawyers for expert guidance.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
                       <Link href="/contact">

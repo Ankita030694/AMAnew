@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // JSON-LD Schemas
 const breadcrumbSchema = {
@@ -106,35 +107,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "AMA Legal Solutions helped me understand what a full and final settlement was and negotiated my credit card debt down by 60%. I finally have peace of mind and my NOC."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Aman Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was totally confused between loan closure and settlement. Anuj sir guided me properly. Highly recommend their legal services for handling recovery agents."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -448,26 +421,7 @@ export default function FullAndFinalSettlementPage() {
             </section>
 
             {/* Reviews Section */}
-            <section className="mt-12 bg-white p-6 md:p-12 rounded-2xl shadow-sm">
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Success Stories</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {reviewSchema.review.map((review, index) => (
-                  <div key={index} className="bg-gray-50 p-6 rounded-xl border border-gray-100">
-                    <div className="flex items-center mb-4">
-                      <div className="flex text-[#D2A02A]">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <span className="ml-2 font-semibold text-gray-700">{review.author.name}</span>
-                    </div>
-                    <p className="text-gray-600 italic">"{review.reviewBody}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="what-is-a-full-and-final-loan-settlement" />
 
           </article>
 

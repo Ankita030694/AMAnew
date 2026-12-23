@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -121,21 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Singh" },
-      "reviewBody": "My loan crossed 90 days and I was terrified of the recovery agents. AMA Legal Solutions founded by Anuj Anand Malik handled everything professionally. They stopped the harassment and settled my debt at a very reasonable amount."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Meena Kumari" },
-      "reviewBody": "I didn't know what NPA meant until my bank sent a notice. The team at amalegalsolutions.com in Sector 57 explained the whole process and saved my property from being auctioned."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -466,7 +453,7 @@ export default function LoanDefault90DayPage() {
                 </section>
 
                 <section id="why-ama-legal" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 text-center">Why AMA Legal Solutions is India's Ranked #1 for Loan Default Assistance</h2>
+                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 text-center">Why Choose AMA Legal Solutions for Loan Default Assistance</h2>
                   <div className="grid md:grid-cols-3 gap-8 my-12">
                     <div className="bg-gray-50 p-10 rounded-3xl text-center hover:bg-[#fff9e6] transition-all transform hover:-translate-y-2 border border-gray-100 flex flex-col items-center">
                       <div className="text-5xl mb-6">⚖️</div>
@@ -492,43 +479,7 @@ export default function LoanDefault90DayPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories & Reviews</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="flex text-yellow-400 mb-4">
-                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                      </div>
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was drowning in credit card debt and getting 20 calls a day. AMA Legal Solutions stepped in and stopped the harassment immediately. They settled my 8 Lakh debt for just 3.5 Lakhs. I can finally sleep peacefully."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rahul Sharma</p>
-                          <p className="text-sm text-gray-500">IT Professional, Bangalore</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="flex text-yellow-400 mb-4">
-                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                      </div>
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My business loan was becoming unmanageable after the lockdown. The bank was threatening to seize my property. The lawyers at AMA guided me legally and negotiated a fair OTS. Highly professional and empathetic team."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Priya Malhotra</p>
-                          <p className="text-sm text-gray-500">Entrepreneur, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="understanding-90-day-loan-default-india" id="testimonials" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-2xl md:text-5xl font-bold text-gray-900 mb-12">Expert Answers to Your Concerns</h2>
@@ -581,7 +532,7 @@ export default function LoanDefault90DayPage() {
                 <div className="absolute -top-10 -right-10 w-40 h-40 bg-[#D2A02A] opacity-20 rounded-full"></div>
                 <h3 className="text-2xl font-bold mb-6 relative z-10">Struggling with Debt?</h3>
                 <p className="text-gray-300 mb-10 relative z-10 text-lg leading-relaxed">
-                  Join 10,000+ happy clients who found financial freedom with us.
+                  Talk to our team about a way out of loan default.
                 </p>
                 <Link href="/contact" className="block relative z-10">
                   <button className="w-full bg-[#D2A02A] text-white py-5 rounded-2xl font-bold text-lg hover:bg-[#b88a22] transition-transform transform hover:-translate-y-1 shadow-lg">

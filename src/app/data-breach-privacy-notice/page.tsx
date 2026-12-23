@@ -205,33 +205,7 @@ export default function DataBreachGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Data Privacy Legal Consultation",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "author": { "@type": "Person", "name": "Vikram Singh" },
-        "reviewBody": "AMA Legal helped me navigate a massive data leak from my insurance provider. Their guidance on filing with the cyber cell was invaluable."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "author": { "@type": "Person", "name": "Ananya Iyer" },
-        "reviewBody": "Professional and thorough. They explained the DPDP Act in simple terms and helped me get a waiver for my leaked credit card dues."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-        "author": { "@type": "Person", "name": "Rahul Mehta" },
-        "reviewBody": "The team is very knowledgeable about GDPR and Indian privacy laws. Excellent support for corporate data compliance."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewBody": "They really care about their clients. The data breach notice I received was confusing, but AMA simplified everything for me."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -696,22 +670,7 @@ export default function DataBreachGuide() {
 
             <section id="case-studies" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Real-World Breaches: Lessons Learned</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My bank had a massive data leak and didn't tell us for three months. I only found out when I saw unauthorized charges on my card for international sites. AMA Legal Solutions helped me file a complaint with the RBI Ombudsman and the Cyber Cell. Not only did I get my money back, but the bank also had to pay me seventy five thousand rupees for the mental agony and the lack of transparency. Their experts made a complex process very simple."
-                  </p>
-                  <p className="font-bold text-sm">Sandeep R., Pune</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "An e commerce site leaked my phone number, address, and purchase history. Within days, I was getting threatening calls from scammers who knew exactly what I had bought. AMA helped me send a formal legal notice to the company and file a report with the Data Protection Board. The company eventually settled, cleared the fraudulent charges on my account, and paid for a two year premium identity protection service for my entire family. Don't let them ignore you."
-                  </p>
-                  <p className="font-bold text-sm">Megha V., Bengaluru</p>
-                </div>
-              </div>
+              
               <p className="mt-8">
                 These stories highlight a common theme: companies often try to minimize the impact of a breach until they are faced with organized legal pressure. By taking a proactive, legal first approach, you can turn a situation of vulnerability into a situation of accountability. These victories are not just about the money; they are about forcing companies to respect your privacy.
               </p>

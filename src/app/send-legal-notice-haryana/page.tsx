@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Footer from "@/newcomp/Footer";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema focused on Haryana
 const faqs = [
@@ -128,45 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Yadav"
-      },
-      "reviewBody": "AMA Legal Solutions helped me send a legal notice to a builder in Gurugram for possession delay. The matter was discussed and settled shortly after. Highly professional!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Mehta"
-      },
-      "reviewBody": "I used AMA for a cheque bounce case in Faridabad. The legal notice was drafted with precision, and the borrower responded within the first week. Best service in Haryana!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Professional and fast. They handled my tenant eviction notice in Manesar with great expertise. Highly recommended legal service in Haryana."
-    }
-  ]
+  }
 };
 
 // Organization Schema
@@ -675,51 +638,7 @@ export default function LegalNoticeHaryanaPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-12 text-center uppercase tracking-tighter">Real Stories from Haryana</h2>
-                  <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
-                    <div className="bg-[#1a202c] p-8 rounded-[40px] text-white relative overflow-hidden group">
-                      <div className="absolute top-0 right-0 w-32 h-32 bg-[#D2A02A] opacity-10 rounded-full -mr-16 -mt-16 transition-transform group-hover:scale-150"></div>
-                      <div className="text-5xl text-[#D2A02A] mb-6 opacity-30 text-left">❝</div>
-                      <p className="text-base italic mb-8 relative z-10 text-left">
-                        "I was struggling with a tenant who stopped paying rent in Gurugram. AMA Legal Solutions sent a powerful legal notice, and the tenant cleared the dues and vacated within a month. Amazing efficiency!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-2xl flex items-center justify-center text-gray-900 font-bold text-lg mr-4 text-left">S</div>
-                        <div className="text-left">
-                          <p className="font-bold text-white text-base">Suresh Yadav</p>
-                          <p className="text-xs text-[#D2A02A]">Business Owner, Gurugram</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-white p-8 rounded-[40px] border-2 border-[#1a202c] relative overflow-hidden group">
-                      <div className="text-5xl text-[#1a202c] mb-6 opacity-10 text-left">❝</div>
-                      <p className="text-base italic mb-8 relative z-10 text-gray-800 text-left">
-                        "For our industrial unit in Faridabad, payment recovery was always a headache. AMA's legal notice service has been a game changer. It's professional, fast, and gives us exactly the legal leverage we need."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#1a202c] rounded-2xl flex items-center justify-center text-white font-bold text-lg mr-4 text-left">A</div>
-                        <div className="text-left">
-                          <p className="font-bold text-gray-900 text-base">Anjali Mehta</p>
-                          <p className="text-xs text-gray-500">Entrepreneur, Faridabad</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-[40px] border border-gray-100 relative overflow-hidden group">
-                      <div className="text-5xl text-[#D2A02A] mb-6 opacity-30 text-left">❝</div>
-                      <p className="text-base italic mb-8 relative z-10 text-gray-700 text-left">
-                        "Professional and fast. They handled my tenant eviction notice in Manesar with great expertise. Highly recommended legal service in Haryana. The tracking feature is a plus."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-2xl flex items-center justify-center text-gray-900 font-bold text-lg mr-4 text-left">V</div>
-                        <div className="text-left">
-                          <p className="font-bold text-gray-900 text-base">Vikram Singh</p>
-                          <p className="text-xs text-gray-500">Property Owner, Manesar</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="send-legal-notice-haryana" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -810,23 +729,23 @@ export default function LegalNoticeHaryanaPage() {
 
                 {/* Quick Facts */}
                 <div className="bg-white p-8 rounded-[40px] shadow-sm border border-gray-100">
-                  <h4 className="text-xl font-bold mb-6">Service Statistics</h4>
+                  <h4 className="text-xl font-bold mb-6">Quick Facts</h4>
                   <div className="space-y-6">
                     <div className="flex justify-between items-center border-b border-gray-50 pb-4">
-                      <span className="text-gray-500 font-medium">Resolution Success</span>
-                      <span className="font-black text-[#D2A02A]">65%</span>
+                      <span className="text-gray-500 font-medium">Google Rating</span>
+                      <span className="font-black text-[#D2A02A]">4.6 / 5</span>
                     </div>
                     <div className="flex justify-between items-center border-b border-gray-50 pb-4">
                       <span className="text-gray-500 font-medium">Avg. Drafting Time</span>
                       <span className="font-black text-gray-900">48 Hrs</span>
                     </div>
                     <div className="flex justify-between items-center border-b border-gray-50 pb-4">
-                      <span className="text-gray-500 font-medium">Total Notices Sent</span>
-                      <span className="font-black text-gray-900">12,500+</span>
+                      <span className="text-gray-500 font-medium">Google Reviews</span>
+                      <span className="font-black text-gray-900">166</span>
                     </div>
                     <div className="flex justify-between items-center">
-                      <span className="text-gray-500 font-medium">NI Act Success</span>
-                      <span className="font-black text-green-600">82%</span>
+                      <span className="text-gray-500 font-medium">Open</span>
+                      <span className="font-black text-green-600">7 Days a Week</span>
                     </div>
                   </div>
                 </div>

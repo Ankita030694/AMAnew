@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -45,34 +46,6 @@ const faqs = [
   {
     question: "How long is a trademark registration valid for?",
     answer: "A trademark registration is valid for 10 years from the date of the application. It can be renewed indefinitely for successive periods of 10 years by paying the renewal fees within the prescribed time. Neglecting renewal leads to the removal of the mark from the registry."
-  }
-];
-
-// Review data
-const reviews = [
-  {
-    id: 1,
-    author: "Rajesh Khanna",
-    rating: 5,
-    text: "The team at AMA Legal Solutions was incredibly helpful in identifying the right regional office for our filing. Their knowledge of the IP India portal saved us weeks of potential delays.",
-    date: "2024-01-12",
-    location: "Mumbai"
-  },
-  {
-    id: 2,
-    author: "Anjali Sharma",
-    rating: 5,
-    text: "Highly recommended for online trademark registration. They handled our multi-class application with precision and successfully navigated a complex objection from the registrar.",
-    date: "2024-01-25",
-    location: "Delhi"
-  },
-  {
-    id: 3,
-    author: "Siddharth Nair",
-    rating: 5,
-    text: "Fast, professional, and transparent. Getting our trademark certificate was a breeze thanks to their expert attorneys. Truly the best IPR partner in India.",
-    date: "2023-12-05",
-    location: "Bangalore"
   }
 ];
 
@@ -155,19 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(r => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": r.rating.toString()
-    },
-    "author": {
-      "@type": "Person",
-      "name": r.author
-    },
-    "reviewBody": r.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -624,33 +585,7 @@ export default function WhereToRegisterTrademark() {
                 </section>
 
                 {/* Reviews Section - Scaled Down */}
-                <section id="reviews" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8 font-serif uppercase tracking-tight">Client Testimonials</h2>
-                   <div className="grid md:grid-cols-3 gap-5">
-                      {reviews.map((r) => (
-                        <div key={r.id} className="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between">
-                           <div>
-                              <div className="flex text-amber-400 mb-3 text-sm">
-                                {[...Array(r.rating)].map((_, i) => (
-                                  <span key={i}>★</span>
-                                ))}
-                              </div>
-                              <p className="text-gray-700 text-sm italic mb-4">"{r.text}"</p>
-                           </div>
-                           <div className="border-t pt-4">
-                              <p className="font-bold text-gray-900 text-xs">{r.author}</p>
-                              <div className="flex justify-between text-[10px] text-gray-500 mt-1">
-                                 <span>{r.location}</span>
-                                 <span>{r.date}</span>
-                              </div>
-                           </div>
-                        </div>
-                      ))}
-                   </div>
-                   <div className="mt-6 text-center">
-                      <p className="text-xs text-gray-500">Overall Rating: <span className="font-bold text-gray-900">4.6/5</span> based on 166 Google reviews</p>
-                   </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="where-to-register-trademark" id="reviews" />
 
                 {/* Final Thoughts */}
                 <section className="bg-gray-50 p-6 md:p-10 rounded-3xl border border-gray-200 border-t-8 border-[#D2A02A]">
@@ -726,7 +661,7 @@ export default function WhereToRegisterTrademark() {
                   </p>
                   <ul className="space-y-3 mb-6">
                     <li className="flex items-center gap-2 text-xs text-gray-300">
-                      <span className="text-[#D2A02A]">●</span> 99% Success Rate
+                      <span className="text-[#D2A02A]">●</span> Rated 4.6 on Google
                     </li>
                     <li className="flex items-center gap-2 text-xs text-gray-300">
                       <span className="text-[#D2A02A]">●</span> 24h Express Filing

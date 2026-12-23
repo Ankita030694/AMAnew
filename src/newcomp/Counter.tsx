@@ -48,10 +48,12 @@ const StatCounter = ({ label, value }: { label: string; value: string }) => {
   // Safest: `margin: "0px"` (default) or slightly negative but small like "-10px".
   
   // Extract number and suffix (e.g., "5000" and "+")
+  // Spin the whole number; a decimal part (the ".6" of 4.6) is shown as a fixed suffix.
   const numericMatch = value.match(/(\d+)/);
   const numericString = numericMatch ? numericMatch[0] : "0";
   const digits = numericString.split("").map(Number);
   const suffix = value.replace(/(\d+)/, "");
+  const isDecimal = suffix.startsWith(".");
 
   return (
     <div ref={ref} className="flex flex-col items-center min-w-[60px]">
@@ -63,7 +65,7 @@ const StatCounter = ({ label, value }: { label: string; value: string }) => {
               ))}
             </div>
         </div>
-        {suffix && <span className="ml-0 md:ml-1 select-none leading-none">{suffix}</span>}
+        {suffix && <span className={`${isDecimal ? "" : "ml-0 md:ml-1"} select-none leading-none`}>{suffix}</span>}
       </div>
       <span className="text-[#30261C] font-sans text-[10px] md:text-[14px] font-medium opacity-80 mt-1 text-center leading-tight">
         {label}
@@ -74,10 +76,10 @@ const StatCounter = ({ label, value }: { label: string; value: string }) => {
 
 const Counter = () => {
   const stats = [
-    { label: "Clients Served", value: "5000+" },
-    { label: "Our Offices", value: "20+" },
-    { label: "Cases Handled", value: "3000+" },
-    { label: "Year Of Experience", value: "40+" },
+    // Only figures a visitor can check on the Google Business Profile.
+    { label: "Google Rating (out of 5)", value: "4.6" },
+    { label: "Reviews on Google", value: "166" },
+    { label: "Days Open Each Week", value: "7" },
   ];
 
   return (
@@ -90,9 +92,9 @@ const Counter = () => {
         <div 
           className="text-[#30261C] font-sans text-[24px] md:text-[38px] font-medium leading-tight text-center md:text-left"
         >
-          Legal Excellence, <br className="hidden md:block" />
+          Numbers You <br className="hidden md:block" />
           <span className="md:hidden"> </span>
-          Proven by Numbers
+          Can Check
         </div>
 
         {/* Stats */}

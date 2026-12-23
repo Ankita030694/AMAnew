@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaHandshake, FaBuilding, FaFileContract, FaUsers, FaMoneyBillWave, FaBalanceScale, FaUserShield, FaSuitcase, FaBriefcase, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -162,33 +163,7 @@ export default function PartnershipDisputePage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Partnership Dispute Legal Consultation",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Aditya V." },
-        "reviewBody": "AMA Legal Solutions handled my partnership dispute with extreme professionalism. Their legal notice was so well-drafted that the other party settled within weeks without going to court.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Meera J." },
-        "reviewBody": "I was being excluded from my own business. The team at AMA sent a powerful notice citing specific sections of the Partnership Act that brought my partners to the table immediately.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh T." },
-        "reviewBody": "Exceptional service for business disputes. They understood the complexities of our partnership deed and helped us achieve a fair exit strategy.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sanjay L." },
-        "reviewBody": "The best law firm for commercial litigation. Their advice on the arbitration process was invaluable during our dissolution phase.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -495,25 +470,7 @@ export default function PartnershipDisputePage() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Victories in Partnership Resolution</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My partner was siphoning funds to a side business. AMA Legal Solutions sent a detailed notice citing Section 16 of the Act. The partner realized the legal risk and agreed to a buyout at a very fair valuation. The matter was settled in 30 days."
-                  </p>
-                  <p className="font-bold text-sm">Vikram S., Bengaluru</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was a sleeping partner and was being denied any info on profits. AMA helped me file for rendition of accounts. The threat of a court-appointed auditor made the managing partner provide full disclosure and my rightful share immediately."
-                  </p>
-                  <p className="font-bold text-sm">Priya R., Delhi</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="legal-notice-for-partnership-dispute" id="success-stories" />
 
             <section id="ama-expertise" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-6">How AMA Legal Solutions Empowers Partners</h2>

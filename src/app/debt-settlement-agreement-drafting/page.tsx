@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -164,27 +165,7 @@ export default function DebtSettlementDraftingGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Legal Drafting Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Arjun R." },
-        "reviewBody": "AMA Legal Solutions drafted a settlement agreement for my credit card debt. The bank's legal team accepted it without changes. Very thorough work.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Meera J." },
-        "reviewBody": "The best legal advice for debt settlement drafting. They included clauses I hadn't even thought of, protecting me from future claims.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh K." },
-        "reviewBody": "Professional and fast. They handled the entire negotiation and drafting process. I finally have my NDC and peace of mind.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -447,45 +428,9 @@ export default function DebtSettlementDraftingGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Victories in Drafting</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was worried about my credit card settlement, but the draft provided by AMA Legal Solutions was so detailed that the bank's legal team accepted it without any changes. The calls stopped immediately."
-                  </p>
-                  <p className="font-bold text-sm">Amit S., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Professional and thorough. They made sure the 'Full and Final' clause was perfectly worded. I received my NOC within two weeks of payment just as mentioned in the agreement."
-                  </p>
-                  <p className="font-bold text-sm">Priya R., Hyderabad</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="debt-settlement-agreement-drafting" id="success-stories" />
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Success Stories: Triumphs in Debt Resolution</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm transition-all hover:shadow-md">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6 font-light leading-relaxed">
-                    "I reached a verbal agreement with my bank, but they later denied it and sent recovery agents again. AMA Legal Solutions stepped in and drafted a formal agreement that the bank finally signed. My debt is now legally closed!"
-                  </p>
-                  <p className="font-bold text-sm text-[#30261C]">Arjun S., Mumbai</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm transition-all hover:shadow-md">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6 font-light leading-relaxed">
-                    "The drafting was so thorough that even my bank's legal team was impressed. They included clauses for CIBIL updates and guarantor release that I didn't even know were possible. Highly recommended for any debt issues."
-                  </p>
-                  <p className="font-bold text-sm text-[#30261C]">Priya M., Bengaluru</p>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

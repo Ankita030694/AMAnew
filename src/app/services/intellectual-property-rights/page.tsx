@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -127,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Malhotra"
-      },
-      "reviewBody": "AMA Legal Solutions handled our trademark registration seamlessly. Their team was proactive in responding to objections and secured our brand registration within the expected timeline. Highly professional service."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewBody": "I was worried about a trademark opposition filed against my brand. The lawyers at AMA drafted a strong counter statement and represented me brilliantly. We won the case and got our registration. Thank you!"
-    }
-  ]
+  }
 };
 
 // WebPage Schema
@@ -580,8 +555,8 @@ export default function IntellectualPropertyPage() {
                   <div className="grid md:grid-cols-3 gap-6 text-center">
                     <div className="p-6 rounded-xl bg-gray-50 hover:bg-[#fff9e6] transition-colors">
                       <div className="text-4xl mb-4">🎯</div>
-                      <h3 className="font-bold text-xl mb-2">High Success Rate</h3>
-                      <p className="text-gray-600">Our meticulous search and drafting process ensures a high approval rate for trademark and patent applications.</p>
+                      <h3 className="font-bold text-xl mb-2">Careful Search and Drafting</h3>
+                      <p className="text-gray-600">A careful search and well-drafted application reduce the risk of objections to trademark and patent filings.</p>
                     </div>
                     <div className="p-6 rounded-xl bg-gray-50 hover:bg-[#fff9e6] transition-colors">
                       <div className="text-4xl mb-4">⚡</div>
@@ -597,37 +572,7 @@ export default function IntellectualPropertyPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "AMA Legal Solutions handled our trademark registration seamlessly. Their team was proactive in responding to objections and secured our brand registration within the expected timeline. Highly professional service."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Malhotra</p>
-                          <p className="text-sm text-gray-500">CEO, TechVision Pvt Ltd</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was worried about a trademark opposition filed against my brand. The lawyers at AMA drafted a strong counter statement and represented me brilliantly. We won the case and got our registration. Thank you!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sneha Gupta</p>
-                          <p className="text-sm text-gray-500">Fashion Designer, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -652,7 +597,7 @@ export default function IntellectualPropertyPage() {
                   <div className="relative z-10">
                     <h2 className="text-xl md:text-5xl font-bold mb-4 md:mb-6">Protect Your Intellectual Property Today</h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto">
-                      Don't leave your brand vulnerable. Secure your rights with India's most trusted IP legal experts.
+                      Don't leave your brand vulnerable. Secure your rights with our IP legal experts.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
                       <Link href="/contact">

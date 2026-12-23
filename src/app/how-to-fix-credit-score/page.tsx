@@ -115,48 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sanjay Kapoor"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "My CIBIL score was ruined due to a bank's clerical error showing a default on a loan I never took. AMA Legal Solutions sent a strong legal notice, and my score was fixed within 40 days."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I didn't know how to convert my settled loan to a closed one. The strategic advice provided here helped me negotiate with the bank, pay the difference, and rebuild my score to 750+."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajiv Menon"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent legal guidance on handling credit bureau disputes. The step-by-step process saved me from falling for fake credit repair scams."
-    }
-  ]
+  }
 };
 
 export const metadata = {

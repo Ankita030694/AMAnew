@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -117,39 +118,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Mehta" },
-      "reviewBody": "I was trapped in a 12 Lakh credit card debt with three different banks. AMA Legal Solutions negotiated a settlement for 4.5 Lakhs. Their legal team stopped the harassment immediately. Truly life-saving service."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Sonal Gupta" },
-      "reviewBody": "Professional and transparent. They explained the CIBIL impact clearly before starting. Settled my HDFC card dues for 40% of the outstanding. Highly recommend AMA for anyone in debt."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Amitabh Bose" },
-      "reviewBody": "Excellent negotiation skills. The banks were not listening to me, but as soon as AMA's lawyers stepped in, the tone changed. Got my NDC within 30 days of payment."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Karan Johar" },
-      "reviewBody": "The best decision I made for my financial health. They handled everything from legal notices to final settlement letters. Very empathetic team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Neha Sharma" },
-      "reviewBody": "I was getting threatening calls from recovery agents daily. AMA Legal Solutions provided the legal shield I needed. Settled my debt and regained my peace of mind."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -547,7 +516,7 @@ export default function CreditCardSettlementPage() {
                     <div className="text-center p-8 bg-gray-50 rounded-3xl">
                       <div className="text-4xl mb-4">💯</div>
                       <h4 className="text-xl font-bold mb-2">Proven Track Record</h4>
-                      <p className="text-sm text-gray-600">We have settled over 10,000 cases with savings exceeding 100 Crores for our clients.</p>
+                      <p className="text-sm text-gray-600">We negotiate credit card settlements for our clients and put every agreement in writing.</p>
                     </div>
                     <div className="text-center p-8 bg-gray-50 rounded-3xl">
                       <div className="text-4xl mb-4">🤝</div>
@@ -558,24 +527,7 @@ export default function CreditCardSettlementPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-12">Client Success Stories</h2>
-                  <div className="space-y-8">
-                    {reviewSchema.review.map((review, i) => (
-                      <div key={i} className="bg-white border-2 border-gray-100 p-8 rounded-3xl shadow-sm relative">
-                        <div className="flex text-yellow-400 mb-4 text-xl">★★★★★</div>
-                        <p className="text-lg text-gray-700 italic mb-6">"{review.reviewBody}"</p>
-                        <div className="flex items-center">
-                          <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-4">{review.author.name[0]}</div>
-                          <div>
-                            <p className="font-bold text-gray-900">{review.author.name}</p>
-                            <p className="text-sm text-gray-500">Verified Client</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-to-settle-credit-card-debt" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -634,10 +586,10 @@ export default function CreditCardSettlementPage() {
               </div>
 
               <div className="bg-[#1a202c] p-8 rounded-3xl shadow-sm text-white">
-                <h3 className="text-xl font-bold mb-6 text-[#D2A02A]">Why We Are #1</h3>
+                <h3 className="text-xl font-bold mb-6 text-[#D2A02A]">Why Choose Us</h3>
                 <ul className="space-y-4 text-sm opacity-90">
-                  <li className="flex items-center gap-3"><span className="text-[#D2A02A]">✔</span> 10+ Years Experience</li>
-                  <li className="flex items-center gap-3"><span className="text-[#D2A02A]">✔</span> 5000+ Successful Settlements</li>
+                  <li className="flex items-center gap-3"><span className="text-[#D2A02A]">✔</span> Rated 4.6 on Google</li>
+                  <li className="flex items-center gap-3"><span className="text-[#D2A02A]">✔</span> 166 Google Reviews</li>
                   <li className="flex items-center gap-3"><span className="text-[#D2A02A]">✔</span> Expert Legal Shield</li>
                   <li className="flex items-center gap-3"><span className="text-[#D2A02A]">✔</span> Transparent Fee Structure</li>
                 </ul>

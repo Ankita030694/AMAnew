@@ -127,33 +127,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Balasubramanian K."
-      },
-      "reviewBody": "Finding government-approved counseling in Chennai was tough until I read this guide. Disha Financial Counselling really helped me restructure my debts without the fear of harassment."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meenakshi Sundaram"
-      },
-      "reviewBody": "A very detailed resource. The information about RBI guidelines and the Adyar center for credit counseling was extremely helpful for my family during our financial crisis."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -191,7 +165,6 @@ export default function CreditCounselingChennaiPage() {
     { id: "financial-literacy", title: "Financial Literacy in Tamil Nadu" },
     { id: "credit-repair", title: "Credit Score Improvement" },
     { id: "ama-role", title: "How AMA Legal Solutions Helps" },
-    { id: "success-stories", title: "Chennai Success Stories" },
     { id: "faqs", title: "Detailed FAQs" },
   ];
 
@@ -570,27 +543,7 @@ export default function CreditCounselingChennaiPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories: Financial Resurgence in Chennai</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm relative overflow-hidden">
-                      <div className="absolute top-0 right-0 w-24 h-24 bg-blue-50 -mr-12 -mt-12 rounded-full opacity-50"></div>
-                      <h4 className="text-xl font-bold mb-4 text-blue-900">The IT Professional's Comeback</h4>
-                      <p className="text-gray-700 italic mb-6">
-                        "I was working in an MNC in Sholinganallur and had three credit cards with a total debt of 12 Lakhs. When I was laid off, the interest and calls became unbearable. I visited a government-approved counseling center in Chennai and then hired AMA Legal Solutions. Together, they helped me restructure my payments and stopped the harassment. Today, I am debt-free and have a new job."
-                        <br /><span className="text-sm font-bold mt-4 block">- Karthikeyan R., Chennai</span>
-                      </p>
-                    </div>
-                    <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm relative overflow-hidden">
-                      <div className="absolute top-0 right-0 w-24 h-24 bg-green-50 -mr-12 -mt-12 rounded-full opacity-50"></div>
-                      <h4 className="text-xl font-bold mb-4 text-green-900">Small Business Restoration</h4>
-                      <p className="text-gray-700 italic mb-6">
-                        "My textile business in T. Nagar was hit hard by the economic slowdown. I had taken multiple business loans. The bank was threatening to take my property. Counseling gave me the clarity on my numbers, and AMA Legal Solutions handled the tough negotiations with the bank's head office. We reached an OTS that saved my business and my home."
-                        <br /><span className="text-sm font-bold mt-4 block">- Lakshmi S., Chennai</span>
-                      </p>
-                    </div>
-                  </div>
-                </section>
+                
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-32">
@@ -630,7 +583,7 @@ export default function CreditCounselingChennaiPage() {
                     </a>
                   </div>
                   <p className="mt-10 text-sm opacity-60">
-                    Trusted by 10,000+ Clients Across India • No-Gimmick Legal Advice • Confidential Support
+                    Rated 4.6 on Google • No-Gimmick Legal Advice • Confidential Support
                   </p>
                 </section>
 

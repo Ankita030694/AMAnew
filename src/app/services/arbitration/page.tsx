@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Extensive FAQ data for rendering and Schema
 const faqs = [
@@ -147,33 +148,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Malhotra"
-      },
-      "reviewBody": "AMA Legal Solutions handled our complex commercial arbitration with exceptional skill. Their strategic approach and deep understanding of the Arbitration Act led to a favorable award for our company."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Reddy"
-      },
-      "reviewBody": "We were facing a deadlock in a partnership dispute. The arbitration team at AMA guided us through the process efficiently. Their professionalism and dedication are commendable."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -581,44 +556,7 @@ export default function ArbitrationPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gradient-to-br from-white to-gray-50 p-6 md:p-8 rounded-xl border border-gray-100 shadow-sm relative">
-                      <div className="text-5xl md:text-6xl text-gray-100 absolute top-4 left-4 font-serif">"</div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 text-base md:text-lg leading-relaxed">
-                        AMA Legal Solutions handled our complex commercial arbitration with exceptional skill. Their strategic approach and deep understanding of the Arbitration Act led to a favorable award for our company.
-                      </p>
-                      <div className="flex items-center relative z-10">
-                        <div className="w-10 h-10 md:w-12 md:h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-lg md:text-xl mr-4">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm md:text-base">Vikram Malhotra</p>
-                          <p className="text-xs md:text-sm text-gray-500">Director, Tech Solutions Pvt Ltd</p>
-                          <div className="flex text-[#D2A02A] text-xs md:text-sm mt-1">
-                            ★★★★★
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gradient-to-br from-white to-gray-50 p-6 md:p-8 rounded-xl border border-gray-100 shadow-sm relative">
-                      <div className="text-5xl md:text-6xl text-gray-100 absolute top-4 left-4 font-serif">"</div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 text-base md:text-lg leading-relaxed">
-                        We were facing a deadlock in a partnership dispute. The arbitration team at AMA guided us through the process efficiently. Their professionalism and dedication are commendable.
-                      </p>
-                      <div className="flex items-center relative z-10">
-                        <div className="w-10 h-10 md:w-12 md:h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-lg md:text-xl mr-4">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm md:text-base">Suresh Reddy</p>
-                          <p className="text-xs md:text-sm text-gray-500">Partner, Reddy Constructions</p>
-                          <div className="flex text-[#D2A02A] text-xs md:text-sm mt-1">
-                            ★★★★★
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="services-arbitration" id="testimonials" />
 
                 {/* Why AMA */}
                 <section id="why-ama" className="scroll-mt-32">

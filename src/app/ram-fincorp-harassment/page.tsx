@@ -123,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sunil Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The constant threats from Ram Fincorp agents were unbearable. AMA Legal Solutions took over the communication, and the harassment stopped within days. They truly saved my life."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was terrified when they threatened to message my contacts. The lawyers at AMA acted swiftly, filed the necessary complaints, and secured my privacy."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Aditya Rao"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Professional and empathetic team. They explained my rights clearly and helped me negotiate a settlement without facing any more abusive calls."
-    }
-  ]
+  }
 };
 
 export const metadata = {

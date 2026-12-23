@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -101,27 +102,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Vikram Singh" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "They explained the exact mathematical difference between closure and settlement. I opted for a structured closure plan and saved my credit score from taking a massive hit. Exceptional guidance."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Priya Desai" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "My previous settlement ruined my CIBIL for two years. The lawyers at AMA helped me convert my old settled account into a closed status by negotiating the remaining dues. I finally got a home loan approved."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Amit Trivedi" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "I was confused between settling my credit card or finding a way to close it. The clear timeline and CIBIL impact breakdown they provided helped me make the right financial decision for my family."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -413,22 +394,7 @@ export default function DifferenceBetweenSettlementAndClosurePage() {
                   </div>
                 </section>
                 
-                <section className="mt-16 bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-inner">
-                  <h2 className="text-2xl font-bold text-center mb-8 text-gray-900">Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {reviewSchema.review.map((rev, idx) => (
-                      <div key={idx} className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                        <div className="flex items-center mb-4">
-                          <div className="text-yellow-400 flex">
-                            {'★★★★★'.split('').map((star, i) => <span key={i}>{star}</span>)}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 text-sm mb-4 italic">"{rev.reviewBody}"</p>
-                        <p className="font-bold text-gray-900 text-sm">- {rev.author.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="difference-between-loan-settlement-and-loan-closure-impact-on-cibil" />
 
               </div>
             </article>
@@ -454,7 +420,7 @@ export default function DifferenceBetweenSettlementAndClosurePage() {
                   </div>
                 </div>
                 <p className="text-sm text-gray-600 mb-4 line-clamp-4 leading-relaxed">
-                  Anuj Anand Malik, Founder of AMA Legal Solutions, is a highly respected banking lawyer and debt resolution expert. With extensive experience in negotiating with India's largest financial institutions, he specializes in protecting borrowers from illegal recovery harassment and structuring legally binding One-Time Settlements (OTS) that provide genuine financial relief.
+                  Anuj Anand Malik, Founder of AMA Legal Solutions, is a highly respected banking lawyer and debt resolution expert. With extensive experience in negotiating with financial institutions, he specializes in protecting borrowers from illegal recovery harassment and structuring legally binding One-Time Settlements (OTS) that provide genuine financial relief.
                 </p>
                 <a href="https://www.linkedin.com/in/iamanujmalik/" target="_blank" rel="noopener noreferrer" className="block w-full border border-[#0077b5] text-[#0077b5] text-center py-2 rounded-lg text-sm font-semibold hover:bg-[#0077b5] hover:text-white transition-colors">
                   Connect on LinkedIn

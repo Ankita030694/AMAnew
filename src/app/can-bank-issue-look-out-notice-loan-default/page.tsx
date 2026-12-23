@@ -5,6 +5,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { canonicalSettlementBanks } from "@/data/canonicalSettlementBanks";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   { "question": "Can a bank issue a Look Out Circular (LOC) for a personal loan default?", "answer": "As per the recent Bombay High Court ruling in April 2024, Public Sector Banks (PSBs) do not have the legal authority to issue or request Look Out Circulars against default borrowers simply for financial defaults. Such actions have been declared unconstitutional as they violate the fundamental right to travel abroad." },
@@ -18,14 +19,6 @@ const faqs = [
   { "question": "What is the role of the Debt Recovery Tribunal (DRT) in travel bans?", "answer": "The DRT, being a quasi-judicial body, has the power to pass orders restraining a borrower from traveling abroad if it is satisfied that the borrower intends to evade the recovery process. This power is not affected by the recent High Court ruling." },
   { "question": "Can an LOC be issued for a business loan default?", "answer": "The same legal principles apply. Unless there is a criminal case involved (like fraud or siphoning of funds) or a specific court order, banks cannot issue LOCs for commercial loan defaults." },
   { "question": "How can AMA Legal Solutions help with an illegal LOC?", "answer": "AMA Legal Solutions specializes in banking laws and fundamental rights. We can help you challenge and quash illegal Look Out Circulars in the High Court, represent you before the DRT, and negotiate settlements to resolve the underlying debt." }
-];
-
-const reviews = [
-  { "name": "Rajesh Kumar", "rating": "5", "body": "I was stopped at the airport for a business loan default I was already trying to settle. AMA Legal Solutions helped me quash the illegal LOC in just two weeks. Their knowledge of the recent High Court rulings is unmatched." },
-  { "name": "Sanjay Mehta", "rating": "5", "body": "The bank had issued an LOC against me without any court order. I couldn't visit my daughter abroad. AMA Legal took the matter to the High Court and got the travel ban lifted. Truly grateful for their professional support." },
-  { "name": "Anjali Rao", "rating": "5", "body": "Expert lawyers who understand the fine line between recovery and harassment. They explained my rights clearly and ensured the bank followed due process instead of taking illegal shortcuts like LOCs." },
-  { "name": "Amit Shah", "rating": "5", "body": "If you are facing travel restrictions because of a bank loan, don't panic. Consult AMA Legal. They helped me resolve my LOC issue and even assisted in a fair settlement with the bank." },
-  { "name": "Prakash Jha", "rating": "5", "body": "Prompt and effective legal representation. They challenged the bank's arbitrary action and protected my right to travel. Highly recommend for any banking related legal issues." }
 ];
 
 const breadcrumbSchema = {
@@ -61,14 +54,7 @@ const reviewSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Legal Consultation on Look Out Circulars",
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-  "review": [
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Rajesh Kumar" }, "reviewBody": "I was stopped at the airport for a business loan default I was already trying to settle. AMA Legal Solutions helped me quash the illegal LOC in just two weeks. Their knowledge of the recent High Court rulings is unmatched." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Sanjay Mehta" }, "reviewBody": "The bank had issued an LOC against me without any court order. I couldn't visit my daughter abroad. AMA Legal took the matter to the High Court and got the travel ban lifted. Truly grateful for their professional support." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Anjali Rao" }, "reviewBody": "Expert lawyers who understand the fine line between recovery and harassment. They explained my rights clearly and ensured the bank followed due process instead of taking illegal shortcuts like LOCs." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Amit Shah" }, "reviewBody": "If you are facing travel restrictions because of a bank loan, don't panic. Consult AMA Legal. They helped me resolve my LOC issue and even assisted in a fair settlement with the bank." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Prakash Jha" }, "reviewBody": "Prompt and effective legal representation. They challenged the bank's arbitrary action and protected my right to travel. Highly recommend for any banking related legal issues." }
-  ]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
 };
 
 export const metadata = {
@@ -217,20 +203,7 @@ export default function Page() {
                   </ul>
                 </section>
 
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8 text-center">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviews.map((r, i) => (
-                      <div key={i} className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative shadow-sm">
-                        <p className="text-gray-700 italic mb-6 text-sm md:text-base leading-relaxed">"{r.body}"</p>
-                        <div className="flex items-center">
-                          <div className="w-12 h-12 bg-[#D2A02A]/10 text-[#D2A02A] rounded-full flex items-center justify-center font-bold mr-4 text-xl">{r.name[0]}</div>
-                          <div><p className="font-bold text-gray-900 text-base">{r.name}</p><div className="flex text-[#D2A02A] text-xs">★★★★★</div></div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="can-bank-issue-look-out-notice-loan-default" id="testimonials" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h2>

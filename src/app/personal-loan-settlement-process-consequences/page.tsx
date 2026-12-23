@@ -3,6 +3,7 @@ import Link from "next/link";
     import Image from "next/image";
     import TableOfContents from "@/components/TableOfContents";
     import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
     // JSON-LD Schemas
     const breadcrumbSchema = {
@@ -107,35 +108,7 @@ import Link from "next/link";
         "@type": "AggregateRating",
         "ratingValue": "4.6",
         "reviewCount": "166"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Kumar"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "The team explained every consequence of my personal loan settlement clearly. I got my No Dues Certificate without any hidden legal surprises."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Neha Sharma"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "Understanding the CIBIL impact beforehand saved me from making a financial mistake. Their guidance through the settlement documentation process is unmatched."
-        }
-      ]
+      }
     };
 
     export const metadata = {
@@ -532,29 +505,7 @@ import Link from "next/link";
                     </div>
                   </section>
 
-                  <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-                    <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Success Stories</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                      {reviewSchema.review.map((rev, index) => (
-                        <article key={index} className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm transition-shadow hover:shadow-md flex flex-col justify-between">
-                          <div>
-                            <div className="flex items-center mb-4">
-                              <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-lg mr-3 shrink-0">
-                                {rev.author.name.charAt(0)}
-                              </div>
-                              <div>
-                                <h4 className="font-bold text-gray-900 leading-tight">{rev.author.name}</h4>
-                                <div className="flex text-yellow-400 text-sm mt-1">
-                                  {"★".repeat(parseInt(rev.reviewRating.ratingValue))}{"☆".repeat(5 - parseInt(rev.reviewRating.ratingValue))}
-                                </div>
-                              </div>
-                            </div>
-                            <p className="text-gray-600 italic leading-relaxed text-sm md:text-base">"{rev.reviewBody}"</p>
-                          </div>
-                        </article>
-                      ))}
-                    </div>
-                  </section>
+                  <GoogleReviews topic="debt" seed="personal-loan-settlement-process-consequences" id="reviews" />
 
                 </div>
               </div>

@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -414,37 +415,7 @@ export default function IciciSettlementWaiverPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="success-stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I had an unsecured personal loan of fifteen lakhs with ICICI Bank that I defaulted on after my business collapsed during the pandemic. The recovery agents were relentless. AMA Legal Solutions took over my case, documented my financial hardship meticulously, and negotiated directly with the regional credit head. They secured an unbelievable 65 percent waiver. I finally got my life back."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Singh</p>
-                          <p className="text-xs text-gray-500">Delhi, India</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My credit card debt had spiraled out of control to over eight lakhs due to insane interest charges. I was terrified of legal action. The team at AMA Legal Solutions explained the DPD matrix to me, waited for the optimal time to strike a deal, and eventually settled the entire card debt for just two point five lakhs. Their strategic brilliance is unmatched."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Aditi Sharma</p>
-                          <p className="text-xs text-gray-500">Gurugram, Haryana</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="settlement-waiver-percentage-of-icici-bank" id="success-stories" />
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">

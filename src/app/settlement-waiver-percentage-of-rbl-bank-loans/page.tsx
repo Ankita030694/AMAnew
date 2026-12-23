@@ -3,6 +3,7 @@ import Script from "next/script";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import Image from "next/image";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "My RBL credit card debt had skyrocketed due to penalties. The team negotiated a massive waiver that I could never have achieved on my own. The process was transparent and highly professional."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Khanna"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was facing arbitration from RBL Bank for a personal loan. AMA Legal Solutions stepped in, stopped the harassment, and got me a 60 percent waiver on the principal amount. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Deepak Mehta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very knowledgeable lawyers. They understand the internal workings of RBL Bank perfectly. They helped me get a No Objection Certificate after settling my unsecured loan with a very fair waiver percentage."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -495,26 +455,7 @@ export default function RBLBankSettlementWaiverPage() {
                 </section>
 
                 {/* REVIEWS */}
-                <section className="mt-12 pt-8 border-t border-gray-200">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-gray-50 border border-gray-100 rounded-xl p-6 shadow-sm">
-                        <div className="flex items-center mb-4">
-                          <div className="text-[#D2A02A] flex">
-                            {[...Array(5)].map((_, i) => (
-                              <svg key={i} className={`w-5 h-5 ${i < parseInt(review.reviewRating.ratingValue) ? 'fill-current' : 'text-gray-300 fill-current'}`} viewBox="0 0 24 24">
-                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                              </svg>
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4">"{review.reviewBody}"</p>
-                        <p className="text-gray-900 font-bold text-sm">, {review.author.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="settlement-waiver-percentage-of-rbl-bank-loans" />
 
               </div>
             </article>

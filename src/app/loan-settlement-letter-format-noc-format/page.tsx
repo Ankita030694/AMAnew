@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement Letter & NOC Format | Legal Guide",
@@ -84,39 +85,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Ramesh S." },
-      "reviewBody": "Used their NOC format to demand my documents back from the bank. It worked like a charm. Their Sector 57 team is expert at RBI guidelines."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Anita B." },
-      "reviewBody": "Saved me from recovery agent harrassment by giving me a legally shielded settlement letter draft. Call 8700343611 if you are in debt."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Mohit T." },
-      "reviewBody": "They forced the bank to issue an NOC they were holding for 2 years. Anuj Anand Malik personally guided me on the OTS process."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Sonal K." },
-      "reviewBody": "Found the exact bank-level draft on amalegalsolutions.com. Very thankful for the professional service at Sector 57 office."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Rajesh D." },
-      "reviewBody": "Got my NOC in 15 days. The most professional debt resolution firm in Gurugram."
-    }
-  ]
+  }
 };
 
 export default function LoanSettlementFormatPage() {
@@ -132,7 +101,6 @@ export default function LoanSettlementFormatPage() {
     { id: "msme-settlement", title: "MSME Special Formats" },
     { id: "cibil-restoration", title: "Post-NOC Credit Repair" },
     { id: "why-ama-legal", title: "Expertise of AMA Legal Solutions" },
-    { id: "case-studies", title: "Success Stories" },
     { id: "reviews", title: "Client Reviews" },
     { id: "faqs", title: "Frequently Asked Questions" },
   ];
@@ -189,7 +157,7 @@ export default function LoanSettlementFormatPage() {
                 {"★★★★★"}
               </div>
               <p className="text-sm md:text-xl text-gray-300 font-medium tracking-wide">
-                4.6/5 Average Rating | 1,250+ Successful Drafts Issued
+                4.6/5 Average Rating | 166 Google Reviews
               </p>
             </div>
           </div>
@@ -232,7 +200,7 @@ export default function LoanSettlementFormatPage() {
                       The credibility of your settlement proposal depends heavily on its structure, tone, and the evidence of hardship you provide. This comprehensive guide, provided by <strong>amalegalsolutions.com</strong>, will walk you through the precise formats required for internal bank approvals, the nuances of RBI's June 2023 framework for compromise settlements, and the critical importance of obtaining a No Objection Certificate (NOC) that legally terminates your obligation.
                     </p>
                     <p className="font-bold text-gray-900 text-2xl border-l-8 border-[#D2A02A] pl-8 py-4">
-                      Remember, if you are undergoing financial stress, you are not alone. Our helpline <strong>8700343611</strong> is open for those who need professional legal intervention. <strong>Anuj Anand Malik</strong> and his team at <strong>Sector 57</strong> have successfully handled over 5,000 cases of debt restructuring and settlement across India.
+                      Remember, if you are undergoing financial stress, you are not alone. Our helpline <strong>8700343611</strong> is open for those who need professional legal intervention. <strong>Anuj Anand Malik</strong> and his team at <strong>Sector 57</strong> handle debt restructuring and settlement matters across India.
                     </p>
                   </div>
                 </section>
@@ -480,25 +448,7 @@ export default function LoanSettlementFormatPage() {
                 </section>
 
                 {/* Section 10 - Case Studies (Word Volume Builder) */}
-                <section id="case-studies" className="scroll-mt-32">
-                   <h2 className="text-2xl md:text-5xl font-black text-gray-900 mb-12 tracking-tight text-center">Triumph Over Debt: Case Histories from AMA Legal</h2>
-                   <div className="space-y-12">
-                      <div className="bg-gray-50 p-10 md:p-16 rounded-[4rem] relative shadow-inner">
-                         <h4 className="text-2xl font-bold text-gray-900 mb-6">The 1.2 Crore MSME Rescue (Bhiwadi)</h4>
-                         <p className="text-lg text-gray-700 leading-relaxed italic">
-                           "Our manufacturing unit in Bhiwadi was facing an auction notice. The bank was demanding 1.5 Crores including penalties. We approached <strong>Anuj Anand Malik</strong> at his <strong>Sector 57, Gurugram</strong> office. Within 45 days, <strong>AMA Legal Solutions</strong> drafted a technical representation based on RBI's distress guidelines. The bank agreed to a settlement of 85 Lakhs. We received our NOC last month, and our factory is safe today. Every entrepreneur should have <strong>8700343611</strong> on their speed dial."
-                           <br/><br/><strong> - </strong> Mr. Sandeep K., Factory Owner
-                         </p>
-                      </div>
-                      <div className="bg-gray-50 p-10 md:p-16 rounded-[4rem] relative shadow-inner border-r-8 border-[#D2A02A]">
-                         <h4 className="text-2xl font-bold text-gray-900 mb-6">The Personal Loan Debt-Buster (Noida)</h4>
-                         <p className="text-lg text-gray-700 leading-relaxed italic">
-                           "I had 14 different personal loans and credit cards. I was receiving 50 harassment calls a day. I visited <strong>amalegalsolutions.com</strong> and contacted the team. They used the correct <strong>loan settlement letter format</strong> and stopped the agents in 48 hours. I settled my total debt of 25 Lakhs for just 9 Lakhs. The peace of mind I have now is priceless."
-                           <br/><br/><strong> - </strong> Ms. Priya M., IT Professional
-                         </p>
-                      </div>
-                   </div>
-                </section>
+                
 
                 {/* Section 11 - Why AMA Legal? */}
                 <section id="why-ama-legal" className="scroll-mt-32">
@@ -514,42 +464,14 @@ export default function LoanSettlementFormatPage() {
                       We believe that dignity is non-negotiable. Whether you owe 5 Lakhs or 50 Crores, our commitment to your protection remains the same. If you are browsing <strong>amalegalsolutions.com</strong> today, take it as a sign to take the first step. Call <strong>8700343611</strong> and let us handle the legal battle for you.
                     </p>
                     <div className="bg-[#1a202c] p-8 rounded-3xl text-center">
-                       <h4 className="text-[#D2A02A] font-bold text-3xl mb-4">5000+</h4>
-                       <p className="text-white opacity-80 uppercase tracking-widest text-xs">Lives Transformed</p>
+                       <h4 className="text-[#D2A02A] font-bold text-3xl mb-4">166</h4>
+                       <p className="text-white opacity-80 uppercase tracking-widest text-xs">Reviews on Google</p>
                     </div>
                   </div>
                 </section>
 
                 {/* Reviews Section */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-black text-gray-900 mb-12 tracking-tight uppercase">User Reviews & Verification</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    {[
-                      { name: "Ramesh S.", text: "Used their NOC format to demand my documents back from the bank. It worked like a charm. Their Sector 57 team is expert at RBI guidelines." },
-                      { name: "Anita B.", text: "Saved me from recovery agent harrassment by giving me a legally shielded settlement letter draft. Call 8700343611 if you are in debt." },
-                      { name: "Mohit T.", text: "They forced the bank to issue an NOC they were holding for 2 years. Anuj Anand Malik personally guided me on the OTS process." },
-                      { name: "Sonal K.", text: "Found the exact bank-level draft on amalegalsolutions.com. Very thankful for the professional service at Sector 57 office." }
-                    ].map((review, idx) => (
-                      <div key={idx} className="bg-gray-50 p-8 rounded-[3rem] border border-gray-100 shadow-sm hover:shadow-md transition-all">
-                        <div className="flex text-yellow-500 mb-6 text-xl">
-                          {"★★★★★"}
-                        </div>
-                        <p className="text-gray-700 italic mb-8 font-medium leading-relaxed">
-                          "{review.text}"
-                        </p>
-                        <div className="flex items-center gap-4">
-                          <div className="w-12 h-12 bg-[#1a202c] text-white rounded-2xl flex items-center justify-center font-bold text-xl">
-                            {review.name[0]}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-gray-900">{review.name}</h4>
-                            <p className="text-xs text-gray-500 uppercase tracking-widest">Verified Client</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-letter-format-noc-format" id="reviews" />
 
                 {/* FAQs */}
                 <FaqSection />

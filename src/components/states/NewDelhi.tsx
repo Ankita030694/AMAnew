@@ -12,51 +12,18 @@ import {
   faChevronRight 
 } from '@fortawesome/free-solid-svg-icons';
 import Image from "next/image";
-
-// Testimonials data
-const testimonials = [
-  {
-    id: 1,
-    quote: "The team at AMA Law provided exceptional guidance during my real estate transaction. Their attention to detail saved me from potential legal issues I hadn't even considered.",
-    author: "Sarah M.",
-    position: "Homeowner"
-  },
-  {
-    id: 2,
-    quote: "As a small business owner, having AMA Law handle our corporate matters has been invaluable. Their strategic advice helped us navigate complex regulations while growing our company.",
-    author: "Michael T.", 
-    position: "CEO, TechStart Inc."
-  },
-  {
-    id: 3,
-    quote: "During my divorce case, the compassion and expertise I received from AMA Law made an incredibly difficult time much more manageable. I couldn't recommend them more highly.",
-    author: "Jennifer K.",
-    position: "Family Law Client"
-  }
-];
+import GoogleReviews from "@/components/GoogleReviews";
 
 export default function Services() {
   const { scrollYProgress } = useScroll();
   const heroOpacity = useTransform(scrollYProgress, [0, 0.2], [1, 0]);
   const heroScale = useTransform(scrollYProgress, [0, 0.2], [1, 1.1]);
   
-  const [currentTestimonial, setCurrentTestimonial] = useState(0);
   
   // For floating decorative elements
   const floatingY = useTransform(scrollYProgress, [0, 1], [0, -50]);
   const floatingRotate = useTransform(scrollYProgress, [0, 1], [0, 360]);
 
-  const handlePrevTestimonial = () => {
-    setCurrentTestimonial(prev => (prev === 0 ? testimonials.length - 1 : prev - 1));
-  };
-
-  const handleNextTestimonial = () => {
-    setCurrentTestimonial(prev => (prev === testimonials.length - 1 ? 0 : prev + 1));
-  };
-
-  const handleTestimonialSelect = (index: number) => {
-    setCurrentTestimonial(index);
-  };
   
   return (
     <main className="overflow-hidden">
@@ -292,72 +259,7 @@ export default function Services() {
           }}
         />
         
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <motion.div 
-            className="text-center mb-16"
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            transition={{ duration: 0.5 }}
-            viewport={{ once: true }}
-          >
-            <h2 className="text-4xl font-bold text-[#5A4C33] mb-4">Client Testimonials</h2>
-            <div className="w-24 h-1 bg-[#D2A02A] mx-auto" />
-          </motion.div>
-          
-          <div className="relative max-w-4xl mx-auto">
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={currentTestimonial}
-                initial={{ opacity: 0, x: 100 }}
-                animate={{ opacity: 1, x: 0 }}
-                exit={{ opacity: 0, x: -100 }}
-                transition={{ duration: 0.5 }}
-                className="bg-white rounded-xl p-8 md:p-12 shadow-xl"
-              >
-                <div className="text-4xl text-[#D2A02A] mb-6">&quot;</div>
-                <p className="text-lg md:text-xl italic text-gray-700 mb-8">
-                  {testimonials[currentTestimonial].quote}
-                </p>
-                <div className="flex items-center justify-center">
-                  <div className="w-12 h-12 bg-[#5A4C33] rounded-full flex items-center justify-center text-white font-bold text-xl">
-                    {testimonials[currentTestimonial].author.charAt(0)}
-                  </div>
-                  <div className="ml-4 text-left">
-                    <div className="font-semibold text-[#5A4C33]">{testimonials[currentTestimonial].author}</div>
-                    <div className="text-sm text-gray-500">{testimonials[currentTestimonial].position}</div>
-                  </div>
-                </div>
-              </motion.div>
-            </AnimatePresence>
-            
-            <div className="flex justify-center mt-8 space-x-4">
-              <button 
-                type="button"
-                onClick={handlePrevTestimonial}
-                className="w-12 h-12 rounded-full bg-white shadow-md flex items-center justify-center text-[#5A4C33] hover:bg-[#D2A02A] hover:text-white transition-colors"
-              >
-                <FontAwesomeIcon icon={faChevronLeft} />
-              </button>
-              <div className="flex space-x-2 items-center">
-                {testimonials.map((_, i) => (
-                  <button
-                    key={i}
-                    type="button"
-                    onClick={() => handleTestimonialSelect(i)}
-                    className={`w-3 h-3 rounded-full transition-all duration-300 ${i === currentTestimonial ? 'bg-[#D2A02A] w-6' : 'bg-gray-300'}`}
-                  />
-                ))}
-              </div>
-              <button 
-                type="button"
-                onClick={handleNextTestimonial}
-                className="w-12 h-12 rounded-full bg-white shadow-md flex items-center justify-center text-[#5A4C33] hover:bg-[#D2A02A] hover:text-white transition-colors"
-              >
-                <FontAwesomeIcon icon={faChevronRight} />
-              </button>
-            </div>
-          </div>
-        </div>
+        <GoogleReviews topic="debt" seed="src-components-states" />
       </div>
 
       

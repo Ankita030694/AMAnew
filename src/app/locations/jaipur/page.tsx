@@ -3,6 +3,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -149,57 +150,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajendra Singh Rathore"
-      },
-      "reviewBody": "We had a complex ancestral property dispute involving a haveli in the walled city. AMA Legal Solutions handled the partition suit with great expertise and dignity."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Sharma"
-      },
-      "reviewBody": "Best lawyers for High Court matters in Jaipur. They got stay on a demolition order from JDA within 24 hours."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Malhotra"
-      },
-      "reviewBody": "Excellent corporate advice for our hotel chain. They handle all our licensing and employment contracts seamlessly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Agarwal"
-      },
-      "reviewBody": "Very supportive team for family court cases. They helped me get a fair settlement in my divorce and custody case."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -579,66 +530,7 @@ export default function JaipurLocationPage() {
                 </section>
                 
                  {/* Client Stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "We had a complex ancestral property dispute involving a haveli in the walled city. AMA Legal Solutions handled the partition suit with great expertise and dignity."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Rajendra Singh Rathore</p>
-                          <p className="text-xs text-gray-500">Business Owner</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Best lawyers for High Court matters in Jaipur. They got stay on a demolition order from JDA within 24 hours."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Ananya Sharma</p>
-                          <p className="text-xs text-gray-500">Homeowner</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Excellent corporate advice for our hotel chain. They handle all our licensing and employment contracts seamlessly."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Vikram Malhotra</p>
-                          <p className="text-xs text-gray-500">Hotelier</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Very supportive team for family court cases. They helped me get a fair settlement in my divorce and custody case."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Sunita Agarwal</p>
-                          <p className="text-xs text-gray-500">Teacher</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-jaipur" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

@@ -131,48 +131,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ravi Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "AMA Legal Solutions guided me perfectly through my settlement in bank. The harassment stopped immediately, and they negotiated a massive waiver on my overdue personal loan. Exceptional legal support."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Meera Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was receiving fake legal notices and threats. Once AMA stepped in, the bank changed its tone entirely. The structured checklist they provided made the entire complex legal process very easy to manage."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sanjay Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Great professional help for handling NPA accounts. They explained the arbitration process clearly and helped me secure a favorable one time settlement with a major private bank without any hidden costs."
-    }
-  ]
+  }
 };
 
 export const metadata = {

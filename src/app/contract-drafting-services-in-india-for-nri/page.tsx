@@ -3,22 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
-
-// Review Data
-const reviews = [
-  {
-    name: "Rohan Kapoor",
-    location: "Dubai, UAE",
-    rating: 5,
-    text: "Working with AMA Legal Solutions was a seamless experience. As an NRI in Dubai, I needed a complex joint venture agreement for a real estate project in Gurugram. The legal team ensured FEMA compliance and explicitly added an international arbitration clause in Singapore. Their attention to detail protected my capital investment entirely. Highly recommended for non-resident investors looking for safety."
-  },
-  {
-    name: "Anjali Menon",
-    location: "London, UK",
-    rating: 5,
-    text: "I hired this firm for a family property settlement agreement. Since I could not travel to India in 2026, they handled the remote execution, e-stamping, and notarization through the Indian Embassy flawlessly. The final contract was legally watertight and saved me from a potential litigation nightmare. Excellent and transparent service from start to finish."
-  }
-];
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQs Data
 const faqs = [
@@ -128,22 +113,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(r => ({
-    "@type": "Review",
-    "author": {
-      "@type": "Person",
-      "name": r.name
-    },
-    "datePublished": "2026-06-15",
-    "reviewBody": r.text,
-    "reviewRating": {
-      "@type": "Rating",
-      "bestRating": "5",
-      "ratingValue": r.rating.toString(),
-      "worstRating": "1"
-    }
-  }))
+  }
 };
 
 const legalServiceSchema = {
@@ -402,28 +372,7 @@ export default function ContractDraftingNRIPage() {
                   </div>
                 </section>
 
-                <section id="success-stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories & Reviews</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    {reviews.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">
-                          "{review.text}"
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">
-                            {review.name.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900">{review.name}</p>
-                            <p className="text-xs text-gray-500">{review.location}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="contract-drafting-services-in-india-for-nri" id="success-stories" />
 
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">
                   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h2>

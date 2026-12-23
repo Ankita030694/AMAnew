@@ -75,14 +75,10 @@ const faqs = [
 
 /* ──────────────────────── VERIFIED REVIEW DATA (VERBATIM) ──────────────────────── */
 const clientReviewData = {
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
   worstRating: "1",
-  reviewCount: "1",
-  authorName: "Maninder Singh Sodhi",
-  authorRole: "Retail Business Owner • Commercial Debt Compromise & Legal Defense",
-  reviewBody:
-    "Before finding AMA Legal Solutions, I was nearly tricked by an online telecaller agency demanding a large upfront advance with zero guarantee of bank approval. AMA's legal team was completely transparent: they reviewed my accounts, issued formal legal protections, and only charged their agreed success fee after HDFC issued an authentic settlement letter saving me over 60% of my outstanding dues.",
+  reviewCount: "166",
 };
 
 /* ────────────────────────── SCHEMA GRAPH ────────────────────────── */
@@ -169,19 +165,6 @@ const jsonLdGraph = {
         worstRating: clientReviewData.worstRating,
         reviewCount: clientReviewData.reviewCount,
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: clientReviewData.ratingValue,
-            bestRating: clientReviewData.bestRating,
-          },
-          author: { "@type": "Person", name: clientReviewData.authorName },
-          reviewBody: clientReviewData.reviewBody,
-          datePublished: PUBLISHED_DATE,
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -535,10 +518,10 @@ Details: ${formData.message || "Requesting transparent legal advisory for loan s
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
@@ -1516,28 +1499,7 @@ Details: ${formData.message || "Requesting transparent legal advisory for loan s
               </div>
 
               {/* Client Reviews Card (Matching Schema Verbatim) */}
-              <div className="p-6 rounded-2xl bg-white border border-gray-200 shadow-sm space-y-3">
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold text-gray-500 uppercase tracking-wider">
-                    Verified Client Review
-                  </span>
-                  <div className="flex items-center gap-1">
-                    <Stars count={5} />
-                    <span className="text-xs font-bold text-[#1a202c] ml-1">5.0</span>
-                  </div>
-                </div>
-                <blockquote className="text-xs text-gray-700 italic leading-relaxed pt-1">
-                  &ldquo;{clientReviewData.reviewBody}&rdquo;
-                </blockquote>
-                <div className="pt-2 border-t border-gray-100">
-                  <p className="text-xs font-bold text-[#1a202c]">
-                    {clientReviewData.authorName}
-                  </p>
-                  <p className="text-[11px] text-gray-500">
-                    {clientReviewData.authorRole}
-                  </p>
-                </div>
-              </div>
+              
 
               {/* Related Guides Card */}
               <div className="p-6 rounded-2xl bg-white border border-gray-200 shadow-sm space-y-3">

@@ -6,6 +6,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const MeghalayaBankingClient = () => {
   const tocSections = [
@@ -303,68 +304,7 @@ const MeghalayaBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  Client Reviews from Meghalaya
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "I run a homestay in Cherrapunji. Getting a bank loan was tough because of land papers. AMA Legal Solutions helped me get the Headman's NOC and the PMEGP subsidy documentation in order."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">B</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Banrishisha L.</p>
-                        <p className="text-sm text-gray-500">Homestay Owner, Cherrapunji</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We needed working capital for our cement plant in Byrnihat. They handled the leasehold mortgage documentation with MIDC and the bank consortium professionally."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Rahul Jain</p>
-                        <p className="text-sm text-gray-500">Industrialist, Byrnihat</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Our Cooperative Society needed guidance on the FOCUS scheme. They helped us draft our bylaws, register the society, and open the group account."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">W</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Wansuk M.</p>
-                        <p className="text-sm text-gray-500">Secretary, Farmers Group</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We faced a SARFAESI notice on our commercial complex. Their legal team in Guwahati DRT fought for us, arguing the land transfer act points, and got a settlement approved."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">J</div>
-                      <div>
-                        <p className="font-bold text-gray-900">James K.</p>
-                        <p className="text-sm text-gray-500">Businessman, Shillong</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-meghalaya" id="testimonials" />
 
               {/* FAQs */}
               <FaqSection />

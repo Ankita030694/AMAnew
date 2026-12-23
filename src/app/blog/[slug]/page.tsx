@@ -207,7 +207,7 @@ export default async function Page({
 
   let blogData = null;
   let faqs: FAQ[] = [];
-  let reviews: Review[] = [];
+  const reviews: Review[] = [];
   let relatedBlogs: Blog[] = [];
   
   let schemas = null;
@@ -216,14 +216,14 @@ export default async function Page({
     blogData = await getBlogBySlug(slug);
     if (blogData) {
       // Fetch related data in parallel
-      const [fetchedFaqs, fetchedReviews, fetchedRelated] = await Promise.all([
+      // Reviews stored with the post in the database are not shown or marked up:
+      // they are not Google reviews. The page shows reviews from the Google profile instead.
+      const [fetchedFaqs, fetchedRelated] = await Promise.all([
         getBlogFAQs(blogData.id),
-        getBlogReviews(blogData.id),
         getRelatedBlogs(blogData.id)
       ]);
 
       faqs = fetchedFaqs;
-      reviews = fetchedReviews;
       relatedBlogs = fetchedRelated;
 
       // Generate structured data schemas
@@ -539,21 +539,7 @@ function generateSchemas(blogData: any, faqs: any[], reviews: any[]) {
         "worstRating": "1",
         "ratingCount": String(reviews.length),
         "reviewCount": String(reviews.length)
-      },
-      "review": reviews.map(r => ({
-        "@type": "Review",
-        "author": {
-          "@type": "Person",
-          "name": r.name || "Verified Client"
-        },
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": String(r.rating || 5),
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "reviewBody": r.review || "AMA Legal Solutions provided expert legal advice and handled our case with great professionalism."
-      }))
+      }
     };
   }
 

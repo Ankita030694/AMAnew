@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,61 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rahul D."
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was drowning in 40L of unsecured debt and constantly harassed. AMA Legal Solutions stepped in, stopped the calls within days, and negotiated a settlement that saved me over 20L. Truly a top legal firm."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha K."
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Their approach is incredibly professional. They didn't just give false promises; they formulated a strict legal strategy against the bank's arbitration notice and got the case dismissed. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram M."
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "After wasting money on a fake debt agency, finding AMA Legal Solutions was a lifesaver. Their legal notices carry weight, and the banks finally took my settlement request seriously."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya S."
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent service and complete transparency. The peace of mind knowing elite advocates are handling my defense against aggressive NBFCs is worth every penny."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -322,12 +269,7 @@ export default function Page() {
   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">Furthermore, we have been instrumental in establishing legal precedents that protect borrowers from the coercive tactics employed by third-party recovery agencies. By consistently filing criminal complaints and civil suits against agencies that violate the RBI's Fair Practices Code, we have created a deterrent effect that benefits not just our clients, but the broader borrowing public. Our commitment to aggressive advocacy is unwavering, and our results are a testament to the efficacy of our legal frameworks.</p>
   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">We do not rely on standard templates. Every case is subjected to a rigorous legal audit before a strategy is formulated. This bespoke approach ensures that the specific vulnerabilities of the lender in each individual case are targeted and exploited. Whether dealing with an unsecured personal loan, a high-value corporate debt, or extortion from an unregistered digital app, AMA Legal Solutions applies the same standard of excellence and aggressive representation.</p>
   
-  <div className="bg-[#f0f4ff] border-l-4 border-[#3182ce] p-6 rounded-r-xl my-8">
-    <h4 className="text-lg font-bold text-gray-900 mb-2">Case Study: Halting a ₹2.5 Crore Corporate Debt Extortion</h4>
-    <p className="text-sm md:text-base leading-relaxed text-gray-700 mb-2"><strong>The Scenario:</strong> A mid-sized manufacturing firm faced a severe liquidity crisis and defaulted on a ₹2.5 crore unsecured business loan. The lender initiated aggressive recovery tactics, including sending intimidating notices to the firm's vendors and attempting to freeze operational bank accounts illegally.</p>
-    <p className="text-sm md:text-base leading-relaxed text-gray-700 mb-2"><strong>The Strategy:</strong> AMA Legal Solutions immediately filed a writ petition challenging the legality of the account freeze, citing severe procedural lapses by the lender. Concurrently, we issued strong legal notices to the recovery agency for criminal intimidation and interference with business operations.</p>
-    <p className="text-sm md:text-base leading-relaxed text-gray-700"><strong>The Result:</strong> Within 14 days, the account freeze was lifted by court order. The lender, facing a protracted and losing legal battle, agreed to a structured settlement of ₹95 Lakhs, payable over 12 months, with all penal interest and harassment charges entirely waived.</p>
-  </div>
+  
 </section>
 
 <section id="key-criteria" className="scroll-mt-32">
@@ -430,29 +372,7 @@ export default function Page() {
                 </section>
 
                 {/* Reviews Section */}
-                <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Testimonials</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((rev, index) => (
-                      <div key={index} className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm transition-shadow hover:shadow-md flex flex-col justify-between">
-                        <div>
-                          <div className="flex items-center mb-4">
-                            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-lg mr-3 shrink-0">
-                              {rev.author.name.charAt(0)}
-                            </div>
-                            <div>
-                              <h4 className="font-bold text-gray-900 leading-tight">{rev.author.name}</h4>
-                              <div className="flex text-yellow-400 text-sm mt-1">
-                                {"★".repeat(parseInt(rev.reviewRating.ratingValue))}{"☆".repeat(5 - parseInt(rev.reviewRating.ratingValue))}
-                              </div>
-                            </div>
-                          </div>
-                          <p className="text-gray-600 italic leading-relaxed text-sm md:text-base">"{rev.reviewBody}"</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="top-legal-firm" id="reviews" />
               </article>
             </div>
 

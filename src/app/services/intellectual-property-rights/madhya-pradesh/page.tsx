@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "IPR Services in Madhya Pradesh | AMA Legal",
@@ -96,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Gupta"
-      },
-      "reviewBody": "We run an auto-components unit in Pithampur. AMA Legal Solutions helped us patent our new manufacturing process efficiently. Their knowledge of industrial IP is top-notch."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Joshi"
-      },
-      "reviewBody": "For our startup in Indore, securing the trademark was crucial. The team handled the objection from the Mumbai registry without us having to travel even once."
-    }
-  ]
+  }
 };
 
 export default function MadhyaPradeshIPRPage() {
@@ -471,37 +446,7 @@ export default function MadhyaPradeshIPRPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We run an auto-components unit in Pithampur. AMA Legal Solutions helped us patent our new manufacturing process efficiently. Their knowledge of industrial IP is top-notch."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajesh Gupta</p>
-                          <p className="text-sm text-gray-500">MD, Gupta Auto Components</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "For our startup in Indore, securing the trademark was crucial. The team handled the objection from the Mumbai registry without us having to travel even once."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meera Joshi</p>
-                          <p className="text-sm text-gray-500">Founder, Indori Zayka</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights-madhya-pradesh" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

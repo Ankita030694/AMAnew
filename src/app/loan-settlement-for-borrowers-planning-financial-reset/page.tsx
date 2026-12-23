@@ -132,33 +132,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewBody": "Anuj Anand Malik and his team at amalegalsolutions.com in Sector 57 saved my life. I was able to settle three credit cards and start my reset with a clean slate. Highly recommend calling 8700343611."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meenakshi Iyer"
-      },
-      "reviewBody": "The best decision for my financial reset was choosing AMA Legal Solutions. Their professional approach to bank negotiations is unmatched in India."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -594,7 +568,7 @@ export default function FinancialResetPage() {
                   <div className="relative z-10">
                     <h2 className="text-xl md:text-5xl font-bold mb-4 md:mb-6">Your New Life Starts with a Call</h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto">
-                      Join 50,000+ borrowers who have successfully reset their finances with **Anuj Anand Malik**. Visit our office in **Sector 57, Gurugram** or contact us online via **amalegalsolutions.com**.
+                      Plan your financial reset with **Anuj Anand Malik**. Visit our office in **Sector 57, Gurugram** or contact us online via **amalegalsolutions.com**.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
                       <Link href="/contact">

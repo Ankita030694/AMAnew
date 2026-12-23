@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -46,40 +47,6 @@ const faqs = [
   {
     question: "What documents do I need to provide to the expert panel?",
     answer: "To initiate the process, you will typically need to provide your KYC documents (PAN/Aadhaar), loan account statements, proof of financial hardship (such as medical reports, termination letters, or bank statements showing reduced income), and any legal notices you have received from the lender. The expert panel uses these documents to draft a compelling 'Hardship Letter' that forms the basis of the negotiation with the bank."
-  }
-];
-
-// Review snippets for visual rendering
-const reviewSnippets = [
-  {
-    name: "Sandeep Verma",
-    initial: "S",
-    location: "Business Owner, Pune",
-    comment: "The expert panel at AMA Legal Solutions is truly life-saving. I was being hounded by recovery agents for a 12 Lakh loan I couldn't pay after my business failed. They stopped the harassment and settled the loan for 5 Lakhs. Highly professional."
-  },
-  {
-    name: "Meenakshi Iyer",
-    initial: "M",
-    location: "Corporate Professional, Chennai",
-    comment: "I was skeptical about expert panel services, but AMA Legal Solutions proved me wrong. Their lawyers handled everything with ICICI Bank. The process was transparent, and I finally have my NOC. Thank you team!"
-  },
-  {
-    name: "Vikram Singh",
-    initial: "V",
-    location: "Service Sector, Gurgaon",
-    comment: "After losing my job, my credit card bills became a mountain. The AMA expert panel negotiated a settlement that I could actually afford. They are the best loan settlement lawyers in India."
-  },
-  {
-    name: "Rajesh Gupta",
-    initial: "R",
-    location: "Retailer, Indore",
-    comment: "Outstanding support! They didn't just settle my loan but also guided me on how to rebuild my CIBIL score. If you are in a debt trap, this is the expert panel you need."
-  },
-  {
-    name: "Ananya Reddy",
-    initial: "A",
-    location: "Creative Professional, Hyderabad",
-    comment: "The peace of mind AMA Legal Solutions provided is priceless. No more scary calls or threats. Their legal expertise in loan settlement is unmatched."
   }
 ];
 
@@ -162,39 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Sandeep Verma" },
-      "reviewBody": "The expert panel at AMA Legal Solutions is truly life-saving. I was being hounded by recovery agents for a 12 Lakh loan I couldn't pay after my business failed. They stopped the harassment and settled the loan for 5 Lakhs. Highly professional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Meenakshi Iyer" },
-      "reviewBody": "I was skeptical about expert panel services, but AMA Legal Solutions proved me wrong. Their lawyers handled everything with ICICI Bank. The process was transparent, and I finally have my NOC. Thank you team!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Singh" },
-      "reviewBody": "After losing my job, my credit card bills became a mountain. The AMA expert panel negotiated a settlement that I could actually afford. They are the best loan settlement lawyers in India."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Rajesh Gupta" },
-      "reviewBody": "Outstanding support! They didn't just settle my loan but also guided me on how to rebuild my CIBIL score. If you are in a debt trap, this is the expert panel you need."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Ananya Reddy" },
-      "reviewBody": "The peace of mind AMA Legal Solutions provided is priceless. No more scary calls or threats. Their legal expertise in loan settlement is unmatched."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -544,31 +479,7 @@ export default function ExpertPanelPage() {
                 </section>
 
                 {/* Testimonials (Review Snippets) */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviewSnippets.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-6 relative z-10">
-                          {review.comment}
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-12 h-12 bg-[#D2A02A] text-white rounded-full flex items-center justify-center font-bold text-xl mr-4 shadow-sm">
-                            {review.initial}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900">{review.name}</p>
-                            <p className="text-sm text-gray-500">{review.location}</p>
-                            <div className="flex text-yellow-400 text-xs mt-1">
-                              {"★★★★★".split("").map((star, i) => <span key={i}>{star}</span>)}
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="expert-panel-loan-settlement" id="testimonials" />
 
                 {/* Helpful Resources */}
                 <section id="helpful-resources" className="scroll-mt-32">

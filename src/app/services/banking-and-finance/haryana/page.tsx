@@ -98,60 +98,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Siddharth Gupta",
-      },
-      reviewBody:
-        "Setting up a Fintech NBFC in Gurugram required complex structuring for FDI. AMA Legal Solutions handled the RBI compliance perfectly. Their knowledge of digital lending norms is top-notch.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Rakesh Dalal",
-      },
-      reviewBody:
-        "We faced recovery issues with our tractor loans in Hisar. Their team helped us file cases in DRT Chandigarh and we got possession of assets within months.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Mohit Sharma",
-      },
-      reviewBody:
-        "Our Nidhi Company in Rohtak was stuck with NDH-4 issues. They audited our books, fixed the compliance gaps, and got our status approved.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Joginder Singh",
-      },
-      reviewBody:
-        "They helped us obtain the Money Lenders License in Karnal. Professional service and clear guidance on interest rate caps.",
-    },
-  ],
 };
 
 export default function HaryanaBankingPage() {

@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in Goa | AMA Legal",
@@ -96,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anthony D."
-      },
-      "reviewBody": "I had a loan for my tourist taxi fleet. Due to the drop in foreign tourists, I couldn't pay. AMA Legal Solutions helped me restructure the loan and saved my vehicles from seizure."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh G."
-      },
-      "reviewBody": "The mining ban destroyed my transport business. I was worried about my house because of the Portuguese law. They explained my rights and helped me settle with the bank for a reasonable amount."
-    }
-  ]
+  }
 };
 
 export default function GoaLoanSettlementPage() {
@@ -485,37 +460,7 @@ export default function GoaLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Goa</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I had a loan for my tourist taxi fleet. Due to the drop in foreign tourists, I couldn't pay. AMA Legal Solutions helped me restructure the loan and saved my vehicles from seizure."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anthony D.</p>
-                          <p className="text-sm text-gray-500">Calangute</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "The mining ban destroyed my transport business. I was worried about my house because of the Portuguese law. They explained my rights and helped me settle with the bank for a reasonable amount."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Suresh G.</p>
-                          <p className="text-sm text-gray-500">Vasco</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-goa" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

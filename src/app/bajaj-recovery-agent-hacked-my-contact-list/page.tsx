@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -539,25 +540,7 @@ export default function BajajContactHackingGuide() {
               </ul>
             </section>
 
-            <section id="reviews" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Success Stories: Victims Who Fought Back</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Agents called my father and told him I was in jail for a loan default. I was devastated. AMA Legal Solutions sent a notice and filed a cyber complaint. The calls stopped in 24 hours and the bank offered a 60% waiver to settle."
-                  </p>
-                  <p className="font-bold text-sm">Vikas R., Pune</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "They were calling my office HR every hour. I was about to lose my job. AMA's legal team stepped in and the bank issued a formal apology after an RBI Ombudsman complaint. Highly recommend them."
-                  </p>
-                  <p className="font-bold text-sm">Priyanka S., Bangalore</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="bajaj-recovery-agent-hacked-my-contact-list" id="reviews" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

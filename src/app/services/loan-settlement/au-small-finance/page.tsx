@@ -8,6 +8,7 @@ import FaqSection from "./FaqSection";
 import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaChartLine, FaCar, FaStore } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -114,21 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewBody": "I had a car loan with AU Bank and lost my business. They were threatening to seize my car. AMA Legal Solutions intervened and settled the loan. I am very grateful."
-    }
-  ]
+  }
 };
 
 export default function AuSmallFinanceLoanSettlementPage() {
@@ -543,41 +530,7 @@ export default function AuSmallFinanceLoanSettlementPage() {
           </div>
 
           {/* Testimonials Section */}
-          <div id="testimonials" className="container mx-auto px-4 py-20 max-w-6xl scroll-mt-32">
-            <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Success Stories</h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-purple-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "I had a commercial vehicle loan with AU Bank. Due to lack of business, I couldn't pay. They were about to seize my truck. AMA Legal Solutions helped me settle the loan and save my livelihood."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-[#6A1B9A] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                    R
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Ramesh Singh</p>
-                    <p className="text-sm text-gray-500">Transporter, Delhi</p>
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-purple-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "My personal loan EMI was bouncing, and the harassment was unbearable. AMA Legal Solutions took over the communication and settled the loan for 40% less."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-[#FFD700] rounded-full flex items-center justify-center text-[#4A148C] font-bold text-xl mr-4">
-                    P
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Priya Sharma</p>
-                    <p className="text-sm text-gray-500">Teacher, Jaipur</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <GoogleReviews topic="debt" seed="services-loan-settlement-au-small-finance" id="testimonials" />
 
           <SettlementLetterGuide bank="AU Small Finance Bank" domains={["aubank.in"]} />
 

@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Footer from "@/newcomp/Footer";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -128,45 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Varma"
-      },
-      "reviewBody": "AMA Legal Solutions guided me through the entire process. Their guide was helpful, and their service was even better. My dispute was settled within 10 days of sending the notice."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priyanka S."
-      },
-      "reviewBody": "I was confused about the procedure for a government notice. This guide and the firm's advocates helped me understand every step. Very professional team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sanjay Kapoor"
-      },
-      "reviewBody": "Comprehensive and clear. AMA's legal notice drafting service is top-notch. They handled my commercial recovery case with great expertise."
-    }
-  ]
+  }
 };
 
 // Organization Schema (General)
@@ -309,7 +272,7 @@ export default function HowToSendNoticePage() {
               <TableOfContents sections={tocSections} orientation="vertical" />
               <div className="mt-8 p-5 bg-[#eef2ff] rounded-3xl border border-blue-100 shadow-sm">
                 <p className="text-xs font-black text-blue-600 uppercase tracking-[0.1em] mb-3">Expertise</p>
-                <p className="text-sm font-bold text-gray-900 mb-4 leading-tight">25+ Years of Legal Excellence in India</p>
+                <p className="text-sm font-bold text-gray-900 mb-4 leading-tight">Rated 4.6 on Google</p>
                 <div className="space-y-2">
                     <div className="flex items-center gap-2">
                         <span className="text-green-500 text-xs">●</span>
@@ -317,7 +280,7 @@ export default function HowToSendNoticePage() {
                     </div>
                     <div className="flex items-center gap-2">
                         <span className="text-green-500 text-xs">●</span>
-                        <span className="text-[10px] font-medium text-gray-600 uppercase">10,000+ Notices Sent</span>
+                        <span className="text-[10px] font-medium text-gray-600 uppercase">166 Google Reviews</span>
                     </div>
                 </div>
               </div>
@@ -593,7 +556,7 @@ export default function HowToSendNoticePage() {
                 <section className="bg-gradient-to-br from-gray-50 to-blue-50 p-8 md:p-16 rounded-[60px] border border-blue-100 shadow-inner">
                     <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-8 text-center italic">Why Thousands Choose AMA Legal Solutions</h2>
                     <p className="text-center text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
-                        When you choose AMA, you are not just getting a document. You are getting the combined strategic intelligence of India's leading advocates. We ensure your notice is a masterpiece of legal drafting that maximizes your chances of a quick, favorable resolution.
+                        When you choose AMA, you are not just getting a document. You are getting the combined strategic intelligence of our advocates. We ensure your notice is a masterpiece of legal drafting that maximizes your chances of a quick, favorable resolution.
                     </p>
                     <div className="grid md:grid-cols-3 gap-10 mb-16">
                         <div className="bg-white p-8 rounded-[40px] shadow-sm text-center">
@@ -614,50 +577,7 @@ export default function HowToSendNoticePage() {
                     </div>
 
                     {/* Testimonials */}
-                    <div className="mt-16">
-                        <h2 className="text-2xl md:text-3xl font-black text-gray-900 mb-8 text-center uppercase tracking-tighter italic">Client Success Stories</h2>
-                        <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
-                          <div className="bg-[#1a202c] p-6 rounded-[30px] text-white relative overflow-hidden group">
-                            <div className="text-3xl text-[#D2A02A] mb-4 opacity-30 text-left">❝</div>
-                            <p className="text-xs italic mb-6 relative z-10 text-left leading-relaxed">
-                              "AMA Legal Solutions guided me through the entire process. Their guide was helpful, and their service was even better. My dispute was settled within 10 days of sending the notice."
-                            </p>
-                            <div className="flex items-center">
-                              <div className="w-10 h-10 bg-[#D2A02A] rounded-xl flex items-center justify-center text-gray-900 font-bold mr-3 text-left font-sans text-xs">A</div>
-                              <div className="text-left">
-                                <p className="font-bold text-white text-xs whitespace-nowrap">Amit Varma</p>
-                                <p className="text-[8px] text-[#D2A02A]">Business Professional</p>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="bg-white p-6 rounded-[30px] border-2 border-gray-900 relative overflow-hidden group text-left">
-                            <div className="text-3xl text-gray-900 mb-4 opacity-10 text-left">❝</div>
-                            <p className="text-xs italic mb-6 relative z-10 text-gray-800 text-left leading-relaxed">
-                              "I was confused about the procedure for a government notice. This guide and the firm's advocates helped me understand every step. Very professional team."
-                            </p>
-                            <div className="flex items-center">
-                              <div className="w-10 h-10 bg-gray-900 rounded-xl flex items-center justify-center text-white font-bold mr-3 text-left font-sans text-xs">P</div>
-                              <div className="text-left">
-                                <p className="font-bold text-gray-900 text-xs whitespace-nowrap">Priyanka S.</p>
-                                <p className="text-[8px] text-gray-500 uppercase">Independent Artist</p>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="bg-gray-50 p-6 rounded-[30px] border border-gray-200 relative overflow-hidden group">
-                            <div className="text-3xl text-[#D2A02A] mb-4 opacity-30 text-left">❝</div>
-                            <p className="text-xs italic mb-6 relative z-10 text-gray-700 text-left leading-relaxed">
-                              "Comprehensive and clear. AMA's legal notice drafting service is top-notch. They handled my commercial recovery case with great expertise."
-                            </p>
-                            <div className="flex items-center">
-                              <div className="w-10 h-10 bg-[#1a202c] rounded-xl flex items-center justify-center text-white font-bold mr-3 text-left font-sans text-xs">S</div>
-                              <div className="text-left">
-                                <p className="font-bold text-gray-900 text-xs whitespace-nowrap">Sanjay Kapoor</p>
-                                <p className="text-[8px] text-gray-500 uppercase tracking-tighter">Entrepreneur</p>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                    </div>
+                    <GoogleReviews topic="legal" seed="how-can-i-send-legal-notice" />
                 </section>
 
                 {/* FAQs */}
@@ -748,22 +668,22 @@ export default function HowToSendNoticePage() {
                   <div className="space-y-8">
                     <div className="flex justify-between items-end border-b border-gray-50 pb-4">
                         <div>
-                            <span className="block text-3xl font-black text-gray-900 tracking-tighter">98.5%</span>
-                            <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Delivery Success</span>
+                            <span className="block text-3xl font-black text-gray-900 tracking-tighter">166</span>
+                            <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Google Reviews</span>
                         </div>
                         <div className="w-12 h-1 bg-green-500 mb-2 rounded-full"></div>
                     </div>
                     <div className="flex justify-between items-end border-b border-gray-50 pb-4">
                         <div>
-                            <span className="block text-3xl font-black text-gray-900 tracking-tighter">6.4K+</span>
-                            <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Satisfied Clients</span>
+                            <span className="block text-3xl font-black text-gray-900 tracking-tighter">7 Days</span>
+                            <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Open Every Week</span>
                         </div>
                         <div className="w-16 h-1 bg-[#D2A02A] mb-2 rounded-full"></div>
                     </div>
                     <div className="flex justify-between items-end">
                         <div>
                             <span className="block text-3xl font-black text-gray-900 tracking-tighter">4.6/5</span>
-                            <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">User Rating</span>
+                            <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Google Rating</span>
                         </div>
                         <div className="flex gap-1 mb-2">
                             {[1,2,3,4,5].map(i => <span key={i} className="text-[#D2A02A] text-xs">★</span>)}

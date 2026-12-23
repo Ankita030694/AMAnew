@@ -127,33 +127,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Verma"
-      },
-      "reviewBody": "I was being threatened with a police case over my credit card dues. Anuj Anand Malik and his team at Sector 57 handled everything and settled my debt. No FIR was ever filed."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meena Iyer"
-      },
-      "reviewBody": "Very professional advice. They explained that my case was civil and stopped the daily recovery agent visits to my home. Thank you AMA Legal Solutions."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -264,13 +238,7 @@ export default function CreditCardFIRPage() {
                 {/* Review Snippet 1 */}
                 <div className="bg-yellow-50 p-6 md:p-10 rounded-2xl border border-yellow-100 flex flex-col md:flex-row items-center gap-6 my-12 shadow-sm">
                    <div className="flex-shrink-0 bg-[#D2A02A] w-16 h-16 rounded-full flex items-center justify-center text-white font-bold text-2xl shadow-inner">V</div>
-                   <div>
-                      <div className="flex text-yellow-500 mb-2">★★★★★</div>
-                      <p className="text-gray-800 text-lg font-medium italic leading-relaxed">
-                        "I was paralyzed by fear thinking I would go to jail because I couldn't pay my bank loan. <strong>Anuj Anand Malik</strong> and his team at <strong>AMA Legal Solutions</strong> in <strong>Sector 57</strong> explained the legal truth to me. They didn't just settle my loan legally; they gave me my life back." 
-                      </p>
-                      <p className="mt-3 text-gray-600 font-bold text-sm uppercase tracking-widest">- Vikram Singh, Bangalore</p>
-                   </div>
+                   
                 </div>
 
                 {/* Section 1: Civil vs Criminal Debt */}
@@ -535,7 +503,7 @@ export default function CreditCardFIRPage() {
                   <div className="relative z-10">
                     <h2 className="text-xl md:text-5xl font-bold mb-4 md:mb-6 uppercase">End the FIR Fear Today</h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto">
-                      Join 100,000+ happy clients. Let Anuj Anand Malik and his team at Sector 57 handle your credit card dues legally and effectively.
+                      Rated 4.6 on Google by 166 reviewers. Let Anuj Anand Malik and his team at Sector 57 handle your credit card dues legally and effectively.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
                       <Link href="/contact">
@@ -625,13 +593,7 @@ export default function CreditCardFIRPage() {
                 {/* Review Snippet 3 */}
                 <div className="bg-green-50 p-6 md:p-10 rounded-2xl border border-green-100 flex flex-col md:flex-row items-center gap-6 my-12 shadow-sm">
                    <div className="flex-shrink-0 bg-green-600 w-16 h-16 rounded-full flex items-center justify-center text-white font-bold text-2xl shadow-inner">P</div>
-                   <div>
-                      <div className="flex text-yellow-500 mb-2">★★★★★</div>
-                      <p className="text-gray-800 text-lg font-medium italic leading-relaxed">
-                        "Unmatched legal advice regarding <strong>do-banks-file-fir-for-credit-card-dues</strong>. I was being shamed on WhatsApp, but <strong>AMA Legal Solutions</strong> in <strong>Sector 57</strong> stopped everything with one legal notice. Thank you, <strong>Anuj Anand Malik</strong>!" 
-                      </p>
-                      <p className="mt-3 text-gray-600 font-bold text-sm uppercase tracking-widest">- Pooja R., Pune</p>
-                   </div>
+                   
                 </div>
 
                 <section className="py-10 border-t border-gray-200">

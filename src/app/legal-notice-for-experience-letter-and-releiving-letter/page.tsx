@@ -18,6 +18,7 @@ import {
   FaBriefcase,
   FaAward
 } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -41,51 +42,6 @@ const sections = [
   { id: "review-snippets", title: "Review Snippets" },
   { id: "faqs", title: "Frequently Asked Questions" },
   { id: "conclusion", title: "Conclusion" },
-];
-
-const reviews = [
-  {
-    name: "Arjun P.",
-    location: "Mumbai, Maharashtra",
-    rating: 5,
-    text: "My previous company was withholding my relieving letter for 4 months citing a fake bond. AMA Legal Solutions sent a notice and I got my letter in 10 days.",
-    date: "March 2026"
-  },
-  {
-    name: "Megha S.",
-    location: "Bengaluru, Karnataka",
-    rating: 5,
-    text: "The HR was not responding to my emails. After the legal notice from AMA, they called me themselves to settle the FnF and provide the experience certificate.",
-    date: "April 2026"
-  },
-  {
-    name: "Rohan D.",
-    location: "New Delhi",
-    rating: 5,
-    text: "Excellent service. They handled the entire communication with the corporate legal team. I didn't have to talk to my toxic boss again.",
-    date: "February 2026"
-  },
-  {
-    name: "Priya V.",
-    location: "Chennai, Tamil Nadu",
-    rating: 5,
-    text: "I was losing a job offer due to missing documents. AMA acted so fast and saved my career. Highly recommended for employment issues.",
-    date: "January 2026"
-  },
-  {
-    name: "Suresh K.",
-    location: "Hyderabad, Telangana",
-    rating: 5,
-    text: "Fast and effective. I got my experience letter and my pending bonus within 15 days of the legal notice. Very professional lawyers.",
-    date: "April 2026"
-  },
-  {
-    name: "Anjali M.",
-    location: "Pune, Maharashtra",
-    rating: 5,
-    text: "They understood the urgency of my BGV deadline and acted immediately. The legal notice was very detailed and professional.",
-    date: "March 2026"
-  }
 ];
 
 const relatedPages = [
@@ -219,33 +175,7 @@ export default function ExperienceLetterNotice() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Employment Document Legal Assistance",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Arjun P." },
-        "reviewBody": "My previous company was withholding my relieving letter for 4 months citing a fake bond. AMA Legal Solutions sent a notice and I got my letter in 10 days.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Megha S." },
-        "reviewBody": "The HR was not responding to my emails. After the legal notice from AMA, they called me themselves to settle the FnF and provide the experience certificate.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rohan D." },
-        "reviewBody": "Excellent service. They handled the entire communication with the corporate legal team. I didn't have to talk to my toxic boss again.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya V." },
-        "reviewBody": "I was losing a job offer due to missing documents. AMA acted so fast and saved my career. Highly recommended for employment issues.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -540,29 +470,7 @@ export default function ExperienceLetterNotice() {
               </div>
             </section>
 
-            <section id="review-snippets" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-6">Verified Review Snippets</h2>
-              <p className="text-lg text-[#30261C]/60 mb-10 italic">Real stories from professionals we have helped in reclaiming their hard-earned service records.</p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                {reviews.map((review, idx) => (
-                  <div key={idx} className="bg-white p-8 rounded-[32px] border border-gray-100 shadow-sm relative group hover:shadow-md transition-all duration-300">
-                    <div className="flex gap-1 mb-4">
-                      {[...Array(review.rating)].map((_, i) => (
-                        <span key={i} className="text-[#D29E0D] text-lg">★</span>
-                      ))}
-                    </div>
-                    <p className="text-[#30261C]/80 italic mb-6 leading-relaxed">"{review.text}"</p>
-                    <div className="flex justify-between items-center mt-auto border-t pt-4">
-                      <div>
-                        <h6 className="font-bold text-[#30261C]">{review.name}</h6>
-                        <p className="text-xs text-[#30261C]/50 uppercase tracking-widest">{review.location}</p>
-                      </div>
-                      <span className="text-xs text-[#D29E0D] font-medium">{review.date}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="legal-notice-for-experience-letter-and-releiving-letter" id="review-snippets" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10 text-center">Frequently Asked Questions</h2>

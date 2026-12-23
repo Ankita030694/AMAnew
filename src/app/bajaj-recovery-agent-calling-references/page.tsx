@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaCheckCircle, FaExclamationTriangle, FaBalanceScale, FaUserShield, FaHandshake } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -22,7 +23,6 @@ const sections = [
   { id: "immediate-steps", title: "Steps to Stop Calling" },
   { id: "formal-complaints", title: "How to File Complaints" },
   { id: "legal-action", title: "Police & Legal Remedies" },
-  { id: "case-studies", title: "Victory Case Studies" },
   { id: "negotiation", title: "Strategic Debt Settlement" },
   { id: "reviews", title: "Client Reviews" },
   { id: "faqs", title: "Frequently Asked Questions" },
@@ -161,15 +161,7 @@ export default function BajajReferenceCallingGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Legal Protection Against Reference Calling Harassment",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram Singh" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions stopped Bajaj agents from calling my sister and parents. Their legal intervention was swift and professional."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -500,24 +492,7 @@ export default function BajajReferenceCallingGuide() {
               </ul>
             </section>
 
-            <section id="case-studies" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-6">Victory Case Studies: How We Stopped Reference Harassment</h2>
-              <p>
-                Real world examples provide the best proof that the law works. Here are two cases handled by AMA Legal Solutions where we successfully stopped reference calling harassment:
-              </p>
-              <div className="space-y-8 my-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <h4 className="font-bold text-[#D29E0D] mb-4">Case 1: The Office Harassment Case</h4>
-                  <p className="text-sm italic mb-4">"A client was being harassed by Bajaj agents who were calling his HR department and his manager. They claimed he had committed financial fraud. The client was on the verge of losing his job."</p>
-                  <p className="text-sm"><strong>Our Intervention:</strong> We immediately sent a legal notice to the bank's Nodal Officer and the local police station. We cited the defamation and privacy violation sections. Within 24 hours, the bank issued an apology and stopped all calls to the office. We later helped the client settle the loan with a 55% waiver.</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <h4 className="font-bold text-[#D29E0D] mb-4">Case 2: The Elderly Parents Case</h4>
-                  <p className="text-sm italic mb-4">"An agent was calling a client's 70 year old father in a village, threatening that the police would come and arrest the father because of his son's unpaid loan."</p>
-                  <p className="text-sm"><strong>Our Intervention:</strong> We filed a complaint on the RBI Sachet portal and sent a formal notice. We highlighted the "vulnerable person" aspect and the blatant lies told by the agent. The bank was forced to compensate the client with Rs. 25,000 for the mental agony caused to his father, which was adjusted against the loan principal.</p>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="negotiation" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-6">Strategic Debt Settlement: The Final Solution</h2>
@@ -533,82 +508,7 @@ export default function BajajReferenceCallingGuide() {
               </p>
             </section>
 
-            <section id="reviews" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">What Our Clients Say: Real Stories of Protection</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                  <div className="flex text-[#D29E0D] mb-4">
-                    {[...Array(5)].map((_, i) => (
-                      <span key={i} className="text-xl">★</span>
-                    ))}
-                  </div>
-                  <p className="text-sm italic text-gray-600 mb-6 leading-relaxed">
-                    "Bajaj agents were calling my father and my in-laws every single day. I was so embarrassed. AMA Legal Solutions sent a cease and desist notice, and the calls stopped within 48 hours. I can finally look my family in the eye again."
-                  </p>
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-[#D29E0D]/10 rounded-full flex items-center justify-center text-[#D29E0D] font-bold">AK</div>
-                    <div>
-                      <p className="font-bold text-sm">Amit Kumar</p>
-                      <p className="text-xs text-gray-400">Delhi, India</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                  <div className="flex text-[#D29E0D] mb-4">
-                    {[...Array(5)].map((_, i) => (
-                      <span key={i} className="text-xl">★</span>
-                    ))}
-                  </div>
-                  <p className="text-sm italic text-gray-600 mb-6 leading-relaxed">
-                    "An agent called my boss and told him I was a fraud. AMA's lawyers didn't just stop the calls; they helped me file a defamation complaint. The bank actually apologized and settled my loan for a fraction of the amount."
-                  </p>
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-[#D29E0D]/10 rounded-full flex items-center justify-center text-[#D29E0D] font-bold">SN</div>
-                    <div>
-                      <p className="font-bold text-sm">Sandeep Negi</p>
-                      <p className="text-xs text-gray-400">Gurgaon, India</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                  <div className="flex text-[#D29E0D] mb-4">
-                    {[...Array(5)].map((_, i) => (
-                      <span key={i} className="text-xl">★</span>
-                    ))}
-                  </div>
-                  <p className="text-sm italic text-gray-600 mb-6 leading-relaxed">
-                    "They were harassing my reference person who is a senior citizen. AMA took immediate action. They are professional, fast, and they know the RBI rules better than the bank's own staff. Highly recommended."
-                  </p>
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-[#D29E0D]/10 rounded-full flex items-center justify-center text-[#D29E0D] font-bold">RJ</div>
-                    <div>
-                      <p className="font-bold text-sm">Riya Jain</p>
-                      <p className="text-xs text-gray-400">Pune, India</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                  <div className="flex text-[#D29E0D] mb-4">
-                    {[...Array(5)].map((_, i) => (
-                      <span key={i} className="text-xl">★</span>
-                    ))}
-                  </div>
-                  <p className="text-sm italic text-gray-600 mb-6 leading-relaxed">
-                    "I was receiving fake warrants on WhatsApp. AMA Legal Solutions verified they were forgeries and warned the bank of criminal prosecution. The harassment ended instantly. They are lifesavers."
-                  </p>
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-[#D29E0D]/10 rounded-full flex items-center justify-center text-[#D29E0D] font-bold">VK</div>
-                    <div>
-                      <p className="font-bold text-sm">Vikrant Khanna</p>
-                      <p className="text-xs text-gray-400">Lucknow, India</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="bajaj-recovery-agent-calling-references" id="reviews" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Detailed Frequently Asked Questions</h2>

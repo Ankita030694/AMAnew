@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -87,19 +88,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Rajesh Khanna" },
-      "reviewBody": "AMA Legal Solutions saved my manufacturing business. We were hit with a SARFAESI notice for a 5 Crore loan. AMA's team stayed the auction and negotiated a settlement at 60% of the dues. Their legal expertise is unmatched."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Sita Ramalingam" },
-      "reviewBody": "I was overwhelmed by unsecured business loan harassment. AMA Legal Solutions not only stopped the calls but got me a 45% waiver on my total outstanding. Transparent, professional, and highly effective."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -589,35 +578,7 @@ export default function BusinessLoanSettlementPage() {
                 </section>
 
                 {/* Successful Cases */}
-                <section id="successful-cases" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8 text-center uppercase tracking-tighter">Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-                    <div className="bg-white p-6 md:p-8 rounded-xl border border-gray-100 shadow-sm relative italic">
-                        <p className="text-gray-700 text-sm md:text-base mb-6 leading-relaxed">
-                            "When our export business in Chennai hit a wall due to global shipping crises, we were staring at a 3 Crore NPA. AMA Legal Solutions interceded, filed the necessary DRT objections, and eventually secured an OTS at 55%. They didn't just save our money; they saved our legacy."
-                        </p>
-                        <div className="flex items-center gap-4 not-italic">
-                            <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600">GK</div>
-                            <div>
-                                <p className="font-bold text-gray-900 text-sm">Gopal Krishnan</p>
-                                <p className="text-xs text-gray-500">Managing Director, GK Textiles</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="bg-white p-6 md:p-8 rounded-xl border border-gray-100 shadow-sm relative italic">
-                        <p className="text-gray-700 text-sm md:text-base mb-6 leading-relaxed">
-                            "Running a retail chain in Noida, the pandemic debt was killing us. AMA Legal Solutions provided an incredible legal shield. They stopped the threatening calls from NBFCs and negotiated a consolidated settlement for all four of our business loans."
-                        </p>
-                        <div className="flex items-center gap-4 not-italic">
-                            <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600">AM</div>
-                            <div>
-                                <p className="font-bold text-gray-900 text-sm">Anjali Mehta</p>
-                                <p className="text-xs text-gray-500">Founder, Mehta Retail Group</p>
-                            </div>
-                        </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="business-loan-settlement" id="successful-cases" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 pb-12">

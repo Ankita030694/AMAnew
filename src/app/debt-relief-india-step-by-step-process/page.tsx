@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -106,28 +107,8 @@ const reviewSchema = {
     "@type": "LegalService",
     "name": "Debt Relief India Services"
   },
-  "ratingValue": "4.9",
-  "reviewCount": "3",
-  "review": [
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Rajesh Kumar"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "5"},
-      "reviewBody": "AMA Legal Solutions guided me perfectly through the complex legal framework and helped me resolve my massive personal loan without facing continuous harassment."
-    },
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Meena Sharma"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "5"},
-      "reviewBody": "The step by step process provided was incredibly effective. I finally received my NOC after managing my severe credit card debt legally and safely."
-    },
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Amit Patel"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "5"},
-      "reviewBody": "Thanks to their expert legal guidance, I avoided fake settlement scams and successfully managed my unsecured debt crisis with dignity and peace of mind."
-    }
-  ]
+  "ratingValue": "4.6",
+  "reviewCount": "166"
 };
 
 export const metadata = {
@@ -396,22 +377,7 @@ export default function DebtReliefIndiaPage() {
               </section>
 
               {/* Reviews Section */}
-              <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-                <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Client Success Stories</h3>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  {reviewSchema.review.map((rev, index) => (
-                    <div key={index} className="bg-white border border-gray-100 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                      <div className="flex items-center justify-between mb-4">
-                        <span className="font-semibold text-gray-900">{rev.author.name}</span>
-                        <div className="text-[#D2A02A] text-lg">
-                          {"★".repeat(parseInt(rev.reviewRating.ratingValue))}{"☆".repeat(5 - parseInt(rev.reviewRating.ratingValue))}
-                        </div>
-                      </div>
-                      <p className="text-gray-600 italic leading-relaxed text-sm md:text-base">"{rev.reviewBody}"</p>
-                    </div>
-                  ))}
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="debt-relief-india-step-by-step-process" id="reviews" />
             </article>
 
             <aside className="hidden lg:block sticky top-24">

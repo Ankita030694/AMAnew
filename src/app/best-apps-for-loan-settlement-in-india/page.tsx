@@ -6,6 +6,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { Metadata } from "next";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   title: "Best Apps for Loan Settlement in India | AMA Connect",
@@ -61,39 +62,6 @@ const faqs = [
   {
     question: "Do I need a lawyer if I use a loan settlement app?",
     answer: "Yes. Basic applications only offer tracking and savings tools, leaving you exposed to legal issues like summons under Section 138 of the NI Act. AMA Connect solves this by connecting you directly with qualified advocates from AMA Legal Solutions."
-  }
-];
-
-const reviewSnippets = [
-  {
-    name: "Vinod Marskole",
-    initial: "V",
-    location: "Madhya Pradesh",
-    comment: "I’m truly impressed with AMA legal solutions, services. They made the loan settlement process so smooth and stress-free. The team is professional, transparent, and genuinely cares about solving customer issues. Highly recommended!"
-  },
-  {
-    name: "Samrat Basu",
-    initial: "S",
-    location: "West Bengal",
-    comment: "Recommending Anuj in itself is not enough. From the very first meeting he had been patient, attentive and genuinely committed to helping me understand everystep of the legal process in regards to settlement. He stood like a rock beside me."
-  },
-  {
-    name: "Surendra Rao",
-    initial: "S",
-    location: "Andhra Pradesh",
-    comment: "I can’t thank enough to the team of AMA legal solutions, because of them, my life became easy, and I didn’t have to deal with the harassment calls and certainly helped me to close my loans with a complete legal support and guidance."
-  },
-  {
-    name: "Santharaman Rajarajeswari",
-    initial: "S",
-    location: "Tamil Nadu",
-    comment: "I sincerely appreciate the support and guidance provided by the expert panel in resolving my credit card settlement process. Their approach was highly professional, transparent, and customer-focused. Every step was explained clearly."
-  },
-  {
-    name: "Rehan khan",
-    initial: "R",
-    location: "Delhi",
-    comment: "AMA legal have amazing team. Every member gives their 100% to resolve the issue. I would highly recommend their service and it’s worth every penny. I personally dealt with their associate adv. Latika. Her great research skills and legal knowledge made be feel at ease."
   }
 ];
 
@@ -157,7 +125,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "AMA Connect Loan Settlement App",
   "image": "https://www.amalegalsolutions.com/services/3.png",
-  "description": "India's premier application for professional debt resolution and loan settlement services.",
+  "description": "An application for professional debt resolution and loan settlement services.",
   "brand": {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
@@ -166,13 +134,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviewSnippets.map(r => ({
-    "@type": "Review",
-    "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-    "author": { "@type": "Person", "name": r.name },
-    "reviewBody": r.comment
-  }))
+  }
 };
 
 export default function BestAppsForLoanSettlementIndiaPage() {
@@ -391,27 +353,7 @@ export default function BestAppsForLoanSettlementIndiaPage() {
                 </section>
 
                 {/* Client Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8 border-b pb-4">Real Stories of Debt Relief: Client Testimonials</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviewSnippets.map((r, i) => (
-                      <div key={i} className="bg-gray-50 p-6 rounded-2xl relative border border-gray-100 flex flex-col justify-between hover:shadow-md transition-shadow">
-                        <p className="text-gray-700 italic text-sm md:text-base mb-6 leading-relaxed">
-                          \"{r.comment}\"
-                        </p>
-                        <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded-full bg-[#D2A02A]/20 text-[#D2A02A] font-bold flex items-center justify-center text-lg">
-                            {r.initial}
-                          </div>
-                          <div>
-                            <h5 className="font-bold text-gray-900 text-sm">{r.name}</h5>
-                            <span className="text-xs text-gray-500">{r.location}</span>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="best-apps-for-loan-settlement-in-india" id="testimonials" />
 
                 {/* Comparison Table */}
                 <section id="comparison" className="scroll-mt-32">

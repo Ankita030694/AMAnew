@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // JSON-LD Schemas
 const breadcrumbSchema = {
@@ -115,48 +116,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Menon"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was receiving 50 calls a day from a major private bank. AMA Legal Solutions stepped in, sent a legal notice, and the calls stopped entirely within 48 hours. Absolute lifesavers."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priyanka Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The agents were calling my office and ruining my reputation. The lawyers here helped me file an RBI Ombudsman complaint and negotiate a proper settlement. Highly recommended for anyone facing extreme pressure."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Professional and fast. They understand exactly how these outsourced call centers operate and have the perfect legal counter strategy. Great value and immense peace of mind."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -429,24 +389,7 @@ export default function WhichBanksSendMostCallsPage() {
                 </div>
               </div>
 
-              <div className="mt-12 bg-white p-6 md:p-8 rounded-xl border border-gray-100 shadow-sm">
-                <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Client Reviews</h3>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  {reviewSchema.review.map((review, index) => (
-                    <div key={index} className="bg-gray-50 p-5 rounded-lg border border-gray-100 flex flex-col h-full">
-                      <div className="flex text-[#D2A02A] mb-3">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className={`w-4 h-4 ${i < parseInt(review.reviewRating.ratingValue) ? 'fill-current' : 'text-gray-300'}`} viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <p className="text-gray-700 italic flex-grow text-sm mb-4">"{review.reviewBody}"</p>
-                      <p className="font-bold text-gray-900 text-sm">, {review.author.name}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
+              <GoogleReviews topic="debt" seed="which-banks-send-the-most-recovery-calls" />
 
             </article>
 

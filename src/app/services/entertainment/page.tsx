@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -45,28 +46,6 @@ const faqs = [
   {
     question: "What is the cost of hiring an entertainment lawyer in India?",
     answer: "The cost varies based on the complexity of the matter and the scope of services required. We offer flexible billing structures, including hourly rates, flat fees for specific services (like contract drafting), and retainer agreements for ongoing support. We believe in transparency and will provide a clear fee structure during our initial consultation, ensuring you receive high quality legal services that fit your budget."
-  }
-];
-
-// Reviews data
-const reviews = [
-  {
-    name: "Rajesh K.",
-    role: "Film Producer",
-    content: "AMA Legal Solutions saved our production from a potential copyright disaster. Their deep knowledge of entertainment law and quick action were invaluable. Highly recommended for any serious filmmaker.",
-    rating: 5
-  },
-  {
-    name: "Priya S.",
-    role: "Independent Artist",
-    content: "Navigating the music industry is tough, but having AMA by my side made it easier. They explained every clause in my recording contract and fought for better terms. I feel truly protected.",
-    rating: 5
-  },
-  {
-    name: "Digital Wave Media",
-    role: "OTT Platform",
-    content: "We rely on AMA Legal Solutions for all our content licensing and compliance needs. Their team is responsive, professional, and understands the nuances of the digital media landscape in India.",
-    rating: 5
   }
 ];
 
@@ -466,26 +445,7 @@ export default function EntertainmentLawPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviews.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">
-                          "{review.content}"
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">{review.name.charAt(0)}</div>
-                          <div>
-                            <p className="font-bold text-gray-900">{review.name}</p>
-                            <p className="text-sm text-gray-500">{review.role}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-entertainment" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -510,7 +470,7 @@ export default function EntertainmentLawPage() {
                   <div className="relative z-10">
                     <h2 className="text-xl md:text-5xl font-bold mb-4 md:mb-6">Ready to Protect Your Creative Legacy?</h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto">
-                      Don't let legal hurdles stifle your creativity. Partner with India's leading entertainment lawyers and secure your future in the spotlight.
+                      Don't let legal hurdles stifle your creativity. Partner with our entertainment lawyers and secure your future in the spotlight.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
                       <Link href="/contact">

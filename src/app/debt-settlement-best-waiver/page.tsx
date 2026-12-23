@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Best Debt Settlement Waiver in India | Advocate-Led OTS & RBI Concession Advisory',
     description:
-      'Struggling with unmanageable debt in India? Senior advocate representation to audit loan ledgers, eliminate unlawful penal compounding, negotiate maximum RBI-approved debt settlement waivers, and obtain authentic bank No Dues Certificates.',
+      'Struggling with unmanageable debt in India? Senior advocate representation to audit loan ledgers, eliminate unlawful penal compounding, negotiate debt settlement waivers within RBI rules, and obtain authentic bank No Dues Certificates.',
     url: 'https://www.amalegalsolutions.com/debt-settlement-best-waiver',
     type: 'article',
     siteName: 'AMA Legal Solutions',

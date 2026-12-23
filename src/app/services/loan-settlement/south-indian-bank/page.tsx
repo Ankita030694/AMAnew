@@ -7,6 +7,7 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaHandHoldingUsd, FaShieldAlt, FaPhoneAlt, FaBalanceScale, FaExclamationTriangle, FaUserTie, FaRegCheckCircle, FaBook, FaLandmark, FaMoneyBillWave, FaGavel, FaGem, FaBriefcase } from "react-icons/fa";
 import { MdRealEstateAgent, MdMoneyOff } from "react-icons/md";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -113,21 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Mathew Thomas"
-      },
-      "reviewBody": "My gold loan was in default and they were about to auction my family jewelry. AMA Legal Solutions intervened and helped me settle the loan and release my gold. Forever grateful."
-    }
-  ]
+  }
 };
 
 export default function SouthIndianBankLoanSettlementPage() {
@@ -562,45 +549,7 @@ export default function SouthIndianBankLoanSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Real Client Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#D32F2F]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#D32F2F] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Gold Loan Case</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-2">Saved Family Gold from Auction</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I had pledged 150g of gold with SIB for my business. I defaulted, and they sent an auction notice. I was devastated. AMA Legal Solutions intervened just 3 days before the auction. They legally halted the process, negotiated a waiver of the penal interest, and gave me 45 days to arrange the funds. I settled the loan and got my family jewelry back. I can't thank them enough."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">M</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Mathew Thomas</h4>
-                      <p className="text-xs text-gray-500">Business Owner, Kochi</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#D32F2F]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#D32F2F] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Personal Loan Case</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-2">Settled at 40% of Outstanding</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I had a personal loan of ₹8 Lakhs with SIB. After losing my job in Bangalore, I couldn't pay. The recovery agents were harassing my parents in Kerala. AMA Legal Solutions took over the case. They stopped the harassment immediately. After 4 months of negotiation, they settled the loan for ₹3.2 Lakhs. It was a huge relief."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">S</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Suresh Kumar</h4>
-                      <p className="text-xs text-gray-500">IT Professional, Bangalore</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-south-indian-bank" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

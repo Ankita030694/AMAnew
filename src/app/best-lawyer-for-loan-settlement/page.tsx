@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -98,57 +99,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Saved my family from constant agent harassment. The lawyers here are extremely knowledgeable."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Rao"
-      },
-      "reviewBody": "Got a 60 percent waiver on my credit card dues without any hidden fees. Highly recommend."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Verma"
-      },
-      "reviewBody": "Very professional. They handled the bank's arbitration notice brilliantly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Neha Gupta"
-      },
-      "reviewBody": "Transparent pricing and great communication throughout the 3 month settlement process."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -181,7 +132,6 @@ export default function BestLawyerLoanSettlementPage() {
     { id: "why-you-need-legal-help", title: "Why You Need Legal Help For Defaults" },
     { id: "red-flags", title: "Top Red Flags Of Fake Agencies" },
     { id: "step-by-step-process", title: "Step-by-Step Legal Relief Process" },
-    { id: "real-success-story", title: "Real Success Story: Debt Resolved" },
     { id: "common-myths", title: "Common Myths About Legal Counsel" },
     { id: "reviews", title: "Client Reviews" },
     { id: "faqs", title: "FAQs" }
@@ -288,14 +238,7 @@ export default function BestLawyerLoanSettlementPage() {
   <p className="mb-4">Upon receiving an arbitration notice, your advocate will immediately file an appearance before the arbitrator. They will file a comprehensive reply, challenging the unilateral appointment of the arbitrator by the bank, which is often biased. They will demand that the arbitration be held in a neutral jurisdiction or that the arbitrator be replaced. This legal maneuvering stalls the bank's aggressive timeline and forces them to engage in meaningful negotiations.</p>
 </section>
 
-<section id="real-success-story" className="scroll-mt-32 border-t pt-8">
-  <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Real Success Story: Debt Resolved</h2>
-  <p className="mb-4">To understand the profound impact of professional legal intervention, consider the case of a mid level executive in Gurugram who faced a catastrophic financial collapse. After a prolonged illness, he exhausted his savings and defaulted on four unsecured credit cards and a high interest personal loan. The total outstanding principal was INR 25 Lakhs. Within a year, owing to exorbitant penal interest rates of 36% to 42%, the total demanded amount swelled to INR 40 Lakhs.</p>
 
-  <p className="mb-4">AMA Legal Solutions immediately issued stringent legal notices citing RBI Master Circulars. All harassment stopped within 72 hours. The legal team filed complaints against the aggressive agencies.</p>
-  
-  <p className="mb-4">This outcome was not achieved through magic, but through relentless, aggressive legal negotiation. The borrower attempting this alone would have been bullied into paying piecemeal amounts that would never have reduced the principal. The lawyers knew exactly which triggers to pull, capitalizing on the banks' internal NPA provisioning cycles to secure the maximum possible discount. This case perfectly exemplifies why specialized legal counsel is an investment that yields massive returns.</p>
-</section>
 
 <section id="common-myths" className="scroll-mt-32 border-t pt-8">
   <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Common Myths About Legal Counsel</h2>
@@ -306,59 +249,7 @@ export default function BestLawyerLoanSettlementPage() {
   <p className="mb-4"><strong>Myth 4: A settlement agency is the same as a law firm.</strong> We have already established that unregistered settlement agencies have no legal standing. Only an advocate enrolled with the Bar Council can provide legal protection, respond to arbitration notices, and represent you in a Lok Adalat. Do not confuse unregulated telecallers with credentialed legal professionals.</p>
 </section>
 
-<section id="reviews" className="scroll-mt-32 border-t pt-8">
-  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-  <div className="grid md:grid-cols-2 gap-8 mb-12">
-    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-      <p className="text-gray-700 italic mb-4 relative z-10">
-        "Saved my family from constant agent harassment. The lawyers here are extremely knowledgeable."
-      </p>
-      <div className="flex items-center">
-        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">V</div>
-        <div>
-          <p className="font-bold text-gray-900">Vikram Singh</p>
-        </div>
-      </div>
-    </div>
-    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-      <p className="text-gray-700 italic mb-4 relative z-10">
-        "Got a 60 percent waiver on my credit card dues without any hidden fees. Highly recommend."
-      </p>
-      <div className="flex items-center">
-        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">S</div>
-        <div>
-          <p className="font-bold text-gray-900">Sunita Rao</p>
-        </div>
-      </div>
-    </div>
-    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-      <p className="text-gray-700 italic mb-4 relative z-10">
-        "Very professional. They handled the bank's arbitration notice brilliantly."
-      </p>
-      <div className="flex items-center">
-        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">R</div>
-        <div>
-          <p className="font-bold text-gray-900">Rahul Verma</p>
-        </div>
-      </div>
-    </div>
-    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-      <p className="text-gray-700 italic mb-4 relative z-10">
-        "Transparent pricing and great communication throughout the 3 month settlement process."
-      </p>
-      <div className="flex items-center">
-        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">N</div>
-        <div>
-          <p className="font-bold text-gray-900">Neha Gupta</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<GoogleReviews topic="debt" seed="best-lawyer-for-loan-settlement" id="reviews" />
 
 <section id="faqs" className="scroll-mt-32 border-t pt-8">
   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions (FAQs)</h2>
@@ -500,13 +391,13 @@ export default function BestLawyerLoanSettlementPage() {
                 <h3 className="text-lg font-bold text-gray-900 mb-4">Firm Trust Signals</h3>
                 <div className="space-y-4">
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">1800+</p>
-                    <p className="text-gray-500 text-xs">Settlements Resolved Successfully</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">4.6</p>
+                    <p className="text-gray-500 text-xs">Google Rating (out of 5)</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">40%</p>
-                    <p className="text-gray-500 text-xs">Average Debt Reduction Achieved</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">166</p>
+                    <p className="text-gray-500 text-xs">Reviews on Google</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">

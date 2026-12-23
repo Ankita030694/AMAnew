@@ -163,33 +163,7 @@ export default function ConsumerComplaintNotice() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Consumer Protection Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rahul Verma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Sent a notice through AMA for a defective laptop. The company settled and refunded within 10 days! Highly professional."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Excellent service for hospital overcharging issues. Their legal notice worked wonders."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Goel" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Very knowledgeable lawyers. They helped me understand my rights as a consumer clearly."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sanjana Singh" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Got my insurance claim settled after sending a formal notice through AMA Legal Solutions. Recommended!"
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

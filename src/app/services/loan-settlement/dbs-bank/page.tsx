@@ -7,6 +7,7 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaCreditCard, FaHandHoldingUsd, FaShieldAlt, FaPhoneAlt, FaBalanceScale, FaExclamationTriangle, FaUserTie, FaRegCheckCircle, FaBook, FaLandmark, FaMoneyBillWave, FaMobileAlt, FaGavel } from "react-icons/fa";
 import { MdBusinessCenter, MdMoneyOff, MdWarning } from "react-icons/md";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -113,21 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Sharma"
-      },
-      "reviewBody": "I had a huge outstanding on my DBS Bajaj credit card. The interest was killing me. AMA Legal Solutions helped me settle it for 45% of the amount. Highly professional."
-    }
-  ]
+  }
 };
 
 export default function DbsBankLoanSettlementPage() {
@@ -579,45 +566,7 @@ export default function DbsBankLoanSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Real Client Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#FF3333]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#FF3333] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Credit Card Settlement</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-2">Saved ₹1.5 Lakhs on SuperCard</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I had a huge outstanding on my DBS Bajaj credit card. The limit was ₹2 Lakhs, but with interest, it became ₹3.5 Lakhs. Agents were calling my office. AMA Legal Solutions stepped in. They stopped the calls immediately. After 3 months of negotiation, they settled the entire debt for ₹1.1 Lakhs. I saved over ₹2 Lakhs and got my peace of mind back."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">A</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Anjali Sharma</h4>
-                      <p className="text-xs text-gray-500">Marketing Executive, Mumbai</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#FF3333]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#FF3333] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Personal Loan Case</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-2">Arbitration Case Resolved</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I defaulted on a ₹5 Lakh Digibank loan. I received an arbitration notice from Delhi, but I live in Bangalore. I was terrified. AMA Legal Solutions represented me in the arbitration. They proved my job loss and negotiated a settlement of ₹2.2 Lakhs. The arbitration case was withdrawn, and I received my NDC."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">K</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Karan Mehta</h4>
-                      <p className="text-xs text-gray-500">Software Engineer, Bangalore</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-dbs-bank" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

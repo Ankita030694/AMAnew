@@ -3,16 +3,17 @@ import Script from "next/script";
 import Image from "next/image";
 import { Metadata } from "next";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   alternates: {
     canonical: 'https://www.amalegalsolutions.com/success-stories/ama-connect-app',
   },
-  title: "AMA Connect App Success | India's Best Legal Application",
+  title: "AMA Connect App Success | Legal Application",
   description: "Discover how the AMA Connect App revolutionizes legal access in India, empowering thousands of borrowers to achieve debt freedom with AMA Legal.",
   keywords: ["best legal app India", "AMA Connect app success", "loan settlement app", "legal advice app", "AMA section legal solutions"],
   openGraph: {
-    title: "AMA Connect App Success | India's Best Legal Application",
+    title: "AMA Connect App Success | Legal Application",
     description: "Discover how the AMA Connect App revolutionizes legal access in India, empowering thousands of borrowers to achieve debt freedom with AMA Legal.",
     url: 'https://www.amalegalsolutions.com/success-stories/ama-connect-app',
     type: "article",
@@ -58,7 +59,7 @@ export default function AppSuccessPage() {
             Legal Access in India
           </h1>
           <p className="text-xl md:text-2xl text-[#30261C]/80 max-w-3xl mx-auto mb-10 leading-relaxed">
-            With over 1,00,000+ downloads, AMA Connect has emerged as India's most trusted companion for loan settlement and legal empowerment.
+            AMA Connect is a free companion for loan settlement and legal empowerment.
           </p>
           
           <div className="flex flex-col sm:flex-row justify-center gap-4 mb-16">
@@ -72,19 +73,19 @@ export default function AppSuccessPage() {
 
           <div className="relative max-w-5xl mx-auto rounded-3xl overflow-hidden shadow-2xl border border-white/30 aspect-video md:aspect-[21/9] bg-gradient-to-br from-[#30261C] to-[#453628] flex items-center justify-center">
              <div className="text-white p-8 md:p-12 text-left w-full h-full flex flex-col justify-center">
-                <h2 className="text-2xl md:text-4xl font-bold mb-4">A Multi-Award Winning Experience</h2>
+                <h2 className="text-2xl md:text-4xl font-bold mb-4">AMA Connect at a Glance</h2>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-4 md:mt-8">
                     <div className="text-center">
-                        <div className="text-3xl md:text-5xl font-bold text-[#D2A02A]">4.6/5</div>
-                        <div className="text-xs md:text-sm uppercase tracking-widest opacity-70 mt-2">App Rating</div>
+                        <div className="text-3xl md:text-5xl font-bold text-[#D2A02A]">Free</div>
+                        <div className="text-xs md:text-sm uppercase tracking-widest opacity-70 mt-2">To Ask a Question</div>
                     </div>
                     <div className="text-center">
-                        <div className="text-3xl md:text-5xl font-bold text-[#D2A02A]">30K+</div>
-                        <div className="text-xs md:text-sm uppercase tracking-widest opacity-70 mt-2">Active Users</div>
+                        <div className="text-3xl md:text-5xl font-bold text-[#D2A02A]">Android</div>
+                        <div className="text-xs md:text-sm uppercase tracking-widest opacity-70 mt-2">On Google Play</div>
                     </div>
                     <div className="text-center">
-                        <div className="text-3xl md:text-5xl font-bold text-[#D2A02A]">₹150Cr+</div>
-                        <div className="text-xs md:text-sm uppercase tracking-widest opacity-70 mt-2">Debt Settled</div>
+                        <div className="text-3xl md:text-5xl font-bold text-[#D2A02A]">iPhone</div>
+                        <div className="text-xs md:text-sm uppercase tracking-widest opacity-70 mt-2">On the App Store</div>
                     </div>
                     <div className="text-center">
                         <div className="text-3xl md:text-5xl font-bold text-[#D2A02A]">Instant</div>
@@ -133,7 +134,7 @@ export default function AppSuccessPage() {
                  </div>
 
                  <div className="space-y-8">
-                    <h2 className="text-3xl md:text-4xl font-bold">Why AMA Connect is India's Best Legal App</h2>
+                    <h2 className="text-3xl md:text-4xl font-bold">What AMA Connect Offers</h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                         {[
                             {
@@ -166,22 +167,7 @@ export default function AppSuccessPage() {
                     </div>
                  </div>
 
-                 <div className="bg-[#30261C] text-white p-8 md:p-12 rounded-3xl relative overflow-hidden">
-                    <div className="absolute top-0 right-0 w-64 h-64 bg-[#D2A02A]/20 blur-[100px] -mr-32 -mt-32"></div>
-                    <h2 className="text-3xl font-bold mb-6">A User Success Story from the App</h2>
-                    <blockquote className="space-y-6 italic text-lg md:text-xl text-white/90">
-                        <p>
-                           "I was suicidal because of the 50+ calls I received daily from loan apps. I happened to download AMA Connect and posted my situation in the AMA section. Within 30 minutes, an advocate replied explaining my rights. Using the app's Harassment Shield, a notice was sent. The calls stopped within a day. AMA Connect literally saved my life."
-                        </p>
-                        <footer className="not-italic flex items-center gap-4">
-                            <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center font-bold">M</div>
-                            <div>
-                                <div className="font-bold">Manish R.</div>
-                                <div className="text-sm opacity-70">App User from Hyderabad</div>
-                            </div>
-                        </footer>
-                    </blockquote>
-                 </div>
+                 <GoogleReviews topic="debt" seed="success-stories-ama-connect-app" />
 
               </div>
 

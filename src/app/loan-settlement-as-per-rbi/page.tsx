@@ -29,7 +29,7 @@ export const metadata = {
         url: "https://www.amalegalsolutions.com/newAssets/it_loan_settlement.png",
         width: 1200,
         height: 630,
-        alt: "Loan Settlement as per RBI Guidelines",
+        alt: "AI-generated illustration of a legal team reviewing loan papers",
         type: "image/png",
       },
     ],
@@ -230,33 +230,7 @@ export default function LoanSettlementAsPerRbi() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Shourya Sharma"
-        },
-        "reviewBody": "Thanks for the legal advice provided by your team Adv.Anuj Anand Malik and the team. My case and query were resolved within no time and with personal touch they always kept me informed about my case."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Vinod Marskole"
-        },
-        "reviewBody": "I’m truly impressed with AMA legal solutions, services. They made the loan settlement process so smooth and stress-free. The team is professional, transparent, and genuinely cares about solving customer issues. Highly recommended!"
-      }
-    ]
+    }
   };
 
   return (
@@ -361,13 +335,13 @@ export default function LoanSettlementAsPerRbi() {
                 <div className="my-8 overflow-hidden rounded-2xl border border-gray-200 bg-white p-2 shadow-sm">
                   <Image 
                     src="/newAssets/it_loan_settlement.png" 
-                    alt="Legal experts at AMA Legal Solutions discussing loan settlement rules as per RBI guidelines" 
+                    alt="AI-generated illustration of a legal team reviewing loan papers" 
                     width={800} 
                     height={500} 
                     className="w-full h-auto object-cover rounded-xl"
                     priority
                   />
-                  <p className="text-xs text-center text-gray-500 mt-2 italic">Figure 1: Legal team at AMA Legal Solutions auditing loan agreements and proposing compromise terms under RBI frameworks.</p>
+                  <p className="text-xs text-center text-gray-500 mt-2 italic">Image created using AI. It is an illustration of a legal team reviewing loan papers, not a photograph of AMA Legal Solutions staff or clients.</p>
                 </div>
               </section>
 

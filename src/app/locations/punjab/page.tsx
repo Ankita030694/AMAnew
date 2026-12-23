@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -159,57 +160,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Gurmeet Singh"
-      },
-      "reviewBody": "I am an NRI living in Canada. My ancestral land near Jalandhar was illegally occupied. AMA Legal Solutions fought my case and got the possession back. Very trustworthy."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajinder Kaur"
-      },
-      "reviewBody": "Best lawyers for family court matters in Ludhiana. They handled my divorce and maintenance case with great dignity and efficiency."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Harnish Malhotra"
-      },
-      "reviewBody": "My builder in Mohali delayed the project for 3 years. AMA Legal team filed a case in RERA Punjab and got me my refund with interest."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sukhdev Brar"
-      },
-      "reviewBody": "Excellent service for criminal appeals in High Court. Their knowledge of law is profound."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -651,66 +602,7 @@ export default function PunjabLocationPage() {
                 </section>
                 
                  {/* client stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I am an NRI living in Canada. My ancestral land near Jalandhar was illegally occupied by a distant relative. AMA Legal Solutions fought my case in the NRI Court and got the possession back within 14 months. Very trustworthy."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">G</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Gurmeet Singh</p>
-                          <p className="text-xs text-gray-500">Business Owner, Toronto</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Best lawyers for family court matters in Ludhiana. They handled my contested divorce and maintenance case with great dignity. They ensured I got a fair settlement for myself and my daughter."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Rajinder Kaur</p>
-                          <p className="text-xs text-gray-500">Teacher, Ludhiana</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "My builder in Mohali delayed the project for 3 years and stopped responding. AMA Legal team filed a case in RERA Punjab. The arguments were so strong that the builder offered a refund with interest before the final order."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">H</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Harnish Malhotra</p>
-                          <p className="text-xs text-gray-500">IT Professional, Chandigarh</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Excellent service for criminal appeals in High Court. My brother was falsely implicated in a case. The team worked tirelessly, found loopholes in the police investigation and secured his acquittal."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Sukhdev Brar</p>
-                          <p className="text-xs text-gray-500">Farmer, Bathinda</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-punjab" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -820,16 +712,7 @@ export default function PunjabLocationPage() {
                 </div>
                 
                  {/* Testimonial Snippet */}
-                <div className="bg-[#1a202c] p-6 rounded-2xl text-white shadow-lg relative overflow-hidden">
-                   <div className="text-6xl text-[#D2A02A] absolute -top-4 -left-2 opacity-20">"</div>
-                   <p className="relative z-10 italic text-sm text-gray-300 mb-4">
-                     "AMA Legal Solutions fought my case and got the possession back. Very trustworthy."
-                   </p>
-                   <div className="flex items-center">
-                     <div className="w-8 h-8 rounded-full bg-[#D2A02A] flex items-center justify-center font-bold text-xs">G</div>
-                     <span className="ml-3 font-bold text-sm">Gurmeet Singh, NRI</span>
-                   </div>
-                </div>
+                
             </div>
           </div>
         </div>

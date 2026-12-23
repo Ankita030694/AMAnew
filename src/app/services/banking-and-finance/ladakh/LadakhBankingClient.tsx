@@ -6,6 +6,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const LadakhBankingClient = () => {
   const tocSections = [
@@ -298,68 +299,7 @@ const LadakhBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  Client Reviews from Ladakh
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Building a luxury camp in Nubra required a big loan. The bank was stuck on land papers. AMA Legal Solutions helped clarify the title issues with the Tehsildar and got our loan sanctioned."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">T</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Tsering Namgyal</p>
-                        <p className="text-sm text-gray-500">Owner, Nubra Eco Camps</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "I am a contractor for BRO. I needed a Bank Guarantee quickly for a tender. They guided me through the documentation and compliance with the bank in Leh."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">M</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Mohd. Hussain</p>
-                        <p className="text-sm text-gray-500">Civil Contractor, Kargil</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We faced a SARFAESI notice. Since we are in a remote area, we didn't know what to do. Their team handled the case in DRT Chandigarh and saved our property."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">S</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Stanzin Dorjee</p>
-                        <p className="text-sm text-gray-500">Hotelier, Leh</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "For our solar power project, land acquisition was a nightmare. Their understanding of LAHDC rules helped us navigate the approvals smoothly."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Rahul Sharma</p>
-                        <p className="text-sm text-gray-500">Director, SunRise Energy</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-ladakh" id="testimonials" />
 
               {/* FAQs */}
               <FaqSection />

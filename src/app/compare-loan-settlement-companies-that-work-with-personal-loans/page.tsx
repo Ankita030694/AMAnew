@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // SEO Metadata
 export const metadata = {
@@ -168,7 +169,7 @@ export default function CompareLoanSettlementPage() {
               Compare <span className="text-[#D2A02A]">Loan Settlement Companies</span> for Personal Loans
             </h1>
             <p className="text-lg md:text-2xl mb-10 text-gray-300 max-w-4xl mx-auto">
-              Finding the right partner is the first step to debt freedom. We compare India's leading debt settlement services to help you make an informed choice for your personal loan relief.
+              Finding the right partner is the first step to debt freedom. We compare debt settlement services to help you make an informed choice for your personal loan relief.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-4 px-12 rounded-full transition-all transform hover:scale-105 shadow-2xl text-lg">
@@ -489,17 +490,7 @@ export default function CompareLoanSettlementPage() {
                   </table>
                 </section>
 
-                <section id="success-stories" className="scroll-mt-32 mb-16">
-                  <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8">Real Results: Success Stories in Personal Loan Settlement</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-6 rounded-2xl shadow-inner italic">
-                      "I owed 12 lakhs across three personal loans. The calls were endless. AMA Legal Solutions not only stopped the harassment but settled the entire debt for 5 lakhs over 4 months. I am finally debt-free." - Sameer K., Mumbai.
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-2xl shadow-inner italic">
-                      "Highly professional team. They handled my ICICI personal loan settlement with such ease. The lawyers were always available to answer my legal queries. Best decision I made during my financial crisis." - Anjali R., Gurgaon.
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="compare-loan-settlement-companies-that-work-with-personal-loans" id="success-stories" />
 
                 <section id="faqs" className="scroll-mt-32 mb-16">
                    <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-10">Frequently Asked Questions</h2>
@@ -524,7 +515,7 @@ export default function CompareLoanSettlementPage() {
                    <div className="relative z-10">
                      <h2 className="text-2xl md:text-4xl font-bold mb-6">Ready to Settle Your Personal Loans?</h2>
                      <p className="text-lg opacity-90 mb-10 max-w-2xl mx-auto">
-                        Don't let the debt pile up. Speak to India's most trusted loan settlement lawyers today and start your journey back to financial health.
+                        Don't let the debt pile up. Speak to our loan settlement lawyers today and start your journey back to financial health.
                      </p>
                      <div className="flex flex-col sm:flex-row gap-4 justify-center">
                        <Link href="/contact" className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-4 px-10 rounded-full transition-all text-lg inline-block">

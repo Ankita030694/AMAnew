@@ -49,7 +49,7 @@ const HeroSection2 = () => {
             <div className="mb-6 ios-badge-wrapper">
               <Image
                 src="/badge.png"
-                alt="Trusted by 5000+ Clients"
+                alt="Rated 4.6 on Google"
                 width={300}
                 height={60}
                 className="object-contain"
@@ -173,7 +173,7 @@ const HeroSection2 = () => {
             <div className="mb-6 -ml-4">
               <Image
                 src="/badge.svg"
-                alt="Trusted by 5000+ Clients"
+                alt="Rated 4.6 on Google"
                 width={400}
                 height={60}
                 className="object-contain"

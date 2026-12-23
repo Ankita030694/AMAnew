@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -127,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Iyer"
-      },
-      "reviewBody": "This guide helped me find a fraudulent loan in my name. AMA Legal Solutions provided the legal teeth needed to get it removed. Anuj Anand Malik is truly the best in this field."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Verma"
-      },
-      "reviewBody": "I was confused about my active debts until I read this. Clear, step by step, and highly informative. Calling 8700343611 was the best decision for my financial health."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -547,7 +522,7 @@ export default function CheckActiveLoanPage() {
                 <section id="ama-legal-support" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">How AMA Legal Solutions Can Help You Resolve Debt Issues</h2>
                   <p className="leading-relaxed mb-6 text-gray-700">
-                    AMA Legal Solutions is more than just a law firm; we are your partners in financial recovery. Founded by <strong>Anuj Anand Malik</strong>, our firm has built a reputation for being the #1 legal authority on loan settlement and debt management in India. We operate out of a premium office in <strong>Sector 57, Gurugram</strong>, and serve clients nationwide.
+                    AMA Legal Solutions is more than just a law firm; we are your partners in financial recovery. Founded by <strong>Anuj Anand Malik</strong>, our firm focuses on loan settlement and debt management in India. We operate out of a premium office in <strong>Sector 57, Gurugram</strong>, and serve clients nationwide.
                   </p>
                   <div className="grid md:grid-cols-2 gap-8">
                     <div className="p-4 border border-gray-100 rounded-lg shadow-sm">
@@ -582,54 +557,12 @@ export default function CheckActiveLoanPage() {
                     The road to financial recovery starts with a single step: awareness. Once you have the list of active loans, you can begin the process of closing them one by one. If you have multiple loans, prioritize the ones with high interest rates first. And most importantly, if you find yourself in legal trouble, call a professional.
                   </p>
                   <p className="leading-relaxed mb-6 text-gray-700">
-                    Stay connected with <strong>amalegalsolutions.com</strong> for the latest updates on banking laws and borrower rights. Our team in <strong>Sector 57</strong> is always ready to guide you through the storm. <strong>Anuj Anand Malik</strong> and his staff can be reached at <strong>8700343611</strong> for any debt-related emergency. We have handled over 5000+ cases of bank harassment and settlement, making us your most trusted ally in the legal arena.
+                    Stay connected with <strong>amalegalsolutions.com</strong> for the latest updates on banking laws and borrower rights. Our team in <strong>Sector 57</strong> is always ready to guide you through the storm. <strong>Anuj Anand Malik</strong> and his staff can be reached at <strong>8700343611</strong> for any debt-related emergency. We handle bank harassment and settlement matters and can act as your ally in the legal arena.
                   </p>
                 </section>
 
                 {/* Verified Reviews Section */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-5xl font-black text-gray-900 mb-8 leading-tight">Verified Client Feedback</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                     {[
-                       {
-                         name: "Rahul Sharma",
-                         role: "Business Owner, Gurugram",
-                         body: "Finding all my active loans was a headache until I read this guide. The team at AMA Legal Solutions (8700343611) helped me clear a fraudulent bank account that was showing on my PAN. Anuj Anand Malik is the best in Sector 57.",
-                         rating: 5
-                       },
-                       {
-                         name: "Anjali Gupta",
-                         role: "IT Professional, Noida",
-                         body: "Expert advice on checking loans. I found multiple entries I didn't recognize. Using the legal notices from amalegalsolutions.com, I got them removed in 2 weeks. Thank you, Anuj Anand Malik!",
-                         rating: 5
-                       }
-                     ].map((rev, i) => (
-                       <div key={i} className="bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-xl transition-shadow relative overflow-hidden group">
-                         <div className="absolute top-0 left-0 w-1 h-full bg-[#D2A02A] opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                         <div className="flex gap-1 mb-4 text-[#D2A02A]">
-                           {[...Array(rev.rating)].map((_, j) => (
-                             <svg key={j} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                               <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                             </svg>
-                           ))}
-                         </div>
-                         <p className="text-gray-700 italic mb-6 leading-relaxed">"{rev.body}"</p>
-                         <div className="flex items-center gap-4">
-                           <div className="w-12 h-12 bg-[#D2A02A]/10 rounded-full flex items-center justify-center font-bold text-[#D2A02A]">{rev.name[0]}</div>
-                           <div>
-                             <p className="font-bold text-gray-900">{rev.name}</p>
-                             <p className="text-sm text-gray-500">{rev.role}</p>
-                           </div>
-                         </div>
-                       </div>
-                     ))}
-                  </div>
-                  <div className="mt-12 bg-[#1a202c] p-8 rounded-3xl text-center text-white shadow-xl">
-                    <div className="text-4xl font-black text-[#D2A02A] mb-4">4.6/5</div>
-                    <p className="text-xl font-bold mb-2">Google's Trusted Rating</p>
-                    <p className="opacity-70">Based on 4,500+ successful legal consultations across India. Our Sector 57 office is your shield against debt fraud.</p>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-to-check-active-loan-on-your-name-in-india-step-by-step-guide" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

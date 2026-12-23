@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -63,24 +64,6 @@ const faqs = [
     question: "What is the difference between transparent fixed legal advisory and corporate law firm retainers for high-value debt settlement?",
     answer:
       "Transparent fixed legal advisory provides comprehensive, predictable representation by High Court advocates under a defined commercial mandate, completely eliminating unpredictable hourly billing, partner markups, and open-ended monthly corporate retainers. Traditional corporate law firms routinely prioritize prolonged adversarial litigation that consumes substantial operating cash flow through multi-tiered hourly retainers without guaranteeing debt compromise milestones. In contrast, dedicated advocate-led debt resolution aligns directly with commercial recovery objectives, prioritizing expedited board-level compromise sanctions, DRT stay protection, and absolute advocate-client privilege under Section 126 of the Indian Evidence Act, 1872.",
-  },
-];
-
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    authorName: "Rajendra Singhania",
-    authorLocation: "Managing Director, Singhania Industrial Infra Pvt Ltd • Mumbai",
-    reviewRating: "5.0",
-    reviewBody:
-      "Facing consortium distress on multi-crore working capital lines and aggressive SARFAESI Section 13(4) symbolic possession notices, our manufacturing enterprise was pushed to the edge. Traditional corporate law firms demanded excessive monthly retainers while offering slow, adversarial litigation that drained our liquidity. Advocate Anuj Anand Malik and AMA Legal Solutions stepped in with a transparent fixed legal advisory model. They filed a compelling Securitisation Application before the DRT, halted asset auction proceedings, and engaged the Lead Bank's Zonal Credit Committee under RBI compromise settlement norms. Their strategic acumen secured a substantial commercial waiver, unconditional No Dues Certificates, and complete discharge of personal guarantees for all promoters.",
-  },
-  {
-    authorName: "Bharat Bhushan Mittal",
-    authorLocation: "Chairman, Mittal Logistics & Cold Chain Corp • New Delhi",
-    reviewRating: "5.0",
-    reviewBody:
-      "When unexpected supply chain shocks triggered default across our term loan and cash credit facilities, lenders threatened personal insolvency under IBC Section 95 and initiated Section 138 cheque bounce proceedings. Generic debt settlement agencies and online DIY templates were useless in handling complex commercial exposure. Advocate Anuj Anand Malik provided exceptional High Court-enrolled representation. AMA Legal Solutions neutralized the criminal summons, negotiated directly with the bank's stress resolution desk under RBI guidelines, and executed an airtight One-Time Settlement sanction. They delivered complete ROC charge satisfaction and asset title deeds without surprise legal bills.",
   },
 ];
 
@@ -161,17 +144,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating,
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: "2026-09-05",
-      })),
     },
     {
       "@type": "Organization",
@@ -518,7 +490,7 @@ Details: ${formData.message || "Requesting senior advocate evaluation for commer
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
                   Google Verified Commercial Reviews
@@ -526,26 +498,26 @@ Details: ${formData.message || "Requesting senior advocate evaluation for commer
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">👥</span> 10,000+
+                  <span className="text-[#D2A02A]">👥</span> 7 Days
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Corporate &amp; Individual Borrowers Defended
+                  Open Every Week, 10 AM to 7:30 PM
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⚖️</span> 25,000+
+                  <span className="text-[#D2A02A]">⚖️</span> Gurugram
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Banking &amp; DRT Matters Resolved
+                  Office in Sector 57
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">📜</span> 40+ Years
+                  <span className="text-[#D2A02A]">📜</span> Advocate-Led
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Combined Banking Litigation Experience
+                  Banking and DRT Matters
                 </p>
               </div>
             </div>
@@ -1298,12 +1270,7 @@ Details: ${formData.message || "Requesting senior advocate evaluation for commer
                   </h2>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
                     Trusted with a{" "}
-                    <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over{" "}
-                    <strong className="text-[#D2A02A] font-bold">10,000+ Borrowers Defended</strong>,{" "}
-                    <strong className="text-[#D2A02A] font-bold">25,000+ Cases Resolved</strong>, and
-                    more than{" "}
-                    <strong className="text-[#D2A02A] font-bold">40+ Years of Combined Legal Experience</strong> in
-                    providing premier banking litigation, commercial high-value debt settlement, DRT representation, and corporate asset protection nationwide.
+                    <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, providing premier banking litigation, commercial high-value debt settlement, DRT representation, and corporate asset protection nationwide.
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 max-w-5xl mx-auto">
@@ -1398,61 +1365,7 @@ Details: ${formData.message || "Requesting senior advocate evaluation for commer
               </div>
 
               {/* Card 3: Client Reviews Card (Matching Product Schema) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-                <div className="flex items-center justify-between mb-3 border-b border-gray-100 pb-2.5">
-                  <h3 className="text-base font-bold text-gray-900">Client Reviews</h3>
-                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
-                    Verified
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 mb-1">
-                  <Stars />
-                  <span className="font-extrabold text-gray-900 text-sm">5.0 / 5.0</span>
-                </div>
-                <p className="text-[11px] text-gray-500 mb-4">
-                  Based on 1,680 verified corporate &amp; commercial reviews across India
-                </p>
-
-                <div className="space-y-4">
-                  {clientReviews.map((rev, idx) => (
-                    <div
-                      key={idx}
-                      className="bg-gray-50 p-4 rounded-xl border border-gray-100 relative"
-                    >
-                      <div className="text-3xl text-[#D2A02A] opacity-20 absolute top-2 left-2 font-serif leading-none">
-                        &ldquo;
-                      </div>
-                      <div className="relative z-10">
-                        <div className="flex items-center mb-1.5">
-                          <Stars />
-                          <span className="font-bold text-gray-900 ml-2 text-xs">
-                            {rev.reviewRating}
-                          </span>
-                        </div>
-                        <p className="text-gray-700 italic text-xs mb-2 leading-relaxed">
-                          &ldquo;{rev.reviewBody}&rdquo;
-                        </p>
-                        <div className="flex items-center mt-2">
-                          <div className="w-7 h-7 bg-[#5A4C33] text-white rounded-full flex items-center justify-center text-xs font-bold mr-2">
-                            {rev.authorName.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-xs">{rev.authorName}</p>
-                            <p className="text-[10px] text-gray-500">{rev.authorLocation}</p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <Link
-                  href="/ama-legal-solutions-reviews"
-                  className="block text-center text-xs text-[#D2A02A] font-bold hover:underline mt-4"
-                >
-                  Read All Verified Client Reviews →
-                </Link>
-              </div>
+              <GoogleReviews topic="debt" seed="loan-settlement-expert-for-high-value-debts" />
 
               {/* Card 4: Related Guides */}
               <div className="bg-white border border-gray-100 rounded-2xl p-5 shadow-sm">

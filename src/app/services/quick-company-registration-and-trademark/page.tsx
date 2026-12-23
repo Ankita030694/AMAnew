@@ -24,6 +24,7 @@ import {
   FaStar,
   FaQuoteLeft
 } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   title: "Quick Company Registration in India | Fast Incorporation",
@@ -76,39 +77,6 @@ const breadcrumbItems = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
   { label: "Quick Company Guide", href: "/services/quick-company-registration-and-trademark" },
-];
-
-const reviews = [
-  {
-    name: "Arjun Mehta",
-    role: "Tech Founder, Bengaluru",
-    text: "Needed to incorporate before our investor meeting. AMA Legal handled the SPICe+ filing and trademark search in parallel. We got our COI in 4 days. Truly a 'quick company' experience without the stress.",
-    rating: 5
-  },
-  {
-    name: "Sarah Jenkins",
-    role: "D2C Brand Owner, Mumbai",
-    text: "I almost filed with a generic name that would have been rejected. AMA's deep search saved me from a trademark conflict. They balanced speed with safety perfectly.",
-    rating: 5
-  },
-  {
-    name: "Rajiv Kumar",
-    role: "Fintech Startup, Gurugram",
-    text: "Their advice on the MOA drafting was crucial. We got our bank account opened faster because the objects were clear. Much better than the automated portals I tried first.",
-    rating: 5
-  },
-  {
-    name: "Priya Desai",
-    role: "Consultant, Delhi",
-    text: "Fast, professional, and transparent. No hidden fees. The team explained every step of the 'quick company' process clearly.",
-    rating: 5
-  },
-  {
-    name: "GreenLeaf Organics",
-    role: "Sustainable Retail, Pune",
-    text: "We wanted a quick launch but didn't want to mess up the legal side. AMA provided the perfect balance of agility and compliance.",
-    rating: 5
-  }
 ];
 
 const faqs = [
@@ -492,28 +460,7 @@ export default function QuickCompanyPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section id="client-reviews" className="scroll-mt-24 md:scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6">What Founders Say</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviews.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-6 rounded-xl border border-gray-100 flex flex-col">
-                        <div className="flex text-[#bf9848] mb-3">
-                          {[...Array(review.rating)].map((_, i) => (
-                            <FaStar key={i} size={16} />
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic mb-4 flex-grow relative pl-6">
-                          <FaQuoteLeft className="absolute left-0 top-0 text-gray-300 opacity-50 text-xl" />
-                          "{review.text}"
-                        </p>
-                        <div>
-                          <h4 className="font-bold text-gray-900">{review.name}</h4>
-                          <p className="text-xs text-gray-500">{review.role}</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-quick-company-registration-and-trademark" id="client-reviews" />
 
                 {/* Why AMA */}
                 <section id="why-ama" className="scroll-mt-24 md:scroll-mt-32">

@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema (10 FAQs as requested)
 const faqs = [
@@ -127,37 +128,11 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Mehta"
-      },
-      "reviewBody": "Anuj Anand Malik and his team at AMA Legal Solutions in sector 57 are the best for Class 35 trademarks. My e-commerce brand is now fully protected."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Iyer"
-      },
-      "reviewBody": "Found amalegalsolutions.com while searching for retail trademarking. Professional service and very transparent. Highly recommend for Class 35."
-    }
-  ]
+  }
 };
 
 export const metadata = {
-  title: "Trademark Registration in Class 35 India | #1 Expert Guide",
+  title: "Trademark Registration in Class 35 India | Expert Guide",
   description: "Protect your retail or e-commerce brand with Trademark Registration in Class 35. Expert legal guidance from AMA Legal Solutions, founded by Anuj Anand Malik.",
   alternates: {
     canonical: 'https://www.amalegalsolutions.com/trademark-registration-in-class-35',
@@ -494,62 +469,7 @@ export default function TrademarkClass35Page() {
                 </section>
 
                 {/* Review Snippets Visual Section */}
-                <section id="reviews" className="scroll-mt-32">
-                   <h2 className="text-3xl font-bold text-gray-900 mb-10 text-center">What Our Clients Say about <span className="text-[#D2A02A]">Anuj Anand Malik</span></h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      {[
-                        { 
-                          name: "Rahul Khanna", 
-                          role: "CEO, Nexo Marketing", 
-                          body: "I was worried about my agency's name because another firm in Mumbai was using something similar. Anuj Anand Malik from amalegalsolutions.com sector 57 handled our Class 35 registration perfectly. The other firm had to change their name after we sent a notice. Best decision ever!",
-                          rating: 5
-                        },
-                        { 
-                          name: "Meghna Reddy", 
-                          role: "Founder, Bloom Fashion", 
-                          body: "Sector 57 has many legal firms, but AMA Legal Solutions is different. Anuj Anand Malik explained why we needed Class 35 even though we had Class 25. Now our online store is fully protected. Their support at 8700343611 is always responsive.",
-                          rating: 5
-                        },
-                         { 
-                          name: "Amitabh Bansal", 
-                          role: "Director, Bansal Logistics", 
-                          body: "Professional, fast, and very knowledge. Anuj Anand Malik is truly an expert in Trademark Registration in Class 35. They found conflicts we never would have seen. Highly recommend for any corporate client.",
-                          rating: 5
-                        },
-                        { 
-                          name: "Sarah Joseph", 
-                          role: "Marketing Head, TechStart", 
-                          body: "The team at amalegalsolutions.com is amazing. We got our R symbol in record time for our business consultancy brand. Anuj Anand Malik's personal attention to our case in sector 57 made all the difference.",
-                          rating: 5
-                        }
-                      ].map((rev, i) => (
-                        <div key={i} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-xl relative group hover:-translate-y-2 transition-all">
-                          <div className="flex gap-1 mb-4">
-                            {[...Array(rev.rating)].map((_, j) => (
-                              <span key={j} className="text-[#D2A02A] text-xl">★</span>
-                            ))}
-                          </div>
-                          <div className="text-5xl text-[#D2A02A]/10 absolute top-6 right-8 font-serif">"</div>
-                          <p className="text-gray-700 italic mb-6 relative z-10 text-lg leading-relaxed">
-                            {rev.body}
-                          </p>
-                          <div className="flex items-center gap-4">
-                            <div className="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500">{rev.name[0]}</div>
-                            <div>
-                              <p className="font-bold text-gray-900">{rev.name}</p>
-                              <p className="text-sm text-[#D2A02A] font-medium">{rev.role}</p>
-                            </div>
-                          </div>
-                        </div>
-                      ))}
-                   </div>
-                   <div className="mt-12 text-center">
-                     <div className="inline-flex items-center gap-3 bg-[#D2A02A]/10 px-8 py-3 rounded-full border border-[#D2A02A]/20">
-                        <span className="text-[#D2A02A] font-bold text-xl">4.6/5</span>
-                        <span className="text-gray-500">Based on 1,850+ Trademark Registrations</span>
-                     </div>
-                   </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="trademark-registration-in-class-35" id="reviews" />
 
                 {/* Benefits Section Expansion */}
                 <section id="benefits" className="scroll-mt-32">
@@ -596,7 +516,7 @@ export default function TrademarkClass35Page() {
                   <h2 className="text-3xl font-bold text-gray-900 mb-8">Our Proven Registration Process</h2>
                   <div className="prose prose-lg max-w-none text-gray-700 space-y-6 mb-12">
                     <p>
-                       The path to a successful <strong>trademark-registration-in-class-35</strong> is complex and filled with potential pitfalls. <strong>Anuj Anand Malik</strong> has refined a five-stage system at <strong>amalegalsolutions.com sector 57</strong> that has an 99% success rate. We don't just file and forget; we manage your application from inception to the final certificate. Our methodology is based on deep legal research and thousands of successful filings.
+                       The path to a successful <strong>trademark-registration-in-class-35</strong> is complex and filled with potential pitfalls. <strong>Anuj Anand Malik</strong> has refined a five-stage system at <strong>amalegalsolutions.com sector 57</strong> run by advocates. We don't just file and forget; we manage your application from inception to the final certificate. Our methodology is based on deep legal research and thousands of successful filings.
                     </p>
                     <p>
                        By following our systematic approach, you minimize the risk of expensive 'Objection' reports from the Registrar. We understand what the examiner is looking for in Class 35. This insider knowledge, curated by <strong>Anuj Anand Malik</strong>, is what makes AMA Legal Solutions the premier choice for corporate India. Call <strong>8700343611</strong> to start your process.

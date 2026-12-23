@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -133,33 +134,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Iyer"
-      },
-      "reviewBody": "I received a very convincing settlement letter on WhatsApp for my ICICI bank loan. AMA Legal Solutions verified the letter and found it was a complete forgery. They saved me from losing 1.2 Lakhs to a scammer."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meena Kumari"
-      },
-      "reviewBody": "The scammers were so professional, they even had a fake HR department call me. AMA Legal Solutions identified the scam and helped me negotiate a real settlement with my actual lender."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -521,37 +496,7 @@ export default function GenuineOfferCheckPage() {
                   </p>
                 </section>
 
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I received a very convincing settlement letter on WhatsApp for my ICICI bank loan. Before paying, I contacted AMA Legal Solutions. Their team verified the letter and found it was a complete forgery. They saved me from losing 1.2 Lakhs to a scammer. I'm so grateful for their vigilance."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Suresh Iyer</p>
-                          <p className="text-sm text-gray-500">Bank Manager (Retired), Chennai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "The scammers were so professional, they even had a fake HR department call me. AMA Legal Solutions not only identified the scam but also helped me negotiate a real settlement with my actual lender. Their verification service is a lifesaver in today's digital world."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meena Kumari</p>
-                          <p className="text-sm text-gray-500">Small Business Owner, Jaipur</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-to-check-if-a-loan-settlement-offer-is-genuine-on-digital-platforms" id="testimonials" />
 
                 <section id="faqs" className="scroll-mt-32 border-t border-gray-100 pt-12">
                   <h2 className="text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h2>

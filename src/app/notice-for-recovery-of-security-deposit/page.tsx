@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaHome, FaFileAlt } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -162,33 +163,7 @@ export default function SecurityDepositRecoveryGuide() {
       "@type": "AggregateRating", 
       "ratingValue": "4.6", 
       "reviewCount": "166" 
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rohan M." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions helped me get my 1 lakh deposit back from a stubborn landlord in Bangalore. Highly professional!"
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya S." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Excellent service. They sent a legal notice and my landlord returned the full amount within 3 days. Highly recommended."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit K." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was struggling for 3 months, but AMA resolved it in 1 week. Their legal notice worked like magic."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha L." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Very knowledgeable lawyers. They knew exactly how to handle the 'painting deduction' excuse."
-      }
-    ]
+    }
   };
 
   return (
@@ -376,25 +351,7 @@ export default function SecurityDepositRecoveryGuide() {
               </p>
             </section>
 
-            <section id="case-studies" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Victories Against Stubborn Landlords</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Rohan, an engineer in Bangalore, was moving out of HSR Layout. The landlord demanded 30k for 'full house repainting' despite no damage. AMA Legal Solutions sent a notice citing the MTA. Within 48 hours, the landlord returned 98k, deducting only a small cleaning fee."
-                  </p>
-                  <p className="font-bold text-sm">Rohan M., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Priya, a student in Delhi, was ignored by a PG owner who disappeared after she moved out. We helped her file a cyber complaint and sent a legal notice to the PG's registered address. The owner settled the full amount plus legal costs within a week."
-                  </p>
-                  <p className="font-bold text-sm">Priya S., Delhi</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="notice-for-recovery-of-security-deposit" id="case-studies" />
 
             <section id="court-options" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-6">Court & Legal Action: Taking it Further</h2>

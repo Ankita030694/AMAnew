@@ -106,48 +106,7 @@ const schemas = {
         "@type": "AggregateRating",
         "ratingValue": "4.6",
         "reviewCount": "166"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rahul Verma"
-          },
-          "datePublished": "2026-05-15",
-          "reviewBody": "The team helped me settle my IndusInd credit card debt efficiently. I am grateful for their support.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priya Sharma"
-          },
-          "datePublished": "2026-04-20",
-          "reviewBody": "Professional service and good negotiation skills. Managed to get a fair settlement amount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "4"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amit Kumar"
-          },
-          "datePublished": "2026-03-10",
-          "reviewBody": "Highly recommend them if you are struggling with credit card debt. They made the process stress free.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        }
-      ]
+      }
     },
     {
       "@type": "BreadcrumbList",

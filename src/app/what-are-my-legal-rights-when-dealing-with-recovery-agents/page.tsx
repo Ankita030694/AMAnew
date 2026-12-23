@@ -3,9 +3,9 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [{'question': 'Can recovery agents enter my house legally?', 'answer': "No, recovery agents cannot enter your house legally without your explicit permission. Under the RBI's Fair Practices Code and constitutional rights, forceful entry constitutes criminal trespass. Agents must only visit your residence if you have mutually agreed to a meeting for debt collection purposes."}, {'question': 'Is it legal for recovery agents to contact my employer?', 'answer': 'No, it is strictly illegal for recovery agents to contact your employer or colleagues regarding your personal debts. Debt collection must remain confidential. Discussing your financial liabilities with third parties violates RBI guidelines and constitutes social shaming, which is actionable under defamation laws.'}, {'question': 'What should I do if a recovery agent abuses me verbally?', 'answer': "If a recovery agent abuses you verbally, immediately start recording the call or interaction. Do not engage in an argument. Terminate the conversation, save the evidence, and file a formal grievance with the bank's nodal officer and a criminal intimidation complaint at the local police station."}, {'question': 'Can I stop paying my EMI if I am harassed?', 'answer': 'While harassment is illegal, it does not extinguish your contractual obligation to repay the loan. You are still legally bound to clear your dues. However, you can file a complaint with the RBI Ombudsman to stop the harassment and negotiate a formal loan settlement plan.'}, {'question': 'Are banks liable for the actions of third-party recovery agents?', 'answer': 'Yes, banks are absolutely liable for the actions of their appointed third-party recovery agents. The RBI strictly mandates that lending institutions must conduct due diligence and are directly responsible if their empanelled agents violate the Fair Practices Code or resort to coercive recovery methods.'}, {'question': 'How do I file an RBI Ombudsman complaint?', 'answer': "You can file an RBI Ombudsman complaint online through the CMS (Complaint Management System) portal on the RBI website. You must first complain to the bank's grievance redressal officer; if they do not resolve the issue within thirty days, you can escalate it to the Ombudsman."}, {'question': 'Can recovery agents seize my car without a court order?', 'answer': 'Yes, for secured vehicle loans, banks can repossess your car without a court order if you default, but they must follow due process. They must issue a prior notice before repossession. However, the repossession process cannot involve physical force, violence, or criminal intimidation.'}];
-const reviews = [{'name': 'Saurabh Mishra', 'rating': '5', 'text': 'I was receiving fifty calls a day from abusive recovery agents who threatened my family. AMA Legal Solutions guided me to file a police complaint and an RBI grievance. The harassment stopped within forty-eight hours, and they helped me secure a legal settlement.'}, {'name': 'Neha Gupta', 'rating': '5', 'text': "When recovery agents showed up at my office to publicly shame me, I was terrified. Advocate Anuj Anand Malik immediately sent a legal notice to the bank's headquarters. The bank recalled the agents instantly, proving that knowing your legal rights actually works."}];
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -75,20 +75,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "author": {
-      "@type": "Person",
-      "name": rev.name
-    },
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": rev.rating,
-      "bestRating": "5"
-    },
-    "reviewBody": rev.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -373,24 +360,7 @@ export default function LegalRightsRecoveryAgentsPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section id="reviews" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {reviews.map((review, index) => (
-                      <div key={index} className="bg-[#f9f5e8] p-6 rounded-2xl border border-amber-200">
-                        <div className="flex items-center mb-4">
-                          <div className="flex text-[#D2A02A]">
-                            {[...Array(parseInt(review.rating))].map((_, i) => (
-                              <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4">"{review.text}"</p>
-                        <p className="font-bold text-gray-900">- {review.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="what-are-my-legal-rights-when-dealing-with-recovery-agents" id="reviews" />
 
                 {/* Author Bio Box */}
                 <aside className="bg-[#f9f5e8] p-6 md:p-8 rounded-2xl border border-amber-200 mt-12 flex flex-col md:flex-row gap-6 items-center">

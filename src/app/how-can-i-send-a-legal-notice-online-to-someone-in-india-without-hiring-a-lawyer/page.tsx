@@ -116,21 +116,7 @@ export default function HowToSendLegalNoticeWithoutLawyerPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "DIY Legal Notice Consultation Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Siddharth V." },
-        "reviewBody": "Excellent guide on sending notices without hiring a lawyer. I successfully drafted my rent recovery notice.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Pooja D." },
-        "reviewBody": "Helped me understand the delivery protocols. Serving it via Registered Post AD and WhatsApp worked wonders.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

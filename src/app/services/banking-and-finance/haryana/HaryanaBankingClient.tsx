@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const HaryanaBankingClient = () => {
   const tocSections = [
@@ -321,68 +322,7 @@ const HaryanaBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  Client Reviews from Haryana
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Setting up a Fintech NBFC in Gurugram required complex structuring for FDI. AMA Legal Solutions handled the RBI compliance perfectly. Their knowledge of digital lending norms is top-notch."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">S</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Siddharth Gupta</p>
-                        <p className="text-sm text-gray-500">Founder, FinTech startup, Gurugram</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We faced recovery issues with our tractor loans in Hisar. Their team helped us file cases in DRT Chandigarh and we got possession of assets within months."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Rakesh Dalal</p>
-                        <p className="text-sm text-gray-500">Manager, Agri-Finance Co., Hisar</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Our Nidhi Company in Rohtak was stuck with NDH-4 issues. They audited our books, fixed the compliance gaps, and got our status approved."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">M</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Mohit Sharma</p>
-                        <p className="text-sm text-gray-500">Director, Rohtak Nidhi Ltd.</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "They helped us obtain the Money Lenders License in Karnal. Professional service and clear guidance on interest rate caps."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">J</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Joginder Singh</p>
-                        <p className="text-sm text-gray-500">Proprietor, Singh Finance</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-haryana" id="testimonials" />
 
               {/* FAQs */}
               <FaqSection />

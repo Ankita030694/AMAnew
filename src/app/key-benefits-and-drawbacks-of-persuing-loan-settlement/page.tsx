@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -123,33 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "AMA Legal Solutions provided a clear picture of the pros and cons. They didn't just sell me a service: they explained the CIBIL impact clearly so I could make an informed choice. Their negotiation skills saved me 60 percent of my debt."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Iyer"
-      },
-      "reviewBody": "The detailed breakdown of benefits and drawbacks helped me realize that settlement was my only way out of legal trouble. The team at AMA handled the entire process with extreme professionalism and legal care."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -656,37 +631,7 @@ export default function LoanSettlementBenefitsPage() {
                 </section>
 
                 {/* Testimonials / Review Snippets */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "AMA Legal Solutions provided a clear picture of the pros and cons. They didn't just sell me a service: they explained the CIBIL impact clearly so I could make an informed choice. Their negotiation skills saved me 60 percent of my debt."
-                      </p>
-                      <div className="flex items-center not-italic">
-                        <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center font-bold mr-3 text-gray-600">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Singh</p>
-                          <p className="text-sm text-gray-500">Business Owner, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "The detailed breakdown of benefits and drawbacks helped me realize that settlement was my only way out of legal trouble. The team at AMA handled the entire process with extreme professionalism and legal care."
-                      </p>
-                      <div className="flex items-center not-italic">
-                        <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center font-bold mr-3 text-gray-600">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meera Iyer</p>
-                          <p className="text-sm text-gray-500">Corporate Employee, Bangalore</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="key-benefits-and-drawbacks-of-persuing-loan-settlement" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -738,7 +683,7 @@ export default function LoanSettlementBenefitsPage() {
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Facing Debt Stress?</h3>
                 <p className="text-gray-600 mb-6 text-sm">
-                  Join 10,000+ Indians who have settled their debts professionally.
+                  Settle your debts with an advocate on your side.
                 </p>
                 <a 
                   href="tel:+918700343611" 

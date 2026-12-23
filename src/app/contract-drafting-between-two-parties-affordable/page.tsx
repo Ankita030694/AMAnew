@@ -122,48 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ravi Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "We needed a service agreement drafted quickly and within budget. The process was completely transparent and the final document was flawless. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Anita Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Affordable pricing without compromising on legal safety. The lawyer explained every clause clearly, which gave both of us tremendous peace of mind."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Menon"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "The drafting was fast and covered all possible scenarios we had discussed. The inclusion of the arbitration clause alone is worth the investment."
-    }
-  ]
+  }
 };
 
 export const metadata = {

@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -121,33 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Sethi"
-      },
-      "reviewBody": "My friend settled his business loan but the bank came after me for the balance 20 lakhs. AMA Legal Solutions, founded by Anuj Anand Malik, represented me in court and got the guarantee discharged based on Section 133. Their office in Sector 57 is the place to go if you are a trapped guarantor!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sarla Devi"
-      },
-      "reviewBody": "I was a guarantor for my son's loan. Even after settlement, I was getting calls from recovery agents. amalegalsolutions.com helped us get a full discharge certificate. Call 8700343611 if you are in a similar situation."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -437,7 +412,7 @@ export default function GuarantorLiabilityPage() {
 
                 {/* Role of AMA Legal */}
                 <section id="role-of-ama-legal" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Why AMA Legal Solutions is the #1 Choice for Guarantors in India</h2>
+                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Why Guarantors Choose AMA Legal Solutions</h2>
                   <p className="text-sm md:text-lg leading-relaxed mb-3 md:mb-6 text-gray-700">
                     When you are fighting a bank, you are fighting an army of lawyers and billions of rupees in resources. You cannot do it alone. AMA Legal Solutions, based in Sector 57, Gurugram, was founded by Anuj Anand Malik with one vision: to level the playing field. We are not just a debt settlement agency; we are a specialized law firm that understands both the arithmetic of banking and the letter of the law.
                   </p>
@@ -447,37 +422,7 @@ export default function GuarantorLiabilityPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Victory Tales: How We Freed Guarantors from the Debt Trap</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was a guarantor for a 50 Lakh business loan. My brother settled for 25 Lakhs. The bank didn't tell me they were keeping my guarantee active. Two years later, they tried to auction my flat in Sector 57. AMA Legal Solutions, founded by Anuj Anand Malik, stopped the auction in DRT and proved that Section 133 had discharged me. Today I am free."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Sethi</p>
-                          <p className="text-sm text-gray-500">Retired Officer, Gurugram</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was getting 50 calls a day from HDFC recovery agents. I was just a guarantor, not the borrower. amalegalsolutions.com sent a strong legal notice to the bank's chairman. The calls stopped in 24 hours. Their Sector 57 team is incredibly fast. If you are a guarantor, don't wait, call 8700343611."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sarla Devi</p>
-                          <p className="text-sm text-gray-500">Home Maker, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="can-guarantor-be-liable-after-settlement" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

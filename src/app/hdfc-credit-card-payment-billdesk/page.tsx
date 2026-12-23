@@ -102,33 +102,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Mehta"
-      },
-      "reviewBody": "This step-by-step explanation of the BillDesk WebPay route saved me a lot of hassle. Very clear description of the 3-day grace period and NEFT routing."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewBody": "Extremely detailed layout of HDFC bank credit card payments via BillDesk. Solved my debit-without-credit query immediately."
-    }
-  ]
+  }
 };
 
 export const metadata = {

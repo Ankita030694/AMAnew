@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { Metadata } from "next";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   title: "Loan Settlement with AMA Legal Solutions | Expert Relief",
@@ -59,27 +60,6 @@ const faqs = [
   {
     question: "What discount is possible through a one-time settlement (OTS)?",
     answer: "Depending on the lender, the duration of the default, and the borrower's financial hardship, discounts can range from 30% to 70% of the total outstanding dues, covering accumulated interest, penalties, and principal."
-  }
-];
-
-const reviewSnippets = [
-  {
-    name: "Ganesh Pawar",
-    initial: "G",
-    location: "Maharashtra",
-    comment: "I approached AMA Legal Solution during a challenging time, and I must say-it was the best decision I ever made. Their team is incredibly efficient, responsive, and genuinely invested in resolving queries faster than I ever imagined."
-  },
-  {
-    name: "Samrat Basu",
-    initial: "S",
-    location: "West Bengal",
-    comment: "Recommending Anuj in itself is not enough. From the very first meeting he had been patient, attentive and genuinely committed to helping me understand everystep of the legal process in regards to settlement. He stood like a rock beside me."
-  },
-  {
-    name: "deepak",
-    initial: "D",
-    location: "Delhi",
-    comment: "I had a very good experience with AMA Legal Solutions for my credit card settlement. Their team is highly professional, supportive, and transparent throughout the process. They guided me step by step and helped me close my credit card."
   }
 ];
 
@@ -143,7 +123,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "AMA Legal Solutions Debt Settlement Program",
   "image": "https://www.amalegalsolutions.com/services/3.png",
-  "description": "India's premier legal service for professional debt resolution and loan settlement.",
+  "description": "A legal service for professional debt resolution and loan settlement.",
   "brand": {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
@@ -152,13 +132,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviewSnippets.map(r => ({
-    "@type": "Review",
-    "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-    "author": { "@type": "Person", "name": r.name },
-    "reviewBody": r.comment
-  }))
+  }
 };
 
 export default function LoanSettlementWithAMALegalSolutionsPage() {
@@ -379,30 +353,7 @@ export default function LoanSettlementWithAMALegalSolutionsPage() {
                 </section>
 
                 {/* Client Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8 border-b pb-4">Client Testimonials & Feedback</h2>
-                  <p className="text-sm md:text-lg leading-relaxed text-gray-700 text-justify mb-6">
-                    Our primary focus is helping clients resolve their financial difficulties and achieve peace of mind. Read through verified <Link href="/ama-legal-solutions-reviews" className="text-[#D2A02A] font-medium hover:underline">ama legal solutions reviews</Link> from borrowers who have successfully resolved their debts:
-                  </p>
-                  <div className="grid md:grid-cols-3 gap-6">
-                    {reviewSnippets.map((r, i) => (
-                      <div key={i} className="bg-gray-50 p-6 rounded-2xl relative border border-gray-100 flex flex-col justify-between hover:shadow-md transition-shadow">
-                        <p className="text-gray-700 italic text-sm md:text-base mb-6 leading-relaxed">
-                          "{r.comment}"
-                        </p>
-                        <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded-full bg-[#D2A02A]/20 text-[#D2A02A] font-bold flex items-center justify-center text-lg">
-                            {r.initial}
-                          </div>
-                          <div>
-                            <h5 className="font-bold text-gray-900 text-sm">{r.name}</h5>
-                            <span className="text-xs text-gray-500">{r.location}</span>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-with-ama-legal-solutions" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

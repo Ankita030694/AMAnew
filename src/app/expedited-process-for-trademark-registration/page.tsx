@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -96,19 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Vikram Adwani" },
-      "reviewBody": "As a startup founder, time was critical. AMA Legal Solutions got our trademark registered in just 7 months using the expedited track. Their expertise in Rule 34 is unmatched."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Ananya Sharma" },
-      "reviewBody": "Professional, fast, and transparent. They handled our MSME trademark application with such efficiency that we received the certificate before our product launch. Highly recommended."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -512,37 +501,7 @@ export default function ExpeditedTrademarkPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "As a startup founder, time was critical. AMA Legal Solutions got our trademark registered in just 7 months using the expedited track. Their expertise in Rule 34 is unmatched."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Adwani</p>
-                          <p className="text-sm text-gray-500">Tech Founder, Bengaluru</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Professional, fast, and transparent. They handled our MSME trademark application with such efficiency that we received the certificate before our product launch. Highly recommended."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ananya Sharma</p>
-                          <p className="text-sm text-gray-500">Business Owner, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="expedited-process-for-trademark-registration" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -629,7 +588,7 @@ export default function ExpeditedTrademarkPage() {
                     For businesses operating in the hospitality and retail sectors, the trademark is often geographic. A restaurant in Jaipur might want to protect its name before it expands to Delhi. The expedited process allows them to secure their name across all 45 classes or the specific classes like Class 43 (Services for providing food and drink) and Class 35 (Business management) in a shorter timeframe. This is essential for preventing 'copycat' businesses from opening in other cities while the parent brand is still in its growth phase. Rule 34 provides the legal certainty needed to sign lease agreements and marketing contracts in new cities with the confidence that the brand name is proprietary.
                   </p>
                   <p className="mt-4">
-                    Ultimately, the choice to go for expedited trademark registration is a testament to a business's vision. It shows that the founders are thinking not just about today, but about the long-term protection of their intangible assets. In the digital economy, where bits move faster than paper, Rule 34 is the legal equivalent of high-speed internet. It ensures that the law moves at the same pace as your business. AMA Legal Solutions is proud to be part of this modern IP revolution, helping Indian entrepreneurs protect their dreams with the power of Rule 34. Whether you are a solo founder or a multinational corporation, the fast-track lane is open for you. Let us help you navigate it with the skill, dedication, and legal excellence that has made us one of India's most trusted names in Intellectual Property Law.
+                    Ultimately, the choice to go for expedited trademark registration is a testament to a business's vision. It shows that the founders are thinking not just about today, but about the long-term protection of their intangible assets. In the digital economy, where bits move faster than paper, Rule 34 is the legal equivalent of high-speed internet. It ensures that the law moves at the same pace as your business. AMA Legal Solutions is proud to be part of this modern IP revolution, helping Indian entrepreneurs protect their dreams with the power of Rule 34. Whether you are a solo founder or a multinational corporation, the fast-track lane is open for you. Let us help you navigate it with the skill, dedication, and legal excellence that has made us one of the established names in Intellectual Property Law.
                   </p>
                 </section>
 

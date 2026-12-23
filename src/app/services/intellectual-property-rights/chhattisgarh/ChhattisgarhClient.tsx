@@ -7,6 +7,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
 import Script from "next/script";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbItems = [
   { label: "Services", href: "/services" },
@@ -324,37 +325,7 @@ export default function ChhattisgarhClient() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We are a handicraft cooperative in Bastar. AMA Legal Solutions helped us register our GI authorized user status. Their support was invaluable in protecting our traditional art."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ramesh Baghel</p>
-                          <p className="text-sm text-gray-500">Jagdalpur</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I needed a trademark for my new food processing unit in Raipur. The team at AMA made the process smooth and hassle-free. Highly recommended."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Suresh Agrawal</p>
-                          <p className="text-sm text-gray-500">Raipur</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights-chhattisgarh" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

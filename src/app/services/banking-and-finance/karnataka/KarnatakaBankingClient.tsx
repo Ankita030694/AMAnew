@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const KarnatakaBankingClient = () => {
   const tocSections = [
@@ -289,68 +290,7 @@ const KarnatakaBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  What Our Clients in Karnataka Say
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "As a Fintech startup in Indiranagar, we needed help with RBI's Digital Lending Guidelines. AMA Legal Solutions audited our entire app flow and user agreements. Highly recommended for tech-savvy legal advice."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">A</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Anand Rao</p>
-                        <p className="text-sm text-gray-500">Co-founder, QuickCash Tech</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "They helped us register our NBFC-MFI in record time. The team in Bengaluru is very knowledgeable about the local money lending compliances and RBI nodal officer interactions."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">D</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Deepa Reddy</p>
-                        <p className="text-sm text-gray-500">Director, Gramina Vikas Finance</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We engaged them for a complex SARFAESI matter involving industrial land in Peenya. They handled the CMM application and physical possession seamlessly."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">S</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Srinivas Gowda</p>
-                        <p className="text-sm text-gray-500">Authorized Officer, City Bank</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Best legal firm for Nidhi Company registration in Mysore. They guided us on the NDH-4 filing and membership norms clearly."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">K</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Kiran Kumar</p>
-                        <p className="text-sm text-gray-500">Promoter, Mysore Wealth Nidhi</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-karnataka" id="testimonials" />
 
               {/* Why Choose Us */}
               <section id="why-choose-us" className="scroll-mt-32">

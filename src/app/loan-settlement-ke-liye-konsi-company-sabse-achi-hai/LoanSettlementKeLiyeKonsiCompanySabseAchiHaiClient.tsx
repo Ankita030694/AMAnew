@@ -66,24 +66,6 @@ const faqs = [
   },
 ];
 
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    authorName: "Amitav Sen",
-    authorLocation: "Senior IT Consultant, Gurugram • September 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "Jab multiple personal loans aur credit card liabilities ke chalte recovery agents ne mere ghar aur office mein call karna shuru kiya, tab maine search kiya ki loan settlement ke liye konsi company sabse achi hai. Unregulated agencies ne bina kisi legal guarantee ke upfront maang ki, jabki corporate law firms ke hourly retainers unaffordable the. AMA Legal Solutions aur Advocate Anuj Anand Malik ki team ne transparent fixed legal advisory ke antargat mera case sambhala. Unhone turant RBI Fair Practices Code ke tahat cease-and-desist notice bhejkar harassment band karwaya aur bank credit committee se formal OTS approval dilwaya. Mujhe verified bank-sealed No Dues Certificate mila aur mera account completely debt-free ho gaya.",
-  },
-  {
-    authorName: "Sunita Raghavan",
-    authorLocation: "Operations Director, Bengaluru • August 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "Business setback ke baad jab mere do unsecured business loans default hue, toh bank ne Section 25 PSSA aur arbitration notice bhej diya. Maine online search kiya ki loan settlement ke liye konsi company sabse achi hai jo court aur bank dono jagah legal defense de sake. AMA Legal Solutions ne bina kisi hourly markups ke fixed advisory par case liya. Advocate Anuj Anand Malik ne arbitration aur bank grievance cell dono jagah statutory replies submit kiye aur genuine hardship prove karke official compromise settle karwaya. Pure procedure mein complete transparency thi aur mujhe authentic No Objection Certificate prapt hua.",
-  },
-];
-
 /* ────────────────────────── SCHEMA DATA ────────────────────────── */
 const jsonLdGraph = {
   "@context": "https://schema.org",
@@ -161,17 +143,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating,
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: rev.authorLocation.includes("September") ? "2026-09-08" : "2026-08-24",
-      })),
     },
     {
       "@type": "Organization",
@@ -1447,32 +1418,7 @@ Details: ${formData.message || "Requesting advocate evaluation for bank/NBFC loa
               </div>
 
               {/* Client Reviews Card */}
-              <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm space-y-4">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-3">
-                  <span className="text-xs font-bold text-gray-400 uppercase tracking-wider">
-                    Client Reviews
-                  </span>
-                  <div className="flex items-center gap-1">
-                    <Stars count={5} />
-                    <span className="text-xs font-bold text-gray-900 ml-1">5.0</span>
-                  </div>
-                </div>
-
-                <div className="space-y-4">
-                  {clientReviews.map((rev, idx) => (
-                    <div key={idx} className="space-y-2 text-xs">
-                      <div className="flex items-center justify-between">
-                        <span className="font-bold text-gray-900">{rev.authorName}</span>
-                        <Stars count={5} />
-                      </div>
-                      <p className="text-[11px] text-gray-400">{rev.authorLocation}</p>
-                      <p className="text-gray-600 leading-relaxed italic bg-gray-50 p-3 rounded-lg border border-gray-100">
-                        &ldquo;{rev.reviewBody}&rdquo;
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </div>
+              
 
               {/* Related Guides Card */}
               <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm space-y-3">

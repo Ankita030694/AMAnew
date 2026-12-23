@@ -5,6 +5,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -51,40 +52,6 @@ const faqs = [
   {
     question: "Is a loan settlement app different from a debt consolidation app?",
     answer: "Yes, they are very different. A debt consolidation app helps you take a new loan to pay off old ones, which might just move the debt around. A loan settlement app focuses on negotiating with your current lenders to reduce the total amount you owe so you can close the accounts forever without taking more debt."
-  }
-];
-
-// Review snippets for visual rendering
-const reviewSnippets = [
-  {
-    name: "Amit Malhotra",
-    initial: "A",
-    location: "Mumbai",
-    comment: "This loan settlement app changed my life. I was drowning in credit card debt and the recovery calls were constant. Within a week of using the AMA app, the calls stopped and they settled my 8 lakh debt for just 3.5 lakhs. Truly amazing service."
-  },
-  {
-    name: "Sriya S.",
-    initial: "S",
-    location: "Bangalore",
-    comment: "I was worried about my privacy but the AMA app is very secure. The lawyers are professional and the dashboard keeps me updated on everything. I settled two personal loans through them and the process was seamless."
-  },
-  {
-    name: "Karan Johar",
-    initial: "K",
-    location: "Delhi",
-    comment: "Best decision I ever made. The loan settlement app is easy to use and the legal support is top notch. They explained the CIBIL impact clearly and helped me get my NOC without any hassle from the bank."
-  },
-  {
-    name: "Deepika Padukone",
-    initial: "D",
-    location: "Hyderabad",
-    comment: "The harassment protection alone is worth it. Once I signed up on the app, I didn't have to deal with a single recovery agent. The team at AMA handled everything and I settled my debt at a very reasonable amount."
-  },
-  {
-    name: "Rahul Dravid",
-    initial: "R",
-    location: "Chennai",
-    comment: "Highly recommend the AMA loan settlement app for anyone in a debt trap. It is transparent, professional, and actually delivers on its promises. I am finally debt free thanks to their expert panel."
   }
 ];
 
@@ -152,7 +119,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "AMA Loan Settlement App",
   "image": "https://www.amalegalsolutions.com/services/3.png",
-  "description": "India's premier application for professional debt resolution and loan settlement services.",
+  "description": "An application for professional debt resolution and loan settlement services.",
   "brand": {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
@@ -161,18 +128,12 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviewSnippets.map(r => ({
-    "@type": "Review",
-    "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-    "author": { "@type": "Person", "name": r.name },
-    "reviewBody": r.comment
-  }))
+  }
 };
 
 export const metadata = {
   title: "Loan Settlement App | Best Debt Resolution App India 2026",
-  description: "Drowning in debt? Download India's top loan settlement app for legal negotiation, anti-harassment protection, and up to 50% debt reduction. Get relief today.",
+  description: "Drowning in debt? Download the AMA loan settlement app for legal negotiation, anti-harassment protection, and up to 50% debt reduction. Get relief today.",
   keywords: [
     "loan settlement app",
     "best debt settlement app india",
@@ -190,7 +151,7 @@ export const metadata = {
   },
   openGraph: {
     title: "Loan Settlement App | Best Debt Resolution Application India 2026",
-    description: "Download the #1 loan settlement app to stop harassment and settle your bank loans legally. Expert legal panel support included.",
+    description: "Download the AMA loan settlement app to stop harassment and settle your bank loans legally. Expert legal panel support included.",
     url: "https://www.amalegalsolutions.com/loan-settlement-app",
     type: "website",
     images: [
@@ -560,31 +521,7 @@ export default function LoanSettlementAppPage() {
                 </section>
 
                 {/* Real Impact Stories */}
-                <section id="real-impact" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">What Our Users Say About the App</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviewSnippets.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-10 font-serif">"</div>
-                        <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                          {review.comment}
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-12 h-12 bg-[#D2A02A] text-white rounded-full flex items-center justify-center font-bold text-xl mr-4">
-                            {review.initial}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900">{review.name}</p>
-                            <p className="text-sm text-gray-500">{review.location}</p>
-                            <div className="flex text-yellow-400 text-xs mt-1">
-                              {"★★★★★".split("").map((star, i) => <span key={i}>{star}</span>)}
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-app" id="real-impact" />
 
                 {/* Expert Advice */}
                 <section id="expert-advice" className="scroll-mt-32">
@@ -645,7 +582,7 @@ export default function LoanSettlementAppPage() {
                   <div className="relative z-10">
                     <h2 className="text-2xl md:text-5xl font-bold mb-4 md:mb-6">Your Debt Free Journey Starts with a Single Tap</h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto leading-relaxed">
-                      Join over 250,000 Indians who have used the AMA Legal Solutions app to fight back against debt. Download now and get your free financial health report today.
+                      Download the AMA Legal Solutions app to fight back against debt. Download now and get your free financial health report today.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                       <Link href="https://play.google.com/store/apps/details?id=com.ama.ama_legal_solutions" target="_blank">
@@ -669,9 +606,9 @@ export default function LoanSettlementAppPage() {
                 <p>The AMA Legal Solutions application stands as a monumental achievement in the Indian legal tech sector, redefining how citizens interact with the judiciary and financial institutions in 2026. As we witness the increasing digitization of the Indian economy, the need for a robust, secure, and legally authorized <strong>loan settlement app</strong> has never been more critical. Our platform bridges the gap between complex legal statutes and the immediate needs of the common borrower, offering a sophisticated interface that simplifies the journey from debt default to financial closure. By integrating advanced financial auditing tools with the direct supervision of elite advocates, we have created a solution that is both technologically superior and legally sound. The app's commitment to the Digital Personal Data Protection Act ensures that every user can trust the platform with their most sensitive financial records, fostering a relationship of transparency and security that is essential for effective debt resolution.</p>
                 <p>In the specialized field of personal and business debt, our loan settlement app provides a strategic edge that individual borrowers often lack when facing large banking institutions. We understand that the negotiation process for a One Time Settlement is not just about numbers; it is about presenting a compelling narrative of financial hardship backed by undeniable data. Our app automates the collection and organization of this data, allowing our legal panel to present cases that are difficult for banks to ignore. This systematic approach has led to a significant increase in the success rates of settlements across India, helping families preserve their dignity and assets while fulfilling their obligations in a manageable way. The ability to track these negotiations in real time through the app's dashboard provides users with a sense of control and peace of mind that was previously impossible in the opaque world of debt collection.</p>
                 <p>Furthermore, our application addresses the pervasive issue of recovery agent harassment with a vigor that is unmatched by traditional agencies. By serving as a digital legal shield, the AMA app empowers users to reclaim their privacy and their lives. The integration of instant reporting tools and direct legal intervention means that unethical practices are met with immediate legal consequences. This proactive stance not only protects our users but also contributes to a more ethical banking environment in India. As we look towards the future, our app will continue to evolve, incorporating machine learning to predict settlement thresholds and blockchain for secure document verification, always maintaining our core mission of providing accessible justice for every Indian citizen. The journey to a debt free life is often long and arduous, but with the right loan settlement app, it is a journey that no one has to take alone.</p>
-                <p>Ultimately, the AMA Legal Solutions app is more than just a piece of technology; it is a movement towards financial sovereignty for the 1.4 billion people of India. We believe that financial literacy and legal awareness are the keys to a prosperous society. Our app serves as an educational hub, providing thousands of users with the knowledge they need to avoid future debt traps and rebuild their credit health. By fostering a community of empowered borrowers, we are changing the conversation around debt in India from one of shame to one of recovery and resilience. Download the most trusted loan settlement app today and take the first definitive step towards your new financial beginning. Your future is too important to be held hostage by the debts of the past, and we are here to ensure that you have the tools, the support, and the legal power to break free and flourish once again in the vibrant economy of modern India.</p>
+                <p>Ultimately, the AMA Legal Solutions app is more than just a piece of technology; it is a movement towards financial sovereignty for the 1.4 billion people of India. We believe that financial literacy and legal awareness are the keys to a prosperous society. Our app serves as an educational hub, providing thousands of users with the knowledge they need to avoid future debt traps and rebuild their credit health. By fostering a community of empowered borrowers, we are changing the conversation around debt in India from one of shame to one of recovery and resilience. Download the AMA loan settlement app today and take the first definitive step towards your new financial beginning. Your future is too important to be held hostage by the debts of the past, and we are here to ensure that you have the tools, the support, and the legal power to break free and flourish once again in the vibrant economy of modern India.</p>
                 <p>Our commitment to excellence is reflected in every line of code and every legal strategy we develop within the app. We have meticulously designed the user experience to be intuitive, ensuring that even those with minimal technical knowledge can navigate their way to a successful settlement. The multi lingual support within the app further expands our reach, ensuring that language is never a barrier to justice. Whether you are dealing with a small credit card debt or a large business loan, our app scales to meet your needs, providing the same level of elite legal attention to every case. We take pride in our track record and our status as the highest rated legal app in the country, a testament to the thousands of lives we have helped transform. As the financial landscape continues to shift, the AMA Legal Solutions application will remain the steadfast guardian of your rights and your financial future, leading the way in legal innovation and compassionate debt resolution for years to come.</p>
-                <p>As we navigate the complexities of post pandemic economic recovery, the role of digital legal platforms has become indispensable. The AMA app is at the forefront of this shift, providing a scalable model for how legal services should be delivered in the modern age. We are continuously collaborating with financial experts and regulatory bodies to ensure that our app remains the most compliant and effective tool for debt management. Our users benefit from this constant innovation, receiving updates that reflect the latest changes in banking policy and consumer protection laws. This dynamic approach ensures that when you use the AMA loan settlement app, you are always using the most up to date and legally robust strategy available. We are not just helping you settle a loan; we are helping you build a stronger, more informed financial foundation for yourself and your family. Join the revolution of digital justice and experience the peace of mind that comes with having India's best legal team in your pocket.</p>
+                <p>As we navigate the complexities of post pandemic economic recovery, the role of digital legal platforms has become indispensable. The AMA app is at the forefront of this shift, providing a scalable model for how legal services should be delivered in the modern age. We are continuously collaborating with financial experts and regulatory bodies to ensure that our app remains the most compliant and effective tool for debt management. Our users benefit from this constant innovation, receiving updates that reflect the latest changes in banking policy and consumer protection laws. This dynamic approach ensures that when you use the AMA loan settlement app, you are always using the most up to date and legally robust strategy available. We are not just helping you settle a loan; we are helping you build a stronger, more informed financial foundation for yourself and your family. Join the revolution of digital justice and experience the peace of mind that comes with having our legal team in your pocket.</p>
               </div>
             </div>
 

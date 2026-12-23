@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -133,33 +134,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Mehta"
-      },
-      "reviewBody": "I was struggling with a 1.5 Crore business loan default. AMA Legal Solutions helped me navigate the ARC settlement process expertly. Their legal team is top-notch."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Iyer"
-      },
-      "reviewBody": "Professional and transparent. They handled my 1.2 Crore personal loan settlement with a private bank and got me a 45% waiver. Highly recommended."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -711,33 +686,7 @@ export default function HighValueLoanSettlementPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-2xl lg:text-4xl font-black text-gray-900 mb-12 border-l-4 border-[#D2A02A] pl-6 uppercase">High-Value Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-10">
-                    <div className="bg-white p-10 rounded-3xl shadow-xl border border-gray-100 relative overflow-hidden">
-                      <div className="absolute top-0 right-0 bg-[#D2A02A] text-white py-1 px-6 text-sm font-bold skew-x-12 transform translate-x-4">SAVED 45%</div>
-                      <h5 className="font-bold text-2xl mb-4 text-gray-900 italic">"The 2 Crore SME Resolution"</h5>
-                      <p className="text-gray-700 mb-6 font-light italic leading-relaxed">
-                        "Our manufacturing unit was facing foreclosure due to a 2.1 Crore default. The bank had issued a sale notice for our factory. AMA Legal Solutions not only got the sale stayed in the DRT but also negotiated a settlement for 1.15 Crores, saving our business and our livelihood."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-600 font-bold mr-4">MT</div>
-                        <p className="font-bold text-gray-900 border-l-2 border-gray-100 pl-4">Mr. Tiwari, Lucknow</p>
-                      </div>
-                    </div>
-                    <div className="bg-white p-10 rounded-3xl shadow-xl border border-gray-100 relative overflow-hidden">
-                      <div className="absolute top-0 right-0 bg-[#D2A02A] text-white py-1 px-6 text-sm font-bold skew-x-12 transform translate-x-4">SAVED 55%</div>
-                      <h5 className="font-bold text-2xl mb-4 text-gray-900 italic">"The 1.5 Crore Personal Debt Relief"</h5>
-                      <p className="text-gray-700 mb-6 font-light italic leading-relaxed">
-                        "High interest rates on a personal loan had ballooned my 1.5 Crore debt. I was terrified of losing my personal assets. AMA managed to settle the entire debt for 70 Lakhs through an expert ARC negotiation. I can't thank them enough."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-600 font-bold mr-4">SK</div>
-                        <p className="font-bold text-gray-900 border-l-2 border-gray-100 pl-4">Sudhir Kapoor, Mumbai</p>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-to-settle-loans-above-1-crore" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

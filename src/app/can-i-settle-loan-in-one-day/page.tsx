@@ -123,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rakesh Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was panicking because a collection agent gave me a 24-hour deadline to pay a huge amount. The lawyers here stopped the harassment the same day and took over the negotiation, eventually getting me a proper written settlement for half the cost."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Pooja Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "They explained exactly why rushing a settlement without an NOC is dangerous. Their methodical approach saved me from a massive scam by a fake debt agency. Highly recommend their legal services."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amit Patel"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very professional and straightforward. They didn't make false promises about settling overnight, but they did stop the calls immediately and handled everything legally."
-    }
-  ]
+  }
 };
 
 export const metadata = {

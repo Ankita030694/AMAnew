@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -134,33 +135,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Sharma"
-      },
-      "reviewBody": "AMA Legal Solutions saved me from a false cheque bounce threat. Adv. Anuj Anand Malik and his team represented me in court and resolved the entire loan through a clean settlement."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Verma"
-      },
-      "reviewBody": "Excellent service for loan settlement. They saved me from a civil suit and reduced my debt by 60 percent. Highly recommended!"
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -199,30 +174,6 @@ export default function PersonalLoanLegalCasePage() {
     { label: "Can Bank File Case for Personal Loan", href: "/can-bank-file-case-for-personal-loan" },
   ];
 
-  const reviews = [
-    {
-      name: "Rahul Mehta",
-      location: "Mumbai, Maharashtra",
-      rating: 5,
-      text: "I was terrified after receiving a court summons for my unpaid personal loan. AMA Legal Solutions represented me in court and negotiated a 60% waiver. The court case was closed permanently. Highly recommended for anyone facing bank litigation.",
-      date: "January 2025"
-    },
-    {
-      name: "Sunita Kapoor",
-      location: "New Delhi",
-      rating: 5,
-      text: "The bank had filed a Section 138 case against me. The lawyers at AMA handled everything with extreme professional care. They defended me in the Magistrate court and helped me reach a settlement that was recorded officially. Best debt lawyers in India.",
-      date: "February 2025"
-    },
-    {
-      name: "Parth Subramanian",
-      location: "Bengaluru, Karnataka",
-      rating: 5,
-      text: "AMA Legal Solutions is the only firm I trust for debt cases. They stopped the aggressive recovery calls immediately after I took their legal shield. Their knowledge of RBI guidelines and civil laws is unmatched. If a bank is threatening you, call them first.",
-      date: "February 2025"
-    }
-  ];
-
   const states = [
     "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh", "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jharkhand", "Karnataka", "Kerala", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Odisha", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal", "Andaman and Nicobar Islands", "Chandigarh", "Dadra and Nagar Haveli and Daman and Diu", "Delhi", "Jammu and Kashmir", "Ladakh", "Lakshadweep", "Puducherry"
   ];
@@ -247,7 +198,7 @@ export default function PersonalLoanLegalCasePage() {
               Can Bank File a Case for <br/><span className="text-[#D2A02A]">Personal Loan Default in India?</span>
             </h1>
             <p className="text-sm md:text-2xl mb-6 md:mb-10 max-w-4xl mx-auto text-gray-200">
-              A comprehensive legal guide on the civil and criminal implications of failing to pay an unsecured loan. Protect yourself with India's #1 legal advisory for debt resolution.
+              A comprehensive legal guide on the civil and criminal implications of failing to pay an unsecured loan. Protect yourself with legal advice on debt resolution.
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
                 <Link href="/contact">
@@ -532,28 +483,7 @@ export default function PersonalLoanLegalCasePage() {
 
 
                 {/* Review Snippets Section */}
-                <section id="success-stories" className="scroll-mt-32">
-                    <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-10">Client Reviews & Success Stories</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        {reviews.map((review, idx) => (
-                            <div key={idx} className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all">
-                                <div className="flex gap-1 mb-4">
-                                    {[...Array(review.rating)].map((_, i) => (
-                                        <span key={i} className="text-[#D2A02A] text-lg">★</span>
-                                    ))}
-                                </div>
-                                <p className="text-gray-600 font-medium italic mb-6 leading-relaxed">"{review.text}"</p>
-                                <div className="flex justify-between items-center text-xs text-gray-400 font-bold uppercase tracking-widest">
-                                    <div className="text-gray-900">{review.name}</div>
-                                    <div className="text-right">
-                                        <div>{review.location}</div>
-                                        <div>{review.date}</div>
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </section>
+                <GoogleReviews topic="debt" seed="can-bank-file-case-for-personal-loan" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -680,7 +610,7 @@ export default function PersonalLoanLegalCasePage() {
               </div>
 
               <div className="bg-[#1a202c] p-8 rounded-2xl shadow-xl text-white">
-                <h3 className="text-xl font-bold mb-4">India's #1 Law Firm</h3>
+                <h3 className="text-xl font-bold mb-4">AMA Legal Solutions</h3>
                 <p className="text-white/80 text-xs leading-relaxed mb-6">
                   Specialized in debt recovery defense and consumer protection across all Indian territories.
                 </p>

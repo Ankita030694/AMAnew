@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaHandshake, FaFileSignature, FaUserTimes } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -425,25 +426,7 @@ export default function BreachOfContractGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Legal Victory Insights: Real-World Resolutions</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A key salesperson left without notice and started calling our top 10 clients. AMA got an injunction from the High Court in 3 days. The employee was forced to stop, and we recovered the notice pay and legal costs. Their speed was the game-changer."
-                  </p>
-                  <p className="font-bold text-sm">CEO, Manufacturing Group, Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "We had an employee breach a 2-year training bond after we sent him to the US for training. AMA filed a summary suit. The employee realized he had no defense and settled the entire bond amount within two months. Professional and effective."
-                  </p>
-                  <p className="font-bold text-sm">HR Director, Pharma MNC, Mumbai</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="notice-to-employee-for-breach-of-employment-contract" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

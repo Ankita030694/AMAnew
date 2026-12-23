@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -148,57 +149,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sovan Chatterjee"
-      },
-      "reviewBody": "Excellent handling of my property probate case in Alipore Court. Very professional and transparent with fees."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priyanka Roy"
-      },
-      "reviewBody": "Best lawyers for company registration and compliance in Salt Lake. Helped my IT startup immensely."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amitava Das"
-      },
-      "reviewBody": "Very knowledgeable about the Calcutta High Court Original Side procedures. Got us an urgent injunction order."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Debjani Sen"
-      },
-      "reviewBody": "Compassionate and strong representation in my divorce case. They made a difficult time much easier to navigate."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -606,66 +557,7 @@ export default function KolkataLocationPage() {
                 </section>
                 
                 {/* Client Stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Excellent handling of my property probate case in Alipore Court. Very professional and transparent with fees."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Sovan Chatterjee</p>
-                          <p className="text-xs text-gray-500">Retired Govt. Officer</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Best lawyers for company registration and compliance in Salt Lake. Helped my IT startup immensely."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Priyanka Roy</p>
-                          <p className="text-xs text-gray-500">Director, Tech Solutions</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Very knowledgeable about the Calcutta High Court Original Side procedures. Got us an urgent injunction order."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Amitava Das</p>
-                          <p className="text-xs text-gray-500">Business Owner</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Compassionate and strong representation in my divorce case. They made a difficult time much easier to navigate."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">D</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Debjani Sen</p>
-                          <p className="text-xs text-gray-500">Teacher</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-kolkata" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -770,16 +662,7 @@ export default function KolkataLocationPage() {
                 </div>
                 
                  {/* Testimonial Snippet */}
-                <div className="bg-[#1a202c] p-6 rounded-2xl text-white shadow-lg relative overflow-hidden">
-                   <div className="text-6xl text-[#D2A02A] absolute -top-4 -left-2 opacity-20">"</div>
-                   <p className="relative z-10 italic text-sm text-gray-300 mb-4">
-                     "Very knowledgeable about the Calcutta High Court Original Side procedures. Got us an urgent injunction order."
-                   </p>
-                   <div className="flex items-center">
-                     <div className="w-8 h-8 rounded-full bg-[#D2A02A] flex items-center justify-center font-bold text-xs">A</div>
-                     <span className="ml-3 font-bold text-sm">Amitava Das</span>
-                   </div>
-                </div>
+                
             </div>
           </div>
         </div>

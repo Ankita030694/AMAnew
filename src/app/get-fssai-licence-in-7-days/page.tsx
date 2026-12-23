@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -122,33 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Deshmukh"
-      },
-      "reviewBody": "AMA Legal Solutions managed my cloud kitchen FSSAI application brilliantly. I literally received my basic FSSAI registration certificate in just under 7 days. Very professional and straightforward process without any hidden fees."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewBody": "Excellent legal assistance. They guided my large scale manufacturing unit through the complex State FSSAI licensing process seamlessly. Highly reliable for fast track FSSAI compliance."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -204,30 +179,6 @@ export default function FssaiLicensePage() {
   const breadcrumbItems = [
     { label: "Services", href: "/services" },
     { label: "Get FSSAI Licence in 7 Days", href: "/get-fssai-licence-in-7-days" },
-  ];
-
-  const reviews = [
-    {
-      name: "Rohan Deshmukh",
-      location: "Pune, Maharashtra",
-      rating: 5,
-      text: "AMA Legal Solutions managed my cloud kitchen FSSAI application brilliantly. I literally received my basic FSSAI registration certificate in just under 7 days. Very professional and straightforward process without any hidden fees.",
-      date: "February 2026"
-    },
-    {
-      name: "Priya Sharma",
-      location: "Bengaluru, Karnataka",
-      rating: 5,
-      text: "Excellent legal assistance. They guided my large scale manufacturing unit through the complex State FSSAI licensing process seamlessly. Highly reliable for fast track FSSAI compliance.",
-      date: "January 2026"
-    },
-    {
-      name: "Amit Desai",
-      location: "Surat, Gujarat",
-      rating: 5,
-      text: "I needed my Basic Registration urgently to onboard onto Swiggy. The team filed my application perfectly, and I got my 14-digit FSSAI number right on the 7th day! Amazing service for food startups.",
-      date: "March 2026"
-    }
   ];
 
   return (
@@ -604,28 +555,7 @@ export default function FssaiLicensePage() {
                 </section>
                 
                 {/* Review Snippets Section */}
-                <section id="reviews" className="scroll-mt-32 pt-10 border-t border-gray-100">
-                    <h2 className="text-3xl font-extrabold text-[#1a202c] mb-8">Client Reviews & Success Stories</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        {reviews.map((review, idx) => (
-                            <div key={idx} className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all">
-                                <div className="flex gap-1 mb-4">
-                                    {[...Array(review.rating)].map((_, i) => (
-                                        <span key={i} className="text-[#D2A02A] text-lg">★</span>
-                                    ))}
-                                </div>
-                                <p className="text-gray-600 font-medium italic mb-6 leading-relaxed">"{review.text}"</p>
-                                <div className="flex justify-between items-center text-xs text-gray-400 font-bold uppercase tracking-widest">
-                                    <div className="text-gray-900">{review.name}</div>
-                                    <div className="text-right">
-                                        <div>{review.location}</div>
-                                        <div>{review.date}</div>
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </section>
+                <GoogleReviews topic="debt" seed="get-fssai-licence-in-7-days" id="reviews" />
                 
                 <section id="faqs" className="scroll-mt-32 pt-10 border-t border-gray-100">
                   <h2 className="text-3xl font-extrabold text-[#1a202c] mb-8">Frequently Asked Questions</h2>

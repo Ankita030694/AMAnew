@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -116,27 +117,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Vikas Tandon" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "reviewBody": "Advocate Anuj successfully handled my multi state cheque bounce jurisdiction issue when the drawer fled to Bangalore. His precise knowledge of the 2015 amendment rules secured the venue in Delhi and led to full recovery."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Priya Sharma" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "reviewBody": "The team at AMA Legal Solutions navigated the complex jurisdiction laws perfectly. They explained exactly why we needed to file our case based on the drawee bank branch. Outstanding legal guidance and support."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Ramesh Gupta" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "4.5" },
-      "reviewBody": "I was totally confused about where to file my complaint after the cheque bounced outstation. AMA Legal mapped the entire process and represented my business expertly, ensuring we filed in the correct court on time."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -423,26 +404,7 @@ export default function ChequeBounceCaseJurisdictionPage() {
                 </section>
 
                 {/* Client Reviews Section */}
-                <section id="reviews" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Reviews</h2>
-                  <div className="grid md:grid-cols-3 gap-6 mb-12">
-                    {reviewSchema.review.map((rev, index) => (
-                      <div key={index} className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                        <div className="text-3xl text-[#D2A02A] absolute top-2 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic text-sm mb-4 relative z-10 mt-4">
-                          "{rev.reviewBody}"
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-8 h-8 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-xs mr-3">{rev.author.name.charAt(0)}</div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-sm">{rev.author.name}</p>
-                            <p className="text-xs text-yellow-500">{"★".repeat(Math.floor(Number(rev.reviewRating.ratingValue)))}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="cheque-bounce-case-jurisdiction" id="reviews" />
 
                 {/* Author Bio Box */}
                 <aside className="bg-[#f9f5e8] p-6 md:p-8 rounded-2xl border border-amber-200 mt-12 flex flex-col md:flex-row gap-6 items-center">

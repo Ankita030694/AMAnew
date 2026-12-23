@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Menon"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Losing my IT job was a nightmare, and the constant calls from four different credit card companies made it worse. AMA Legal Solutions stepped in, negotiated settlements on all accounts, and gave me the breathing room to find a new job."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Kavita R."
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I didn't know what to do when my severance ran out and my personal loans were defaulting. Their legal team drafted a hardship letter that actually worked, and we eventually settled the debt for half the amount."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very professional and transparent process. They explained the exact impact on my CIBIL score and protected me from aggressive recovery agents while I was unemployed."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -459,24 +419,7 @@ export default function JobLossDebtReliefPage() {
                   </div>
                 </section>
 
-                <section id="reviews" className="mt-12 pt-8 border-t border-gray-200">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6">Client Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-white border border-gray-100 shadow-sm p-4 rounded-lg">
-                        <div className="flex items-center mb-2">
-                          <div className="text-yellow-400 flex">
-                            {[...Array(5)].map((_, i) => (
-                              <svg key={i} className={`w-4 h-4 ${i < Number(review.reviewRating.ratingValue) ? 'fill-current' : 'text-gray-300'}`} viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-sm text-gray-700 mb-3 italic">"{review.reviewBody}"</p>
-                        <p className="text-xs font-bold text-gray-900">- {review.author.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="job-loss-debt-relief" id="reviews" />
 
               </div>
             </article>

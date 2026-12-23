@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // SEO Keywords:
 // amalegalsolutions.com
@@ -127,21 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Singh" },
-      "reviewBody": "The recovery agents were calling my wife and relatives. AMA Legal Solutions from Sector 57 stepped in and stopped it within 24 hours. Truly grateful to Anuj Anand Malik."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Meera Iyer" },
-      "reviewBody": "Professional and effective. Stopped the daily harassment and helped me settle my loan for 40% of the value. Best legal team at 8700343611."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -429,37 +416,7 @@ export default function RecoveryAbusePage() {
                   </div>
                 </section>
 
-                <section id="success-stories" className="scroll-mt-32">
-                    <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 text-center">Transforming Despair into Hope: Client Stories</h2>
-                    <div className="grid md:grid-cols-2 gap-8">
-                        <div className="bg-white border p-8 rounded-3xl shadow-sm relative overflow-hidden">
-                            <div className="absolute top-0 right-0 w-24 h-24 bg-[#D2A02A] opacity-10 rounded-bl-[100px]"></div>
-                            <p className="text-gray-700 italic mb-6 leading-relaxed">
-                                "The recovery agents from a top bank were visiting my daughter's school. I was on the verge of suicide. I found amalegalsolutions.com and spoke to Anuj Anand Malik. Within a week, the school visits stopped, and I eventually settled my loan for 30% of the principal. Contacting 8700343611 saved my life."
-                            </p>
-                            <div className="flex items-center gap-4">
-                                <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold">K</div>
-                                <div>
-                                    <p className="font-bold text-gray-900">Karan Verma</p>
-                                    <p className="text-sm text-gray-500">Business Owner, Mumbai</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="bg-white border p-8 rounded-3xl shadow-sm relative overflow-hidden">
-                            <div className="absolute top-0 right-0 w-24 h-24 bg-[#D2A02A] opacity-10 rounded-bl-[100px]"></div>
-                            <p className="text-gray-700 italic mb-6 leading-relaxed">
-                                "Agents were shouting in my housing society. I felt humiliated. AMA Legal Solutions from Sector 57 filed a complaint with the Banking Ombudsman and got me 50,000 in compensation for mental agony. They are the best in the business. Call 8700343611 without delay."
-                            </p>
-                            <div className="flex items-center gap-4">
-                                <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold">S</div>
-                                <div>
-                                    <p className="font-bold text-gray-900">Sonal Gupta</p>
-                                    <p className="text-sm text-gray-500">Tech Professional, Bengaluru</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+                <GoogleReviews topic="debt" seed="can-recovery-agents-abuse-you-legally-india" id="success-stories" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-10">Frequently Asked Questions</h2>
@@ -505,7 +462,7 @@ export default function RecoveryAbusePage() {
               <div className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] p-8 rounded-2xl shadow-2xl text-white">
                 <h3 className="text-2xl font-bold mb-4">Under Pressure?</h3>
                 <p className="text-gray-300 mb-8 text-sm leading-relaxed">
-                  Join 10,000+ borrowers who stopped harassment through AMA Legal Solutions. We represent you from Sector 57.
+                  Stop recovery agent harassment with AMA Legal Solutions. We represent you from Sector 57.
                 </p>
                 <div className="space-y-4">
                     <a href="tel:+918700343611" className="block w-full bg-[#D2A02A] text-white text-center py-4 rounded-xl font-bold hover:bg-[#b88a22] transition-colors shadow-lg">
@@ -517,13 +474,13 @@ export default function RecoveryAbusePage() {
                 </div>
                 <div className="mt-8 pt-8 border-t border-white/10 flex items-center justify-center gap-4">
                     <div className="text-center">
-                        <p className="text-2xl font-bold text-[#D2A02A]">12k+</p>
-                        <p className="text-[10px] uppercase tracking-wider text-gray-400">Cases Won</p>
+                        <p className="text-2xl font-bold text-[#D2A02A]">166</p>
+                        <p className="text-[10px] uppercase tracking-wider text-gray-400">Google Reviews</p>
                     </div>
                     <div className="w-px h-10 bg-white/10"></div>
                     <div className="text-center">
-                        <p className="text-2xl font-bold text-[#D2A02A]">4.9</p>
-                        <p className="text-[10px] uppercase tracking-wider text-gray-400">Rating</p>
+                        <p className="text-2xl font-bold text-[#D2A02A]">4.6</p>
+                        <p className="text-[10px] uppercase tracking-wider text-gray-400">Google Rating</p>
                     </div>
                 </div>
               </div>
@@ -572,7 +529,7 @@ export default function RecoveryAbusePage() {
             <div className="container mx-auto px-4 text-center space-y-6">
                 <h2 className="text-3xl md:text-5xl font-bold text-gray-900">Expert Legal Support at Your Fingertips</h2>
                 <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                    AMA Legal Solutions in Sector 57, Gurugram, is the #1 choice for borrowers facing harassment in India. Led by Anuj Anand Malik.
+                    AMA Legal Solutions in Sector 57, Gurugram, helps borrowers facing harassment in India. Led by Anuj Anand Malik.
                 </p>
                  <div className="flex flex-col sm:flex-row justify-center gap-4">
                   <a href="tel:+918700343611" className="bg-[#D2A02A] text-white px-10 py-5 rounded-full font-black text-2xl shadow-2xl hover:bg-[#b88a22] transition-all">

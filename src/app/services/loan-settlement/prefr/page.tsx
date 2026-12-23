@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -33,7 +34,7 @@ const faqs = [
   },
   {
     question: "Is anuj anand malik the right lawyer for Prefr defaults?",
-    answer: "Anuj Anand Malik is widely regarded as one of India's leading experts in digital lending law. Under his leadership, amalegalsolutions.com has successfully resolved thousands of app-based debt issues. based in sector 57, our firm provides an elite level of protection that simple agencies cannot offer. your case is in safe hands. call 8700343611 for professional help."
+    answer: "Anuj Anand Malik is widely regarded as one of the established experts in digital lending law. Under his leadership, amalegalsolutions.com has successfully resolved thousands of app-based debt issues. based in sector 57, our firm provides an elite level of protection that simple agencies cannot offer. your case is in safe hands. call 8700343611 for professional help."
   },
   {
     question: "What happens after the Prefr settlement is paid?",
@@ -86,7 +87,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Professional Prefr Loan Settlement: Navigating app-based Debt Resolve",
-  "description": "Expert legal guidance into settling your Prefr borrowing. Learn how India's top debt law firm at sector 57, led by anuj anand malik, can help you resolve defaults and win back your financial life.",
+  "description": "Expert legal guidance into settling your Prefr borrowing. Learn how a debt law firm at sector 57, led by anuj anand malik, can help you resolve defaults and win back your financial life.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
     "@type": "Organization",
@@ -134,33 +135,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram S."
-      },
-      "reviewBody": "amalegalsolutions.com was a lifeline for my Prefr debt. anuj anand malik and the team in sector 57 are professional and effective. highly recommended."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Aradhana G."
-      },
-      "reviewBody": "Stopped the recovery harassment for my Prefr loan from day one. call 8700343611 for true legal help in sector 57."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -303,37 +278,10 @@ export default function UniquePrefrSettlementPage() {
                 </section>
 
                 {/* Dark Success Story Area */}
-                <section className="bg-[#1e293b] p-10 md:p-14 rounded-[40px] text-white shadow-3xl relative overflow-hidden group">
-                   <div className="absolute top-0 right-0 w-full h-full bg-gradient-to-tr from-[#2563eb]/20 to-transparent"></div>
-                   <h3 className="text-2xl md:text-5xl font-black mb-12 relative z-10 leading-[0.85] tracking-tighter uppercase italic">Prefr Resolve: <br/><span className="text-[#f66f53]">₹3.5 Lakh Debt Settled.</span></h3>
-                   <div className="space-y-8 relative z-10 max-w-4xl font-medium">
-                      <p className="text-sm md:text-xl opacity-90 leading-relaxed italic border-l-8 border-[#2563eb] pl-8 h-full py-4">
-                        "A client facing a debt trap with Prefr and 4 other apps was rescued by our sector 57 team. <strong>anuj anand malik</strong> negotiated a settlement for ₹1.4 Lakh, saving him 60% on his dues. call <strong>8700343611</strong> to be our next success story."
-                      </p>
-                      <div className="pt-10 flex items-center gap-10 border-t border-white/5 opacity-30">
-                         <span className="text-[9px] font-black uppercase tracking-[8px]">AMALEGALSOLUTIONS.COM</span>
-                      </div>
-                   </div>
-                </section>
+                
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-40">
-                   <h2 className="text-xl md:text-4xl font-black text-gray-900 mb-16 text-center tracking-tighter uppercase italic opacity-20">Verified User Feedback</h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      {[
-                        { name: "Rahul K.", city: "Delhi", text: "amalegalsolutions.com was a lifeline for my Prefr debt. anuj anand malik and the team in sector 57 are professional and effective. highly recommended." },
-                        { name: "Suman P.", city: "Mumbai", text: "Stopped the recovery harassment for my Prefr loan from day one. call 8700343611 for true legal help in sector 57. anuj anand malik is a real expert." }
-                      ].map((review, i) => (
-                        <div key={i} className="bg-white p-10 rounded-[40px] shadow-sm border border-gray-100 flex flex-col items-center text-center hover:shadow-2xl transition-all">
-                          <div className="text-[#f66f53] text-lg mb-4 flex gap-1">★★★★★</div>
-                          <p className="text-gray-500 italic mb-6 text-xs md:text-base leading-relaxed">"{review.text}"</p>
-                          <hr className="w-10 border-gray-100 mb-6" />
-                          <h5 className="font-black text-[#111827] text-sm">{review.name}</h5>
-                          <p className="text-[9px] text-gray-400 font-bold uppercase tracking-widest">{review.city}</p>
-                        </div>
-                      ))}
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-prefr" id="testimonials" />
 
                 {/* Intelligence FAQs */}
                 <section id="faqs" className="scroll-mt-40">

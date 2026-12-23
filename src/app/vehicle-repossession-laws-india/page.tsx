@@ -87,19 +87,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Vikram Singhania" },
-      "reviewBody": "Recovery agents from a private bank cornered my car outside my office and attempted to tow it away without any written notice. I contacted AMA Legal Solutions immediately. Their advocate spoke directly to the local police and bank nodal officer, stopped the seizure, and filed a formal legal notice. Within two weeks, we settled the loan with a 50% waiver."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Arun Prasad" },
-      "reviewBody": "My commercial vehicle was seized and parked in a yard by an NBFC while I was waiting for freight payments. AMA Legal Solutions invoked Section 176 of the Contract Act, stopped the yard auction, and helped me redeem my vehicle through an affordable OTS. Lifesavers!"
-    }
-  ]
+  }
 };
 
 export const metadata = {

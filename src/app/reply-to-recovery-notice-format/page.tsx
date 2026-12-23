@@ -3,28 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
-
-// Review data for visual rendering and Schema
-const reviews = [
-  {
-    name: "Rajesh Kumar",
-    location: "New Delhi",
-    rating: 5,
-    body: "I received a recovery notice from a major private bank and was terrified. The team at amalegalsolutions.com, especially under the guidance of Anuj Anand Malik, drafted a brilliant reply. Their office in Sector 57 is very professional. Highly recommended!"
-  },
-  {
-    name: "Sunita Verma",
-    location: "Gurugram",
-    rating: 5,
-    body: "Contacted 8700343611 after getting a SARFAESI notice. AMA Legal Solutions provided a clear strategy and the reply they drafted saved my property from auction. Truly the best legal service in Sector 57."
-  },
-  {
-    name: "Amit Singh",
-    location: "Mumbai",
-    rating: 5,
-    body: "The reply to the recovery notice format provided by AMA Legal Solutions is highly effective. They helped me negotiate a settlement that I could actually afford. Anuj Anand Malik is a genius in debt recovery laws."
-  }
-];
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -133,13 +112,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(r => ({
-    "@type": "Review",
-    "author": { "@type": "Person", "name": r.name },
-    "reviewRating": { "@type": "Rating", "ratingValue": r.rating },
-    "reviewBody": r.body
-  }))
+  }
 };
 
 export const metadata = {
@@ -460,25 +433,7 @@ export default function ReplyToRecoveryNoticePage() {
                 </section>
 
                 {/* REVIEW SNIPPETS */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8 border-b pb-4">Client Testimonials</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviews.map((rev, i) => (
-                      <div key={i} className="bg-gray-50 p-6 rounded-xl relative shadow-sm hover:shadow-md transition-all border border-gray-100">
-                        <div className="flex mb-4">
-                          {[...Array(5)].map((_, j) => (
-                            <span key={j} className="text-[#D2A02A] text-lg">★</span>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic mb-6">"{rev.body}"</p>
-                        <div>
-                          <p className="font-bold text-gray-900">{rev.name}</p>
-                          <p className="text-sm text-gray-500">{rev.location}</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="reply-to-recovery-notice-format" id="success-stories" />
 
                 {/* FAQs SECTION */}
                 <section id="faqs" className="scroll-mt-32">

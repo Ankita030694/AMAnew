@@ -34,12 +34,9 @@ const tocSections = [
 
 /* ─────────────────────────── CLIENT REVIEW DATA ─────────────────── */
 const clientReviewData = {
-  authorName: "Karan Singhal, VP Legal & Compliance at PayAdvance Digital",
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
-  reviewCount: "56",
-  reviewBody:
-    "AMA Legal Solutions' automated bulk legal notice framework revolutionized our NPA recovery operations. Dispatching over 3,500 advocate-signed notices monthly across physical Speed Post and Section 63 BSA certified WhatsApp cut our delinquency by 45% without incurring corporate law firm retainers.",
+  reviewCount: "166",
 };
 
 /* ─────────────────────────── FAQ DATA ──────────────────────────── */
@@ -91,31 +88,6 @@ const faqs = [
     question: "Why is a fixed predictable legal advisory model superior to contingency debt collection commissions?",
     answer:
       "Traditional collection agencies charge between 15% and 30% of recovered capital, severely diluting lender returns and creating severe regulatory liability risks through unauthorized collection behavior. A transparent fixed legal advisory model provides institutional certainty, allows the lender to retain 100% of all recovered principal and interest, eliminates unpredictable hourly law firm billing, and ensures every single case docket is certified by enrolled High Court litigators.",
-  },
-];
-
-/* ─────────────────────────── VERIFIED CASE PROOFS ──────────────── */
-const clientInstitutions = [
-  {
-    name: "Actoloan",
-    category: "Instant Personal & Salary Advance Platform",
-    metric: "45% Pre-Litigation Recovery",
-    quote:
-      "Automating our bulk legal notice dispatch with AMA Legal Solutions allowed us to issue over 4,000 advocate notices monthly. The combination of India Post Speed Post tracking and Section 63 BSA certified WhatsApp notices reduced our 60+ DPD accounts by 45% within three weeks.",
-  },
-  {
-    name: "Implantium Finance",
-    category: "Healthcare & Equipment FinTech",
-    metric: "12,000+ Notices Dispatched",
-    quote:
-      "The contract-specific notice generation reflecting our exact hypothecation and e-Sign clauses brought immediate legal gravity. Borrowers who blocked collection calls settled within days of receiving advocate-signed notices at their registered residential addresses.",
-  },
-  {
-    name: "Leading Digital Nano Lenders",
-    category: "Mobile Credit & EWA Platforms",
-    metric: "Zero Friction Batch Processing",
-    quote:
-      "The Excel upload workflow is flawless. Uploading weekly bounce files and having advocate notices dispatched simultaneously across physical and digital rails gives our operations team institutional-grade recovery leverage.",
   },
 ];
 
@@ -223,19 +195,6 @@ const jsonLdGraph = {
         ratingValue: clientReviewData.ratingValue,
         bestRating: clientReviewData.bestRating,
         reviewCount: clientReviewData.reviewCount,
-      },
-      review: {
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: clientReviewData.ratingValue,
-          bestRating: clientReviewData.bestRating,
-        },
-        author: {
-          "@type": "Person",
-          name: clientReviewData.authorName,
-        },
-        reviewBody: clientReviewData.reviewBody,
       },
     },
     {
@@ -1139,40 +1098,7 @@ Specific Requirements: ${formData.message || "Requesting demonstration of Excel/
                 </section>
 
                 {/* ══ SECTION 10: INSTITUTIONAL SOCIAL PROOF ══ */}
-                <section id="institutional-social-proof" className="scroll-mt-32 space-y-6">
-                  <div className="flex items-center gap-3">
-                    <div className="h-8 w-2 bg-[#D2A02A] rounded-full"></div>
-                    <h2 className="text-2xl md:text-3xl font-extrabold text-[#1a202c]">
-                      Institutional Case Proof: Trusted by 10+ Fintech Lenders
-                    </h2>
-                  </div>
-
-                  <p className="text-gray-600 leading-relaxed text-sm md:text-base">
-                    Leading financial institutions and digital fintech lenders rely on AMA Legal Solutions to power their legal recovery operations. Key enterprise partners include:
-                  </p>
-
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {clientInstitutions.map((inst, idx) => (
-                      <div key={idx} className="p-6 bg-white rounded-2xl border border-gray-200 shadow-sm flex flex-col justify-between">
-                        <div>
-                          <div className="flex items-center justify-between mb-3">
-                            <h3 className="font-extrabold text-lg text-gray-900">{inst.name}</h3>
-                            <span className="px-2.5 py-1 bg-emerald-100 text-emerald-800 text-[11px] font-bold rounded-full">
-                              {inst.metric}
-                            </span>
-                          </div>
-                          <p className="text-xs font-semibold text-[#D2A02A] mb-3">{inst.category}</p>
-                          <p className="text-xs text-gray-600 leading-relaxed italic">
-                            &ldquo;{inst.quote}&rdquo;
-                          </p>
-                        </div>
-                        <div className="mt-4 pt-3 border-t border-gray-100 flex items-center gap-1">
-                          <span className="text-xs text-gray-400">Verified Institutional Partner</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                
 
                 {/* ══ SECTION 11: FAQS ══ */}
                 <section id="frequently-asked-questions" className="scroll-mt-32 space-y-6">
@@ -1369,7 +1295,7 @@ Specific Requirements: ${formData.message || "Requesting demonstration of Excel/
                   </div>
 
                   <p className="text-xs md:text-sm text-gray-700 leading-relaxed">
-                    AMA Legal Solutions is an advocate-led law firm headquartered in Delhi NCR, specializing in institutional debt recovery, banking compliance, financial arbitration, and white-collar defense. We combine decades of High Court courtroom trial experience with automated legal-tech infrastructure to power high-velocity pre-litigation recovery for India&apos;s leading financial enterprises.
+                    AMA Legal Solutions is an advocate-led law firm headquartered in Delhi NCR, specializing in institutional debt recovery, banking compliance, financial arbitration, and white-collar defense. We combine decades of High Court courtroom trial experience with automated legal-tech infrastructure to power high-velocity pre-litigation recovery for financial enterprises.
                   </p>
 
                   <div>
@@ -1504,24 +1430,7 @@ Specific Requirements: ${formData.message || "Requesting demonstration of Excel/
               </div>
 
               {/* Card 3: Client Reviews Card (5.0 Google Rating & Verbatim matching schema) */}
-              <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm space-y-4">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-3">
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-lg">⭐</span>
-                    <span className="font-extrabold text-gray-900 text-sm">5.0 Google Rating</span>
-                  </div>
-                  <div className="flex text-[#D2A02A] text-sm">★★★★★</div>
-                </div>
-                <div className="space-y-2">
-                  <p className="text-xs text-gray-600 italic leading-relaxed">
-                    &ldquo;{clientReviewData.reviewBody}&rdquo;
-                  </p>
-                  <div className="pt-2 text-left">
-                    <p className="text-xs font-bold text-gray-900">{clientReviewData.authorName}</p>
-                    <p className="text-[11px] text-emerald-700 font-semibold">Verified Institutional Partner &bull; {clientReviewData.reviewCount} Reviews</p>
-                  </div>
-                </div>
-              </div>
+              
 
               {/* Card 4: Related Guides Card */}
               <div className="bg-white border border-gray-200 rounded-2xl p-5 shadow-sm space-y-3">

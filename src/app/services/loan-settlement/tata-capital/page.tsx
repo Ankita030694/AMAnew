@@ -6,6 +6,7 @@ import FaqSection from "./FaqSection";
 import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaChartLine, FaHome, FaCreditCard, FaCar } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -112,21 +113,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Deshmukh"
-      },
-      "reviewBody": "I had a personal loan with Tata Capital. Due to medical issues, I couldn't pay. AMA Legal Solutions handled the arbitration notice and settled the loan smoothly."
-    }
-  ]
+  }
 };
 
 export default function TataCapitalLoanSettlementPage() {
@@ -543,41 +530,7 @@ export default function TataCapitalLoanSettlementPage() {
           </div>
 
           {/* Testimonials Section */}
-          <div id="testimonials" className="container mx-auto px-4 py-20 max-w-6xl scroll-mt-32">
-            <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Success Stories</h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-blue-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "I had a Tata Capital personal loan and lost my job. They sent an arbitration notice. AMA Legal Solutions represented me, proved my hardship, and settled the loan for 45% of the outstanding."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-[#1F67AF] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                    A
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Amit Deshmukh</p>
-                    <p className="text-sm text-gray-500">Engineer, Pune</p>
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-blue-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "My housing loan with Tata Capital was in trouble. They issued a SARFAESI notice. AMA Legal Solutions intervened, stopped the auction, and helped me settle the account by selling the property at a good price."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-[#f58220] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                    S
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Suresh Reddy</p>
-                    <p className="text-sm text-gray-500">Businessman, Hyderabad</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <GoogleReviews topic="debt" seed="services-loan-settlement-tata-capital" id="testimonials" />
 
           {/* FAQ Section */}
           <div id="faqs" className="container mx-auto px-4 py-20 max-w-4xl scroll-mt-32">

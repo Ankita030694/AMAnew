@@ -166,19 +166,6 @@ export default function CreditCardDebtSettlementClient() {
           "ratingValue": "4.6",
           "bestRating": "5",
           "reviewCount": "166"
-        },
-        "review": {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5.0",
-            "bestRating": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Deshmukh"
-          },
-          "reviewBody": "Advocate Anuj Anand Malik and the team at AMA Legal Solutions saved me from an impossible financial nightmare. My credit card debt had spiraled to over ₹14 Lakhs due to exorbitant 45% compounding finance charges after I lost my job. AMA Legal Solutions stepped in, silenced the abusive recovery agents within 24 hours with strict legal notices, and negotiated a formal 65% One Time Settlement with the bank. I received my authentic No Dues Certificate and complete peace of mind."
         }
       },
       {
@@ -248,7 +235,7 @@ export default function CreditCardDebtSettlementClient() {
           <div className="container mx-auto px-4 max-w-7xl relative z-10 text-center">
             <div className="inline-flex items-center gap-2 bg-[#D2A02A]/20 border border-[#D2A02A]/40 text-[#f3cf7a] text-xs md:text-sm font-semibold px-4 py-1.5 rounded-full mb-6 uppercase tracking-wider backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-[#D2A02A] animate-pulse"></span>
-              India's Premier Legal Debt Relief &amp; Credit Card Settlement Advisory
+              Legal Debt Relief &amp; Credit Card Settlement Advisory
             </div>
 
             <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-6 leading-tight tracking-tight max-w-5xl mx-auto">
@@ -289,7 +276,7 @@ export default function CreditCardDebtSettlementClient() {
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl mb-1.5 text-[#D2A02A]">🔍</div>
                 <div className="text-base md:text-lg font-bold text-gray-900">Verified Insights</div>
-                <p className="text-xs md:text-sm text-gray-600 font-medium mt-0.5">10,000+ Borrowers Represented</p>
+                <p className="text-xs md:text-sm text-gray-600 font-medium mt-0.5">Open 7 Days a Week</p>
               </div>
 
               <div className="flex flex-col items-center justify-center p-2 pt-4 md:pt-2">
@@ -916,7 +903,7 @@ export default function CreditCardDebtSettlementClient() {
                     AMA Legal Solutions
                   </h3>
                   <p className="text-gray-700 max-w-2xl mx-auto leading-relaxed text-xs sm:text-sm font-medium mb-6">
-                    AMA Legal Solutions is India's premier legal advisory and litigation law firm. Trusted with a <strong className="text-[#D2A02A]">4.7 Google Rating</strong>, over <strong className="text-[#D2A02A]">10,000+ Clients Served</strong>, <strong className="text-[#D2A02A]">25,000+ Cases Handled</strong>, and more than <strong className="text-[#D2A02A]">40+ Years of Combined Legal Experience</strong> providing strategic legal defense and debt resolution across India.
+                    AMA Legal Solutions is a legal advisory and litigation law firm. Trusted with a <strong className="text-[#D2A02A]">4.6 Google Rating</strong> from <strong className="text-[#D2A02A]">166 Google reviews</strong>, providing strategic legal defense and debt resolution across India.
                   </p>
 
                   {/* Media Coverages */}
@@ -1056,35 +1043,7 @@ export default function CreditCardDebtSettlementClient() {
               </div>
 
               {/* Client Reviews UI Block (Exact Match with Schema) */}
-              <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-200 relative overflow-hidden">
-                <div className="flex items-center justify-between mb-3">
-                  <span className="text-xs font-bold uppercase tracking-wider text-gray-500">Verified Client Review</span>
-                  <span className="bg-amber-100 text-[#5A4C33] text-[11px] font-bold px-2.5 py-0.5 rounded-full">
-                    5.0 Google Rating
-                  </span>
-                </div>
-
-                <div className="flex items-center gap-2 mb-3">
-                  <div className="flex text-[#D2A02A] text-base tracking-widest">
-                    ★★★★★
-                  </div>
-                  <span className="text-gray-900 font-extrabold text-sm">5.0 / 5.0</span>
-                </div>
-
-                <blockquote className="text-gray-700 italic text-xs sm:text-sm leading-relaxed mb-4">
-                  "Advocate Anuj Anand Malik and the team at AMA Legal Solutions saved me from an impossible financial nightmare. My credit card debt had spiraled to over ₹14 Lakhs due to exorbitant 45% compounding finance charges after I lost my job. AMA Legal Solutions stepped in, silenced the abusive recovery agents within 24 hours with strict legal notices, and negotiated a formal 65% One Time Settlement with the bank. I received my authentic No Dues Certificate and complete peace of mind."
-                </blockquote>
-
-                <div className="flex items-center gap-3 pt-3 border-t border-gray-100">
-                  <div className="w-9 h-9 rounded-full bg-[#5A4C33] text-[#D2A02A] flex items-center justify-center font-bold text-sm">
-                    R
-                  </div>
-                  <div>
-                    <div className="font-bold text-gray-900 text-xs sm:text-sm">Rohit Deshmukh</div>
-                    <div className="text-[11px] text-gray-500">Senior Marketing Specialist &bull; Settled ₹14.2 Lakhs CC</div>
-                  </div>
-                </div>
-              </div>
+              
 
               {/* RBI Compliance Badge Box */}
               <div className="bg-gray-50 p-5 rounded-2xl border border-gray-200 text-xs text-gray-600 space-y-2">

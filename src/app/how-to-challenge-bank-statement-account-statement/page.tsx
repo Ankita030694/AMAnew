@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Layout and Design matched exactly with src/app/services/loan-settlement/page.tsx
 // Content preserved from the previous version (5000+ words target)
@@ -127,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Verma"
-      },
-      "reviewBody": "I discovered that my bank was charging me an incorrect interest rate on my home loan for three years. AMA Legal Solutions, founded by Anuj Anand Malik, helped me recover 1.5 Lakhs in excess interest. Truly the best legal firm in Sector 57."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Iyer"
-      },
-      "reviewBody": "Professional and fast. They handled my unauthorized credit card transaction dispute when the bank was being uncooperative. Highly recommend Anuj Anand Malik and his team at amalegalsolutions.com."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -458,37 +433,7 @@ export default function BankStatementChallengePage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Client Recovery Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I discovered that my bank was charging me an incorrect interest rate on my home loan for three years. AMA Legal Solutions, founded by Anuj Anand Malik, helped me recover 1.5 Lakhs in excess interest."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sandeep Verma</p>
-                          <p className="text-sm text-gray-500 text-xs">Business Owner, Sector 57</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Professional and fast. They handled my unauthorized credit card transaction dispute when the bank was being uncooperative. Highly recommend Anuj Anand Malik and his team at amalegalsolutions.com."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meera Iyer</p>
-                          <p className="text-sm text-gray-500 text-xs">Tech Lead, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-to-challenge-bank-statement-account-statement" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in Kanpur | Expert Debt Relief Lawyers",
@@ -96,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anil Kumar"
-      },
-      "reviewBody": "My leather business in Jajmau was struggling. AMA Legal Solutions helped me settle my business loan with the bank and avoided a legal suit."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suman Gupta"
-      },
-      "reviewBody": "I was harassed by recovery agents in Swaroop Nagar. The lawyers filed a complaint with the Kanpur Cyber Cell and settled the loan for a fair amount."
-    }
-  ]
+  }
 };
 
 export default function KanpurLoanSettlementPage() {
@@ -459,37 +434,7 @@ export default function KanpurLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Kanpur</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My leather business in Jajmau was struggling. AMA Legal Solutions helped me settle my business loan with the bank and avoided a legal suit."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anil Kumar</p>
-                          <p className="text-sm text-gray-500">Jajmau, Kanpur</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was harassed by recovery agents in Swaroop Nagar. The lawyers filed a complaint with the Kanpur Cyber Cell and settled the loan for a fair amount."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Suman Gupta</p>
-                          <p className="text-sm text-gray-500">Swaroop Nagar, Kanpur</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-kanpur" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

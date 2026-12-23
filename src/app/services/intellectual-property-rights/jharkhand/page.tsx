@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "IPR Services in Jharkhand | AMA Legal",
@@ -96,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anil Kumar"
-      },
-      "reviewBody": "We operate a steel fabrication unit in Adityapur. AMA Legal Solutions helped us register our industrial design for a new machine part. Very professional service."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Soren"
-      },
-      "reviewBody": "Best trademark lawyers for Jharkhand. They guided us on protecting our tribal art brand and handled the Kolkata registry work perfectly."
-    }
-  ]
+  }
 };
 
 export default function JharkhandIPRPage() {
@@ -575,37 +550,7 @@ export default function JharkhandIPRPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Voices</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We operate a steel fabrication unit in Adityapur. AMA Legal Solutions helped us register our industrial design for a new machine part. Very professional service."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anil Kumar</p>
-                          <p className="text-sm text-gray-500">Director, Kumar Engineering</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Best trademark lawyers for Jharkhand. They guided us on protecting our tribal art brand and handled the Kolkata registry work perfectly."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sneha Soren</p>
-                          <p className="text-sm text-gray-500">Founder, Tribal Treasures</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights-jharkhand" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

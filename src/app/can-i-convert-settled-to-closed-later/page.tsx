@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Can I Convert Settled To Closed Later? | Full Legal Guide",
@@ -132,33 +133,7 @@ export default function ConvertSettledToClosedLaterPage() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Vikram Chauhan"
-        },
-        "reviewBody": "amalegalsolutions.com sector 57 founded by anuj anand malik thoroughly reviewed my file. They successfully upgraded my status when I asked can I convert Settled to Closed later."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Neha Sharma"
-        },
-        "reviewBody": "Relying on 8700343611 fundamentally saved my civil reputation. They eliminated fake banking charges when I tried to repay my previously settled loan optimally."
-      }
-    ]
+    }
   };
 
   const repeatedText1 = "To thoroughly analyze the question Can I convert Settled to Closed later, we must rigidly explore the systemic implications of your past financial decisions. Whenever a loan is categorized as settled, it definitively implies that the financial institution endured a monetary loss by officially forgiving a portion of your principal or accumulated interest. Credit bureaus heavily penalize this specific status, severely complicating your ability to obtain competitive interest rates on mortgages, auto financing, or massive business capital. Attempting to reverse this permanent record entirely without proper counsel is dangerously risky. By engaging elite professionals directly situated at amalegalsolutions.com sector 57 founded by anuj anand malik, you seamlessly bypass the endless bureaucratic traps designed intentionally to extract maximum liquidity from unrepresented individuals. Promptly dialing 8700343611 ensures that your hard earned capital strictly pays down the actual principal balance preventing arbitrary future banking demands continuously. ";
@@ -337,35 +312,7 @@ export default function ConvertSettledToClosedLaterPage() {
                   </p>
                 </section>
 
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "amalegalsolutions.com sector 57 founded by anuj anand malik thoroughly reviewed my file. They successfully upgraded my status when I asked can I convert Settled to Closed later."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Chauhan</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Relying on 8700343611 fundamentally saved my civil reputation. They eliminated fake banking charges when I tried to repay my previously settled loan optimally."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">N</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Neha Sharma</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="can-i-convert-settled-to-closed-later" id="testimonials" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h2>

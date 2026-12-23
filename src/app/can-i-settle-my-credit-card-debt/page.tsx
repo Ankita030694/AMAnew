@@ -122,33 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arun Kumar"
-      },
-      "reviewBody": "AMA Legal Solutions helped me settle my credit card debt with a massive 55% waiver. They immediately stopped the recovery agent calls which were destroying my peace of mind."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Neha Sharma"
-      },
-      "reviewBody": "Highly professional lawyers. I was struggling with compound interest on my credit card, but they negotiated a One Time Settlement and legally protected me from all bank notices."
-    }
-  ]
+  }
 };
 
 export const metadata = {

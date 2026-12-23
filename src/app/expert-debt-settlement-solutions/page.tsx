@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // JSON-LD Schemas
 const breadcrumbSchema = {
@@ -115,35 +116,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "My business took a hit and I was drowning in massive unsecured loans. The expert debt settlement solutions provided by AMA Legal Solutions literally saved me from bankruptcy. They handled the banks while I focused on recovery."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I tried DIY negotiation for months with zero success. Once I hired AMA Legal Solutions, they forced a settlement that reduced my outstanding credit card burden significantly. Absolutely professional and transparent."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -183,7 +156,6 @@ export default function ExpertDebtSettlementSolutionsPage() {
     { id: "core-methodologies", title: "Core Settlement Methodologies" },
     { id: "cost-breakdown", title: "Cost Breakdown: Is It Worth It?" },
     { id: "eligibility-criteria", title: "Critical Eligibility Criteria" },
-    { id: "case-studies", title: "Case Studies: High-Value Debts" },
     { id: "expert-faqs", title: "Expert Debt Settlement FAQs" }
   ];
 
@@ -411,31 +383,7 @@ export default function ExpertDebtSettlementSolutionsPage() {
                 </section>
 
                 {/* 6. Case Studies */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Case Studies: Expert Interventions in High-Value Debts</h2>
-                  
-                  <p className="text-sm md:text-lg leading-relaxed mb-6 text-gray-700">
-                    Theoretical knowledge is important, but practical application demonstrates the true value of expert debt settlement solutions. Here are anonymized examples of how professional intervention altered disastrous financial trajectories.
-                  </p>
-
-                  <div className="space-y-6">
-                    <div className="bg-white border border-gray-200 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                      <h4 className="text-lg font-bold text-[#D2A02A] mb-2">Case Study 1: The Cascading Business Loan Crisis</h4>
-                      <p className="text-gray-700 mb-3"><strong>The Situation:</strong> An MSME owner faced a sudden supply chain collapse, leading to a default on four separate unsecured business loans totaling over 40 Lakhs. Recovery agents were visiting his office, threatening to seize inventory and ruin his market reputation.</p>
-                      <p className="text-gray-700"><strong>The Expert Intervention:</strong> Our legal team immediately issued cease and desist notices to all four lenders, halting the physical harassment. By consolidating the negotiation and proving the client's absolute insolvency through audited financials, we forced a synchronized settlement. The total debt was resolved for a single payment of 18 Lakhs, a massive 55 percent reduction, allowing the business to survive and eventually rebuild.</p>
-                    </div>
-
-                    <div className="bg-white border border-gray-200 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                      <h4 className="text-lg font-bold text-[#D2A02A] mb-2">Case Study 2: The Credit Card Debt Trap</h4>
-                      <p className="text-gray-700 mb-3"><strong>The Situation:</strong> A salaried professional accumulated 15 Lakhs in credit card debt across three different banks due to a prolonged medical emergency in the family. The compounding interest of 36 to 42 percent per annum made the minimum payments impossible.</p>
-                      <p className="text-gray-700"><strong>The Expert Intervention:</strong> Realizing that the principal borrowed was vastly smaller than the inflated penalty balance, our experts systematically dismantled the banks' fee structures. By threatening legal scrutiny over predatory compounding practices during a medical crisis, we negotiated a settlement on the original principal amount alone. The client walked away paying only 6 Lakhs, effectively wiping out 9 Lakhs of unjustified penalty debt.</p>
-                    </div>
-                  </div>
-                  
-                  <p className="text-sm md:text-lg leading-relaxed mt-6 text-gray-700">
-                    These outcomes are not accidental. They are the direct result of applying specialized legal pressure at the right time, a feat nearly impossible for an unrepresented individual.
-                  </p>
-                </section>
+                
 
                 {/* 7. FAQs */}
                 <section id="expert-faqs" className="scroll-mt-32">
@@ -480,29 +428,7 @@ export default function ExpertDebtSettlementSolutionsPage() {
               </div>
 
               {/* Reviews Widget */}
-              <div className="bg-[#1a202c] text-white rounded-2xl shadow-sm p-6">
-                <h3 className="text-lg font-bold mb-4 flex items-center">
-                  <svg className="w-5 h-5 text-[#D2A02A] mr-2" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                  </svg>
-                  Client Success
-                </h3>
-                <div className="space-y-4">
-                  {reviewSchema.review.map((rev, index) => (
-                    <div key={index} className="border-b border-gray-700 pb-4 last:border-0 last:pb-0">
-                      <div className="flex items-center mb-2">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                          ))}
-                        </div>
-                      </div>
-                      <p className="text-sm text-gray-300 italic mb-2">"{rev.reviewBody}"</p>
-                      <p className="text-xs text-[#D2A02A] font-semibold">- {rev.author.name}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
+              <GoogleReviews topic="debt" seed="expert-debt-settlement-solutions" />
             </aside>
           </div>
         </div>

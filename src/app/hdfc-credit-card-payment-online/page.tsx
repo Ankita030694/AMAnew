@@ -101,33 +101,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Deshmukh"
-      },
-      "reviewBody": "This guide made it so easy to find the exact IFSC code for HDFC credit card payment. I was able to transfer my dues instantly via NEFT using HDFC0000128. Highly recommended!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewBody": "Extremely detailed layout of all HDFC payment options. Linking my credit card to UPI using the VPA format was explained clearly. Saved me from late fees."
-    }
-  ]
+  }
 };
 
 export const metadata = {

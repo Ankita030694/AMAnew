@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -151,57 +152,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Mathew Thomas"
-      },
-      "reviewBody": "Living in Dubai, handling property issues in Kottayam was a headache. AMA Legal managed the entire mutation and boundary dispute process without me visiting."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Dr. Sarah Joseph"
-      },
-      "reviewBody": "Excellent representation in the Kerala High Court for a service matter. Professional and transparent dealings."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Shipping Logistics Pvt Ltd"
-      },
-      "reviewBody": "Best maritime lawyers in Cochin. They helped us arrest a vessel for unpaid dues very quickly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Nair"
-      },
-      "reviewBody": "Helped my startup with trademark registration and incorporation in Technopark. Good advice for tech companies."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -601,66 +552,7 @@ export default function KeralaLocationPage() {
                 </section>
                 
                  {/* client stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Living in Dubai, handling property issues in Kottayam was a headache. AMA Legal managed the entire mutation and boundary dispute process without me visiting."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Mathew Thomas</p>
-                          <p className="text-xs text-gray-500">Dubai, UAE</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Best maritime lawyers in Cochin. They helped us arrest a vessel for unpaid dues very quickly and professionaly."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Atlantic Logistics</p>
-                          <p className="text-xs text-gray-500">Shipping Co.</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "My startup in Technopark needed trademark and founders' agreement. The team was very tech-savvy and quick."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Rahul Nair</p>
-                          <p className="text-xs text-gray-500">Technopark, Trivandrum</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I faced a false dowry case. The lawyers at AMA Legal handled the bail and quashing in the High Court excellently."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Vishnu P.</p>
-                          <p className="text-xs text-gray-500">Ernakulam</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-kerala" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -770,16 +662,7 @@ export default function KeralaLocationPage() {
                 </div>
                 
                  {/* Testimonial Snippet */}
-                <div className="bg-[#1a202c] p-6 rounded-2xl text-white shadow-lg relative overflow-hidden">
-                   <div className="text-6xl text-[#D2A02A] absolute -top-4 -left-2 opacity-20">"</div>
-                   <p className="relative z-10 italic text-sm text-gray-300 mb-4">
-                     "AMA Legal managed the entire mutation and boundary dispute process in Kottayam without me visiting from Dubai."
-                   </p>
-                   <div className="flex items-center">
-                     <div className="w-8 h-8 rounded-full bg-[#D2A02A] flex items-center justify-center font-bold text-xs">M</div>
-                     <span className="ml-3 font-bold text-sm">Mathew Thomas</span>
-                   </div>
-                </div>
+                
             </div>
           </div>
         </div>

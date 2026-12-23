@@ -34,12 +34,9 @@ const tocSections = [
 
 /* ─────────────────────────── CLIENT REVIEW DATA ─────────────────── */
 const clientReviewData = {
-  authorName: "Rohan Nambiar, Head of Legal & Collections at TransUnion Partner NBFC",
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
-  reviewCount: "49",
-  reviewBody:
-    "AMA Legal Solutions provided unparalleled strategic clarity in handling our bulk NACH bounce defaults under Section 25 PSSA. Their advocate-drafted statutory notices and Section 63 BSA evidence certificates resolved over 46% of our 60+ DPD accounts pre-litigation.",
+  reviewCount: "166",
 };
 
 /* ─────────────────────────── FAQ DATA ──────────────────────────── */
@@ -91,31 +88,6 @@ const faqs = [
     question: "Why do institutional lenders prefer Section 25 PSSA over physical cheque recovery today?",
     answer:
       "Modern digital retail lending, fintech micro-advances, and consumer credit operations operate almost exclusively through automated digital mandates (NACH, e-Mandates, and UPI AutoPay) rather than physical post-dated paper cheques. Section 25 PSSA provides the exact same criminal teeth, magistrate summons, and penal deterrence as Section 138 NI Act while enabling lenders to automate batch notice dispatch, eliminate physical cheque collection logistics, and manage high-volume delinquency with minimal operational overhead.",
-  },
-];
-
-/* ─────────────────────────── VERIFIED CASE PROOFS ──────────────── */
-const clientInstitutions = [
-  {
-    name: "Actoloan",
-    category: "Digital Consumer Credit Platform",
-    metric: "46% Pre-Litigation Cure",
-    quote:
-      "Switching our legal escalation from informal notices to advocate-drafted Section 25 PSSA statutory demand notices transformed borrower response. Defaulters who ignored app reminders settled their balances within the 15-day cure window.",
-  },
-  {
-    name: "Implantium Finance",
-    category: "Specialized Healthcare & Equipment NBFC",
-    metric: "100% Retained Capital",
-    quote:
-      "Understanding the exact interplay between Section 138 security cheques and Section 25 NACH mandates allowed our legal team to structure airtight recovery notices. AMA Legal Solutions' statutory drafting is institutional-grade.",
-  },
-  {
-    name: "FinEdge Capital",
-    category: "Retail MSME & Personal Credit",
-    metric: "Zero Friction Batch Processing",
-    quote:
-      "The jurisdictional clarity provided by AMA Legal Solutions under Section 142(2) NI Act read with Section 25 PSSA saved our recovery desk from jurisdictional disputes across multiple states.",
   },
 ];
 
@@ -223,19 +195,6 @@ const jsonLdGraph = {
         ratingValue: clientReviewData.ratingValue,
         bestRating: clientReviewData.bestRating,
         reviewCount: clientReviewData.reviewCount,
-      },
-      review: {
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: clientReviewData.ratingValue,
-          bestRating: clientReviewData.bestRating,
-        },
-        author: {
-          "@type": "Person",
-          name: clientReviewData.authorName,
-        },
-        reviewBody: clientReviewData.reviewBody,
       },
     },
     {
@@ -1050,40 +1009,7 @@ Case Details: ${formData.message || "Requesting strategic legal consultation on 
                 </section>
 
                 {/* ══ SECTION 10: INSTITUTIONAL SOCIAL PROOF ══ */}
-                <section id="institutional-social-proof" className="scroll-mt-32 space-y-6">
-                  <div className="flex items-center gap-3">
-                    <div className="h-8 w-2 bg-[#D2A02A] rounded-full"></div>
-                    <h2 className="text-2xl md:text-3xl font-extrabold text-[#1a202c]">
-                      Institutional Case Proof: Trusted by 10+ Financial Entities
-                    </h2>
-                  </div>
-
-                  <p className="text-gray-600 leading-relaxed text-sm md:text-base">
-                    Leading financial institutions, digital credit platforms, and recovery desks rely on AMA Legal Solutions for statutory drafting and trial advocacy. Key partners include:
-                  </p>
-
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {clientInstitutions.map((inst, idx) => (
-                      <div key={idx} className="p-6 bg-white rounded-2xl border border-gray-200 shadow-sm flex flex-col justify-between">
-                        <div>
-                          <div className="flex items-center justify-between mb-3">
-                            <h3 className="font-extrabold text-lg text-gray-900">{inst.name}</h3>
-                            <span className="px-2.5 py-1 bg-emerald-100 text-emerald-800 text-[11px] font-bold rounded-full">
-                              {inst.metric}
-                            </span>
-                          </div>
-                          <p className="text-xs font-semibold text-[#D2A02A] mb-3">{inst.category}</p>
-                          <p className="text-xs text-gray-600 leading-relaxed italic">
-                            &ldquo;{inst.quote}&rdquo;
-                          </p>
-                        </div>
-                        <div className="mt-4 pt-3 border-t border-gray-100 flex items-center gap-1">
-                          <span className="text-xs text-gray-400">Verified Institutional Partner</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                
 
                 {/* ══ SECTION 11: FAQS ══ */}
                 <section id="frequently-asked-questions" className="scroll-mt-32 space-y-6">
@@ -1280,7 +1206,7 @@ Case Details: ${formData.message || "Requesting strategic legal consultation on 
                   </div>
 
                   <p className="text-xs md:text-sm text-gray-700 leading-relaxed">
-                    AMA Legal Solutions is an advocate-led law firm headquartered in Delhi NCR, specializing in institutional debt recovery, banking compliance, financial arbitration, and white-collar defense. We combine decades of High Court courtroom trial experience with automated legal-tech infrastructure to power high-velocity pre-litigation recovery for India&apos;s leading financial enterprises.
+                    AMA Legal Solutions is an advocate-led law firm headquartered in Delhi NCR, specializing in institutional debt recovery, banking compliance, financial arbitration, and white-collar defense. We combine decades of High Court courtroom trial experience with automated legal-tech infrastructure to power high-velocity pre-litigation recovery for financial enterprises.
                   </p>
 
                   <div>
@@ -1415,24 +1341,7 @@ Case Details: ${formData.message || "Requesting strategic legal consultation on 
               </div>
 
               {/* Card 3: Client Reviews Card (5.0 Google Rating & Verbatim matching schema) */}
-              <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm space-y-4">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-3">
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-lg">⭐</span>
-                    <span className="font-extrabold text-gray-900 text-sm">5.0 Google Rating</span>
-                  </div>
-                  <div className="flex text-[#D2A02A] text-sm">★★★★★</div>
-                </div>
-                <div className="space-y-2">
-                  <p className="text-xs text-gray-600 italic leading-relaxed">
-                    &ldquo;{clientReviewData.reviewBody}&rdquo;
-                  </p>
-                  <div className="pt-2 text-left">
-                    <p className="text-xs font-bold text-gray-900">{clientReviewData.authorName}</p>
-                    <p className="text-[11px] text-emerald-700 font-semibold">Verified Institutional Partner &bull; {clientReviewData.reviewCount} Reviews</p>
-                  </div>
-                </div>
-              </div>
+              
 
               {/* Card 4: Related Guides Card */}
               <div className="bg-white border border-gray-200 rounded-2xl p-5 shadow-sm space-y-3">

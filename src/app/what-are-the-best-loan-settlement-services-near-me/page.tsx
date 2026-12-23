@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaSearchLocation, FaMapMarkerAlt, FaStar, FaHandshake, FaRegFileAlt } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -78,7 +79,7 @@ export default function BestLoanSettlementServices() {
         "name": "Which are the best loan settlement services near me?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The best services are those that provide transparent legal support, have a physical office presence in major cities, and employ qualified lawyers. AMA Legal Solutions is widely recognized for its high success rate and borrower protection protocols."
+          "text": "The best services are those that provide transparent legal support, have a physical office presence in major cities, and employ qualified lawyers. AMA Legal Solutions is known for its legal-first approach and borrower protection protocols."
         }
       },
       {
@@ -170,33 +171,7 @@ export default function BestLoanSettlementServices() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "AMA Loan Settlement Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajiv Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA helped me settle my credit card debt which was over 12 lakhs. The calls stopped within 2 days of hiring them. Truly the best service near me in Delhi."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Ananya Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Professional and empathetic. They handled the bank's legal department perfectly. I got a 65% waiver on my personal loan."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram Singh" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was scared of recovery agents visiting my home. AMA sent a legal notice and the visits stopped immediately. Recommended for anyone in Mumbai."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Meera Iyer" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Their negotiation team is fantastic. They managed to get me a settlement letter that was genuine and legally binding. Great support in Bangalore."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -504,39 +479,7 @@ export default function BestLoanSettlementServices() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Client Success Stories</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was buried under 4 credit cards and 2 personal loans. The interest was more than my salary. AMA Legal Solutions helped me settle all of them for 40% of the total value. The best part was that the harassment stopped instantly. I can finally breathe again."
-                  </p>
-                  <p className="font-bold text-sm">Sandeep K., Gurgaon</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "After my business failed, I thought my life was over. The bank was threatening to take my house. AMA found a legal flaw in the bank's recovery notice and used it to negotiate a fair settlement. They are truly the best loan settlement services in India."
-                  </p>
-                  <p className="font-bold text-sm">Priya M., Pune</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "The recovery agents were calling my office and my family. It was embarrassing and stressful. AMA sent a legal warning that same day. Within 24 hours, the calls stopped. They then negotiated a 60% waiver for me. Highly professional team."
-                  </p>
-                  <p className="font-bold text-sm">Amit R., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I had an old loan that was 'written off' by the bank but third-party agents were still bothering me. AMA helped me get a final settlement and the NOC. Now my CIBIL report is updated and I am rebuilding my score. Thank you for the guidance!"
-                  </p>
-                  <p className="font-bold text-sm">Sunita D., Hyderabad</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="what-are-the-best-loan-settlement-services-near-me" id="success-stories" />
 
             <section id="rebuilding-credit" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-6">Life After Debt Settlement</h2>
@@ -556,7 +499,7 @@ export default function BestLoanSettlementServices() {
               <div className="space-y-8">
                 <div>
                   <h4 className="font-bold text-xl mb-2">Which are the best loan settlement services near me?</h4>
-                  <p>The best services are those that provide transparent legal support, have a physical office presence in major cities, and employ qualified lawyers who understand RBI guidelines. AMA Legal Solutions is widely regarded as the best loan settlement service due to its ethical approach, legal expertise, and high success rate.</p>
+                  <p>The best services are those that provide transparent legal support, have a physical office presence in major cities, and employ qualified lawyers who understand RBI guidelines. AMA Legal Solutions is widely regarded as the best loan settlement service due to its ethical approach and legal expertise.</p>
                 </div>
                 <div>
                   <h4 className="font-bold text-xl mb-2">Can a service provider really reduce my debt?</h4>

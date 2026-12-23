@@ -24,7 +24,7 @@ const DamanDiuFaqSection = () => {
     },
     {
       question: "Can credit card debt be settled in Silvassa?",
-      answer: "Yes, credit card debt is highly negotiable because it is unsecured. Banks are often willing to settle for 30% to 50% of the total outstanding amount if they are convinced of your genuine financial hardship. We have a high success rate in settling card debts for industrial workers and business owners in DNHDD."
+      answer: "Yes, credit card debt is highly negotiable because it is unsecured. Banks are often willing to settle for 30% to 50% of the total outstanding amount if they are convinced of your genuine financial hardship. We have experience in settling card debts for industrial workers and business owners in DNHDD."
     },
     {
       question: "What is the importance of a Lok Adalat for loan settlement?",

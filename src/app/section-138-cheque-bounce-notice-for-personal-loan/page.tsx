@@ -122,48 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "My bank misused a blank security cheque I gave for a personal loan and sent a Section 138 notice. AMA Legal Solutions drafted an incredible reply and proved the amount was inflated. The bank agreed to a settlement immediately. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Anita Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was terrified of going to jail when the court summons arrived. Advocate Anuj Anand Malik secured my bail on the first hearing and expertly cross examined the bank officials. We won the case because it was a time barred debt."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Karan Malhotra"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Professional and transparent legal service. They guided me through the entire timeline of the cheque bounce case and helped me negotiate a one time settlement that saved me lakhs of rupees. Great team."
-    }
-  ]
+  }
 };
 
 export const metadata = {

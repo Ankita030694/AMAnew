@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -163,21 +164,7 @@ export default function BajajAbuseGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Borrower Protection Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikas S." },
-        "reviewBody": "AMA Legal Solutions stopped the illegal calls from Bajaj recovery agents within 48 hours of sending the legal notice. Peace of mind restored.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sangeeta R." },
-        "reviewBody": "They know the RBI guidelines perfectly. The agents were threatening me at my office, but AMA's legal intervention stopped it instantly.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -493,25 +480,7 @@ export default function BajajAbuseGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Victories Against the Giants</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Agents called my kids' school. I was horrified. AMA Legal Solutions sent a notice and filed a cyber complaint. The calls stopped in 24 hours and the bank offered a 70% waiver to settle. They literally saved my life."
-                  </p>
-                  <p className="font-bold text-sm">Rakesh M., Mumbai</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "They told my boss I was a fraud. AMA helped me file a defamation suit. The bank's legal team settled within a week, cleared my name, and paid damages. Don't stay silent, fight back with these experts."
-                  </p>
-                  <p className="font-bold text-sm">Sneha K., Delhi</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="bajaj-recovery-agent-abusing" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

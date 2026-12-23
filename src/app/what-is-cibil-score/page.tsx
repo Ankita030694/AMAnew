@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -103,38 +104,6 @@ const reviewSchema = {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
   },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "datePublished": "2026-05-10",
-      "reviewBody": "The guidance provided helped me understand my CIBIL score and I was able to improve it by 50 points in just a few months.",
-      "reviewRating": {
-        "@type": "Rating",
-        "bestRating": "5",
-        "ratingValue": "5",
-        "worstRating": "1"
-      }
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "datePublished": "2026-06-02",
-      "reviewBody": "Very detailed explanation of how credit utilization affects the score. Highly recommended consultation.",
-      "reviewRating": {
-        "@type": "Rating",
-        "bestRating": "5",
-        "ratingValue": "4",
-        "worstRating": "1"
-      }
-    }
-  ],
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
@@ -471,25 +440,7 @@ export default function WhatIsCibilScorePage() {
                   </div>
                 </section>
 
-                <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((rev, index) => (
-                      <div key={index} className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
-                        <div className="flex items-center mb-3">
-                          <div className="flex text-[#D2A02A]">
-                            {[...Array(parseInt(rev.reviewRating.ratingValue))].map((_, i) => (
-                              <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                            ))}
-                          </div>
-                          <span className="ml-2 text-sm text-gray-500">{rev.datePublished}</span>
-                        </div>
-                        <p className="text-gray-700 italic mb-4">"{rev.reviewBody}"</p>
-                        <p className="font-bold text-gray-900 text-sm">— {rev.author.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="what-is-cibil-score" id="reviews" />
 
                 <section id="conclusion" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
                   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Conclusion</h2>

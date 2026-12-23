@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in Sikkim | AMA Legal",
@@ -96,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karma D."
-      },
-      "reviewBody": "I was worried about losing my ancestral land to the bank. AMA Legal Solutions explained how Article 371F protects me and negotiated a settlement that I could manage."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Pema L."
-      },
-      "reviewBody": "My organic ginger farm faced a bad season. The loan burden was heavy. The lawyers at AMA helped me get a restructuring deal, giving me time to recover."
-    }
-  ]
+  }
 };
 
 export default function SikkimLoanSettlementPage() {
@@ -494,37 +469,7 @@ export default function SikkimLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Sikkim</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was worried about losing my ancestral land to the bank. AMA Legal Solutions explained how Article 371F protects me and negotiated a settlement that I could manage."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Karma D.</p>
-                          <p className="text-sm text-gray-500">Gangtok</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My organic ginger farm faced a bad season. The loan burden was heavy. The lawyers at AMA helped me get a restructuring deal, giving me time to recover."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Pema L.</p>
-                          <p className="text-sm text-gray-500">Geyzing</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-sikkim" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

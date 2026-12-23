@@ -99,60 +99,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Karma Bhutia",
-      },
-      reviewBody:
-        "We needed legal help for our pharmaceutical unit in Rangpo regarding project finance. AMA Legal Solutions understood the special status of Sikkim and structured the deal perfectly.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Tenzing Dorjee",
-      },
-      reviewBody:
-        "Setting up a Nidhi Company in Gangtok was smooth with their guidance. They helped us comply with the Nidhi Rules and local trade license requirements.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Sandeep Sharma",
-      },
-      reviewBody:
-        "We hired them for a recovery suit. Since DRT jurisdiction for Sikkim is in Guwahati (formerly Kolkata), we needed a firm with reach. They handled the case very professionally.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Pema Lepcha",
-      },
-      reviewBody:
-        "Great advice on money lending laws in Sikkim. They helped us get the necessary licenses and drafted compliant loan agreements.",
-    },
-  ],
 };
 
 export default function SikkimBankingPage() {

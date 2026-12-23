@@ -122,48 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rakesh Varma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The team drafted a flawless Section 138 notice for my business dispute. Their precise understanding of the 30-day timeline and strict legal terminology forced the defaulting party to clear the dues before we even filed the court case. Outstanding legal expertise."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was completely unaware of the complex statutory requirements for a cheque bounce notice. AMA Legal Solutions guided me perfectly, drafted the notice, and handled the postal tracking. The debt was recovered within the 15-day window. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amitabh Khurana"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Professional and aggressive legal representation. Their notice format left no room for the opposing party to use the 'security cheque' defense. I received my payment promptly. A very reliable service for complex corporate debt recoveries."
-    }
-  ]
+  }
 };
 
 export const metadata = {

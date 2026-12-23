@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -150,57 +151,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Yadav"
-      },
-      "reviewBody": "I had a huge business loan default in Gurgaon. AMA Legal helped me get a stay on the SARFAESI notice and negotiated an OTS. Saved my factory."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Mehta"
-      },
-      "reviewBody": "Got my trademark registered for my tech startup in Gurgaon. Smooth process, everything handling over email and phone. Very efficient."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohit Singh"
-      },
-      "reviewBody": "My builder in New Gurgaon was delaying possession. Filed a case in Gurugram RERA through AMA Legal. Got a favorable order quickly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Rathi"
-      },
-      "reviewBody": "Best team for High Court matters in Chandigarh. They handled my service writ petition with great competence."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -599,66 +550,7 @@ export default function HaryanaLocationPage() {
                 </section>
                 
                  {/* client stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I had a huge business loan default in Gurgaon. AMA Legal helped me get a stay on the SARFAESI notice and negotiated an OTS. Saved my factory."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Suresh Yadav</p>
-                          <p className="text-xs text-gray-500">Industrialist, Manesar</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Got my trademark registered for my tech startup in Gurgaon. Smooth process, everything handling over email and phone. Very efficient."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Anjali Mehta</p>
-                          <p className="text-xs text-gray-500">Founder, Gurgaon</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "My builder in New Gurgaon was delaying possession. Filed a case in Gurugram RERA through AMA Legal. Got a favorable order quickly."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Rohit Singh</p>
-                          <p className="text-xs text-gray-500">IT Professional, Gurgaon</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Best team for High Court matters in Chandigarh. They handled my service writ petition with great competence."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Vikram Rathi</p>
-                          <p className="text-xs text-gray-500">Ambala</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-haryana" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -768,16 +660,7 @@ export default function HaryanaLocationPage() {
                 </div>
                 
                  {/* Testimonial Snippet */}
-                <div className="bg-[#1a202c] p-6 rounded-2xl text-white shadow-lg relative overflow-hidden">
-                   <div className="text-6xl text-[#D2A02A] absolute -top-4 -left-2 opacity-20">"</div>
-                   <p className="relative z-10 italic text-sm text-gray-300 mb-4">
-                     "Saved my factory from auction by bank. The best team for debt settlement in Haryana."
-                   </p>
-                   <div className="flex items-center">
-                     <div className="w-8 h-8 rounded-full bg-[#D2A02A] flex items-center justify-center font-bold text-xs">S</div>
-                     <span className="ml-3 font-bold text-sm">Suresh Yadav, CEO</span>
-                   </div>
-                </div>
+                
             </div>
           </div>
         </div>

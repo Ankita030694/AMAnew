@@ -122,48 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was facing a 138 case but had never received the notice. The experts at AMA proved it was sent to an outdated lease address, forcing the bank into the best loan settlement India offers."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Anita Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "My hospitalisation defense was perfectly documented by the team. We got the criminal proceedings dropped and managed a fantastic unsecured loan settlement."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very effective service. They exposed a fake postal receipt in my case, which immediately got the 138 case dismissed."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -447,31 +406,7 @@ export default function Section138NoticePage() {
                 <section id="expert-insights" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Expert Insights on 138 Cases and Loan Settlement</h2>
                   
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="text-[#D2A02A] flex">★★★★★</div>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"I was facing a 138 case but had never received the notice. The experts at AMA proved it was sent to an outdated lease address, forcing the bank into the best loan settlement India offers."</p>
-                      <p className="font-bold text-gray-900">- Rajesh Kumar</p>
-                    </div>
-                    
-                    <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="text-[#D2A02A] flex">★★★★★</div>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"My hospitalisation defense was perfectly documented by the team. We got the criminal proceedings dropped and managed a fantastic unsecured loan settlement."</p>
-                      <p className="font-bold text-gray-900">- Anita Desai</p>
-                    </div>
-
-                    <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100 md:col-span-2">
-                      <div className="flex items-center mb-4">
-                        <div className="text-[#D2A02A] flex">★★★★☆</div>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"Very effective service. They exposed a fake postal receipt in my case, which immediately got the 138 case dismissed."</p>
-                      <p className="font-bold text-gray-900">- Vikram Singh</p>
-                    </div>
-                  </div>
+                  
 
                   <p className="text-sm md:text-lg leading-relaxed mt-8 mb-4 text-gray-700">
                     In conclusion, while the Negotiable Instruments Act is heavily skewed towards ensuring the payee recovers their dues and penalizing default, the procedural requirement of the legal notice remains a vital, non negotiable shield for the accused. Understanding the nuanced definitions of deemed service, the exact conditions under which it can be successfully rebutted, and the strategic pathways laid down by the Supreme Court is absolutely essential for anyone navigating the treacherous and complex waters of a Section 138 cheque bounce dispute. Ignorance of these procedural technicalities can mean the difference between recovering your money, successfully defending your freedom, or suffering a wrongful conviction. 

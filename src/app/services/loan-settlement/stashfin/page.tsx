@@ -7,6 +7,7 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaCreditCard, FaHandHoldingUsd, FaShieldAlt, FaPhoneAlt, FaBalanceScale, FaExclamationTriangle, FaUserTie, FaRegCheckCircle, FaBook, FaLandmark, FaMoneyBillWave, FaGavel, FaMobileAlt, FaUserSecret } from "react-icons/fa";
 import { MdCreditScore, MdMoneyOff } from "react-icons/md";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -113,21 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "I was stuck in a debt trap with Stashfin credit line. The interest was piling up. AMA Legal Solutions helped me close the loan with a 50% waiver. Very professional team."
-    }
-  ]
+  }
 };
 
 export default function StashfinLoanSettlementPage() {
@@ -500,45 +487,7 @@ export default function StashfinLoanSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Real Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#D32F2F]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#D32F2F] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Settled Credit Line</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-3">Escaped the Debt Trap</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I had a Stashfin credit line of ₹1 Lakh. I used ₹80,000 but due to job loss, I could only pay the minimum due. After a year, I still owed ₹95,000! AMA Legal Solutions analyzed my statement and showed how the interest was eating my payments. They negotiated a settlement of ₹45,000 with Akara Capital. I am finally free."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">V</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Vikram Singh</h4>
-                      <p className="text-xs text-gray-500">Business Owner, Delhi</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#D32F2F]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#D32F2F] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Stopped Harassment</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-3">Legal Notice Worked</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "Recovery agents were calling my parents and threatening to come home. I was under severe stress. I contacted AMA Legal Solutions, and they sent a legal notice to Stashfin the same day. The calls stopped within 48 hours. They handled the entire negotiation, and I didn't have to speak to any agent again."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">P</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Priya Desai</h4>
-                      <p className="text-xs text-gray-500">Software Engineer, Mumbai</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-stashfin" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

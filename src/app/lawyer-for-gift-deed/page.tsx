@@ -122,48 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Verified Corporate Client"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Facing an incredibly complex corporate loan settlement process, I was absolutely terrified of losing my ancestral family home to aggressive bank recovery agents. The specialized property lawyers we hired drafted an airtight transfer document that legally secured the property for my children well before any insolvency proceedings began."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Satisfied Homeowner"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "We initially tried using a cheap, generic internet template to transfer our residential apartment, and the local Sub Registrar immediately rejected it due to completely incorrect clauses regarding future property rights. Hiring a specialized property lawyer was the best financial decision we made."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Retiree Investor"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The intricate legal complexities of conditional property transfers are completely overwhelming for a regular person. Our lawyer meticulously structured our entire family settlement agreement, ensuring that the property transferred to my eldest son included an ironclad, legally valid maintenance clause designed specifically for our retirement years."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -491,23 +450,7 @@ export default function LawyerForGiftDeedPage() {
               {/* Client Reviews Section */}
               <section className="mt-12 border-t border-gray-200 pt-10">
                 <div className="text-xl md:text-2xl font-bold text-gray-900 mb-6 text-center">What Our Clients Say</div>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                    <div className="text-yellow-400 mb-3 text-lg">★★★★★</div>
-                    <p className="text-gray-600 text-sm italic mb-4">"Facing an incredibly complex corporate loan settlement process, I was absolutely terrified of losing my ancestral family home to aggressive bank recovery agents. The specialized property lawyers we hired drafted an airtight transfer document that legally secured the property for my children well before any insolvency proceedings began. Their deep understanding of the Transfer of Property Act saved our family's most valuable financial asset. Highly recommended for business owners navigating debt."</p>
-                    <p className="text-gray-900 font-bold text-sm">- Verified Corporate Client</p>
-                  </div>
-                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                    <div className="text-yellow-400 mb-3 text-lg">★★★★★</div>
-                    <p className="text-gray-600 text-sm italic mb-4">"We initially tried using a cheap, generic internet template to transfer our residential apartment, and the local Sub Registrar immediately rejected it due to completely incorrect clauses regarding future property rights. Hiring a specialized property lawyer was the best financial decision we made. They rapidly corrected the severe drafting errors, perfectly calculated our state specific stamp duty concessions, and ensured the entire registration process went smoothly without any bureaucratic delays."</p>
-                    <p className="text-gray-900 font-bold text-sm">- Satisfied Homeowner</p>
-                  </div>
-                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                    <div className="text-yellow-400 mb-3 text-lg">★★★★★</div>
-                    <p className="text-gray-600 text-sm italic mb-4">"The intricate legal complexities of conditional property transfers are completely overwhelming for a regular person. Our lawyer meticulously structured our entire family settlement agreement, ensuring that the property transferred to my eldest son included an ironclad, legally valid maintenance clause designed specifically for our retirement years. Their deeply authoritative knowledge of Indian civil property law gave us immense peace of mind during a very stressful transitional period in our lives."</p>
-                    <p className="text-gray-900 font-bold text-sm">- Retiree Investor</p>
-                  </div>
-                </div>
+                
               </section>
 
             </article>

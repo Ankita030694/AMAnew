@@ -112,19 +112,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": baseTestimonials.slice(0, 10).map(t => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": "5"
-    },
-    "author": {
-      "@type": "Person",
-      "name": t.author
-    },
-    "reviewBody": t.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -340,7 +328,7 @@ export default function AMALegalSolutionsReviewsPage() {
                           {/* Rating stars */}
                           <div className="flex gap-1">
                             {[...Array(5)].map((_, i) => (
-                              <FaStar key={i} className="text-[#FFC107] text-sm" />
+                              <FaStar key={i} className={`${i < testimonial.stars ? "text-[#FFC107]" : "text-gray-300"} text-sm`} />
                             ))}
                           </div>
                           

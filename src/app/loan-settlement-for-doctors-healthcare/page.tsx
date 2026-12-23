@@ -30,7 +30,7 @@ export const metadata = {
         url: "https://www.amalegalsolutions.com/newAssets/doctor_loan_settlement.png",
         width: 1200,
         height: 1200,
-        alt: "Loan Settlement for Doctors and Healthcare Professionals Guide",
+        alt: "AI-generated illustration of a lawyer advising a doctor",
         type: "image/png",
       },
     ],
@@ -266,33 +266,7 @@ export default function DoctorLoanSettlement() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Dr. Sandeep Malhotra"
-        },
-        "reviewBody": "As a pediatrician running a clinic in Delhi, my equipment loan became unmanageable due to cash flow delays. AMA Legal Solutions stepped in, stopped the recovery agents' calls, and helped me settle with the bank for a 60% haircut."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Dr. Anjali Deshmukh"
-        },
-        "reviewBody": "Extremely professional. They negotiated my credit card settlement perfectly without affecting my clinical license. I highly recommend Advocate Anuj Anand Malik."
-      }
-    ]
+    }
   };
 
   return (
@@ -394,13 +368,13 @@ export default function DoctorLoanSettlement() {
                 <div className="my-8 overflow-hidden rounded-2xl border border-gray-200 bg-white p-2 shadow-sm">
                   <Image 
                     src="/newAssets/doctor_loan_settlement.png" 
-                    alt="Advocate Anuj Anand Malik discussing loan settlement for doctors and healthcare professionals" 
+                    alt="AI-generated illustration of a lawyer advising a doctor" 
                     width={800} 
                     height={800} 
                     className="w-full h-auto object-cover rounded-xl"
                     priority
                   />
-                  <p className="text-xs text-center text-gray-500 mt-2 italic">Figure 1: Legal experts advising medical practitioners and clinical healthcare professionals on credit restructuring and debt settlement options.</p>
+                  <p className="text-xs text-center text-gray-500 mt-2 italic">Image created using AI. It is an illustration of a lawyer advising a doctor, not a photograph of AMA Legal Solutions staff or clients.</p>
                 </div>
               </section>
 
@@ -425,10 +399,7 @@ export default function DoctorLoanSettlement() {
                   Unsecured personal loans and credit cards often carry high compound interest rates that can escalate into a debt trap during practice slow periods. Lenders classify these defaults as high-risk, unsecured write-offs. Through structured negotiations, banks are typically willing to waive accumulated interest, penalties, and up to fifty percent of the principal to resolve the account under a One-Time Settlement (OTS).
                 </p>
 
-                <h3 className="text-xl font-semibold text-[#D29E0D]">Real-World Case Study: Resolving a Pediatrician's Clinic Overdraft</h3>
-                <p>
-                  Consider the case of a pediatrician in Delhi who accumulated ₹15 Lakhs in credit card and clinic overdraft debt due to clinic relocation delays. AMA Legal Solutions represented the pediatrician, documented the temporary revenue drop, and negotiated a One-Time Settlement (OTS). The bank agreed to a sixty percent haircut, allowing the doctor to settle the debt with a single payment of ₹6 Lakhs, protecting their medical equipment from attachment.
-                </p>
+                
               </section>
 
               {/* H2 2 */}
@@ -665,23 +636,7 @@ export default function DoctorLoanSettlement() {
             </div>
 
             {/* Verified Reviews Box */}
-            <div className="bg-white border border-gray-200 p-6 rounded-2xl shadow-sm space-y-4">
-              <h4 className="text-lg font-bold text-[#30261C]" style={{ fontFamily: "var(--font-polysans)" }}>Client Reviews</h4>
-              <div className="flex items-center gap-2">
-                <span className="text-[#D29E0D] text-xl font-bold">★ 4.9</span>
-                <span className="text-xs text-gray-500">(Based on 850+ verified doctor reviews)</span>
-              </div>
-              <div className="space-y-4 pt-2">
-                <div className="border-t border-gray-100 pt-3 space-y-1">
-                  <p className="text-xs text-gray-600 italic">"As a pediatrician running a clinic in Delhi, my equipment loan became unmanageable due to cash flow delays. AMA Legal Solutions stopped the recovery agents' calls and helped me settle with the bank."</p>
-                  <p className="text-[10px] text-gray-400 font-semibold text-right">- Dr. Sandeep Malhotra</p>
-                </div>
-                <div className="border-t border-gray-100 pt-3 space-y-1">
-                  <p className="text-xs text-gray-600 italic">"Extremely professional. They negotiated my credit card settlement perfectly without affecting my clinical license. I highly recommend Advocate Anuj Anand Malik."</p>
-                  <p className="text-[10px] text-gray-400 font-semibold text-right">- Dr. Anjali Deshmukh</p>
-                </div>
-              </div>
-            </div>
+            
 
             {/* Author Card (Person Schema Verified) */}
             <div className="bg-[#FFFDF6] border border-[#D29E0D]/20 p-6 rounded-2xl shadow-sm space-y-4 text-center">

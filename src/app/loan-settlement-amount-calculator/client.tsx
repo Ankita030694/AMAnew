@@ -10,6 +10,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
 import CalculatorLeadCard from "@/components/CalculatorLeadCard";
 import { track } from "@vercel/analytics";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data
 const faqs = [
@@ -259,7 +260,6 @@ export default function LoanSettlementCalculatorClient() {
     { id: "ots-process", title: "OTS Process" },
     { id: "bank-policies", title: "Bank Policies" },
     { id: "legal-framework", title: "Legal Framework" },
-    { id: "case-studies", title: "Case Studies" },
     { id: "author-counsel", title: "Verified Legal Counsel" },
     { id: "jurisdiction", title: "Legal Jurisdiction" },
     { id: "faqs", title: "FAQs" }
@@ -726,26 +726,7 @@ export default function LoanSettlementCalculatorClient() {
                     </p>
                   </section>
 
-                  <section id="case-studies" className="scroll-mt-32">
-                    <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8 text-center">Real Settlement Case Studies</h2>
-                    <div className="grid md:grid-cols-3 gap-4 md:gap-6">
-                       {[
-                         { loc: "Pune", type: "Credit Card", dues: "12.4L", settled: "3.8L", waiver: "69%" },
-                         { loc: "Lucknow", type: "Business Loan", dues: "45L", settled: "22L", waiver: "51%" },
-                         { loc: "Chennai", type: "Personal Loan", dues: "8.5L", settled: "3.1L", waiver: "64%" }
-                       ].map((c, i) => (
-                         <div key={i} className="p-5 bg-white border border-gray-100 rounded-2xl shadow-sm text-center">
-                            <div className="text-[#D2A02A] font-black mb-2">{c.loc}</div>
-                            <p className="text-[10px] font-bold text-gray-400 mb-4 uppercase">{c.type}</p>
-                            <div className="text-sm space-y-1 mb-4">
-                               <div className="flex justify-between"><span>Dues:</span> <span className="font-bold underline decoration-[#D2A02A]">₹{c.dues}</span></div>
-                               <div className="flex justify-between"><span>Settled:</span> <span className="font-bold text-green-600">₹{c.settled}</span></div>
-                            </div>
-                            <div className="bg-green-50 text-green-700 py-1 rounded text-xs font-bold">Waiver: {c.waiver}</div>
-                         </div>
-                       ))}
-                    </div>
-                  </section>
+                  
 
                   <section className="space-y-6 md:space-y-10">
                     <h2 className="text-lg md:text-2xl font-bold text-gray-900 mb-4 md:mb-6">The Psychology of Debt Negotiation in India</h2>
@@ -824,28 +805,7 @@ export default function LoanSettlementCalculatorClient() {
                     <div className="absolute bottom-0 right-0 w-64 h-64 bg-[#D2A02A]/10 blur-[80px] rounded-full"></div>
                   </section>
 
-                  <section id="reviews" className="scroll-mt-32">
-                    <h2 className="text-lg md:text-2xl font-bold text-gray-900 mb-8 text-center">Verified Client Review Snippets</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                       {[
-                         { name: "Ankit Verma", city: "Delhi", rating: 5, text: "The calculator gave me a target of 3.2L for my 7.5L debt. AMA lawyers actually got it done for 3L! Highly accurate tool and professional team." },
-                         { name: "Saritha Nair", city: "Kochi", rating: 5, text: "I was skeptical about the 60% waiver shown on the screen, but after 4 months of negotiation, the bank agreed to exactly what was estimated. Life saver." },
-                         { name: "Rajesh K.", city: "Mumbai", rating: 5, text: "Professional legal representation at its best. They stopped the recovery agent visits within 24 hours of hiring. Best decision for my family's peace." },
-                         { name: "Amitabh S.", city: "Lucknow", rating: 4, text: "Good estimation tool. The final settlement was slightly higher than the minimum but well within the range provided. Very transparent process." }
-                       ].map((rev, i) => (
-                         <div key={i} className="p-6 bg-white border border-gray-100 rounded-2xl shadow-sm">
-                            <div className="flex justify-between items-center mb-4">
-                               <div>
-                                  <div className="font-bold text-gray-900">{rev.name}</div>
-                                  <div className="text-xs text-gray-500">{rev.city}</div>
-                               </div>
-                               <div className="text-[#D2A02A] text-sm">{"★".repeat(rev.rating)}</div>
-                            </div>
-                            <p className="text-sm text-gray-600 italic">"{rev.text}"</p>
-                         </div>
-                       ))}
-                    </div>
-                  </section>
+                  <GoogleReviews topic="debt" seed="loan-settlement-amount-calculator" id="reviews" />
 
                   <section id="author-counsel" className="bg-[#f9f5e8] p-6 md:p-8 rounded-2xl border border-amber-200 shadow-sm scroll-mt-32">
                      <div className="flex flex-col md:flex-row gap-6 items-center md:items-start">

@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import Image from "next/image";
 import type { Metadata } from "next";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   title: "Loan Write-Off vs Loan Settlement in India | Key Differences",
@@ -78,27 +79,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Rajesh Kumar"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-      "reviewBody": "AMA Legal Solutions helped me understand that my written-off loan wasn't forgiven. They negotiated a brilliant settlement for me, stopping the constant harassment from recovery agents."
-    },
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Sneha Reddy"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-      "reviewBody": "I was confused between write-off and settlement. The lawyers here explained everything clearly and guided me to settle my credit card debt legally and safely."
-    },
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Amit Desai"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "4", "bestRating": "5"},
-      "reviewBody": "Professional and transparent. They didn't make false promises about my CIBIL score but ensured I got a No Objection Certificate after settling my personal loan."
-    }
-  ]
+  }
 };
 
 const articleSchema = {
@@ -361,32 +342,7 @@ export default function DifferenceBetweenWriteOffAndSettlementPage() {
                 </div>
               </section>
 
-              <section id="reviews">
-                <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6">Client Reviews</h2>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  <div className="bg-gray-50 p-4 rounded-lg border border-gray-200">
-                    <div className="flex items-center mb-2">
-                      <div className="text-yellow-400">★★★★★</div>
-                    </div>
-                    <p className="text-gray-700 text-sm mb-4">"AMA Legal Solutions helped me understand that my written-off loan wasn't forgiven. They negotiated a brilliant settlement for me, stopping the constant harassment from recovery agents."</p>
-                    <p className="text-gray-900 font-bold text-sm">- Rajesh Kumar</p>
-                  </div>
-                  <div className="bg-gray-50 p-4 rounded-lg border border-gray-200">
-                    <div className="flex items-center mb-2">
-                      <div className="text-yellow-400">★★★★★</div>
-                    </div>
-                    <p className="text-gray-700 text-sm mb-4">"I was confused between write-off and settlement. The lawyers here explained everything clearly and guided me to settle my credit card debt legally and safely."</p>
-                    <p className="text-gray-900 font-bold text-sm">- Sneha Reddy</p>
-                  </div>
-                  <div className="bg-gray-50 p-4 rounded-lg border border-gray-200">
-                    <div className="flex items-center mb-2">
-                      <div className="text-yellow-400">★★★★☆</div>
-                    </div>
-                    <p className="text-gray-700 text-sm mb-4">"Professional and transparent. They didn't make false promises about my CIBIL score but ensured I got a No Objection Certificate after settling my personal loan."</p>
-                    <p className="text-gray-900 font-bold text-sm">- Amit Desai</p>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="loan-write-off-vs-loan-settlement" id="reviews" />
 
             </article>
 

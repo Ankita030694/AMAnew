@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Script from "next/script";
 import Image from "next/image";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const articleSchema = {
   "@context": "https://schema.org",
@@ -79,33 +80,7 @@ const faqSchema = {
 const legalServiceSchema = {
   "@context": "https://schema.org",
   "@type": "LegalService",
-  "name": "AMA Legal Solutions",
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "reviewBody": "AMA Legal Solutions helped me clear the confusion about loan settlement. I was afraid of going to jail, but they explained the law clearly and helped me settle."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Patel"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "reviewBody": "Excellent legal advice! They stopped the harassment from recovery agents who were threatening me with arrest over a credit card default."
-    }
-  ]
+  "name": "AMA Legal Solutions"
 };
 
 const breadcrumbSchema = {
@@ -434,25 +409,7 @@ export default function Page() {
               </p>
             </section>
 
-            <section id="reviews" className="scroll-mt-32 mt-12 bg-gray-50 p-6 rounded-xl">
-              <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 text-center">What Our Clients Say</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="bg-white p-5 rounded-lg shadow-sm border border-gray-100">
-                  <div className="flex items-center mb-3">
-                    <div className="flex text-yellow-400 text-lg">★★★★★</div>
-                  </div>
-                  <p className="text-gray-700 text-sm italic mb-4">"AMA Legal Solutions helped me clear the confusion about loan settlement. I was afraid of going to jail, but they explained the law clearly and helped me settle."</p>
-                  <p className="text-gray-900 font-bold text-sm">- Rahul Sharma</p>
-                </div>
-                <div className="bg-white p-5 rounded-lg shadow-sm border border-gray-100">
-                  <div className="flex items-center mb-3">
-                    <div className="flex text-yellow-400 text-lg">★★★★★</div>
-                  </div>
-                  <p className="text-gray-700 text-sm italic mb-4">"Excellent legal advice! They stopped the harassment from recovery agents who were threatening me with arrest over a credit card default."</p>
-                  <p className="text-gray-900 font-bold text-sm">- Priya Patel</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="kya-loan-settlement-karwane-se-mujhe-jail-ho-skti-hai" id="reviews" />
 
             <section id="frequently-asked-questions" className="scroll-mt-32 mt-12">
               <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 text-center">

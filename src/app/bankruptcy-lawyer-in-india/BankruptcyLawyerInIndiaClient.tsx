@@ -75,14 +75,10 @@ const faqs = [
 
 /* ──────────────────────── VERIFIED REVIEW DATA (VERBATIM) ──────────────────────── */
 const clientReviewData = {
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
   worstRating: "1",
-  reviewCount: "1",
-  authorName: "Rajeshwari Ramanathan",
-  authorRole: "Director & Personal Guarantor • Insolvency & Restructuring Resolution",
-  reviewBody:
-    "When my manufacturing business faced severe liquidity shortfalls, multiple lenders filed SARFAESI notices and personal recovery suits. Team AMA Legal Solutions stepped in, invoked legal moratorium protections under the IBC, and represented us before the tribunal. Their senior advocates successfully restructured our unsecured liabilities into an affordable compromise settlement without asset liquidation.",
+  reviewCount: "166",
 };
 
 /* ────────────────────────── SCHEMA GRAPH ────────────────────────── */
@@ -169,19 +165,6 @@ const jsonLdGraph = {
         worstRating: clientReviewData.worstRating,
         reviewCount: clientReviewData.reviewCount,
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: clientReviewData.ratingValue,
-            bestRating: clientReviewData.bestRating,
-          },
-          author: { "@type": "Person", name: clientReviewData.authorName },
-          reviewBody: clientReviewData.reviewBody,
-          datePublished: PUBLISHED_DATE,
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -534,10 +517,10 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
@@ -1450,7 +1433,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
                     />
                     <div className="flex items-center gap-2">
                       <Stars count={5} />
-                      <span className="text-sm font-bold text-gray-800">4.7 Google Rating</span>
+                      <span className="text-sm font-bold text-gray-800">4.6 Google Rating</span>
                     </div>
                   </div>
 
@@ -1459,7 +1442,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
                       About AMA Legal Solutions
                     </h3>
                     <p className="text-sm text-gray-700 leading-relaxed">
-                      Founded by Advocate Anuj Anand Malik, AMA Legal Solutions is India&apos;s foremost advocate-led banking litigation, insolvency, and debt resolution law firm. Operating with offices in Delhi NCR and a nationwide network of enrolled senior advocates, we protect individuals, entrepreneurs, and corporations against unlawful banking recoveries, DRT asset attachments, and coercive criminal summons through transparent, privileged, and court-sanctioned legal defense.
+                      Founded by Advocate Anuj Anand Malik, AMA Legal Solutions is an advocate-led banking litigation, insolvency, and debt resolution law firm. Operating with offices in Delhi NCR and a nationwide network of enrolled senior advocates, we protect individuals, entrepreneurs, and corporations against unlawful banking recoveries, DRT asset attachments, and coercive criminal summons through transparent, privileged, and court-sanctioned legal defense.
                     </p>
                   </div>
 
@@ -1571,32 +1554,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
               </div>
 
               {/* Verified Client Review Card (Matches Schema Verbatim) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-2">
-                  <div className="flex items-center gap-1.5">
-                    <Stars count={5} />
-                    <span className="text-xs font-bold text-gray-800">{clientReviewData.ratingValue} Rating</span>
-                  </div>
-                  <span className="text-[10px] uppercase tracking-wider font-bold text-green-700 bg-green-50 px-2 py-0.5 rounded-full">
-                    Verified
-                  </span>
-                </div>
-                <blockquote className="text-xs text-gray-600 leading-relaxed italic">
-                  &ldquo;{clientReviewData.reviewBody}&rdquo;
-                </blockquote>
-                <div className="border-t border-gray-100 pt-2 text-right">
-                  <p className="text-xs font-bold text-[#1a202c]">{clientReviewData.authorName}</p>
-                  <p className="text-[10px] text-gray-500">{clientReviewData.authorRole}</p>
-                </div>
-                <div className="pt-2 text-center">
-                  <Link
-                    href="/ama-legal-solutions-reviews"
-                    className="text-[11px] font-bold text-[#D2A02A] hover:text-[#5A4C33] transition"
-                  >
-                    Read All Verified Client Reviews &rarr;
-                  </Link>
-                </div>
-              </div>
+              
 
               {/* Related Topic Guides */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">

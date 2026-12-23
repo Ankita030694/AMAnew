@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Image from "next/image";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in Andaman & Nicobar | AMA Legal",
@@ -97,33 +98,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Roy"
-      },
-      "reviewBody": "Living in Port Blair, I didn't know how to handle my credit card debt from mainland banks. AMA Legal Solutions helped me settle with a 60% waiver. Truly grateful."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Debabrata Das"
-      },
-      "reviewBody": "Their expertise in handling matters in the islands is impressive. They managed to stop a recovery notice and settled my business loan fairly."
-    }
-  ]
+  }
 };
 
 export default function AndamanNicobarLoanSettlementPage() {
@@ -440,37 +415,7 @@ export default function AndamanNicobarLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from the Islands</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Living in Port Blair, I was constantly harassed by recovery agents for a mainland credit card debt. AMA Legal Solutions stepped in, stopped the calls, and settled the 12 Lakhs debt for just 5 Lakhs. I can finally hold my head high."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ananya Roy</p>
-                          <p className="text-sm text-gray-500">Port Blair</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Our business in Havelock suffered during the travel restrictions. The team at AMA Legal Solutions negotiated with the bank to settle our overdraft facility. Their knowledge of the island's economic reality helped us get a fair deal."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">D</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Debabrata Das</p>
-                          <p className="text-sm text-gray-500">Havelock (Swaraj Dweep)</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-andaman-nicobar" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

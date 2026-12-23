@@ -1,5 +1,6 @@
 import React from 'react';
 import Head from 'next/head';
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Best Lawyer for Loan Settlement in India",
@@ -106,45 +107,7 @@ export default function BestLawyerLoanSettlement() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Rajesh Kumar"
-        },
-        "reviewBody": "Excellent legal support. The harassment stopped immediately after the lawyer sent the notice."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Priya Sharma"
-        },
-        "reviewBody": "Saved me from paying massive penalties. The lawyer negotiated a 50 percent waiver on my credit card dues."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "4"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Amit Patel"
-        },
-        "reviewBody": "Very professional and transparent about costs. Highly recommend for any loan default issues."
-      }
-    ]
+    }
   };
 
   const breadcrumbSchema = {
@@ -296,35 +259,7 @@ export default function BestLawyerLoanSettlement() {
   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">When evaluating the cost of a lawyer, you must contextualize it against the potential savings. For instance, if you have a default of ₹10,00,000 and the bank is demanding ₹15,00,000 including penalties, a lawyer might successfully negotiate a final settlement of ₹4,00,000. In this scenario, paying a legal fee of ₹30,000 results in a net saving of over ₹10,00,000. The legal fee is not an expense; it is a highly leveraged investment in your financial recovery. Many borrowers ask <a href="/is-it-safe-to-use-a-law-firm-for-loan-settlement-in-india" className="text-[#D2A02A] hover:underline font-semibold">is it safe to use a law firm for loan settlement in india</a>; the answer is a resounding yes, provided you select a transparent, registered advocate whose fees align with the value they deliver.</p>
 </section>
 
-<section id="success-story" className="scroll-mt-32">
-  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Real Success Story: Navigating a Defaulter Notice from a Private Bank</h2>
-  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">To illustrate the tangible impact of specialized legal representation, consider the case of Mr. Sharma (name changed for privacy), an IT professional in Bangalore. Following an unexpected medical emergency in his family, Mr. Sharma exhausted his savings and was forced to default on three unsecured personal loans totaling ₹12 lakhs. Within months, the cumulative outstanding amount, inflated by late fees and penal interest, had ballooned to over ₹18 lakhs. The constant barrage of calls from aggressive recovery agents severely impacted his mental health and professional performance.</p>
-  
-  <div className="bg-[#f0fff4] border-l-4 border-[#38a169] p-6 rounded-r-xl my-8">
-    <h4 className="text-lg font-bold text-gray-900 mb-2">Success Story: The 65% Waiver Strategy</h4>
-    <div className="mt-4 space-y-4">
-      <div>
-        <h5 className="font-bold text-gray-800">The Problem:</h5>
-        <p className="text-gray-700 text-sm">Client faced ₹18L debt on ₹12L principal. Recovery agents were calling his office HR, threatening to file an FIR for cheating.</p>
-      </div>
-      <div>
-        <h5 className="font-bold text-gray-800">The Intervention:</h5>
-        <p className="text-gray-700 text-sm">Lawyer issued cease-and-desist notices to the bank's nodal officer, citing RBI guidelines on harassment. Lawyer formally requested a forensic audit of the account statement.</p>
-      </div>
-      <div>
-        <h5 className="font-bold text-gray-800">The Negotiation:</h5>
-        <p className="text-gray-700 text-sm">By demonstrating the client's genuine medical hardship and the illegality of the recovery tactics, the lawyer forced the matter to the bank's internal settlement committee.</p>
-      </div>
-      <div>
-        <h5 className="font-bold text-gray-800">The Result:</h5>
-        <p className="text-gray-700 text-sm">All three loans were settled for a total of ₹4.2 lakhs (a 65% waiver on the principal, 100% waiver on penalties). Formal NOCs were issued within 45 days.</p>
-      </div>
-    </div>
-  </div>
 
-  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">Mr. Sharma's breakthrough occurred when he received a fabricated legal notice threatening immediate arrest. Panicked, he consulted a specialized loan settlement advocate. The lawyer immediately identified the notice as a pressure tactic and took control of all communication. The first step was sending a robust reply to the notice, denying the fabricated charges and simultaneously filing a formal grievance regarding the harassment with the Banking Ombudsman. This aggressive defensive posture immediately halted the recovery calls.</p>
-  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">With the harassment neutralized, the lawyer initiated formal settlement negotiations based on documented evidence of medical hardship. The bank, recognizing they were dealing with competent legal counsel and facing potential regulatory scrutiny for their agents' actions, quickly moved from a position of hostility to one of pragmatic negotiation. The resulting settlement of ₹4.2 lakhs allowed Mr. Sharma to clear his debts using a loan from a relative, completely avoiding litigation and allowing him to begin rebuilding his financial life. This case exemplifies how expert legal intervention transforms a chaotic crisis into a structured, manageable resolution.</p>
-</section>
 
 <section id="faq" className="scroll-mt-32">
   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Frequently Asked Questions About Loan Settlement Lawyers</h2>
@@ -361,32 +296,7 @@ export default function BestLawyerLoanSettlement() {
 </section>
 
               
-              <section className="mt-12 border-t border-gray-200 pt-8">
-                <h3 className="text-2xl font-bold text-gray-900 mb-6">Client Reviews</h3>
-                <div className="space-y-4">
-                  <div className="bg-gray-50 p-4 rounded-lg">
-                    <div className="flex items-center mb-2">
-                      <span className="text-yellow-400 text-lg">★★★★★</span>
-                      <span className="ml-2 font-bold text-gray-800">Rajesh Kumar</span>
-                    </div>
-                    <p className="text-gray-600 italic">"Excellent legal support. The harassment stopped immediately after the lawyer sent the notice."</p>
-                  </div>
-                  <div className="bg-gray-50 p-4 rounded-lg">
-                    <div className="flex items-center mb-2">
-                      <span className="text-yellow-400 text-lg">★★★★★</span>
-                      <span className="ml-2 font-bold text-gray-800">Priya Sharma</span>
-                    </div>
-                    <p className="text-gray-600 italic">"Saved me from paying massive penalties. The lawyer negotiated a 50 percent waiver on my credit card dues."</p>
-                  </div>
-                  <div className="bg-gray-50 p-4 rounded-lg">
-                    <div className="flex items-center mb-2">
-                      <span className="text-yellow-400 text-lg">★★★★☆</span>
-                      <span className="ml-2 font-bold text-gray-800">Amit Patel</span>
-                    </div>
-                    <p className="text-gray-600 italic">"Very professional and transparent about costs. Highly recommend for any loan default issues."</p>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="who-is-the-best-lawyer-for-loan-settlement-in-india" />
             </div>
             
 <aside className="w-full lg:w-1/3 mt-8 lg:mt-0 lg:pl-8">

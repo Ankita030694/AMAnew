@@ -5,6 +5,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in Daman & Diu | AMA Legal",
@@ -97,33 +98,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Desai"
-      },
-      "reviewBody": "Our textile industry in Silvassa was facing a severe loan recovery issue. The team at AMA managed to negotiate a highly favorable OTS under the supervision of DRT Ahmedabad. Their legal expertise is unparalleled."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sarita Singh"
-      },
-      "reviewBody": "Working in Daman, I was overwhelmed by multiple personal loans. AMA Legal Solutions not only stopped the recovery agent calls but also helped me settle my total debt with a 55% waiver. Truly grateful."
-    }
-  ]
+  }
 };
 
 export default function DamanDiuLoanSettlementPage() {
@@ -138,7 +113,6 @@ export default function DamanDiuLoanSettlementPage() {
     { id: "types-of-loans", title: "Types of Debt Settled" },
     { id: "msme-relief", title: "Relief for MSMEs" },
     { id: "harassment-protection", title: "Stop Bank Harassment" },
-    { id: "case-studies", title: "Islands Case Studies" },
     { id: "cibil-repair", title: "CIBIL Score Restoration" },
     { id: "testimonials", title: "Success Stories" },
     { id: "faqs", title: "UT Specific FAQs" },
@@ -472,37 +446,7 @@ export default function DamanDiuLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-black text-gray-900 mb-12 tracking-tight text-center">Voices of Freedom from the UT</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-10 rounded-[3rem] border border-gray-100 relative shadow-sm hover:shadow-xl transition-all h-full">
-                      <div className="text-6xl text-[#D2A02A] absolute top-4 left-4 opacity-10">"</div>
-                      <p className="text-gray-700 italic mb-8 relative z-10 text-lg leading-relaxed">
-                        "I was struggling with 4 different credit cards while working in a factory in Silvassa. The interest was killing me. AMA Legal Solutions helped me settle everything with a single payment I could afford. No more calls, no more stress."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-14 h-14 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 shadow-lg">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-lg">Vikram Desai</p>
-                          <p className="text-sm text-gray-500 font-semibold uppercase tracking-wider">Dadra, Silvassa</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-10 rounded-[3rem] border border-gray-100 relative shadow-sm hover:shadow-xl transition-all h-full">
-                      <div className="text-6xl text-[#D2A02A] absolute top-4 left-4 opacity-10">"</div>
-                      <p className="text-gray-700 italic mb-8 relative z-10 text-lg leading-relaxed">
-                        "Our small resort in Diu was failing during the lockdown transition. Banks were ruthless. AMA lawyers filed a response to the bank and got us an OTS that saved our property. Best decision we ever made."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-14 h-14 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 shadow-lg">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-lg">Sarita Singh</p>
-                          <p className="text-sm text-gray-500 font-semibold uppercase tracking-wider">Diu Coast</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-daman-diu" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />
@@ -513,7 +457,7 @@ export default function DamanDiuLoanSettlementPage() {
                   <div className="relative z-10">
                     <h2 className="text-3xl md:text-6xl font-black mb-8 leading-tight tracking-tight uppercase">Don't Suffer in Silence. Take the Legal Path.</h2>
                     <p className="text-xl md:text-2xl opacity-80 mb-12 max-w-3xl mx-auto font-light leading-relaxed">
-                      Residents and industries of Silvassa, Daman, and Diu now have a champion in their corner. Join over 5,000 satisfied clients who achieved financial freedom with AMA Legal Solutions.
+                      Residents and industries of Silvassa, Daman, and Diu now have a champion in their corner. Speak to AMA Legal Solutions about settling your loan.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
                       <Link href="/contact">
@@ -528,7 +472,7 @@ export default function DamanDiuLoanSettlementPage() {
                       </a>
                     </div>
                     <p className="mt-12 text-sm opacity-60 font-medium tracking-[0.2em] uppercase">
-                      Confidential • Legal • India's #1 Debt Relief Firm
+                      Confidential • Legal • Debt Relief Law Firm
                     </p>
                   </div>
                 </section>
@@ -564,16 +508,16 @@ export default function DamanDiuLoanSettlementPage() {
                 <h4 className="font-bold text-[#D2A02A] mb-6 uppercase text-xs tracking-widest opacity-80">Our Track Record</h4>
                 <div className="space-y-8">
                    <div>
-                     <p className="text-3xl font-black">₹500 Cr+</p>
-                     <p className="text-gray-400 text-xs uppercase tracking-wider">Debt Settled Globally</p>
+                     <p className="text-3xl font-black">4.6</p>
+                     <p className="text-gray-400 text-xs uppercase tracking-wider">Google Rating (out of 5)</p>
                    </div>
                    <div>
-                     <p className="text-3xl font-black">12 Years</p>
-                     <p className="text-gray-400 text-xs uppercase tracking-wider">Legal Experience</p>
+                     <p className="text-3xl font-black">166</p>
+                     <p className="text-gray-400 text-xs uppercase tracking-wider">Reviews on Google</p>
                    </div>
                    <div>
-                     <p className="text-3xl font-black">98%</p>
-                     <p className="text-gray-400 text-xs uppercase tracking-wider">Harassment Cessation Rate</p>
+                     <p className="text-3xl font-black">7 Days</p>
+                     <p className="text-gray-400 text-xs uppercase tracking-wider">Open Every Week</p>
                    </div>
                 </div>
               </div>

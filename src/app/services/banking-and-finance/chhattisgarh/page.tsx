@@ -99,60 +99,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Rakesh Agrawal",
-      },
-      reviewBody:
-        "We needed legal assistance for syndicating a large loan for our steel plant in Bhilai. AMA Legal Solutions handled the documentation and bank consortium meetings professionally.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Sunita Sahu",
-      },
-      reviewBody:
-        "They helped us register our Nidhi Company in Bilaspur. The team is very knowledgeable about the NDH-4 filing requirements and guided us through the entire process.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Manish Verma",
-      },
-      reviewBody:
-        "Excellent support for our NBFC registration. They managed the liaison with RBI Bhopal (which covers CG) effectively and resolved all queries promptly.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Prakash Chand",
-      },
-      reviewBody:
-        "We engaged them for a DRT Jabalpur matter regarding a defaulted commercial loan. Their legal strategy was sound and helped us recover a significant portion of the dues.",
-    },
-  ],
 };
 
 export default function ChhattisgarhBankingPage() {

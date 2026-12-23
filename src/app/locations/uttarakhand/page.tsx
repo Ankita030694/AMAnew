@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Script from 'next/script';
 import TableOfContents from '@/components/TableOfContents';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data
 const faqs = [
@@ -125,69 +126,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sanjay Rawat"
-      },
-      "reviewBody": "I had a loan issue with a bank in Dehradun. AMA Legal Solutions helped me settle it through OTS. The lawyers were very supportive and stopped the harassment from agents."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Deepak Pant"
-      },
-      "reviewBody": "Excellent service for trademark registration for my resort in Rishikesh. They handled everything online, and I got my certificate without any hassle."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meena Joshi"
-      },
-      "reviewBody": "Best lawyers for Nainital High Court. They represented my father's service matter very effectively. Highly knowledgeable team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Chauhan"
-      },
-      "reviewBody": "Helped with a property dispute in Haridwar. Practical advice and professional approach."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Agarwal"
-      },
-      "reviewBody": "Great support for my manufacturing unit in SIDCUL. They handle all my legal compliances and contracts."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -534,66 +473,7 @@ export default function UttarakhandLocationPage() {
                 </section>
 
                 {/* Client Stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">What Our Clients Say</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I had a loan issue with a bank in Dehradun. AMA Legal Solutions helped me settle it through OTS. The lawyers were very supportive and stopped the harassment from agents."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Sanjay Rawat</p>
-                          <p className="text-xs text-gray-500">Dehradun</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Excellent service for trademark registration for my resort in Rishikesh. They handled everything online, and I got my certificate without any hassle."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">D</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Deepak Pant</p>
-                          <p className="text-xs text-gray-500">Resort Owner</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Best lawyers for Nainital High Court. They represented my father's service matter very effectively. Highly knowledgeable team."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Meena Joshi</p>
-                          <p className="text-xs text-gray-500">Nainital</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Helped with a property dispute in Haridwar. Practical advice and professional approach."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Rahul Chauhan</p>
-                          <p className="text-xs text-gray-500">Haridwar</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-uttarakhand" id="client-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

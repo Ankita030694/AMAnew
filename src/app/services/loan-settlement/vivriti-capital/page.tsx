@@ -7,6 +7,7 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaBuilding, FaHandHoldingUsd, FaShieldAlt, FaPhoneAlt, FaBalanceScale, FaExclamationTriangle, FaUserTie, FaRegCheckCircle, FaBook, FaLandmark, FaMoneyBillWave, FaGavel, FaBriefcase } from "react-icons/fa";
 import { MdBusinessCenter, MdMoneyOff } from "react-icons/md";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -113,21 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ramesh Iyer"
-      },
-      "reviewBody": "My small business took a hit, and I couldn't pay my Vivriti loan. AMA Legal Solutions helped me restructure the debt and eventually settle it. Professional and effective."
-    }
-  ]
+  }
 };
 
 export default function VivritiCapitalSettlementPage() {
@@ -487,45 +474,7 @@ export default function VivritiCapitalSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Real Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#1A237E]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#1A237E] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">SME Loan Restructured</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-3">Business Saved from Insolvency</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "My manufacturing business faced a severe cash crunch, and I defaulted on a ₹25 Lakh loan from Vivriti. They sent a legal notice threatening insolvency. AMA Legal Solutions stepped in and negotiated a restructuring plan. They got me a 6-month moratorium and waived the penalty interest. My business is now back on track."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">R</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Ramesh Iyer</h4>
-                      <p className="text-xs text-gray-500">SME Owner, Chennai</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#1A237E]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#1A237E] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Personal Loan Settled</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-3">Arbitration Case Withdrawn</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I took a personal loan through an app, not realizing it was from Vivriti. When I lost my job, I couldn't pay. They filed for arbitration. AMA Legal Solutions represented me in the hearing and negotiated a settlement. I paid 45% of the total due, and the case was withdrawn."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">P</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Priya Das</h4>
-                      <p className="text-xs text-gray-500">Software Engineer, Bangalore</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-vivriti-capital" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

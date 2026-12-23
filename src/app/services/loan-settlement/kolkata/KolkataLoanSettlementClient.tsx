@@ -75,14 +75,10 @@ const faqs = [
 
 /* ──────────────────────── VERIFIED REVIEW DATA (VERBATIM) ──────────────────────── */
 const clientReviewData = {
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
   worstRating: "1",
-  reviewCount: "1",
-  authorName: "Subhashish Mukherjee",
-  authorRole: "IT Consultant (Salt Lake, Sector V) • Unsecured Credit Card Restructuring",
-  reviewBody:
-    "I was dealing with over 11 lakhs in overdue credit card debt across two private banks, and local collection agencies in Kolkata were harassing my elderly parents at our residence in Behala. AMA Legal Solutions' advocates intervened, filed an official complaint with the bank's zonal legal branch in Kolkata, and settled both card debts at a 58% discount through a verified settlement letter.",
+  reviewCount: "166",
 };
 
 /* ────────────────────────── SCHEMA GRAPH ────────────────────────── */
@@ -169,19 +165,6 @@ const jsonLdGraph = {
         worstRating: clientReviewData.worstRating,
         reviewCount: clientReviewData.reviewCount,
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: clientReviewData.ratingValue,
-            bestRating: clientReviewData.bestRating,
-          },
-          author: { "@type": "Person", name: clientReviewData.authorName },
-          reviewBody: clientReviewData.reviewBody,
-          datePublished: PUBLISHED_DATE,
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -543,10 +526,10 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory for 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
@@ -1395,7 +1378,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory for 
                     </p>
                     <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 pt-1">
                       <span className="inline-flex items-center gap-1 text-xs font-bold text-gray-800 bg-white px-3 py-1 rounded-full border border-gray-200">
-                        ⭐ 4.7 Google Rating
+                        ⭐ 4.6 Google Rating
                       </span>
                       <span className="inline-flex items-center gap-1 text-xs font-bold text-gray-800 bg-white px-3 py-1 rounded-full border border-gray-200">
                         ⚖️ Bar Council of Delhi Registered
@@ -1509,24 +1492,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory for 
               </div>
 
               {/* Card 3: Client Reviews */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 space-y-3">
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold uppercase text-gray-500 tracking-wider">
-                    Verified Client Review
-                  </span>
-                  <span className="text-xs font-extrabold text-[#D2A02A] bg-amber-50 px-2 py-0.5 rounded">
-                    5.0 / 5.0
-                  </span>
-                </div>
-                <Stars count={5} />
-                <blockquote className="text-xs text-gray-700 italic leading-relaxed pt-1">
-                  &ldquo;{clientReviewData.reviewBody}&rdquo;
-                </blockquote>
-                <div className="pt-2 border-t border-gray-100">
-                  <p className="text-xs font-bold text-gray-900">{clientReviewData.authorName}</p>
-                  <p className="text-[11px] text-gray-500">{clientReviewData.authorRole}</p>
-                </div>
-              </div>
+              
 
               {/* Card 4: Related Guides */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 space-y-3">

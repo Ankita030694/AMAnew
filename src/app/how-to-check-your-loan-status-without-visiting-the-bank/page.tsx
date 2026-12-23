@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaSearch, FaMobileAlt, FaLaptop, FaEnvelopeOpenText } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -163,33 +164,7 @@ export default function LoanStatusGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Loan Tracking Assistance Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "This guide was a lifesaver. I was able to track my SBI home loan status without calling the bank every day. Highly recommended for any borrower."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Verma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Clear, concise, and very helpful. The information on WhatsApp banking was new to me and it worked perfectly for my HDFC loan."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was worried about my loan rejection, but the tips here helped me check the status and understand the gaps in my documentation."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha Reddy" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The most comprehensive guide I've found. Tracking my personal loan from Bajaj Finserv was seamless after following these steps."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -552,39 +527,7 @@ export default function LoanStatusGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Client Success Stories: Victories in Debt Tracking</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was struggling to get updates on my home loan for weeks. After reading this guide, I used the mobile app tracking as suggested and found out exactly which document was missing. My loan was disbursed three days later!"
-                  </p>
-                  <p className="font-bold text-sm">Vikram S., Bengaluru</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "The WhatsApp banking tip was a game changer. I didn't even know my bank offered that. I checked my personal loan status in 30 seconds. This guide is a must read for every borrower in India."
-                  </p>
-                  <p className="font-bold text-sm">Ananya G., Pune</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My business loan was shown as 'Rejected' and I was devastated. The 'Next Steps' section in this guide encouraged me to call customer care with my reference number. It turned out to be a technical error, and my loan is now back on track."
-                  </p>
-                  <p className="font-bold text-sm">Manish P., Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Security was my main concern when checking status online. The security tips provided here gave me the confidence to use the official portal safely. Thank you AMA Legal Solutions for such a detailed guide!"
-                  </p>
-                  <p className="font-bold text-sm">Sunita R., Hyderabad</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="how-to-check-your-loan-status-without-visiting-the-bank" id="success-stories" />
 
             <section id="conclusion" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-6">Conclusion: Taking Control of Your Financial Future</h2>

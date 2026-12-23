@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -151,57 +152,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karthik Subramanian"
-      },
-      "reviewBody": "Our SaaS startup in OMR needed comprehensive heavy lifting on contracts and IP. AMA Legal was phenomenal. Very tech-savvy lawyers."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meena Kumari"
-      },
-      "reviewBody": "I faced a serious property dispute with my ancestral land in Madurai. The team represented me in the Madurai Bench and secured my rights."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Global Exports Ltd"
-      },
-      "reviewBody": "Best firm for handling maritime claims and customs disputes at Chennai Port. Efficient and result-oriented."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Senthil Kumar"
-      },
-      "reviewBody": "Helped me resolve a delayed possession issue with a prominent builder in Porur. RERA complaint was handled very professionally."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -558,66 +509,7 @@ export default function TamilNaduLocationPage() {
                 </section>
                 
                  {/* client stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "As a tech founder, legal jargon scares me. AMA Legal handled our US-flip structure and IP assignment agreements seamlessly. Best lawyers for startups in Chennai."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Karthik Subramanian</p>
-                          <p className="text-xs text-gray-500">CEO, SaaS Co., OMR</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Our manufacturing unit in Sriperumbudur faced a tough labour strike. Mr. Kumar provided excellent strategic advice and resolved it through the Labour Court."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Mohan Rajest</p>
-                          <p className="text-xs text-gray-500">Factory Owner, Sriperumbudur</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "We had a container stuck at Chennai Port due to a customs dispute. AMA Legal filed a Writ and got the goods released within a week. Highly efficient."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">G</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Global Exports Ltd</p>
-                          <p className="text-xs text-gray-500">Chennai</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Handling my divorce was tough emotionally. The lawyers were very supportive and guided me through the Family Court process ensuring fair maintenance."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">L</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Lakshmi Priya</p>
-                          <p className="text-xs text-gray-500">Chennai</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-tamil-nadu" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     question: "Can a debt settlement company handle credit card debt?",
-    answer: "Absolutely. Credit card debt is one of the most common types handled by any debt settlement company in India. Because credit card interest rates are extremely high (often exceeding 40 percent annually), banks are usually willing to settle for a reasonable amount if they believe the borrower is in genuine financial distress. Settlement companies specialize in cutting through the accumulated interest and penalties to reach a settlement based on a realistic portion of the principal amount. We have a high success rate in resolving credit card traps that have plagued our clients for years."
+    answer: "Absolutely. Credit card debt is one of the most common types handled by any debt settlement company in India. Because credit card interest rates are extremely high (often exceeding 40 percent annually), banks are usually willing to settle for a reasonable amount if they believe the borrower is in genuine financial distress. Settlement companies specialize in cutting through the accumulated interest and penalties to reach a settlement based on a realistic portion of the principal amount. We have experience in resolving credit card traps that have plagued our clients for years."
   },
   {
     question: "What happens if the bank refuses to settle with the company?",
@@ -130,69 +130,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Mehta"
-      },
-      "reviewBody": "Searching for a debt settlement company in India was stressful until I found AMA Legal Solutions. They handled my credit card mess with professionalism. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Kulkarni"
-      },
-      "reviewBody": "The team at AMA is the best debt settlement company in India. They stopped the calls from agents immediately and got me a 50 percent waiver on my personal loan."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Varma"
-      },
-      "reviewBody": "I compared CredSettle and SettleLoans, but AMA Legal Solutions' legal expertise made the difference. They are more than just a settlement agency; they are your protectors."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Deepika Iyer"
-      },
-      "reviewBody": "Clear communication and ethical practices. If you need a debt settlement company in India, look no further than AMA Legal Solutions. They saved my family from financial ruin."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Manish Gupta"
-      },
-      "reviewBody": "Professional lawyers who know the banking system. Best debt settlement company in India for anyone facing genuine financial hardship."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -264,7 +202,7 @@ export default function DebtSettlementCompanyPage() {
               Trusted <span className="text-[#D2A02A]">Debt Settlement Company in India</span>
             </h1>
             <p className="text-base md:text-2xl mb-6 md:mb-10 max-w-4xl mx-auto text-gray-200">
-              Stop the harassment, reduce your debt burden by up to 50 percent, and reclaim your peace of mind with India's leading legal debt resolution firm.
+              Stop the harassment, reduce your debt burden by up to 50 percent, and reclaim your peace of mind with our legal debt resolution firm.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <NextLink href="/contact">
@@ -664,7 +602,7 @@ export default function DebtSettlementCompanyPage() {
                   <div className="relative z-10">
                     <h2 className="text-2xl md:text-5xl font-bold mb-6">Ready to Take Control of Your Debt?</h2>
                     <p className="text-base md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto leading-relaxed">
-                      Don't let another day of stress go by. Join thousands of Indians who have reclaimed their lives with the help of the most trusted <strong>debt settlement company in India</strong>.
+                      Don't let another day of stress go by. Join thousands of Indians who have reclaimed their lives with the help of a <strong>debt settlement company in India</strong>.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                       <NextLink href="/contact">
@@ -724,13 +662,7 @@ export default function DebtSettlementCompanyPage() {
                 </div>
 
                 {/* Review Snippet Sidebar */}
-                <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
-                   <h3 className="text-xl font-bold text-gray-900 mb-6">Recent Success</h3>
-                   <div className="space-y-6 italic text-gray-600 border-l-4 border-[#D2A02A] pl-4">
-                      <p>"I was worried about my bank notice. AMA solved it in weeks. Truly the best debt settlement company in India."</p>
-                      <p className="font-bold text-gray-800 not-italic">Vikram S.</p>
-                   </div>
-                </div>
+                
             </div>
           </div>
 

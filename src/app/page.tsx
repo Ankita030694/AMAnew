@@ -88,20 +88,7 @@ export default function Home() {
                   "worstRating": "1",
                   "ratingCount": "166",
                   "reviewCount": "166"
-                },
-                "review": baseTestimonials.slice(0, 10).map((t, i) => ({
-                  "@type": "Review",
-                  "reviewRating": {
-                    "@type": "Rating",
-                    "ratingValue": "5",
-                    "bestRating": "5"
-                  },
-                  "author": {
-                    "@type": "Person",
-                    "name": t.author
-                  },
-                  "reviewBody": t.text
-                }))
+                }
               },
               {
                 "@type": "VideoObject",

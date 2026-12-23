@@ -6,6 +6,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaPhoneSlash } from "react-icons/fa";
 import { faqs } from "./faqs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Breadcrumb Schema
 const breadcrumbSchema = {
@@ -78,33 +79,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Nair"
-      },
-      "reviewBody": "I had taken a loan from EarlySalary (now Fibe) and couldn't pay due to job loss. AMA Legal Solutions helped me settle the loan for 40% of the outstanding amount."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewBody": "The harassment from recovery agents was unbearable. AMA Legal Solutions stepped in, stopped the calls, and closed my loan legally. Very grateful."
-    }
-  ]
+  }
 };
 
 // FAQ Schema
@@ -605,41 +580,7 @@ export default function FibeLoanSettlementPage() {
         </div>
 
         {/* Testimonials Section */}
-        <div id="testimonials" className="container mx-auto px-4 py-20 max-w-6xl scroll-mt-32">
-          <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Success Stories</h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-              <div className="text-6xl text-green-100 absolute top-4 left-4">"</div>
-              <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                "I had taken a loan from EarlySalary (now Fibe) and couldn't pay due to job loss. AMA Legal Solutions helped me settle the loan for 40% of the outstanding amount."
-              </p>
-              <div className="flex items-center">
-                <div className="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                  A
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900">Arjun Nair</p>
-                  <p className="text-sm text-gray-500">Marketing Executive, Chennai</p>
-                </div>
-              </div>
-            </div>
-            <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-              <div className="text-6xl text-green-100 absolute top-4 left-4">"</div>
-              <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                "The harassment from recovery agents was unbearable. AMA Legal Solutions stepped in, stopped the calls, and closed my loan legally. Very grateful."
-              </p>
-              <div className="flex items-center">
-                <div className="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                  S
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900">Sneha Gupta</p>
-                  <p className="text-sm text-gray-500">Freelancer, Bangalore</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <GoogleReviews topic="debt" seed="services-loan-settlement-fibe" id="testimonials" />
 
         {/* FAQ Section */}
         <div id="faqs" className="container mx-auto px-4 py-20 max-w-4xl scroll-mt-32">

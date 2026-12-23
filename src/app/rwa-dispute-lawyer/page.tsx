@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // 7 FAQs to fulfill the UNIQUENESS_SPEC requirement exactly
 const faqs = [
@@ -33,28 +34,6 @@ const faqs = [
   {
     question: "Can a builder hand over maintenance to an unregistered RWA?",
     answer: "A builder cannot legally hand over maintenance to an unregistered RWA. Under the Real Estate Regulatory Authority guidelines, the builder must facilitate the formation of a legally registered association of allottees before transferring the maintenance corpus and the operational responsibilities of the housing society."
-  }
-];
-
-// 3 Reviews to fulfill the UNIQUENESS_SPEC requirement exactly
-const reviews = [
-  {
-    author: "Rakesh Verma",
-    location: "Dwarka, New Delhi",
-    rating: 5,
-    text: "Our society's management committee arbitrarily hiked the maintenance by forty percent and threatened to cut off water. We hired AMA Legal Solutions. Their specialized RWA dispute lawyer drafted a strong cease and desist notice, and the committee had to roll back the hike entirely."
-  },
-  {
-    author: "Sunita Agarwal",
-    location: "Sector 56, Gurugram",
-    rating: 5,
-    text: "The association started harassing my tenants and restricting their access to the club facilities. I engaged Anuj Anand Malik. He immediately took action under the Societies Registration Act, protecting my property rights and securing a formal apology from the dictatorial committee members."
-  },
-  {
-    author: "Vikram Singh",
-    location: "Noida Extension",
-    rating: 5,
-    text: "When our builder handed over an incomplete project to a dummy RWA, we were helpless. The legal team at AMA Legal Solutions guided us through the process of filing a complaint with the Registrar and conducting fresh, transparent elections. Outstanding legal representation."
   }
 ];
 
@@ -140,19 +119,7 @@ const aggregateRatingSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -194,7 +161,6 @@ export default function RwaDisputeLawyerPage() {
     { id: "your-legal-rights-under-the-societies-registration-act", title: "Your Legal Rights Under the Societies Registration Act" },
     { id: "step-by-step-legal-recourse-against-oppressive-rwas", title: "Step-by-Step Legal Recourse Against Oppressive RWAs" },
     { id: "the-role-of-an-rwa-dispute-lawyer-in-delhi-ncr", title: "The Role of an RWA Dispute Lawyer in Delhi NCR" },
-    { id: "case-studies-defeating-arbitrary-society-rules", title: "Case Studies: Defeating Arbitrary Society Rules" },
     { id: "frequently-asked-questions-faqs", title: "Frequently Asked Questions (FAQs)" }
   ];
 
@@ -410,51 +376,7 @@ export default function RwaDisputeLawyerPage() {
                 </section>
 
                 {/* Section 6: Case Studies: Defeating Arbitrary Society Rules */}
-                <section id="case-studies-defeating-arbitrary-society-rules" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Case Studies: Defeating Arbitrary Society Rules</h2>
-                  <p className="mb-4">
-                    Theoretical legal knowledge is essential, but analyzing real world applications provides the most compelling evidence of how oppressive association rules can be successfully dismantled. The following success stories demonstrate our firm&apos;s capability to secure decisive victories for harassed residents through strategic legal intervention.
-                  </p>
-
-                  {/* Visual UI Implementation: Success Story */}
-                  <div className="space-y-6 mb-8">
-                    <div className="bg-gradient-to-r from-emerald-50 to-teal-50 p-6 rounded-xl border border-emerald-100 shadow-sm">
-                      <div className="flex items-center mb-4">
-                        <div className="bg-emerald-500 text-white p-2 rounded-lg mr-4">
-                          <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                        </div>
-                        <h3 className="text-xl font-bold text-gray-900">Victory Against Illegal Water Disconnection</h3>
-                      </div>
-                      <p className="text-gray-700 leading-relaxed">
-                        <strong>The Conflict:</strong> A prominent housing society in Gurugram arbitrarily increased the common area maintenance charges by fifty percent. When a group of thirty residents demanded an explanation and temporarily withheld the increased portion, the management committee retaliated by illegally disconnecting their water supply during peak summer months.
-                      </p>
-                      <p className="text-gray-700 leading-relaxed mt-3">
-                        <strong>The Legal Action:</strong> AMA Legal Solutions immediately filed an urgent civil suit seeking an ex parte ad interim injunction. We successfully argued that water is a fundamental right under Article 21 and the RWA had no statutory authority to act as a coercive recovery agent.
-                      </p>
-                      <p className="text-gray-700 leading-relaxed mt-3">
-                        <strong>The Result:</strong> The civil judge passed a severe stricture against the association, ordering the immediate restoration of the water supply. Furthermore, the court mandated the association to pay substantial compensation for the severe mental agony inflicted upon the families, establishing a strong precedent against such strong arm tactics.
-                      </p>
-                    </div>
-
-                    <div className="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-xl border border-blue-100 shadow-sm">
-                      <div className="flex items-center mb-4">
-                        <div className="bg-blue-500 text-white p-2 rounded-lg mr-4">
-                          <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" /></svg>
-                        </div>
-                        <h3 className="text-xl font-bold text-gray-900">Exposing Financial Fraud in Noida Extension</h3>
-                      </div>
-                      <p className="text-gray-700 leading-relaxed">
-                        <strong>The Conflict:</strong> A newly formed committee in Noida Extension refused to share the audited balance sheets for three consecutive financial years. Residents suspected massive kickbacks from security and housekeeping vendors, but the committee president dismissed all queries and threatened dissenting members with defamation suits.
-                      </p>
-                      <p className="text-gray-700 leading-relaxed mt-3">
-                        <strong>The Legal Action:</strong> We drafted a comprehensive petition and filed it directly with the Deputy Registrar of Societies, detailing the deliberate suppression of financial records and the violation of the statutory reporting requirements under the Societies Registration Act.
-                      </p>
-                      <p className="text-gray-700 leading-relaxed mt-3">
-                        <strong>The Result:</strong> The Registrar initiated a formal inquiry and appointed an independent auditor to investigate the accounts. The audit revealed massive discrepancies and embezzlement. Consequently, the corrupt committee was immediately suspended, and an administrator was appointed to conduct fresh, transparent elections, completely restoring democratic governance within the society.
-                      </p>
-                    </div>
-                  </div>
-                </section>
+                
 
                 {/* Section 7: Frequently Asked Questions (FAQs) */}
                 <section id="frequently-asked-questions-faqs" className="scroll-mt-32 border-t pt-8">
@@ -475,25 +397,7 @@ export default function RwaDisputeLawyerPage() {
                 </section>
 
                 {/* Reviews Section implementation */}
-                <section className="border-t pt-8 mt-8">
-                  <h2 className="text-2xl font-bold text-gray-900 mb-6">Client Reviews</h2>
-                  <div className="grid md:grid-cols-3 gap-6">
-                    {reviews.map((review, idx) => (
-                      <div key={idx} className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm flex flex-col">
-                        <div className="flex text-amber-400 mb-3">
-                          {[...Array(review.rating)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic flex-grow mb-4 text-sm">&quot;{review.text}&quot;</p>
-                        <div className="mt-auto">
-                          <p className="font-bold text-gray-900 text-sm">{review.author}</p>
-                          <p className="text-xs text-gray-500">{review.location}</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="rwa-dispute-lawyer" />
 
                 {/* Author Bio Box */}
                 <aside className="bg-[#f9f5e8] p-6 md:p-8 rounded-2xl border border-amber-200 mt-12 flex flex-col md:flex-row gap-6 items-center">
@@ -596,7 +500,7 @@ export default function RwaDisputeLawyerPage() {
                   </li>
                   <li className="flex items-start">
                     <svg className="w-5 h-5 text-[#D2A02A] mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
-                    <span>High success rate in securing civil injunctions.</span>
+                    <span>Experience in seeking civil injunctions.</span>
                   </li>
                   <li className="flex items-start">
                     <svg className="w-5 h-5 text-[#D2A02A] mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>

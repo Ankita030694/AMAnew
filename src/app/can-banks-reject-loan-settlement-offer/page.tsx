@@ -557,16 +557,16 @@ export default function CanBanksRejectLoanSettlementOffer() {
               </div>
 
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                <h3 className="text-lg font-bold text-gray-900 mb-4">Our Track Record</h3>
+                <h3 className="text-lg font-bold text-gray-900 mb-4">Facts You Can Check</h3>
                 <div className="space-y-4">
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">2500+</p>
-                    <p className="text-gray-500 text-xs">Clients Protected Legally</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">4.6</p>
+                    <p className="text-gray-500 text-xs">Google Rating (out of 5)</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">15+</p>
-                    <p className="text-gray-500 text-xs">Years of Legal Experience</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">166</p>
+                    <p className="text-gray-500 text-xs">Reviews on Google</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">

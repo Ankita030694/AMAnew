@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaRegFileAlt, FaHandshake, FaChartLine } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -167,33 +168,7 @@ export default function MoneyRecoveryGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Debt Recovery Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram Singh" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions helped me recover my business dues of 15 lakhs from a difficult client. Their legal notice worked wonders."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was struggling to get my money back from a friend for 2 years. One professional notice from AMA and I got my money in 10 days."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Anil Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Excellent service. They understood my situation and drafted a very strong recovery notice that avoided a long court battle."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Meera Iyer" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Highly professional and knowledgeable lawyers. They guided me through the entire CPC recovery process perfectly."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -538,39 +513,7 @@ export default function MoneyRecoveryGuide() {
               </ul>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Client Success Stories: Money Recovered</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "AMA Legal Solutions helped me recover my business dues of 15 lakhs from a difficult client who had been ignoring my calls for months. Their professional legal notice worked wonders and the payment was released within two weeks."
-                  </p>
-                  <p className="font-bold text-sm">Vikram Singh, Mumbai</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was struggling to get my money back from a friend for over two years. One professional notice from AMA Legal Solutions and I finally got my money in just ten days. Highly recommended for personal recovery matters."
-                  </p>
-                  <p className="font-bold text-sm">Priya Sharma, Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Excellent service. They understood my complex commercial situation and drafted a very strong recovery notice that avoided a long court battle. Their team is very professional and result oriented."
-                  </p>
-                  <p className="font-bold text-sm">Anil Gupta, Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Highly professional and knowledgeable lawyers. They guided me through the entire CPC recovery process perfectly. The legal notice was very detailed and accurately cited all the relevant laws. Thank you for your support."
-                  </p>
-                  <p className="font-bold text-sm">Meera Iyer, Chennai</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="debt-recovery-money-recovery-notice" id="success-stories" />
 
             <section id="conclusion" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-6">Conclusion: Take the First Step Toward Your Recovery</h2>

@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaStar, FaQuoteLeft, FaCheckCircle, FaExclamationTriangle, FaFileAlt, FaBalanceScale, FaUserShield, FaGlobeAmericas, FaSearchPlus, FaGavel } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema (Expanded to 20+)
 const faqs = [
@@ -174,34 +175,6 @@ The Trademark Registry's proceedings are becoming increasingly automated, yet th
 
 Moreover, a competent attorney provides 'IP Audits' to ensure a business's entire brand portfolio is adequately protected. This includes monitoring for potential infringements across the globe and advising on the expansion of protection as the business evolves. In a world where brand value is often a significant portion of a company's market capitalization, having a dedicated IP strategist is not a luxury but a fundamental business necessity.`
 };
-
-// Visual Reviews Data
-const visualReviews = [
-  {
-    name: "Dr. Ananya Sharma",
-    role: "Founder, AyurCare",
-    image: "https://randomuser.me/api/portraits/women/44.jpg",
-    content: "The forensic search performed by AMA was eye-opening. They found a phonetically similar mark we had completely missed. Their intervention saved us from a certain rejection.",
-    rating: 5,
-    verified: true
-  },
-  {
-    name: "Rajesh Malhotra",
-    role: "CEO, TechNova Solutions",
-    image: "https://randomuser.me/api/portraits/men/32.jpg",
-    content: "Handling the Madrid Protocol for our US expansion seemed daunting. AMA simplified the entire process, and we now have our trademark protected in 5 countries with one application.",
-    rating: 5,
-    verified: true
-  },
-  {
-    name: "Vikram Sethi",
-    role: "Director, Sethi Textiles",
-    image: "https://randomuser.me/api/portraits/men/85.jpg",
-    content: "We faced a serious opposition from a competitor. The team's knowledge of trademark case laws was incredible. They defended our mark successfully in the hearing.",
-    rating: 5,
-    verified: true
-  }
-];
 
 // Content Schema for SEO
 const breadcrumbSchema = {
@@ -560,31 +533,7 @@ export default function TrademarkStepsPage() {
                 </section>
 
                 {/* Visual Reviews Section */}
-                <section id="reviews" className="scroll-mt-32 bg-gray-50 p-6 md:p-12 rounded-2xl">
-                    <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8 text-center uppercase tracking-widest">Global Success Stories</h2>
-                    <div className="grid md:grid-cols-3 gap-6">
-                        {visualReviews.map((review, idx) => (
-                            <div key={idx} className="bg-white p-5 rounded-xl shadow-md border border-gray-100 flex flex-col justify-between">
-                                <div>
-                                    <div className="flex gap-1 text-amber-500 mb-3 text-sm">
-                                        {[...Array(review.rating)].map((_, i) => <FaStar key={i} />)}
-                                    </div>
-                                    <FaQuoteLeft className="text-gray-200 text-3xl mb-2" />
-                                    <p className="text-xs md:text-sm text-gray-600 italic mb-4">"{review.content}"</p>
-                                </div>
-                                <div className="flex items-center gap-3">
-                                    <Image src={review.image} alt={review.name} width={40} height={40} className="rounded-full shadow-sm" />
-                                    <div>
-                                        <h4 className="text-xs font-bold text-gray-900 flex items-center">
-                                            {review.name} {review.verified && <FaCheckCircle className="text-green-500 ml-1 text-[10px]" />}
-                                        </h4>
-                                        <p className="text-[10px] text-gray-500 uppercase">{review.role}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="steps-to-trademark-registration" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -635,7 +584,7 @@ export default function TrademarkStepsPage() {
               <div className="bg-[#0d1b2a] p-6 rounded-2xl shadow-xl relative overflow-hidden text-white border border-white/5">
                 <h3 className="text-lg font-bold mb-3 relative z-10">Protect Your Identity</h3>
                 <p className="text-gray-400 mb-6 text-xs relative z-10 leading-relaxed">
-                  Join 25,000+ businesses protected by AMA Legal. Our forensic results ensure your brand is registration ready.
+                  Protect your brand with AMA Legal. Our forensic results ensure your brand is registration ready.
                 </p>
                 <a 
                   href="tel:+918700343611" 

@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -121,33 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Gupta"
-      },
-      "reviewBody": "Excellent legal support! AMA Legal Solutions handled my property dispute in Noida with great professionalism. Their team helped me get my possession back from the builder."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Kumar"
-      },
-      "reviewBody": "I highly recommend AMA Legal Solutions for corporate matters. They drafted our startup contracts and handled compliance perfectly. Best law firm in Noida."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -559,31 +534,7 @@ export default function LegalServicesInNoidaPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="client-success-noida" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-10 border-l-4 border-[#D2A02A] pl-6">Client Success Stories from Noida</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                      <p className="text-gray-700 italic mb-6 leading-relaxed">"I was facing a very difficult time with a builder in Noida who was not giving me possession even after 5 years. The team at AMA Legal Solutions filed a RERA complaint and got me a full refund with interest. They are truly the best property lawyers in Noida."</p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-[#D2A02A] font-bold text-xl mr-4 border-2 border-[#D2A02A]">AG</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ananya Gupta</p>
-                          <p className="text-sm text-gray-500">Resident, Sector 137, Noida</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                      <p className="text-gray-700 italic mb-6 leading-relaxed">"As a startup founder, I needed solid legal advice but was on a tight budget. AMA Legal Solutions provided excellent support for our incorporation and trademark registration. Their transparency and professional approach are unmatched in Noida."</p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-[#D2A02A] font-bold text-xl mr-4 border-2 border-[#D2A02A]">AK</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Amit Kumar</p>
-                          <p className="text-sm text-gray-500">Tech Entrepreneur, Sector 62</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="legal-services-in-noida" id="client-success-noida" />
 
                 {/* FAQs */}
                 <section id="faqs-noida" className="scroll-mt-32">

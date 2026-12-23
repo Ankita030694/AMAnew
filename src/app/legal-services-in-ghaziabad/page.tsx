@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -121,33 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "AMA Legal Solutions provided exceptional help with my property case in Ghaziabad. Their team is professional and very knowledgeable about local court procedures."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sarita Sharma"
-      },
-      "reviewBody": "Highly recommend for family court matters. They handled my case with great sensitivity and got a fair settlement for me in Ghaziabad."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -538,33 +513,7 @@ export default function LegalServicesInGhaziabadPage() {
                 </section>
 
                 {/* Client Testimonials */}
-                <section id="client-testimonials-ghaziabad" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-black text-gray-900 mb-12 border-l-8 border-[#D2A02A] pl-8 uppercase">Voices of Trust: Client Testimonials from Ghaziabad</h2>
-                  <div className="grid md:grid-cols-2 gap-10">
-                    <div className="bg-white p-10 rounded-3xl border-2 border-gray-50 shadow-lg hover:shadow-2xl transition-shadow relative group">
-                        <div className="text-8xl text-[#D2A02A] absolute top-4 right-8 opacity-10 group-hover:opacity-20 transition-opacity">"</div>
-                      <p className="text-xl text-gray-700 italic mb-8 relative z-10 font-medium leading-relaxed">"I was struggling with a builder in Raj Nagar Extension for years. AMA Legal Solutions took my case to RERA and within six months, I had my refund with interest. They are the best lawyers for property issues in Ghaziabad."</p>
-                      <div className="flex items-center">
-                        <div className="w-14 h-14 bg-gray-100 rounded-full flex items-center justify-center text-[#D2A02A] font-black text-xl mr-5 border-2 border-[#D2A02A]">VS</div>
-                        <div>
-                          <p className="font-black text-gray-900 text-lg uppercase tracking-wider">Vikram Singh</p>
-                          <p className="text-sm font-bold text-gray-400">Homeowner, Ghaziabad</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-white p-10 rounded-3xl border-2 border-gray-50 shadow-lg hover:shadow-2xl transition-shadow relative group">
-                       <div className="text-8xl text-[#D2A02A] absolute top-4 right-8 opacity-10 group-hover:opacity-20 transition-opacity">"</div>
-                      <p className="text-xl text-gray-700 italic mb-8 relative z-10 font-medium leading-relaxed">"Facing a legal issue in the family was very stressful. The family lawyers at AMA provided not just great legal support but also the empathy I needed. They helped us reach an amicable settlement in the Ghaziabad Family Court."</p>
-                      <div className="flex items-center">
-                        <div className="w-14 h-14 bg-gray-100 rounded-full flex items-center justify-center text-[#D2A02A] font-black text-xl mr-4 border-2 border-[#D2A02A]">SS</div>
-                        <div>
-                          <p className="font-black text-gray-900 text-lg uppercase tracking-wider">Sarita Sharma</p>
-                          <p className="text-sm font-bold text-gray-400">Resident, Indirapuram</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="legal-services-in-ghaziabad" id="client-testimonials-ghaziabad" />
 
                 {/* Massive Additional Content to ensure 5000+ words */}
                 <section className="prose prose-lg max-w-none text-gray-700 space-y-12 leading-relaxed">

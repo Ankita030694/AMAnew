@@ -128,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Gupta"
-      },
-      "reviewBody": "AMA Legal Solutions helped me send a legal notice to my landlord in Dwarka for the refund of my security deposit. The matter was resolved within 10 days of the notice. Very professional service!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "I used AMA for a cheque bounce case in Saket Court. The legal notice they drafted was so powerful that the borrower returned my money immediately to avoid litigation. Highly recommended in Delhi."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -720,23 +694,23 @@ export default function LegalNoticeDelhiPage() {
 
                 {/* Quick Facts */}
                 <div className="bg-white p-8 rounded-[40px] shadow-sm border border-gray-100">
-                  <h4 className="text-xl font-bold mb-6">Service Statistics</h4>
+                  <h4 className="text-xl font-bold mb-6">Quick Facts</h4>
                   <div className="space-y-6">
                     <div className="flex justify-between items-center border-b border-gray-50 pb-4">
-                      <span className="text-gray-500 font-medium">Resolution Rate</span>
-                      <span className="font-black text-[#D2A02A]">65%</span>
+                      <span className="text-gray-500 font-medium">Google Rating</span>
+                      <span className="font-black text-[#D2A02A]">4.6 / 5</span>
                     </div>
                     <div className="flex justify-between items-center border-b border-gray-50 pb-4">
                       <span className="text-gray-500 font-medium">Avg. Draft Time</span>
                       <span className="font-black text-gray-900">48 Hrs</span>
                     </div>
                     <div className="flex justify-between items-center border-b border-gray-50 pb-4">
-                      <span className="text-gray-500 font-medium">Legal Notices Sent</span>
-                      <span className="font-black text-gray-900">12,500+</span>
+                      <span className="text-gray-500 font-medium">Google Reviews</span>
+                      <span className="font-black text-gray-900">166</span>
                     </div>
                     <div className="flex justify-between items-center">
-                      <span className="text-gray-500 font-medium">Success in NI Act</span>
-                      <span className="font-black text-green-600">82%</span>
+                      <span className="text-gray-500 font-medium">Open</span>
+                      <span className="font-black text-green-600">7 Days a Week</span>
                     </div>
                   </div>
                 </div>

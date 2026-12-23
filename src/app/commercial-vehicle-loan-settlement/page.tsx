@@ -87,19 +87,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Gurpreet Singh Gill" },
-      "reviewBody": "Our transport firm in Ludhiana was struggling with 3 commercial multi-axle truck loans after severe freight rate drops. Shriram Finance had issued arbitration notices and threatened yard seizure. AMA Legal Solutions stepped in, represented us legally, and negotiated a combined OTS saving us over ₹18 Lakhs. Truly exceptional banking lawyers."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Manoj Patil" },
-      "reviewBody": "Defaulted on an L&T tractor finance loan due to crop damage in Maharashtra. Local collection agents were constantly threatening seizure of agricultural equipment. AMA advocates issued an injunction notice, stopped the harassment, and settled the loan for nearly 50% waiver with clean Form 35 clearance."
-    }
-  ]
+  }
 };
 
 export const metadata = {

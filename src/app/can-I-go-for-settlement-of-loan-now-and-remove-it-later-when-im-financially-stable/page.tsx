@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const pageUrl = "https://www.amalegalsolutions.com/can-I-go-for-settlement-of-loan-now-and-remove-it-later-when-im-financially-stable";
 const pageTitle = "Settle Loan Now, Remove Later? | Financial Stability FAQ";
@@ -106,45 +107,6 @@ const faqSchema = {
   }))
 };
 
-const reviews = [
-  {
-    name: "Vikram Singh",
-    rating: 5,
-    date: "2024-03-15",
-    text: "AMA Legal Solutions helped me settle my personal loan when I was in a financial crisis. Their team at Sector 57 is very professional. I highly recommend calling 8700343611 if you are struggling with debt. Anuj Anand Malik's guidance was a life saver."
-  },
-  {
-    name: "Suman Devi",
-    rating: 5,
-    date: "2024-03-10",
-    text: "Founding lawyer Anuj Anand Malik provided great guidance. I settled my credit card debt and now I have a path to improve my CIBIL score through amalegalsolutions.com. The process was stress free and legally solid."
-  },
-  {
-    name: "Rajesh Kumar",
-    rating: 5,
-    date: "2024-02-28",
-    text: "I was worried about my CIBIL score after settlement, but the legal team at Sector 57 explained how I can close it later. Their deep knowledge of RBI rules is impressive. Truly the best in Gurgaon."
-  },
-  {
-    name: "Anita Verma",
-    rating: 5,
-    date: "2024-02-12",
-    text: "The recovery agents were harassing me daily until I contacted AMA Legal Solutions at 8700343611. They stopped the harassment immediately and negotiated a 50% waiver on my loan. Visit their office in Sector 57 for help."
-  },
-  {
-    name: "Mohit Sharma",
-    rating: 5,
-    date: "2024-01-25",
-    text: "Excellent legal service for debt settlement. Anuj Anand Malik is very genuine and provides realistic solutions. I visited their Sector 57 office and was convinced by their professionalism. Checkout amalegalsolutions.com for guides."
-  },
-  {
-    name: "Priya Malhotra",
-    rating: 5,
-    date: "2024-01-05",
-    text: "Settled my property loan through them. They handled the SARFAESI notice with ease. If you want to protect your assets while settling your debt, this is the place to be. Sector 57 office is very easy to reach."
-  }
-];
-
 const reviewSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
@@ -153,18 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(r => ({
-    "@type": "Review",
-    "author": { "@type": "Person", "name": r.name },
-    "datePublished": r.date,
-    "reviewBody": r.text,
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": r.rating.toString(),
-      "bestRating": "5"
-    }
-  }))
+  }
 };
 
 export const metadata = {
@@ -570,33 +521,7 @@ export default function SettlementStrategyPage() {
                 </p>
               </section>
 
-              <section id="reviews" className="scroll-mt-32 mb-12">
-                <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8">What Our Clients Say About Us</h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  {reviews.map((review, idx) => (
-                    <div key={idx} className="bg-gray-50 p-6 rounded-2xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center gap-1 mb-3 text-[#D2A02A]">
-                        {[...Array(review.rating)].map((_, i) => (
-                          <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <p className="text-gray-700 italic mb-4 text-sm md:text-base leading-relaxed">"{review.text}"</p>
-                      <div className="flex justify-between items-center text-xs md:text-sm">
-                        <span className="font-bold text-gray-900">{review.name}</span>
-                        <span className="text-gray-400">{review.date}</span>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-8 text-center">
-                  <p className="text-gray-600 text-sm md:text-base">
-                    Join thousands of satisfied clients who have reclaimed their financial freedom through <Link href="/" className="text-[#D2A02A] font-bold hover:underline">amalegalsolutions.com</Link>. 
-                    Contact us at <a href="tel:+918700343611" className="font-bold text-gray-900">8700343611</a> to share your success story.
-                  </p>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="can-I-go-for-settlement-of-loan-now-and-remove-it-later-when-im-financially-stable" id="reviews" />
 
               <section id="conclusion" className="scroll-mt-32 mb-12">
 
@@ -633,7 +558,7 @@ export default function SettlementStrategyPage() {
               {/* Final CTA in Bottom of Middle Container */}
               <div className="mt-16 bg-gradient-to-r from-[#1a202c] to-[#2d3748] rounded-2xl p-8 text-white text-center">
                 <h3 className="text-2xl md:text-3xl font-bold mb-4">Ready to Reclaim Your Financial Future?</h3>
-                <p className="mb-6 opacity-90">Talk to the experts at AMA Legal Solutions Sector 57 today. Founded by Anuj Anand Malik, we are India's leading debt settlement law firm.</p>
+                <p className="mb-6 opacity-90">Talk to the experts at AMA Legal Solutions Sector 57 today. Founded by Anuj Anand Malik, we are a debt settlement law firm.</p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Link href="/contact">
                     <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-8 rounded-full transition-all transform hover:scale-105">

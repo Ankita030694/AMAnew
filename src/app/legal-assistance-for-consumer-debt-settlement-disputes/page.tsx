@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -106,35 +107,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The legal intervention provided by AMA Legal Solutions was a game changer. The harassment stopped within a week, and they negotiated a settlement I could actually afford. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Patel"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was overwhelmed by legal notices from the bank. The team thoroughly reviewed my case, explained my rights, and handled all negotiations professionally. Excellent service."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -626,34 +599,7 @@ export default function LegalAssistanceForDebtDisputesPage() {
                   </div>
                 </section>
 
-                <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Verified Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    {reviewSchema.review.map((rev, index) => (
-                      <div key={index} className="relative bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:-translate-y-1 transition-transform group">
-                        <div className="absolute -top-4 -right-4 w-12 h-12 bg-gray-50 rounded-full flex items-center justify-center shadow-inner group-hover:bg-[#fcf8f2] transition-colors">
-                          <span className="text-3xl font-serif text-[#D2A02A] mt-2">"</span>
-                        </div>
-                        <div className="flex items-center mb-6">
-                          <div className="w-14 h-14 bg-gradient-to-br from-[#1a202c] to-gray-800 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 shadow-md">
-                            {rev.author.name.charAt(0)}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-gray-900 text-lg leading-tight">{rev.author.name}</h4>
-                            <div className="flex text-yellow-400 text-sm mt-1 filter drop-shadow-sm">
-                              {"★".repeat(parseInt(rev.reviewRating.ratingValue))}{"☆".repeat(5 - parseInt(rev.reviewRating.ratingValue))}
-                            </div>
-                            <span className="text-xs text-green-600 font-semibold uppercase tracking-wider flex items-center mt-1">
-                              <svg className="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd"></path></svg>
-                              Verified Client
-                            </span>
-                          </div>
-                        </div>
-                        <p className="text-gray-600 leading-relaxed">{rev.reviewBody}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="legal-assistance-for-consumer-debt-settlement-disputes" id="reviews" />
               </article>
             </div>
 

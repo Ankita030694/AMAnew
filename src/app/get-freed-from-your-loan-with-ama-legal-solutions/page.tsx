@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { Metadata } from "next";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   title: "Get Freed From Your Loan with AMA Legal Solutions",
@@ -82,45 +83,6 @@ const faqs = [
   }
 ];
 
-const reviewSnippets = [
-  {
-    name: "Vinod Marskole",
-    initial: "V",
-    location: "Madhya Pradesh",
-    comment: "I’m truly impressed with AMA legal solutions, services. They made the loan settlement process so smooth and stress-free. The team is professional, transparent, and genuinely cares about solving customer issues. Highly recommended!"
-  },
-  {
-    name: "Surendra Rao",
-    initial: "S",
-    location: "Karnataka",
-    comment: "I can’t thank enough to the team of AMA legal solutions, because of them, my life became easy, and I didn’t have to deal with the harassment calls and certainly helped me to close my loans with a complete legal support and guidance."
-  },
-  {
-    name: "Nikka Kheda",
-    initial: "N",
-    location: "Punjab",
-    comment: "I would like to thanks each member of this firm of helping me and to get out the debt problem without hassle my loan settlement was done easily because of you all."
-  },
-  {
-    name: "Imlitoshi Sangtam",
-    initial: "I",
-    location: "Nagaland",
-    comment: "The Ama legal Solutions staffs demonstrated exceptional professionalism, clarity, and dedication throughout the process. Their team is responsive, knowledgeable, and handles the matter with great attention to detail. I truly appreciate their timely support and effective guidance, and I would highly recommend their services."
-  },
-  {
-    name: "Ganesh Pawar",
-    initial: "G",
-    location: "Maharashtra",
-    comment: "I approached AMA Legal Solution during a challenging time, and I must say-it was the best decision I ever made. Their team is incredibly efficient, responsive, and genuinely invested in resolving queries faster than I ever imagined."
-  },
-  {
-    name: "deepak",
-    initial: "D",
-    location: "Delhi",
-    comment: "I had a very good experience with AMA Legal Solutions for my credit card settlement. Their team is highly professional, supportive, and transparent throughout the process. They guided me step by step and helped me close my credit card."
-  }
-];
-
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -181,7 +143,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "AMA Connect Loan Settlement Service",
   "image": "https://www.amalegalsolutions.com/services/3.png",
-  "description": "India's premier legal service for professional debt resolution and loan settlement.",
+  "description": "A legal service for professional debt resolution and loan settlement.",
   "brand": {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
@@ -190,13 +152,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviewSnippets.map(r => ({
-    "@type": "Review",
-    "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-    "author": { "@type": "Person", "name": r.name },
-    "reviewBody": r.comment
-  }))
+  }
 };
 
 export default function GetFreedFromYourLoanPage() {
@@ -554,30 +510,7 @@ export default function GetFreedFromYourLoanPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8 border-b pb-4">Real Stories of Debt Relief: Testimonials from AMA Clients</h2>
-                  <p className="text-sm md:text-lg leading-relaxed text-gray-700 text-justify mb-6">
-                    Hearing from individuals who have successfully navigated this challenging journey provides valuable perspective on what to expect. You can also read further reviews on our main <Link href="/ama-legal-solutions-reviews" className="text-[#D2A02A] hover:underline">AMA Legal Solutions reviews</Link> page. Here are the exact testimonials from clients who chose AMA Legal Solutions:
-                  </p>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviewSnippets.map((r, i) => (
-                      <div key={i} className="bg-gray-50 p-6 rounded-2xl relative border border-gray-100 flex flex-col justify-between hover:shadow-md transition-shadow">
-                        <p className="text-gray-700 italic text-sm md:text-base mb-6 leading-relaxed">
-                          "{r.comment}"
-                        </p>
-                        <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded-full bg-[#D2A02A]/20 text-[#D2A02A] font-bold flex items-center justify-center text-lg">
-                            {r.initial}
-                          </div>
-                          <div>
-                            <h5 className="font-bold text-gray-900 text-sm">{r.name}</h5>
-                            <span className="text-xs text-gray-500">{r.location}</span>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="get-freed-from-your-loan-with-ama-legal-solutions" id="testimonials" />
 
                 {/* RBI Guidelines */}
                 <section id="rbi-guidelines" className="scroll-mt-32">

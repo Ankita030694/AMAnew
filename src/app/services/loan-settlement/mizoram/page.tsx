@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -137,33 +138,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Lalremruata"
-      },
-      "reviewBody": "I was in deep debt due to my failed business in Aizawl. The bank was harassing me daily. AMA Legal Solutions stepped in, stopped the calls, and settled my loan for a very reasonable amount. I can finally breathe again."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Zothanpari"
-      },
-      "reviewBody": "Excellent service for people in Mizoram. They understand our local issues and the legal system here. Helped me settle my personal loan with Mizoram Rural Bank smoothly."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -407,37 +382,7 @@ export default function MizoramLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Mizoram</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I had a small shop in Aizawl that suffered during the pandemic. I couldn't pay my business loan. AMA Legal Solutions helped me negotiate with the bank. They were very professional and respectful."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">L</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Lalremruata</p>
-                          <p className="text-sm text-gray-500">Shop Owner, Aizawl</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My father in Lunglei was being harassed by recovery agents for a personal loan. We contacted AMA Legal Solutions. They stopped the harassment immediately and settled the loan within 4 months."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">Z</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Zothanpari</p>
-                          <p className="text-sm text-gray-500">Teacher, Lunglei</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-mizoram" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

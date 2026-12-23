@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -139,37 +140,7 @@ const reviewSchema = {
     "worstRating": "1",
     "ratingCount": "166",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Sethi"
-      },
-      "reviewBody": "AMA Legal Solutions helped me send a notice for my unpaid dues. The response was professional and the matter was settled within 15 days without going to court."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meena Kumari"
-      },
-      "reviewBody": "Very precise drafting. They understood the nuances of my property dispute and the notice was very effective. Highly recommended for any legal drafting needs."
-    }
-  ]
+  }
 };
 
 export default function LegalNoticeProcedurePage() {
@@ -504,37 +475,7 @@ export default function LegalNoticeProcedurePage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "AMA Legal Solutions helped me send a notice for my unpaid dues. The response was professional and the matter was settled within 15 days without going to court. I can finally sleep peacefully."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Sethi</p>
-                          <p className="text-sm text-gray-500">Business Owner, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Very precise drafting. They understood the nuances of my property dispute and the notice was very effective. Highly recommended for any legal drafting needs."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meena Kumari</p>
-                          <p className="text-sm text-gray-500">Homeowner, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="procedure-of-sending-legal-notice" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

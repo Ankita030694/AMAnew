@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Script from 'next/script';
 import TableOfContents from '@/components/TableOfContents';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -125,69 +126,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewBody": "I was vetted by recovery agents in Noida. The team at AMA Legal Solutions, especially Advocate Anuj, helped me get legal protection and settled my loan with the bank at 40% of the outstanding. Highly recommended for loan settlement in UP."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Singh"
-      },
-      "reviewBody": "Best trademark lawyers in Lucknow. They handled my objection case very professionally. The process was explained clearly, and the fees were reasonable."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewBody": "Detailed and honest advice for my divorce case in Allahabad High Court. They guided me through the mediation process effectively."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikas Gupta"
-      },
-      "reviewBody": "Helped me with RERA complaint against a builder in Greater Noida. Good knowledge of UP RERA laws."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Mohd. Azhar"
-      },
-      "reviewBody": "Professional service for company registration in Kanpur. Very responsive team."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -538,66 +477,7 @@ export default function UttarPradeshLocationPage() {
                 </section>
 
                 {/* Client Stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">What Our Clients Say</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I was vetted by recovery agents in Noida. The team at AMA Legal Solutions, especially Advocate Anuj, helped me get legal protection and settled my loan with the bank at 40% of the outstanding. Highly recommended for loan settlement in UP."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Rajesh Kumar</p>
-                          <p className="text-xs text-gray-500">Business Owner, Noida</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Best trademark lawyers in Lucknow. They handled my objection case very professionally. The process was explained clearly, and the fees were reasonable."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Amit Singh</p>
-                          <p className="text-xs text-gray-500">Startup Founder</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Detailed and honest advice for my divorce case in Allahabad High Court. They guided me through the mediation process effectively."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Priya Sharma</p>
-                          <p className="text-xs text-gray-500">Allahabad</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Helped me with RERA complaint against a builder in Greater Noida. Good knowledge of UP RERA laws."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Vikas Gupta</p>
-                          <p className="text-xs text-gray-500">IT Professional</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-uttar-pradesh" id="client-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

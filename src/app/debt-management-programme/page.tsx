@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // 8 FAQs
 const faqs = [
@@ -112,27 +113,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Rajiv, Mumbai" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "reviewBody": "Saved me from a massive credit card debt spiral. Highly structured and effective legal intervention."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Sneha, Bangalore" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "reviewBody": "Stopped all recovery agent harassment immediately and merged my payments into one affordable plan."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Amit, Delhi" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "reviewBody": "Excellent programme that successfully consolidated my personal loans affordably without any legal complications."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -507,50 +488,7 @@ export default function DebtManagementProgrammePage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="success-stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Success Stories</h2>
-                  <div className="grid md:grid-cols-3 gap-6 mb-12">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Saved me from a massive credit card debt spiral. The team at AMA Legal intervened instantly, stopping the abusive calls from agents. The highly structured and effective legal intervention merged my five card dues into one affordable payment."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#1a202c] rounded-full flex items-center justify-center text-white font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Rajiv, Mumbai</p>
-                          <p className="text-xs text-gray-500">Maharashtra</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I was terrified of losing my job because recovery agents were calling my HR department. The debt management programme stopped all recovery agent harassment immediately and merged my chaotic payments into one affordable plan I could actually manage."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#1a202c] rounded-full flex items-center justify-center text-white font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Sneha, Bangalore</p>
-                          <p className="text-xs text-gray-500">Karnataka</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "An excellent programme that successfully consolidated my three personal loans affordably without any legal complications. The cost analysis they showed me was exactly what happened. I am now on track to be debt-free in 4 years."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#1a202c] rounded-full flex items-center justify-center text-white font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Amit, Delhi</p>
-                          <p className="text-xs text-gray-500">New Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="debt-management-programme" id="success-stories" />
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">

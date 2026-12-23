@@ -116,60 +116,6 @@ const LadakhBankingPage = () => {
       "ratingValue": "4.6",
       "reviewCount": "166",
     },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Tsering Namgyal",
-        },
-        "reviewBody":
-          "Building a luxury camp in Nubra required a big loan. The bank was stuck on land papers. AMA Legal Solutions helped clarify the title issues with the Tehsildar and got our loan sanctioned.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Mohd. Hussain",
-        },
-        "reviewBody":
-          "I am a contractor for BRO. I needed a Bank Guarantee quickly for a tender. They guided me through the documentation and compliance with the bank in Leh.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Stanzin Dorjee",
-        },
-        "reviewBody":
-          "We faced a SARFAESI notice. Since we are in a remote area, we didn't know what to do. Their team handled the case in DRT Chandigarh and saved our property.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Rahul Sharma",
-        },
-        "reviewBody":
-          "For our solar power project, land acquisition was a nightmare. Their understanding of LAHDC rules helped us navigate the approvals smoothly.",
-      },
-    ],
   };
 
   return (

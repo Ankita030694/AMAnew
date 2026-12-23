@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -153,33 +154,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karthik Subramanian"
-      },
-      "reviewBody": "AMA Legal Solutions handled our property dispute in the Madras High Court with exceptional professionalism. Their knowledge of the new Tenancy Act helped us resolve the matter quickly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Lakshmi Narayanan"
-      },
-      "reviewBody": "We approached them for a corporate insolvency matter at the NCLT Chennai. Their strategic advice and timely action were instrumental in protecting our company's interests."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -584,37 +559,7 @@ export default function TamilNaduLitigationPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="client-success" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was facing a complex land grabbing issue in Chennai. AMA Legal Solutions filed a complaint in the special court and also secured an injunction from the High Court. Their swift action saved my property."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ramesh Kumar</p>
-                          <p className="text-sm text-gray-500">Property Owner, Chennai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My company was involved in a contractual dispute. The team at AMA handled the arbitration proceedings professionally and helped us enforce the award. Highly recommended for commercial litigation."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Suresh Natarajan</p>
-                          <p className="text-sm text-gray-500">Director, IT Firm</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-litigation-tamil-nadu" id="client-success" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

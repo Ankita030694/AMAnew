@@ -7,12 +7,6 @@ export interface BankSettlementProfile {
   regulatoryOverview: string;
   coreDirectives: { title: string; desc: string }[];
   debtTypes: { title: string; desc: string }[];
-  reviews: {
-    author: string;
-    profile: string;
-    quote: string;
-    rating: string;
-  }[];
   faqs: {
     question: string;
     answer: string;
@@ -195,36 +189,6 @@ export function getBankSettlementProfile(slug: string, bankName: string): BankSe
     ];
   }
 
-  // Rotated Reviews
-  const reviewPool = [
-    {
-      author: "Rajiv M.",
-      profile: "Corporate Manager",
-      quote: `AMA Legal Solutions stopped the aggressive recovery calls from ${bankName} within 48 hours. Their advocates negotiated directly with senior bank managers and secured a 55% waiver on my total outstanding dues. Highly professional team!`,
-      rating: "5"
-    },
-    {
-      author: "Dr. Sunita K.",
-      profile: "Healthcare Professional",
-      quote: `After a severe family medical crisis, I was unable to service my personal loan with ${bankName}. AMA Legal Solutions stepped in, defended me against legal scare notices, and achieved an authentic OTS with complete penal interest waiver.`,
-      rating: "5"
-    },
-    {
-      author: "Amit B.",
-      profile: "MSME Proprietor",
-      quote: `My business credit facility with ${bankName} had turned into an NPA. The legal team at AMA audited the statement, stripped away exorbitant bounce charges, and structured a clean settlement that saved our business from insolvency.`,
-      rating: "5"
-    },
-    {
-      author: "Deepali R.",
-      profile: "IT Consultant",
-      quote: `Recovery agents were calling my family and threatening workplace visits. Hiring AMA Legal Solutions ended the nightmare immediately. They handled all communications and secured a full-and-final NDC from ${bankName}.`,
-      rating: "5"
-    }
-  ];
-
-  const r1 = reviewPool[hash % reviewPool.length];
-  const r2 = reviewPool[(hash + 1) % reviewPool.length];
 
   // Rotated FAQs (pick 6)
   const pool = FAQ_POOL(bankName);
@@ -249,7 +213,6 @@ export function getBankSettlementProfile(slug: string, bankName: string): BankSe
     regulatoryOverview,
     coreDirectives,
     debtTypes,
-    reviews: [r1, r2],
     faqs: selectedFaqs
   };
 }

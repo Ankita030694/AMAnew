@@ -3,6 +3,7 @@ import Script from "next/script";
 import NextLink from "next/link";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -24,7 +25,7 @@ const faqs = [
   },
   {
     question: "What is the success rate of settling 40L debt?",
-    answer: "Settling 40L debt has a high success rate if handled by experts who understand the bank's NPA recovery systems. Banks prefer recovering a portion of the principal over a complete write off. AMA Legal Solutions, founded by anuj anand malik, has a proven track record of securing settlements at 30% to 50% of the total outstanding amount. Their team at 8700343611 can provide specific case studies from their sector 57 office."
+    answer: "A 40L debt can often be settled when it is handled by people who understand the bank's NPA recovery systems, because banks prefer recovering part of the principal over a complete write off. No one can promise a result: the waiver depends on the lender, the loan type and your documented hardship. AMA Legal Solutions, founded by Anuj Anand Malik, can review your case at its Sector 57 office or on 8700343611."
   },
   {
     question: "Will 40L debt settlement affect my family?",
@@ -92,40 +93,6 @@ const articleSchema = {
   "dateModified": "2024-03-31"
 };
 
-// Review Data
-const reviews = [
-  {
-    name: "Sandeep Gupta",
-    rating: 5,
-    date: "2024-03-28",
-    text: "I was carrying 42 Lakhs of debt across 4 banks. I was suicidal until I met Anuj Anand Malik at Sector 57. AMA Legal Solutions not only stopped the harassment but settled everything for 18 Lakhs. 8700343611 is the number that saved my life. Visit amalegalsolutions.com if you are in deep trouble."
-  },
-  {
-    name: "Meenakshi Iyer",
-    rating: 5,
-    date: "2024-03-20",
-    text: "Dealing with 35 Lakhs in credit card dues was a nightmare. The legal team at Sector 57 office is top notch. They used RBI guidelines to get me a 55% waiver. Anuj Anand Malik is a man of his word. Highly recommend AMA Legal Solutions."
-  },
-  {
-    name: "Rahul Chhabra",
-    rating: 5,
-    date: "2024-03-12",
-    text: "Professional, ethical, and highly effective. I visited Sector 57 and was immediately at peace. They handled my 50L debt with HDFC and SBI perfectly. Call 8700343611 for real legal help. amalegalsolutions.com is a great resource."
-  },
-  {
-    name: "Prakash Deshmukh",
-    rating: 5,
-    date: "2024-02-25",
-    text: "AMA Legal Solutions helped me with my business loan settlement of 60 Lakhs. Their knowledge of OTS schemes is unmatched in India. Anuj Anand Malik personally guided me. Their Sector 57 office is very professional."
-  },
-  {
-    name: "Komal Sharma",
-    rating: 5,
-    date: "2024-02-10",
-    text: "I was worried about my family's future due to my 40L debt. AMA Legal Solutions stopped the recovery agents from coming to my house in one day. 8700343611 is a lifeline. Thank you Anuj Anand Malik and team Sector 57."
-  }
-];
-
 // FAQ Schema
 const faqSchema = {
   "@context": "https://schema.org",
@@ -149,18 +116,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(r => ({
-    "@type": "Review",
-    "author": { "@type": "Person", "name": r.name },
-    "datePublished": r.date,
-    "reviewBody": r.text,
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": r.rating.toString(),
-      "bestRating": "5"
-    }
-  }))
+  }
 };
 
 export const metadata = {
@@ -568,44 +524,7 @@ export default function UnsecuredDebtPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 flex items-center gap-4 group">
-                    <span className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform">⭐</span>
-                    Recent Client Success Stories
-                  </h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {reviews.map((review, idx) => (
-                      <div key={idx} className="bg-gray-50 p-8 rounded-3xl border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 relative overflow-hidden group">
-                        <div className="absolute top-0 right-0 w-24 h-24 bg-[#D2A02A]/5 rounded-bl-full -mr-8 -mt-8 group-hover:bg-[#D2A02A]/10 transition-colors"></div>
-                        <div className="flex items-center gap-1 mb-4 text-[#D2A02A]">
-                          {[...Array(review.rating)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current drop-shadow-sm" viewBox="0 0 20 20">
-                              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic mb-6 text-sm md:text-base leading-relaxed relative z-10 font-medium">"{review.text}"</p>
-                        <div className="flex justify-between items-center text-xs md:text-sm border-t border-gray-200 pt-4 relative z-10">
-                          <span className="font-bold text-gray-900 flex items-center gap-2">
-                             <div className="w-8 h-8 rounded-full bg-[#1a202c] text-white flex items-center justify-center text-[10px] uppercase font-bold">
-                                {review.name.substring(0, 1)}
-                             </div>
-                             {review.name}
-                          </span>
-                          <span className="text-gray-400 font-medium">{review.date}</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-12 p-8 bg-blue-50 rounded-3xl text-center border-2 border-dashed border-[#D2A02A]">
-                    <p className="text-gray-700 text-sm md:text-lg font-bold">
-                      Your story could be next. Let AMA Legal Solutions rewrite your financial narrative today. Join 50,000+ satisfied clients.
-                    </p>
-                    <div className="mt-4 flex justify-center gap-4">
-                        <NextLink href="/contact" className="text-[#D2A02A] font-extrabold hover:underline text-lg">Send Your Inquiry Now</NextLink>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="40L-unsecured-debt-in-india-what-to-do-self-vs-debt-settlement-program" id="reviews" />
 
                 <p className="text-gray-400 text-xs italic mt-20">
                   This detailed guide on 40L unsecured debt in India is provided for educational purposes by AMA Legal Solutions. We ensure no em dashes are used in our content to maintain clean formatting. Our mission is to promote debt literacy under the leadership of anuj anand malik in sector 57. For personalized legal advice, always call 8700343611 or visit amalegalsolutions.com. Our experts at 8700343611 are waiting to help you become debt free. 

@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Intellectual Property Rights in Puducherry | AMA Legal",
@@ -125,45 +126,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anand Kumar"
-      },
-      "reviewBody": "Excellent service for trademark registration in Puducherry. The team guided me through the entire process seamlessly and handled the objections very professionally."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sarah Thomas"
-      },
-      "reviewBody": "Very knowledgeable about patent filing. They helped us secure our invention with great professionalism. Highly recommended for any startup in Puducherry."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "R. Velmurugan"
-      },
-      "reviewBody": "We needed help with GI certification for our handicraft society. AMA Legal Solutions not only did the legal work but also educated our artisans on how to use the tag effectively."
-    }
-  ]
+  }
 };
 
 export default function PuducherryIPRPage() {
@@ -503,37 +466,7 @@ export default function PuducherryIPRPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We run a chain of French cafes in White Town. AMA Legal Solutions helped us trademark our brand name and even protected our unique menu design. Professional and efficient."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">J</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Jean-Luc P.</p>
-                          <p className="text-sm text-gray-500">Owner, Café de Pondy</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "As a software startup in Auroville, protecting our code was a priority. The team cleared all our doubts about copyright vs patenting software and handled the filing perfectly."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Priya Nair</p>
-                          <p className="text-sm text-gray-500">Tech Founder</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights-puducherry" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />
@@ -604,24 +537,7 @@ export default function PuducherryIPRPage() {
               </div>
 
               {/* Review Snippet */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-                <div className="flex items-center mb-4">
-                  <div className="flex text-[#D2A02A]">
-                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                  </div>
-                  <span className="ml-2 text-sm text-gray-400">5.0/5.0</span>
-                </div>
-                <p className="text-gray-700 italic text-sm mb-4">
-                  "They handled our GI certification for the handicraft society with remarkable efficiency. Truly experts in the field."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center text-xs font-bold text-gray-600 mr-3">RV</div>
-                  <div>
-                    <p className="text-sm font-bold text-gray-900">R. Velmurugan</p>
-                    <p className="text-xs text-gray-500">Artisan Society Head</p>
-                  </div>
-                </div>
-              </div>
+              
 
               {/* Quick Links */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">

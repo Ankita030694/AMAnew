@@ -7,6 +7,7 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaMotorcycle, FaTractor, FaHome, FaHandHoldingUsd, FaShieldAlt, FaPhoneAlt, FaBalanceScale, FaExclamationTriangle, FaUserTie, FaRegCheckCircle, FaBook, FaLandmark, FaMoneyBillWave, FaGavel, FaUsers } from "react-icons/fa";
 import { MdAgriculture, MdMoneyOff } from "react-icons/md";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -113,21 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ramesh Kumar"
-      },
-      "reviewBody": "My tractor loan was in default due to bad harvest. L&T agents were threatening to seize it. AMA Legal Solutions helped me restructure the loan and stop the seizure. Very helpful for farmers."
-    }
-  ]
+  }
 };
 
 export default function LandTFinanceLoanSettlementPage() {
@@ -503,41 +490,7 @@ export default function LandTFinanceLoanSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Client Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#0277BD]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#0277BD] text-xl mr-2">★★★★★</div>
-                  </div>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "My tractor loan was in default due to bad harvest. L&T agents were threatening to seize it. AMA Legal Solutions helped me restructure the loan and stop the seizure. Very helpful for farmers."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">R</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Ramesh Kumar</h4>
-                      <p className="text-xs text-gray-500">Farmer, Punjab</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#0277BD]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#0277BD] text-xl mr-2">★★★★★</div>
-                  </div>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I had a two-wheeler loan and lost my job. I couldn't pay the EMIs. AMA Legal Solutions negotiated a settlement for me, and I paid a lump sum to close the loan. The bike is safe with me."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">A</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Amit Singh</h4>
-                      <p className="text-xs text-gray-500">Delivery Partner, Delhi</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-l-and-t-finance" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

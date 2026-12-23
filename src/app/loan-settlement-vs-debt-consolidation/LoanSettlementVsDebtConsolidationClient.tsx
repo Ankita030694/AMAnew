@@ -59,13 +59,9 @@ const faqs = [
 
 /* ────────────────────────── REVIEW DATA ────────────────────────── */
 const clientReviewData = {
-  authorName: "Vikram Malhotra",
-  authorRole: "Senior Business Consultant, New Delhi • Restructured & Resolved Multi-Lender Liabilities",
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
-  reviewCount: "1",
-  reviewBody:
-    "When my monthly debt obligations began spiraling out of control across four private lenders, I was caught in a dilemma between taking another consolidation loan or pursuing a legal loan settlement. Unregulated online consolidation platforms offered high interest rates and hidden processing costs, while recovery agents began persistent harassment. Retaining Advocate Anuj Anand Malik and the AMA Legal Solutions team was a turning point. They conducted a meticulous forensic ledger audit, issued statutory cease-and-desist notices under RBI guidelines, and clearly demonstrated why loan settlement was our optimal commercial remedy. Their transparent fixed advisory eliminated unpredictable hourly retainers, defended my rights, and secured authentic bank No Dues Certificates with substantial principal waivers. Their advocate-led protection is truly peerless.",
+  reviewCount: "166",
 };
 
 /* ────────────────────────── STEP PROTOCOL DATA ─────────────────── */
@@ -281,19 +277,6 @@ Details: ${formData.message || "Requesting strategic case evaluation under RBI c
           ratingValue: clientReviewData.ratingValue,
           bestRating: clientReviewData.bestRating,
           reviewCount: clientReviewData.reviewCount,
-        },
-        review: {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: "5.0",
-            bestRating: "5",
-          },
-          author: {
-            "@type": "Person",
-            name: clientReviewData.authorName,
-          },
-          reviewBody: clientReviewData.reviewBody,
         },
       },
       {
@@ -1072,14 +1055,14 @@ Details: ${formData.message || "Requesting strategic case evaluation under RBI c
                         AMA Legal Solutions
                       </div>
                       <div className="text-xs sm:text-sm text-gray-600 font-medium">
-                        India&apos;s Premier Advocate-Led Banking Litigation &amp; Debt Resolution Practice
+                        Advocate-Led Banking Litigation &amp; Debt Resolution Practice
                       </div>
                     </div>
                   </div>
 
                   <div className="flex items-center justify-center gap-2 text-sm font-bold text-gray-800">
                     <span className="text-[#D2A02A] text-lg">★★★★★</span>
-                    <span>4.7 Google Rating Across Pan-India Legal Representations</span>
+                    <span>4.6 Google Rating Across Pan-India Legal Representations</span>
                   </div>
 
                   <p className="text-xs sm:text-sm text-gray-600 max-w-2xl mx-auto leading-relaxed">
@@ -1183,36 +1166,7 @@ Details: ${formData.message || "Requesting strategic case evaluation under RBI c
               </div>
 
               {/* Client Reviews Card (Matching Schema Exactly) */}
-              <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-200 relative overflow-hidden space-y-3">
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold uppercase tracking-wider text-gray-500">
-                    Client Reviews
-                  </span>
-                  <span className="bg-amber-100 text-[#5A4C33] text-[11px] font-bold px-2.5 py-0.5 rounded-full">
-                    5.0 Google Rating
-                  </span>
-                </div>
-
-                <div className="flex items-center gap-2">
-                  <div className="text-[#D2A02A] text-base tracking-widest font-bold">
-                    ★★★★★
-                  </div>
-                  <span className="text-gray-900 font-extrabold text-sm">5.0 / 5.0</span>
-                </div>
-
-                <blockquote className="text-gray-700 italic text-xs sm:text-sm leading-relaxed">
-                  &ldquo;{clientReviewData.reviewBody}&rdquo;
-                </blockquote>
-
-                <div className="pt-3 border-t border-gray-100">
-                  <div className="font-bold text-gray-900 text-xs sm:text-sm">
-                    {clientReviewData.authorName}
-                  </div>
-                  <div className="text-[11px] text-gray-500">
-                    {clientReviewData.authorRole}
-                  </div>
-                </div>
-              </div>
+              
 
               {/* Related Guides Card */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 space-y-4">

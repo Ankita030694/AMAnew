@@ -1,5 +1,6 @@
 'use client'
 import { useEffect, useState, useMemo, memo } from 'react';
+import GoogleReviews from "@/components/GoogleReviews";
 import Link from 'next/link';
 import Image from 'next/image';
 import dynamic from 'next/dynamic';
@@ -675,7 +676,7 @@ const ArticleDetail = memo(function ArticleDetail({ blog, faqs, reviews, related
                 </div>
                 <h2 className="text-2xl md:text-3xl font-extrabold text-[#5A4C33] mb-3">AMA Legal Solutions</h2>
                 <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
-                  Trusted with a <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over <strong className="text-[#D2A02A] font-bold">10,000+ Clients Served</strong>, <strong className="text-[#D2A02A] font-bold">25,000+ Cases Handled</strong>, and more than <strong className="text-[#D2A02A] font-bold">40+ Years of Experience</strong> in providing strategic legal defense and debt resolution across India.
+                  Trusted with a <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, providing strategic legal defense and debt resolution across India.
                 </p>
 
                 {/* Media Coverages */}
@@ -773,39 +774,7 @@ const ArticleDetail = memo(function ArticleDetail({ blog, faqs, reviews, related
               </section>
 
               {/* Reviews Section */}
-              {reviews.length > 0 && (
-                <section id="reviews" className="scroll-mt-32 border-t border-gray-200 pt-12">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Reviews</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviews.map((review) => (
-                      <div key={review.id} className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                        <FontAwesomeIcon icon={faQuoteLeft} className="text-4xl text-[#D2A02A] opacity-20 absolute top-4 left-4" />
-                        <div className="relative z-10">
-                          <div className="flex items-center mb-4">
-                            <div className="flex text-yellow-400 mr-2">
-                              {[...Array(5)].map((_, i) => (
-                                <FontAwesomeIcon 
-                                  key={i} 
-                                  icon={faStar} 
-                                  className={i < review.rating ? "text-yellow-400" : "text-gray-300"} 
-                                />
-                              ))}
-                            </div>
-                            <span className="font-bold text-gray-900">{review.rating}.0</span>
-                          </div>
-                          <p className="text-gray-700 italic mb-4">"{review.review}"</p>
-                          <div className="flex items-center">
-                            <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 mr-3">
-                              <FontAwesomeIcon icon={faUser} />
-                            </div>
-                            <p className="font-bold text-gray-900">{review.name}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
-              )}
+              <GoogleReviews topic="debt" seed={blog.slug} id="reviews" />
 
               {/* FAQs Section */}
               {faqs.length > 0 && (

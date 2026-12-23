@@ -16,6 +16,7 @@ import {
   FaHandHoldingUsd, 
   FaChartLine 
 } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -175,33 +176,7 @@ export default function InstantLoanAppsGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Instant Loan Consultation Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram S." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Found the best loan app through this guide. The comparison was very helpful and saved me a lot of time."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Anjali R." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Very detailed and informative. The section on RBI guidelines was especially useful for someone like me who is careful about privacy."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rahul D." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-        "reviewBody": "Great list of apps. I used mPokket as suggested and got my loan approved in minutes."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya M." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Transparent and honest reviews of the apps. Helped me avoid a few suspicious ones I was considering."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -602,39 +577,7 @@ export default function InstantLoanAppsGuide() {
               </div>
             </section>
 
-            <section id="reviews" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">User Reviews and Testimonials</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl"><FaStar /><FaStar /><FaStar /><FaStar /><FaStar /></div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I needed money for an emergency medical bill at 10 PM. I downloaded Navi, and the money was in my account in 15 minutes. Truly a life saver! The app was incredibly intuitive and easy to use."
-                  </p>
-                  <p className="font-bold text-sm">Vikram S., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl"><FaStar /><FaStar /><FaStar /><FaStar /><FaStar /></div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "MoneyView has a very professional approach. The interest rates are fair, and the app is very easy to navigate. The section on credit score monitoring is a great bonus. Highly recommend it!"
-                  </p>
-                  <p className="font-bold text-sm">Anjali R., Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl"><FaStar /><FaStar /><FaStar /><FaStar /><FaStar /></div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "As a college student, I didn't think I could get a formal loan. mPokket helped me when I needed extra cash for my semester books. It is a fantastic platform for young people building their credit."
-                  </p>
-                  <p className="font-bold text-sm">Rahul D., Pune</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl"><FaStar /><FaStar /><FaStar /><FaStar /><FaStar /></div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "KreditBee is my go to app for short term financial needs. They are very transparent about their fees and the process is lightning fast. No hidden surprises, just quick service."
-                  </p>
-                  <p className="font-bold text-sm">Priya M., Mumbai</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="top-10-instant-loan-apps-revolutionizing-access-to-credit-in-india" id="reviews" />
 
             <div className="mt-16 p-10 bg-[#D29E0D]/10 rounded-3xl border-2 border-dashed border-[#D29E0D] text-center">
               <h3 className="text-2xl font-bold mb-4">Secure Your Financial Future Today</h3>

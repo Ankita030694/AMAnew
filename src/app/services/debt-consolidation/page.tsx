@@ -96,33 +96,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Sharma"
-      },
-      "reviewBody": "I was drowning in credit card debt. Their debt consolidation advice and settlement negotiation saved me over 50% of what I owed. Highly recommend!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Singh"
-      },
-      "reviewBody": "Professional and empathetic. They explained the difference between bankruptcy and settlement clearly and helped me choose the right path."
-    }
-  ]
+  }
 };
 
 export default function DebtConsolidationPage() {

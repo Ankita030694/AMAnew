@@ -138,21 +138,7 @@ export default function Top10InstantLoanAppsPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Top 10 Instant Loan Apps Guide",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Manish S." },
-        "reviewBody": "This guide helped me steer clear of an unregulated loan app. The comparison of RBI partners is very helpful.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priyanka G." },
-        "reviewBody": "Informative and data-driven analysis. Highly recommend reading before borrowing online.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

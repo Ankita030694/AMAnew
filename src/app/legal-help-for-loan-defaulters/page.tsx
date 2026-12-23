@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaHandsHelping, FaFileContract, FaUserCheck } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -166,33 +167,7 @@ export default function LoanDefaulterLegalHelp() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Legal Protection for Loan Defaulters",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Arjun V." },
-        "reviewBody": "AMA Legal Solutions handled my credit card default case with extreme professionalism. The harassment stopped within 24 hours of their legal notice.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priyanka M." },
-        "reviewBody": "They helped me negotiate a 70% waiver on my personal loan settlement. Their knowledge of RBI guidelines is unmatched.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh K." },
-        "reviewBody": "Excellent legal support during my home loan auction crisis. They got me a stay from the DRT and gave me time to restructure.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Siddharth S." },
-        "reviewBody": "The best lawyers for debt harassment. They filed a complaint with the RBI Ombudsman and got the bank to apologize and settle fairly.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -614,77 +589,7 @@ export default function LoanDefaulterLegalHelp() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10 text-center">Victories: Reclaiming Lives from Financial Distress</h2>
-              <p className="text-center mb-12 text-lg max-w-3xl mx-auto">
-                Every case we handle is a battle for a person's dignity. Behind every settlement and every court stay is a human story of relief and a fresh start. Here are some of our recent victories.
-              </p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                <div className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-xl hover:shadow-2xl transition-all relative overflow-hidden group">
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-[#D29E0D]/5 rounded-bl-full -mr-10 -mt-10 transition-all group-hover:bg-[#D29E0D]/10"></div>
-                  <div className="flex text-[#D29E0D] mb-6 text-2xl">★★★★★</div>
-                  <h4 className="text-xl font-bold mb-4">Stopping Workplace Harassment</h4>
-                  <p className="text-md italic text-gray-600 mb-8 leading-relaxed">
-                    "I had an 8 lakh rupee debt from a personal loan and a credit card. The recovery agents were not just calling me; they were calling my office HR and my boss's personal number. I was on the verge of being fired. AMA Legal Solutions stepped in and sent a strong defamation notice to the bank's head office. The calls to my workplace stopped within 24 hours. They then negotiated a settlement where I paid only 2.75 lakhs to close everything. They literally saved my career."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-[#30261C] rounded-full flex items-center justify-center text-white font-bold">VR</div>
-                    <div>
-                      <p className="font-bold text-[#30261C]">Vikas R.</p>
-                      <p className="text-xs text-gray-400">Software Architect, Bangalore</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-xl hover:shadow-2xl transition-all relative overflow-hidden group">
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-[#D29E0D]/5 rounded-bl-full -mr-10 -mt-10 transition-all group-hover:bg-[#D29E0D]/10"></div>
-                  <div className="flex text-[#D29E0D] mb-6 text-2xl">★★★★★</div>
-                  <h4 className="text-xl font-bold mb-4">Saving a Family Home</h4>
-                  <p className="text-md italic text-gray-600 mb-8 leading-relaxed">
-                    "The bank had issued a SARFAESI notice and was planning to auction our family home. We were terrified. AMA Legal Solutions identified that the bank had failed to properly respond to our initial objection letter, which is a mandatory step. They filed a petition in the DRT and got an immediate stay on the auction. This gave us the breathing room we needed to restructure our business and pay the bank back over time. They didn't just save our house; they saved our peace."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-[#D29E0D] rounded-full flex items-center justify-center text-white font-bold">MS</div>
-                    <div>
-                      <p className="font-bold text-[#30261C]">Meera S.</p>
-                      <p className="text-xs text-gray-400">Small Business Owner, Pune</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-xl hover:shadow-2xl transition-all relative overflow-hidden group">
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-[#D29E0D]/5 rounded-bl-full -mr-10 -mt-10 transition-all group-hover:bg-[#D29E0D]/10"></div>
-                  <div className="flex text-[#D29E0D] mb-6 text-2xl">★★★★★</div>
-                  <h4 className="text-xl font-bold mb-4">Resolving a Cheque Bounce Case</h4>
-                  <p className="text-md italic text-gray-600 mb-8 leading-relaxed">
-                    "I was facing three separate Section 138 cases filed by an NBFC. They were using these cases to blackmail me into paying twice the original loan amount. AMA's criminal lawyers found that the statutory notices sent by the bank were technically flawed as they were sent to my old address despite them having my new one. We used this to challenge the maintainability of the cases. Seeing their weak position, the bank agreed to a fair settlement and withdrew all the criminal complaints."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-[#30261C] rounded-full flex items-center justify-center text-white font-bold">AK</div>
-                    <div>
-                      <p className="font-bold text-[#30261C]">Amit K.</p>
-                      <p className="text-xs text-gray-400">Chartered Accountant, Mumbai</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-xl hover:shadow-2xl transition-all relative overflow-hidden group">
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-[#D29E0D]/5 rounded-bl-full -mr-10 -mt-10 transition-all group-hover:bg-[#D29E0D]/10"></div>
-                  <div className="flex text-[#D29E0D] mb-6 text-2xl">★★★★★</div>
-                  <h4 className="text-xl font-bold mb-4">Fighting Digital Harassment</h4>
-                  <p className="text-md italic text-gray-600 mb-8 leading-relaxed">
-                    "A lending app had hacked my phone and was sending my photo with 'Fraud' written on it to my family members. I was in deep trauma. AMA Legal Solutions treated this as a high-priority cybercrime. They filed an FIR and a complaint with the Data Protection Board. The app was forced to delete my data and apologize in writing. They also settled the loan for zero balance as compensation for the harassment. AMA literally fought for my dignity when I couldn't."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-[#D29E0D] rounded-full flex items-center justify-center text-white font-bold">SP</div>
-                    <div>
-                      <p className="font-bold text-[#30261C]">Sneha P.</p>
-                      <p className="text-xs text-gray-400">Marketing Professional, Delhi</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="legal-help-for-loan-defaulters" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-12 text-center underline decoration-[#D29E0D] decoration-4 underline-offset-8">Critical FAQs for Loan Defaulters</h2>

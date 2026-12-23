@@ -117,48 +117,7 @@ const aggregateRatingSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Patel"
-      },
-      "datePublished": "2026-05-12",
-      "reviewBody": "Living in the US, I was worried about the cost of drafting a will for my properties in Delhi. AMA Legal Solutions provided an incredibly affordable and seamless service. Advocate Anuj guided me through the entire consulate attestation process.",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      }
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "datePublished": "2026-06-20",
-      "reviewBody": "The team made drafting an NRI will surprisingly straightforward. They explained the jurisdiction rules clearly and the step-by-step checklist was invaluable. Highly recommended for any NRI looking for cost-effective legal help.",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      }
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Desai"
-      },
-      "datePublished": "2026-07-02",
-      "reviewBody": "I avoided international lawyers who quoted absurd fees and went with AMA Legal Solutions. Their flat-fee structure is transparent, and the drafting quality is impeccable. Very satisfied with the remote registration advice.",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4.8"
-      }
-    }
-  ]
+  }
 };
 
 export const metadata = {

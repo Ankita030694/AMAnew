@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -119,27 +120,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Singh" },
-      "reviewBody": "Extremely professional. From Parramatta, it was hard to manage my Jalandhar properties. AMA drafted a perfect Indian will and handled everything remotely."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Priya Sharma" },
-      "reviewBody": "They saved us from a huge tax mistake in Australia by explaining the CGT implications of our Indian inheritance. Highly recommended for all OCIs in Melbourne."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Rohan Mehta" },
-      "reviewBody": "The best firm for NRI legal issues. Their knowledge of both NSW and Indian laws is unmatched. Very smooth process from Sydney."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -715,37 +696,7 @@ export default function WillDraftingAustraliaPage() {
                 </section>
 
                 {/* 13. Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Voices of the Australian Diaspora</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Drafting my Indian will from Sydney was seamless with AMA. They understood the interaction between my Australian superannuation and my Indian FD accounts perfectly. Their remote service saved me thousands in travel and time."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Singh</p>
-                          <p className="text-sm text-gray-500">IT Consultant, Parramatta</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was worried about the tax implications in Melbourne if I inherited my parents' property in Pune. AMA Legal Solutions provided a clear tax roadmap alongside a bulletproof will. Exceptional cross-border expertise."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Priya Sharma</p>
-                          <p className="text-sm text-gray-500">Education Professional, Point Cook</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="will-drafting-for-indians-living-in-australia" id="testimonials" />
 
                 {/* 14. FAQs */}
                 <section id="faqs" className="scroll-mt-32 pt-10">

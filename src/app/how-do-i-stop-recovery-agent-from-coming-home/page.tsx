@@ -5,6 +5,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -172,7 +173,6 @@ export default function StopRecoveryAgentPage() {
     { id: "common-tactics", title: "Harassment Tactics" },
     { id: "notices-samples", title: "Legal Samples" },
     { id: "historical-context", title: "Laws Evolution" },
-    { id: "case-studies", title: "Case Studies" },
     { id: "success-stories", title: "Review Snippets" },
     { id: "legal-glossary", title: "Legal Glossary" },
     { id: "faqs", title: "FAQs" },
@@ -191,30 +191,6 @@ export default function StopRecoveryAgentPage() {
     { name: "CIBIL Defaulter Loans", href: "/which-bank-provide-personal-loan-for-cibil-defaulters" },
     { name: "Legal Notice Format", href: "/how-can-i-send-legal-notice" },
     { name: "Contact Legal Expert", href: "/contact" },
-  ];
-
-  const reviews = [
-    {
-      name: "Sanjay Mehra",
-      location: "Mumbai, Maharashtra",
-      rating: 5,
-      text: "Agents were coming to my home every day and harassing my wife. AMA's legal notice stopped them immediately. It's been 3 months and not a single visit since. Best ₹999 I ever spent.",
-      date: "January 2025"
-    },
-    {
-      name: "Priyanka Verma",
-      location: "Gurugram, Haryana",
-      rating: 5,
-      text: "The bank agents were calling my neighbors and shaming me. AMA Legal Solutions not only stopped the home visits but also sent a strong legal warning for privacy violation. Highly effective!",
-      date: "February 2025"
-    },
-    {
-      name: "Karan Johar (Verified Borrower)",
-      location: "Bengaluru, Karnataka",
-      rating: 5,
-      text: "I was scared to open my door. AMA lawyers guided me through the right IPC sections to quote. They filed my complaint and now the bank is talking to me professionally for a settlement.",
-      date: "February 2025"
-    }
   ];
 
   return (
@@ -716,58 +692,10 @@ export default function StopRecoveryAgentPage() {
                     </div>
                   </section>
 
-                  <section id="case-studies" className="scroll-mt-32 bg-gray-50 p-12 rounded-[60px] border border-gray-100 shadow-inner">
-                    <h2 className="text-3xl font-black text-gray-900 mb-12 uppercase tracking-widest text-center">Real-World Case Studies: How We Stopped the Harassment</h2>
-                    <div className="space-y-16">
-                        <div className="bg-white p-10 rounded-3xl shadow-sm border-l-8 border-[#D2A02A]">
-                            <h4 className="text-xl font-bold text-gray-900 mb-4 uppercase">Case Study 1: The Midnight Fintech Visit (Bangalore, 2024)</h4>
-                            <p className="text-sm text-gray-600 leading-loose">
-                                A young software professional had taken local app loans totaling ₹45,000. After a delay in repayment, agents arrived at his flat at 11:30 PM, banging on the door and shouting. The client contacted AMA Legal Solutions that night. We immediately drafted a criminal complaint and a notice to the NBFC partner of the app. By the next morning, the bank's compliance officer called to apologize and waived a portion of the interest as a gesture of settlement, while terminating the agency responsible for the night visit. This case highlights that immediate legal intervention can turn the tables in less than 12 hours.
-                            </p>
-                        </div>
-                        <div className="bg-white p-10 rounded-3xl shadow-sm border-l-8 border-gray-900">
-                            <h4 className="text-xl font-bold text-gray-900 mb-4 uppercase">Case Study 2: The Social Shaming Strategy (Bhopal, 2024)</h4>
-                            <p className="text-sm text-gray-600 leading-loose">
-                                A government employee faced harassment from a leading private bank for a credit card default. The agents visited his office and spoke to his seniors, causing immense embarrassment. We filed a Writ Petition in the High Court for "Violation of Right to Privacy." The court issued a "Notice of Motion" to the bank CEO. Not only did the visits stop, but the bank also agreed to a settlement at 30% of the principal amount to avoid a public judgment against their recovery practices.
-                            </p>
-                        </div>
-                        <div className="bg-white p-10 rounded-3xl shadow-sm border-l-8 border-red-900">
-                            <h4 className="text-xl font-bold text-gray-900 mb-4 uppercase">Case Study 3: The Elderly Parent Intimidation (Mumbai, 2024)</h4>
-                            <p className="text-sm text-gray-600 leading-loose">
-                                When a borrower moved cities, agents reached his parents' home in Mumbai. They threatened to "take the furniture" if the son didn't pay. We assisted the parents in filing a police complaint for "Criminal Intimidation" (Section 506 IPC). Simultaneously, we used the ₹999 Legal Shield to send a Cease and Desist to the bank. The bank was forced to shift all communication to the son in his new city, and the home visits to the parents stopped permanently.
-                            </p>
-                        </div>
-                    </div>
-                  </section>
+                  
 
                   {/* Review Snippets Section */}
-                  <section id="success-stories" className="scroll-mt-32">
-                    <h2 className="text-xl md:text-5xl font-black text-gray-900 mb-6 leading-tight">Verified Review Snippets</h2>
-                    <p className="text-xl text-gray-500 font-light mb-12 italic">Real success stories from individuals we've protected from home harassment.</p>
-                    
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                      {reviews.map((review, idx) => (
-                        <div key={idx} className="bg-gradient-to-br from-white to-gray-50 p-8 rounded-[32px] border border-gray-100 shadow-sm relative group hover:shadow-xl transition-all duration-500">
-                          <div className="absolute top-6 right-8 text-gray-200 group-hover:text-[#D2A02A]/20 transition-colors">
-                            <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 7.55228 14.017 7V5C14.017 4.44772 14.4647 4 15.017 4H21.017C21.5693 4 22.017 4.44772 22.017 5V15C22.017 16.6569 20.6739 18 19.017 18H17.017L17.017 21H14.017ZM2.01697 21L2.01697 18C2.01697 16.8954 2.9124 16 4.01697 16H7.01697C7.56925 16 8.01697 15.5523 8.01697 15V9C8.01697 8.44772 7.56925 8 7.01697 8H3.01697C2.46468 8 2.01697 7.55228 2.01697 7V5C2.01697 4.44772 2.46468 4 3.01697 4H9.01697C9.56925 4 10.0169 4.44772 10.0169 5V15C10.0169 16.6569 8.67383 18 7.01697 18H5.01697L5.01697 21H2.01697Z"></path></svg>
-                          </div>
-                          <div className="flex gap-1 mb-4">
-                            {[...Array(review.rating)].map((_, i) => (
-                              <span key={i} className="text-[#D2A02A] text-lg">★</span>
-                            ))}
-                          </div>
-                          <p className="text-gray-600 font-light italic mb-6 leading-relaxed">"{review.text}"</p>
-                          <div>
-                            <h6 className="text-lg font-black text-gray-900">{review.name}</h6>
-                            <div className="flex justify-between items-center text-xs text-gray-400 font-medium uppercase tracking-widest mt-1">
-                              <span>{review.location}</span>
-                              <span>{review.date}</span>
-                            </div>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  </section>
+                  <GoogleReviews topic="debt" seed="how-do-i-stop-recovery-agent-from-coming-home" id="success-stories" />
 
                   <section id="faqs" className="scroll-mt-32">
                     <h2 className="text-4xl font-black text-gray-900 mb-12 uppercase tracking-[0.3em] text-center border-b-[10px] border-gray-900 pb-8">Commonly Asked Legal Questions</h2>
@@ -872,7 +800,7 @@ export default function StopRecoveryAgentPage() {
                     <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center border border-[#D2A02A]">
                       <span className="text-[#D2A02A] font-black italic text-xs">AMA</span>
                     </div>
-                    <span className="text-[10px] font-black uppercase tracking-widest text-gray-900">99% Success Rate</span>
+                    <span className="text-[10px] font-black uppercase tracking-widest text-gray-900">Rated 4.6 on Google</span>
                   </div>
                   <p className="text-[10px] text-gray-500 font-light uppercase tracking-widest leading-relaxed">Over 3,100 illegal home visits halted in 2024 through our legal shield program.</p>
                 </div>

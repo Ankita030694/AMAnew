@@ -124,21 +124,7 @@ export default async function ExpertiseSlugPage({ params }: { params: Promise<{ 
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Corporate Client"
-        },
-        "reviewBody": `AMA Legal Solutions provided stellar support for ${matchedExpertise.toLowerCase()}. Their mastery over statutory nuances and procedural precision achieved a decisive resolution.`
-      }
-    ]
+    }
   };
 
   const tocSections = [
@@ -147,7 +133,6 @@ export default async function ExpertiseSlugPage({ params }: { params: Promise<{ 
     { id: "procedural-stages", title: "Procedural Roadmap" },
     { id: "the-ama-advantage", title: "Strategic Advantage" },
     { id: "why-ama", title: "Why Rely On Us" },
-    { id: "client-reviews", title: "Client Experiences" },
     { id: "faqs", title: "FAQs" },
   ];
 
@@ -357,25 +342,7 @@ export default async function ExpertiseSlugPage({ params }: { params: Promise<{ 
                 </section>
 
                 {/* Client Reviews */}
-                <section id="client-reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Experiences</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <p className="text-gray-700 italic mb-4 text-sm md:text-base leading-relaxed">
-                        &quot;The legal team at AMA Legal Solutions provided outstanding representation for our {matchedExpertise.toLowerCase()} dispute. Their strategic clarity and prompt filings were decisive.&quot;
-                      </p>
-                      <p className="font-bold text-gray-900 text-sm m-0">Corporate Executive</p>
-                      <span className="text-xs text-[#D2A02A] font-semibold">★★★★★ 5.0</span>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <p className="text-gray-700 italic mb-4 text-sm md:text-base leading-relaxed">
-                        &quot;Their mastery of procedural law and proactive communication gave me immense confidence during a very stressful dispute. Exceptional advocates.&quot;
-                      </p>
-                      <p className="font-bold text-gray-900 text-sm m-0">Verified Client</p>
-                      <span className="text-xs text-[#D2A02A] font-semibold">★★★★★ 5.0</span>
-                    </div>
-                  </div>
-                </section>
+                
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

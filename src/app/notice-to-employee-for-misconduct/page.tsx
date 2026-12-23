@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaUserEdit, FaSearchPlus, FaFileAlt } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -445,25 +446,7 @@ export default function EmployeeMisconductGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Study Insights: Victories in the Workplace</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "We had a senior manager involved in a massive kickback scheme. We were terrified of a defamation suit. AMA guided us through a 3-month enquiry process. The documentation was so perfect that the manager settled and left without a single rupee of severance. Highly recommended for corporate matters."
-                  </p>
-                  <p className="font-bold text-sm">Director, Tech MNC, Pune</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A workman was habitually absent. We followed AMA's protocol for warning notices and a domestic enquiry. When he challenged us in the labor court, the judge upheld the termination within two hearings because our paperwork was flawless. They saved us years of litigation."
-                  </p>
-                  <p className="font-bold text-sm">HR Head, Manufacturing Co., Noida</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="notice-to-employee-for-misconduct" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

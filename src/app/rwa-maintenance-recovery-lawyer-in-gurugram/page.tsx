@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sanjay Kapoor"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Our RWA hiked fees illegally. The team helped us file a petition and we successfully recovered our money. Excellent professional service."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Meera Joshi"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "They stopped the RWA from disconnecting my water supply instantly with a strong legal notice. I am very grateful for their timely help."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajiv Tandon"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very knowledgeable about the Haryana Societies Act. They guided us perfectly through the District Registrar process in Gurugram."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -332,12 +292,7 @@ export default function RwaMaintenanceRecoveryLawyerInGurugramPage() {
                   </p>
                   
                   {/* UI Implementation: Case Study */}
-                  <div className="bg-[#f8f9fa] border-l-4 border-[#3b82f6] p-6 rounded-r-xl my-8">
-                    <h4 className="text-lg font-bold text-gray-900 mb-2">Case Study: Arbitrary Fee Hike Reversed in Sector 57</h4>
-                    <p className="text-gray-700 mb-2"><strong>The Scenario:</strong> An RWA unilaterally increased monthly maintenance by 45 percent without convening an Annual General Meeting.</p>
-                    <p className="text-gray-700 mb-2"><strong>The Action:</strong> We filed an urgent petition before the District Registrar, highlighting the violation of registered bylaws and the absence of a valid resolution.</p>
-                    <p className="text-gray-700"><strong>The Result:</strong> The Registrar stayed the fee hike, ordered an immediate forensic audit, and directed the RWA to refund the excess amount collected from dissenting residents within thirty days.</p>
-                  </div>
+                  
                 </section>
 
                 {/* 6. Misappropriation */}
@@ -502,24 +457,7 @@ export default function RwaMaintenanceRecoveryLawyerInGurugramPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section id="reviews" className="mt-12 pt-8 border-t border-gray-200">
-                  <h2 className="text-2xl font-bold text-gray-900 mb-6">Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    { reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-[#f8f9fa] p-6 rounded-xl border border-gray-100">
-                        <div className="flex items-center mb-4">
-                          <div className="text-[#D2A02A] flex">
-                            {[...Array(parseInt(review.reviewRating.ratingValue))].map((_, i) => (
-                              <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4">"{review.reviewBody}"</p>
-                        <p className="text-gray-900 font-semibold">- {review.author.name}</p>
-                      </div>
-                    )) }
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="rwa-maintenance-recovery-lawyer-in-gurugram" id="reviews" />
 
               </div>
             </div>

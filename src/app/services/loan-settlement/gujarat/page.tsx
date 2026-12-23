@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in Gujarat | AMA Legal",
@@ -96,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh P."
-      },
-      "reviewBody": "I lost my job in the diamond market in Surat. The bank recovery agents were harassing my family. AMA Legal Solutions stepped in, stopped the harassment, and settled my loan for 40% of the amount."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Mehul S."
-      },
-      "reviewBody": "My textile business in Ahmedabad was going through a rough patch. I had multiple business loans. They helped me restructure the debt and settle one loan, saving my factory from being sealed."
-    }
-  ]
+  }
 };
 
 export default function GujaratLoanSettlementPage() {
@@ -485,37 +460,7 @@ export default function GujaratLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Gujarat</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I lost my job in the diamond market in Surat. The bank recovery agents were harassing my family. AMA Legal Solutions stepped in, stopped the harassment, and settled my loan for 40% of the amount."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajesh P.</p>
-                          <p className="text-sm text-gray-500">Surat</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My textile business in Ahmedabad was going through a rough patch. I had multiple business loans. They helped me restructure the debt and settle one loan, saving my factory from being sealed."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Mehul S.</p>
-                          <p className="text-sm text-gray-500">Ahmedabad</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-gujarat" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

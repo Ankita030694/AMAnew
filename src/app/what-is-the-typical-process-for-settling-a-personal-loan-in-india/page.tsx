@@ -168,33 +168,7 @@ export default function LoanSettlementProcessGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Professional Loan Settlement Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The process was explained very clearly by the AMA team. I was stressed about my personal loan, but they helped me get a 65% waiver and handled all the calls from the bank."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Varma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I didn't know about the OTS letter. AMA saved me from making a payment to a fake agent. Their legal expertise is top-notch."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rahul Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-        "reviewBody": "Very professional approach. They handled my bank negotiation smoothly. My calls stopped within 2 days of hiring them."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha Nair" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Excellent service for anyone struggling with debt. They make the complex settlement process look easy and stress-free."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

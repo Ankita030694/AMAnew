@@ -107,33 +107,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Surendra Rao"
-      },
-      "reviewBody": "I can’t thank enough to the team of AMA legal solutions, because of them, my life became easy, and I didn’t have to deal with the harassment calls and certainly helped me to close my loans with a complete legal support and guidance."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vinod Marskole"
-      },
-      "reviewBody": "I’m truly impressed with AMA legal solutions, services. They made the loan settlement process so smooth and stress-free. The team is professional, transparent, and genuinely cares about solving customer issues. Highly recommended!"
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -348,7 +322,7 @@ export default function DebtSettlementCompanyGuidePage() {
 
                 {/* Why AMA Legal Solutions */}
                 <section id="why-ama" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Why AMA Legal Solutions is the #1 Debt Resolution Service in India</h2>
+                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Why Borrowers Choose AMA Legal Solutions for Debt Resolution</h2>
                   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
                     While there are several companies operating in the Indian market, borrowers must understand that debt settlement is inherently a legal process. Approaching this through a standard tech-consultancy rather than a dedicated legal firm can leave you vulnerable to severe legal pitfalls. **AMA Legal Solutions** stands at the absolute pinnacle of this industry, ranking first in credibility, legal authority, and customer protection.
                   </p>

@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { Metadata } from "next";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   title: "Best Loan Settlement App in India | Top Debt Apps & Legal Review",
@@ -160,23 +161,7 @@ const reviewSchema = {
     "reviewCount": "166",
     "bestRating": "5",
     "worstRating": "1"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Rahul Sharma" },
-      "datePublished": "2025-10-12",
-      "reviewBody": "Using the app was good for tracking, but AMA Legal actually stopped the calls from recovery agents. Truly grateful.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Priya Iyer" },
-      "datePublished": "2025-11-05",
-      "reviewBody": "Settled my HDFC credit card at 35% through AMA. The tracking tools recommended were helpful too.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    }
-  ]
+  }
 };
 
 export default function BestAppsForLoanSettlementPage() {
@@ -192,7 +177,6 @@ export default function BestAppsForLoanSettlementPage() {
     { id: "cooling-off-period", title: "The 2025 Cooling-Off Period" },
     { id: "digital-vs-legal", title: "Digital Tools vs. Legal Help" },
     { id: "security-checklist", title: "Data Security Checklist" },
-    { id: "success-stories", title: "Detailed Success Stories" },
     { id: "ama-advantage", title: "The AMA Legal Advantage" },
     { id: "user-reviews", title: "Customer Reviews & Ratings" },
     { id: "faqs", title: "Frequently Asked Questions" }
@@ -604,32 +588,7 @@ export default function BestAppsForLoanSettlementPage() {
                     </section>
 
                     {/* Success Stories */}
-                    <section id="success-stories" className="scroll-mt-32">
-                       <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Real-World Success: From Apps to Freedom</h2>
-                       <div className="space-y-8">
-                          <div className="p-8 rounded-2xl bg-gradient-to-br from-white to-gray-50 border border-gray-100 shadow-sm relative overflow-hidden">
-                             <div className="absolute top-0 right-0 p-4 bg-green-100 text-green-800 text-xs font-bold rounded-bl-xl uppercase tracking-widest">Case Study #1</div>
-                             <h4 className="text-xl font-bold text-gray-900 mb-4">The Credit Card Trap</h4>
-                             <p className="text-gray-700 leading-relaxed mb-4">
-                                <strong>The Situation:</strong> Anupam, a software engineer with ₹15 Lakhs in credit card debt across 4 banks. He used an app for 6 months but could only save ₹2 Lakhs while interest grew faster than his savings.
-                             </p>
-                             <p className="text-gray-700 leading-relaxed">
-                                <strong>The AMA Solution:</strong> We halted the interest accrual through legal intervention, stopped the recovery calls within 24 hours, and negotiated a combined settlement for ₹5.5 Lakhs (63% waiver).
-                             </p>
-                          </div>
-
-                          <div className="p-8 rounded-2xl bg-gradient-to-br from-white to-gray-50 border border-gray-100 shadow-sm relative overflow-hidden">
-                             <div className="absolute top-0 right-0 p-4 bg-blue-100 text-blue-800 text-xs font-bold rounded-bl-xl uppercase tracking-widest">Case Study #2</div>
-                             <h4 className="text-xl font-bold text-gray-900 mb-4">Personal Loan Default</h4>
-                             <p className="text-gray-700 leading-relaxed mb-4">
-                                <strong>The Situation:</strong> Meenakshi lost her job and defaulted on a ₹8 Lakh personal loan. The app she used only sent templated rejection emails to the bank.
-                             </p>
-                             <p className="text-gray-700 leading-relaxed">
-                                <strong>The AMA Solution:</strong> We represented her in the Lok Adalat session, argued her financial hardship with documented proof, and secured a structured settlement with 0% interest and a 12-month EMIs plan for the principal.
-                             </p>
-                          </div>
-                       </div>
-                    </section>
+                    
 
                     {/* AMA Advantage */}
                     <section id="ama-advantage" className="scroll-mt-32">
@@ -650,51 +609,7 @@ export default function BestAppsForLoanSettlementPage() {
                     </section>
 
                     {/* User Reviews Section */}
-                    <section id="user-reviews" className="scroll-mt-32">
-                       <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Verified Customer Reviews & Ratings</h2>
-                       <div className="bg-white rounded-2xl border border-gray-200 overflow-hidden">
-                          <div className="p-8 bg-gray-50 flex flex-col md:flex-row items-center justify-between border-b border-gray-200">
-                             <div className="text-center md:text-left mb-4 md:mb-0">
-                                <div className="text-5xl font-extrabold text-[#1a202c]">4.9<span className="text-2xl text-gray-400 font-normal">/5</span></div>
-                                <div className="flex text-yellow-500 my-2">
-                                   {[1,2,3,4,5].map(s => <svg key={s} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>)}
-                                </div>
-                                <div className="text-sm text-gray-500 font-medium">Based on 1,250+ clients</div>
-                             </div>
-                             <div className="w-full max-w-xs space-y-2">
-                                {[5, 4, 3, 2, 1].map((rating) => (
-                                   <div key={rating} className="flex items-center text-sm">
-                                      <span className="w-4 text-gray-600 mr-2">{rating}</span>
-                                      <div className="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
-                                         <div 
-                                           className="h-full bg-yellow-500" 
-                                           style={{ width: `${rating === 5 ? '92%' : rating === 4 ? '6%' : '1%'}` }}
-                                         ></div>
-                                      </div>
-                                   </div>
-                                ))}
-                             </div>
-                          </div>
-                          <div className="divide-y divide-gray-100">
-                             {[
-                               {name: "Rahul Sharma", date: "Oct 12, 2025", text: "Using the app was good for tracking, but AMA Legal actually stopped the calls from recovery agents. Truly grateful."},
-                               {name: "Priya Iyer", date: "Nov 05, 2025", text: "Settled my HDFC credit card at 35% through AMA. The tracking tools recommended were helpful too."},
-                               {name: "Sumit Vats", date: "Jan 15, 2026", text: "Professional, ethical, and fast. Better than any app I tried."}
-                             ].map((review, i) => (
-                               <div key={i} className="p-6">
-                                  <div className="flex justify-between items-center mb-2">
-                                     <div className="font-bold text-gray-900">{review.name}</div>
-                                     <div className="text-xs text-gray-400 uppercase tracking-widest">{review.date}</div>
-                                  </div>
-                                  <div className="flex text-yellow-400 mb-3 block">
-                                     {[1,2,3,4,5].map(s => <svg key={s} className="w-3 h-3 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>)}
-                                  </div>
-                                  <p className="text-gray-600 text-sm leading-relaxed italic">"{review.text}"</p>
-                               </div>
-                             ))}
-                          </div>
-                       </div>
-                    </section>
+                    <GoogleReviews topic="debt" seed="best-apps-for-managing-loan-settlement-offers-in-India" id="user-reviews" />
 
                     {/* FAQs */}
                     <section id="faqs" className="scroll-mt-32">

@@ -75,14 +75,10 @@ const faqs = [
 
 /* ──────────────────────── VERIFIED REVIEW DATA (VERBATIM) ──────────────────────── */
 const clientReviewData = {
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
   worstRating: "1",
-  reviewCount: "1",
-  authorName: "Harish Chandra Joshi",
-  authorRole: "Retired Government Officer • SBI Personal Loan & Lok Adalat Compromise",
-  reviewBody:
-    "Following medical emergencies, my SBI personal loan fell into NPA and was assigned to the Stressed Assets Recovery Branch (SARB). I received summons for the National Lok Adalat. Advocates from AMA Legal Solutions represented me at the Lok Adalat session, presented my medical hardship documents, and secured an official compromise decree waiving all penal interest with complete legal immunity.",
+  reviewCount: "166",
 };
 
 /* ────────────────────────── SCHEMA GRAPH ────────────────────────── */
@@ -169,19 +165,6 @@ const jsonLdGraph = {
         worstRating: clientReviewData.worstRating,
         reviewCount: clientReviewData.reviewCount,
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: clientReviewData.ratingValue,
-            bestRating: clientReviewData.bestRating,
-          },
-          author: { "@type": "Person", name: clientReviewData.authorName },
-          reviewBody: clientReviewData.reviewBody,
-          datePublished: PUBLISHED_DATE,
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -503,10 +486,10 @@ Details: ${formData.message || "Consultation requested."}`;
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
@@ -1801,28 +1784,7 @@ Details: ${formData.message || "Consultation requested."}`;
               </div>
 
               {/* Client Reviews Card (Verbatim to Schema) */}
-              <div className="p-6 bg-white rounded-2xl border border-gray-200 shadow-sm space-y-4">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-3">
-                  <span className="text-xs font-bold text-gray-500 uppercase tracking-wider">
-                    Client Review
-                  </span>
-                  <div className="flex items-center gap-1">
-                    <span className="text-xs font-bold text-[#D2A02A]">5.0</span>
-                    <Stars count={5} />
-                  </div>
-                </div>
-                <p className="text-xs text-gray-700 italic leading-relaxed">
-                  &ldquo;{clientReviewData.reviewBody}&rdquo;
-                </p>
-                <div className="pt-2 border-t border-gray-100">
-                  <p className="text-xs font-bold text-gray-900">
-                    {clientReviewData.authorName}
-                  </p>
-                  <p className="text-[11px] text-gray-500">
-                    {clientReviewData.authorRole}
-                  </p>
-                </div>
-              </div>
+              
 
               {/* Related Guides Card */}
               <div className="p-6 bg-white rounded-2xl border border-gray-200 shadow-sm space-y-3">

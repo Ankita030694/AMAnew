@@ -77,7 +77,7 @@ export default async function AmaPage() {
             Your Free Legal Q&amp;A Platform
           </h2>
           <p className="text-[#30261C]/80 text-lg leading-relaxed mb-6">
-            The AMA Legal Solutions &quot;Ask Me Anything&quot; platform is India&apos;s premier community-driven legal Q&amp;A forum. Whether you are struggling with loan settlement, facing bank harassment, dealing with a credit card dispute, or need guidance on trademark registration, our panel of enrolled advocates is here to help you with accurate, actionable legal advice.
+            The AMA Legal Solutions &quot;Ask Me Anything&quot; platform is a community-driven legal Q&amp;A forum. Whether you are struggling with loan settlement, facing bank harassment, dealing with a credit card dispute, or need guidance on trademark registration, our panel of enrolled advocates is here to help you with accurate, actionable legal advice.
           </p>
           <p className="text-[#30261C]/80 text-lg leading-relaxed mb-6">
             Unlike generic legal forums, every answer on this platform is reviewed and provided by qualified legal professionals registered with the Bar Council of India. We cover a wide range of practice areas including debt settlement, consumer protection, employment law, intellectual property, and civil litigation.
@@ -132,7 +132,7 @@ export default async function AmaPage() {
                 Why Choose AMA Legal Solutions?
               </h3>
               <p className="text-[#30261C]/75 leading-relaxed">
-                AMA Legal Solutions has helped over 10,000 clients across India resolve their legal and financial challenges. Our team of experienced advocates, based in Gurugram with a pan-India presence, combines deep legal expertise with a client-first approach. We believe that quality legal advice should be accessible to everyone, which is why we built this free platform.
+                AMA Legal Solutions helps clients across India with their legal and financial challenges. Our team of experienced advocates, based in Gurugram with a pan-India presence, combines deep legal expertise with a client-first approach. We believe that quality legal advice should be accessible to everyone, which is why we built this free platform.
               </p>
             </div>
           </div>

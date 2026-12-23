@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Breadcrumb Schema
 const breadcrumbSchema = {
@@ -163,33 +164,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "I was skeptical about finding genuine loan settlement services. AMA Legal Solutions proved to be the top choice. Their reviews were good, and their service was even better. They settled my 12 Lakh debt for 4.5 Lakhs."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Mehta"
-      },
-      "reviewBody": "Best experience! Harassment stopped in 2 days. The team is very professional. If you are looking for top loan settlement services with good customer reviews, this is it."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -394,7 +369,7 @@ export default function TopLoanSettlementPage() {
 
                 {/* The AMA Advantage */}
                 <section id="ama-advantage" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Why AMA Legal Solutions Ranks #1 in Customer Satisfaction</h2>
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">How AMA Legal Solutions Handles Customer Support</h2>
                   <p className="text-gray-700 leading-relaxed mb-6">
                     While there are several players, AMA Legal Solutions consistently garners the most enthusiastic "good customer reviews" for a specific reason: <strong>The Legal Edge</strong>.
                   </p>
@@ -662,21 +637,7 @@ export default function TopLoanSettlementPage() {
                 </section>
 
                 {/* Customer Stories */}
-                <section id="customer-stories" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Real Customer Reviews & Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-200">
-                      <div className="mb-4 text-[#D2A02A] text-2xl">★★★★★</div>
-                      <p className="text-gray-700 italic mb-4">"I had 5 credit cards and a personal loan. The calls were non-stop. I found AMA Legal Solutions online and saw their good reviews. They lived up to the hype. My total debt of 18 Lakhs was settled for 7.5 Lakhs. Highly recommend."</p>
-                      <p className="font-bold text-gray-900">- Rajesh K., Mumbai</p>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-200">
-                      <div className="mb-4 text-[#D2A02A] text-2xl">★★★★★</div>
-                      <p className="text-gray-700 italic mb-4">"What I liked most was the professional approach. No shady dealings. Everything was on email. The lawyer assigned to me explained the pros and cons clearly. This honesty is rare."</p>
-                      <p className="font-bold text-gray-900">- Sarah Thomas, Bangalore</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="top-loan-settlement-services-with-good-customer-reviews" id="customer-stories" />
 
                  {/* FAQs - Expanded */}
                  <section id="faqs" className="scroll-mt-32">

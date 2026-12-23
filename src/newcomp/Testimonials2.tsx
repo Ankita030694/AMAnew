@@ -111,8 +111,8 @@ const Testimonials2 = () => {
                 className="text-black text-[12px] sm:text-[16px] font-light leading-[1.2] text-center lg:text-left max-w-[140px] sm:max-w-[180px]"
                 style={{ fontFamily: "var(--font-polysans)" }}
             >
-              <span className="font-semibold text-[18px] sm:text-[22px] block">5000+</span>
-              <span className="font-light text-[11px] sm:text-[14px]">Clients already using our services</span>
+              <span className="font-semibold text-[18px] sm:text-[22px] block">166</span>
+              <span className="font-light text-[11px] sm:text-[14px]">reviews on our Google profile</span>
             </div>
             <Link 
               href="https://maps.app.goo.gl/C11eKgqm46oUwdio9"

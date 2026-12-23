@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,35 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Menon"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was trapped in a cycle of minimum payments and constant anxiety. Identifying the tipping point and seeking help from AMA Legal Solutions was the best decision I ever made."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Agarwal"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The escalating harassment from agents was unbearable. The team provided immediate relief and structured a settlement plan that literally saved my career."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -447,29 +420,7 @@ export default function WhenToLookForDebtReliefPage() {
                   </div>
                 </section>
 
-                <section id="client-reviews" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Client Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="text-[#D2A02A] flex">
-                          ★★★★★
-                        </div>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"I was trapped in a cycle of minimum payments and constant anxiety. Identifying the tipping point and seeking help from AMA Legal Solutions was the best decision I ever made."</p>
-                      <p className="font-bold text-gray-900">- Siddharth Menon</p>
-                    </div>
-                    <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="text-[#D2A02A] flex">
-                          ★★★★★
-                        </div>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"The escalating harassment from agents was unbearable. The team provided immediate relief and structured a settlement plan that literally saved my career."</p>
-                      <p className="font-bold text-gray-900">- Neha Agarwal</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="when-to-look-for-debt-relief-in-india" id="client-reviews" />
 
               </div>
             </div>

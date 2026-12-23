@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -130,48 +131,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Nair"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "AMA Legal Solutions helped me negotiate a fair settlement with HDFC Bank when I lost my job. They made sure I received the proper NDC and stopped the recovery agents from calling my office. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Kavita R."
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was overwhelmed by the settlement process, but their team handled the hardship letter and negotiations perfectly. The timeline was exactly as they explained, and I finally have peace of mind."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amit Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very professional service. They guided me through the documentation needed for the settlement and helped me understand the CIBIL impact clearly. Great legal support during a tough time."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -481,29 +441,7 @@ export default function HDFCLoanSettlementPage() {
               </div>
             </section>
 
-            <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Testimonials</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {reviewSchema.review.map((rev, index) => (
-                  <article key={index} className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm transition-shadow hover:shadow-md flex flex-col justify-between">
-                    <div>
-                      <div className="flex items-center mb-4">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-lg mr-3 shrink-0">
-                          {rev.author.name.charAt(0)}
-                        </div>
-                        <div>
-                          <h4 className="font-bold text-gray-900 leading-tight">{rev.author.name}</h4>
-                          <div className="flex text-yellow-400 text-sm mt-1">
-                            {"★".repeat(parseInt(rev.reviewRating.ratingValue))}{"☆".repeat(5 - parseInt(rev.reviewRating.ratingValue))}
-                          </div>
-                        </div>
-                      </div>
-                      <p className="text-gray-600 italic leading-relaxed text-sm md:text-base">"{rev.reviewBody}"</p>
-                    </div>
-                  </article>
-                ))}
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="hdfc-loan-settlement-process-documents-cibil-impact" id="reviews" />
           </article>
 
           <aside className="hidden lg:block space-y-8 sticky top-24">

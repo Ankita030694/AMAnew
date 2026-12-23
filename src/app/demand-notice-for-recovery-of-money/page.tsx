@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaFileAlt, FaHandshake, FaUserCheck, FaClock } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -164,33 +165,7 @@ export default function MoneyRecoveryGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Money Recovery Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The demand notice drafted by AMA was professional and firm. The debtor paid within 10 days of receiving it. Highly recommended."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sunita Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was struggling with unpaid invoices for months. AMA's legal notice worked like a charm. No court case needed."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Patel" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Efficient and transparent process. They explained all my rights before sending the notice."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram Singh" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The best legal service for money recovery. They handle everything from drafting to following up."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -533,25 +508,7 @@ export default function MoneyRecoveryGuide() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Client Success Stories: Real Results</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I had lent five lakhs to a family friend who stopped taking my calls. I was devastated. AMA Legal Solutions sent a firm demand notice and within two weeks, the friend contacted them to arrange a repayment schedule. I have recovered every rupee now."
-                  </p>
-                  <p className="font-bold text-sm">Sunita Sharma, Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My former employer refused to pay my three months' salary. I felt powerless against a big company. AMA stepped in, sent a notice citing labor laws, and the company released my funds with an apology letter in ten days. Truly grateful."
-                  </p>
-                  <p className="font-bold text-sm">Amit Patel, Mumbai</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="demand-notice-for-recovery-of-money" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

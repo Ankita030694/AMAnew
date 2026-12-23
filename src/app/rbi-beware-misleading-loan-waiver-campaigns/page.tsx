@@ -5,6 +5,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { canonicalSettlementBanks } from "@/data/canonicalSettlementBanks";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {"question": "What exactly is a misleading loan waiver campaign?", "answer": "A misleading loan waiver campaign is a fraudulent scheme where unauthorized entities falsely promise borrowers that their legally binding bank loans can be completely erased or waived off for a fee."},
@@ -18,14 +19,6 @@ const faqs = [
   {"question": "Why do I need a lawyer for a legitimate loan settlement?", "answer": "A specialized lawyer protects you from bank harassment and ensures the settlement terms are fair and legally documented."},
   {"question": "How can AMA Legal Solutions help?", "answer": "AMA Legal Solutions provides expert legal representation to negotiate legitimate One Time Settlements directly with your bank."},
   {"question": "Can secured loans like home loans be settled?", "answer": "Settling secured loans is extremely difficult but legal intervention can help explore restructuring or delay proceedings."}
-];
-
-const reviews = [
-  {"name": "Arjun Patel", "rating": "5", "body": "I was almost tricked by a fake loan waiver agency. AMA Legal Solutions warned me it was a scam and helped me negotiate a genuine settlement."},
-  {"name": "Neha Sharma", "rating": "5", "body": "AMA Legal stepped in, stopped the harassment, and handled my case legally and professionally."},
-  {"name": "Vikram Singh", "rating": "5", "body": "Highly professional lawyers. They secured a fantastic One Time Settlement directly with the bank."},
-  {"name": "Priya Desai", "rating": "5", "body": "Excellent service and genuine advice. They explained the legal reality and secured a settlement I could afford."},
-  {"name": "Rohan Gupta", "rating": "5", "body": "Thanks to AMA Legal Solutions, I avoided a massive scam. Truly trustworthy."}
 ];
 
 const breadcrumbSchema = {
@@ -64,14 +57,7 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "description": "Expert legal advisory to protect against misleading loan waiver campaigns and secure genuine settlements.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-  "review": [
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Arjun Patel" }, "reviewBody": "I was almost tricked by a fake loan waiver agency. AMA Legal Solutions warned me it was a scam and helped me negotiate a genuine settlement." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Neha Sharma" }, "reviewBody": "AMA Legal stepped in, stopped the harassment, and handled my case legally and professionally." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Vikram Singh" }, "reviewBody": "Highly professional lawyers. They secured a fantastic One Time Settlement directly with the bank." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Priya Desai" }, "reviewBody": "Excellent service and genuine advice. They explained the legal reality and secured a settlement I could afford." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Rohan Gupta" }, "reviewBody": "Thanks to AMA Legal Solutions, I avoided a massive scam. Truly trustworthy." }
-  ]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
 };
 
 export const metadata = {
@@ -211,20 +197,7 @@ export default function Page() {
                   </ul>
                 </section>
 
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8 text-center">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviews.map((r, i) => (
-                      <div key={i} className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative shadow-sm">
-                        <p className="text-gray-700 italic mb-6 text-sm md:text-base leading-relaxed">"{r.body}"</p>
-                        <div className="flex items-center">
-                          <div className="w-12 h-12 bg-[#D2A02A]/10 text-[#D2A02A] rounded-full flex items-center justify-center font-bold mr-4 text-xl">{r.name[0]}</div>
-                          <div><p className="font-bold text-gray-900 text-base">{r.name}</p><div className="flex text-[#D2A02A] text-xs">★★★★★</div></div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="rbi-beware-misleading-loan-waiver-campaigns" id="testimonials" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h2>

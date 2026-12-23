@@ -23,6 +23,7 @@ import {
   FaEnvelopeOpenText,
   FaUserLock
 } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -129,21 +130,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Sharma"
-      },
-      "reviewBody": "I had a huge LazyPay bill that I couldn't pay. The calls were non-stop. AMA Legal Solutions helped me settle it for 50% of the amount and stopped the harassment."
-    }
-  ]
+  }
 };
 
 export default function PayUFinanceLoanSettlementPage() {
@@ -551,41 +538,7 @@ export default function PayUFinanceLoanSettlementPage() {
             </div>
 
             {/* Testimonials Section */}
-            <div id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                  <div className="text-6xl text-green-100 absolute top-4 left-4">"</div>
-                  <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                    "I had a LazyPay bill of ₹45,000 that ballooned to ₹80,000 with late fees. AMA Legal Solutions settled it for ₹30,000. The relief was instant."
-                  </p>
-                  <div className="flex items-center">
-                    <div className="w-12 h-12 bg-[#002124] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                      R
-                    </div>
-                    <div>
-                      <p className="font-bold text-gray-900">Rahul Sharma</p>
-                      <p className="text-sm text-gray-500">Student, Delhi</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                  <div className="text-6xl text-green-100 absolute top-4 left-4">"</div>
-                  <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                    "I took an XpressLoan and lost my job. The online arbitration notice scared me. AMA Legal Solutions attended the hearing online and got me a settlement plan."
-                  </p>
-                  <div className="flex items-center">
-                    <div className="w-12 h-12 bg-[#A5D6A7] rounded-full flex items-center justify-center text-[#002124] font-bold text-xl mr-4">
-                      P
-                    </div>
-                    <div>
-                      <p className="font-bold text-gray-900">Priya Singh</p>
-                      <p className="text-sm text-gray-500">Software Engineer, Bangalore</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-payu-finance" id="testimonials" />
 
             {/* FAQ Section */}
             <div id="faqs" className="mb-16 scroll-mt-32">

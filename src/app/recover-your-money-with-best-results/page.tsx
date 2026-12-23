@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Malhotra"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Our company had huge unpaid invoices stuck with a vendor. AMA Legal Solutions sent a strong legal notice and initiated IBC proceedings. The vendor settled the entire amount within weeks."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I lent a large sum to a friend who refused to pay back. The team here helped me file a summary suit under Order 37, and I got my money back much faster than I expected."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent service for cheque bounce cases. They handled the entire Section 138 process professionally, ensuring the defaulter faced the consequences and paid the due amount."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -292,12 +252,7 @@ export default function RecoverYourMoneyPage() {
                     The macroeconomic reality of 2026 also shows that businesses failing to collect receivables quickly often face their own liquidity crises, leading to a domino effect of financial ruin. The courts, including the Supreme Court of India, have emphasized the need for speedy commercial dispute resolution to keep the economy moving. Therefore, leveraging these updated fast-track tools is not merely a legal option but a core business necessity.
                   </p>
 
-                  <div className="bg-[#fcf8f2] border-l-4 border-[#D2A02A] p-6 rounded-r-xl my-8">
-                    <h3 className="text-xl font-bold text-gray-900 mb-4">Case Study: Recovering Unpaid Business Invoices</h3>
-                    <p className="text-gray-700 mb-2"><strong>Background:</strong> A manufacturing firm in Delhi was owed ₹45 Lakhs by a distributor who had been ignoring payment requests for over eight months into 2026.</p>
-                    <p className="text-gray-700 mb-2"><strong>Strategy:</strong> Instead of filing a standard civil suit, our legal team initiated insolvency proceedings under the IBC after sending a strict statutory demand notice, applying the latest 2026 NCLT precedents.</p>
-                    <p className="text-gray-700"><strong>Result:</strong> Facing the absolute threat of liquidation and loss of control over their company, the distributor settled the entire amount, including interest, within 21 days of receiving the IBC notice.</p>
-                  </div>
+                  
                 </section>
 
                 <section id="legal-mechanisms" className="scroll-mt-32">
@@ -514,26 +469,7 @@ export default function RecoverYourMoneyPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section className="mt-12 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-[#fcf8f2] border border-[#e8d5b5] rounded-xl p-6 shadow-sm">
-                        <div className="flex items-center mb-4">
-                          <div className="flex text-[#D2A02A]">
-                            {[...Array(parseInt(review.reviewRating.ratingValue))].map((_, i) => (
-                              <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                              </svg>
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4">"{review.reviewBody}"</p>
-                        <p className="font-bold text-gray-900 text-sm">- {review.author.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="recover-your-money-with-best-results" />
 
               </div>
             </article>

@@ -127,33 +127,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Kumar"
-      },
-      "reviewBody": "My home was scheduled for auction in 2 days. Anuj Anand Malik and AMA Legal Solutions managed to get an urgent stay from DRT and settled my loan. Truly grateful for their help in Sector 57."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meena Agarwal"
-      },
-      "reviewBody": "Excellent legal advice on loan settlement before auction. They understood the SARFAESI nuances and negotiated a great deal with the bank. Call 8700343611 for their services."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -436,7 +410,7 @@ export default function LoanSettlementBeforeAuctionPage() {
                             <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-xl relative z-10 border-4 border-white shadow-lg">3</div>
                             <div className="md:w-1/2">
                                 <h4 className="text-2xl font-bold text-gray-900 md:hidden">The Settlement Proposal</h4>
-                                <p className="text-gray-700 font-medium">Anuj Anand Malik personally reviews key proposals to ensure the highest success rate. We represent you from our base in Sector 57, Gurugram.</p>
+                                <p className="text-gray-700 font-medium">Anuj Anand Malik personally reviews key proposals to give each case its best chance. We represent you from our base in Sector 57, Gurugram.</p>
                             </div>
                         </div>
                         {/* Step 4 */}
@@ -509,7 +483,7 @@ export default function LoanSettlementBeforeAuctionPage() {
                     </div>
                   </div>
                   <div className="mt-16 text-center">
-                    <p className="text-lg font-bold text-gray-900 mb-6 font-primary uppercase tracking-widest text-[#D2A02A]">Trusted by 10,000+ Clients Across India</p>
+                    <p className="text-lg font-bold text-gray-900 mb-6 font-primary uppercase tracking-widest text-[#D2A02A]">Rated 4.6 on Google</p>
                     <Link href="/contact">
                         <button className="bg-[#1a202c] text-white py-4 px-12 rounded-full font-bold hover:bg-black transition-all">Start Your Negotiation with Anuj Anand Malik</button>
                     </Link>

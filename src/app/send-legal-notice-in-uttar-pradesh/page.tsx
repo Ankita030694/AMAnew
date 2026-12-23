@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Footer from "@/newcomp/Footer";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema focused on Uttar Pradesh
 const faqs = [
@@ -128,45 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewBody": "AMA Legal Solutions helped me recover my dues from a vendor in Noida. Their legal notice was clear and effective. Highly recommended!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Sharma"
-      },
-      "reviewBody": "Excellent service for a property matter in Lucknow. The team is very professional and knowledgeable about UP state laws."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Srivastava"
-      },
-      "reviewBody": "I was impressed by the quick response and the quality of the legal notice drafted for my case in Kanpur. Great experience with AMA."
-    }
-  ]
+  }
 };
 
 // Organization Schema
@@ -553,50 +516,7 @@ export default function LegalNoticeUPPage() {
                   </div>
 
                   {/* Testimonials */}
-                  <div className="mt-16">
-                    <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8 border-l-4 border-[#D2A02A] pl-6 text-left">What Our Clients in UP Say</h2>
-                    <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
-                      <div className="bg-[#1a202c] p-6 rounded-[30px] text-white relative overflow-hidden group">
-                        <div className="text-3xl text-[#D2A02A] mb-4 opacity-30 text-left">❝</div>
-                        <p className="text-sm italic mb-6 relative z-10 text-left">
-                          "AMA Legal Solutions helped me recover my dues from a vendor in Noida. Their legal notice was clear and effective. Highly recommended!"
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#D2A02A] rounded-xl flex items-center justify-center text-gray-900 font-bold mr-3 text-left font-sans">R</div>
-                          <div className="text-left">
-                            <p className="font-bold text-white text-sm">Rajesh Kumar</p>
-                            <p className="text-[10px] text-[#D2A02A]">Business Owner, Noida</p>
-                          </div>
-                        </div>
-                      </div>
-                      <div className="bg-gray-50 p-6 rounded-[30px] border border-gray-100 relative overflow-hidden group">
-                        <div className="text-3xl text-[#1a202c] mb-4 opacity-10 text-left">❝</div>
-                        <p className="text-sm italic mb-6 relative z-10 text-gray-700 text-left">
-                          "Excellent service for a property matter in Lucknow. The team is very professional and knowledgeable about UP state laws."
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#1a202c] rounded-xl flex items-center justify-center text-white font-bold mr-3 text-left font-sans">S</div>
-                          <div className="text-left">
-                            <p className="font-bold text-gray-900 text-sm">Sunita Sharma</p>
-                            <p className="text-[10px] text-gray-500">Homeowner, Lucknow</p>
-                          </div>
-                        </div>
-                      </div>
-                      <div className="bg-white p-6 rounded-[30px] border-2 border-[#1a202c] relative overflow-hidden group">
-                        <div className="text-3xl text-[#1a202c] mb-4 opacity-10 text-left">❝</div>
-                        <p className="text-sm italic mb-6 relative z-10 text-gray-800 text-left">
-                          "I was impressed by the quick response and the quality of the legal notice drafted for my case in Kanpur. Great experience with AMA."
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#1a202c] rounded-xl flex items-center justify-center text-white font-bold mr-3 text-left font-sans">A</div>
-                          <div className="text-left">
-                            <p className="font-bold text-gray-900 text-sm">Amit Srivastava</p>
-                            <p className="text-[10px] text-gray-500">Entrepreneur, Kanpur</p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                  <GoogleReviews topic="legal" seed="send-legal-notice-in-uttar-pradesh" />
                 </section>
 
                 {/* FAQs */}

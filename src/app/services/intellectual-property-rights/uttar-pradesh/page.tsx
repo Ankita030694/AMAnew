@@ -96,33 +96,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Dubey"
-      },
-      "reviewBody": "AMA Legal Solutions helped our IT startup in Noida secure a patent for our AI algorithm. Their team is very knowledgeable about software patents."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Mohd. Irfan"
-      },
-      "reviewBody": "We are leather exporters in Kanpur. AMA handled our trademark registration and helped us fight a counterfeit case in the local commercial court."
-    }
-  ]
+  }
 };
 
 export default function UttarPradeshIPRPage() {
@@ -577,7 +551,7 @@ export default function UttarPradeshIPRPage() {
                                 <span className="text-[#D2A02A] text-xl mr-3 font-bold">✓</span>
                                 <div>
                                     <strong className="block text-gray-900">Proven Track Record</strong>
-                                    <p className="text-gray-700 text-sm">Successfully handled 500+ trademark oppositions and 100+ patent filings for UP based entities.</p>
+                                    <p className="text-gray-700 text-sm">We handle trademark oppositions and patent filings for UP based entities.</p>
                                 </div>
                             </li>
                             <li className="flex items-start">
@@ -600,7 +574,7 @@ export default function UttarPradeshIPRPage() {
                 <div className="relative z-10">
                   <h2 className="text-3xl md:text-5xl font-bold mb-6">Ready to Protect Your Business in Uttar Pradesh?</h2>
                   <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto">
-                    Secure your brand, your technology, and your future with the state's leading IP experts.
+                    Secure your brand, your technology, and your future with our IP experts.
                   </p>
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <Link href="/contact">
@@ -615,7 +589,7 @@ export default function UttarPradeshIPRPage() {
                     </a>
                   </div>
                   <p className="mt-8 text-sm opacity-70">
-                    Trusted by 500+ Businesses in Uttar Pradesh
+                    Serving Businesses in Uttar Pradesh
                   </p>
                 </div>
               </section>
@@ -674,11 +648,7 @@ export default function UttarPradeshIPRPage() {
               </div>
 
                {/* Client Review Snippet */}
-               <div className="bg-gray-50 p-6 rounded-xl border border-gray-200">
-                 <div className="flex text-[#D2A02A] mb-2">★★★★★</div>
-                 <p className="text-gray-700 text-sm italic mb-3">"Efficient and professional service. They handled our trademark opposition case in Noida very effectively."</p>
-                 <p className="text-xs font-bold text-gray-900">- Anjali Singh, Noida</p>
-               </div>
+               
             </div>
 
           </div>

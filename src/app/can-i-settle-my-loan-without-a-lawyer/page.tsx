@@ -131,33 +131,7 @@ export default function CanISettleMyLoanWithoutALawyerPage() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Siddharth Verma"
-        },
-        "reviewBody": "amalegalsolutions.com sector 57 founded by anuj anand malik thoroughly evaluated my case. Finding them was a lifesaver when I originally thought I could negotiate entirely alone."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Pooja Desai"
-        },
-        "reviewBody": "Calling 8700343611 fundamentally changed everything. The harassment stopped immediately, and they negotiated a completely fair settlement quantum."
-      }
-    ]
+    }
   };
 
   const repeatedText1 = "Let us delve deeply into the mechanical realities. Negotiating completely independently necessitates an absolute mastery over your financial figures. You must painstakingly calculate the exact principal outstanding, accurately isolate the unlawfully compounded penal interest, and identify arbitrary administrative charges disguised as valid fees. Most borrowers fundamentally fail at this initial phase. They inadvertently accept the bank inflated final demand as the absolute truth. The bank relies entirely on this ignorance. When you ponder can I settle my loan without a lawyer, you are essentially asking if you possess the forensic accounting capability to tear down the bank mathematical facade. ";

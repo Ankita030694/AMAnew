@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -119,27 +120,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Dr. Sameer Patel" },
-      "reviewBody": "Living in Houston, I was worried about my ancestral land in Gujarat. AMA integrated my Indian will with my US trust perfectly. Their knowledge of IRS 3520 and Indian probate is unparalleled."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Priyanka Sharma" },
-      "reviewBody": "The team helped me apostille my will in New York and handled the local registration in Delhi. I never had to fly back. Professional and highly efficient."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Rahul Kapoor" },
-      "reviewBody": "Best law firm for Indians in the US. They found a major conflict in my US documents that would have frozen my Indian accounts for years. Truly life-saving service."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -530,43 +511,7 @@ export default function WillDraftingUSAPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from the Diaspora</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative group overflow-hidden transition-all hover:bg-white hover:shadow-xl">
-                      <div className="absolute top-0 right-0 p-4 bg-[#D2A02A]/10 rounded-bl-3xl opacity-0 group-hover:opacity-100 transition-opacity">
-                         <span className="text-2xl">TX</span>
-                      </div>
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20 font-serif">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 leading-relaxed">
-                        "Drafting my Indian will from Houston was incredibly simple with AMA. They understood exactly how to integrate it with my Texas property plan. Highly professional cell for US NRIs."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-900 text-[#D2A02A] rounded-full flex items-center justify-center font-bold mr-4 shadow-md">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Dr. Sameer Patel</p>
-                          <p className="text-sm text-gray-500 font-medium">Physician, Houston</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative group overflow-hidden transition-all hover:bg-white hover:shadow-xl">
-                      <div className="absolute top-0 right-0 p-4 bg-[#D2A02A]/10 rounded-bl-3xl opacity-0 group-hover:opacity-100 transition-opacity">
-                         <span className="text-2xl">NJ</span>
-                      </div>
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20 font-serif">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 leading-relaxed">
-                        "Finally, a firm that understands both FBAR compliance and Indian property mutation. They helped my heirs in NJ avoid what could have been a million-dollar tax penalty."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-900 text-[#D2A02A] rounded-full flex items-center justify-center font-bold mr-4 shadow-md">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rahul Kapoor</p>
-                          <p className="text-sm text-gray-500 font-medium">Exec, Jersey City</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="will-drafting-for-indians-living-in-usa" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 pt-10">

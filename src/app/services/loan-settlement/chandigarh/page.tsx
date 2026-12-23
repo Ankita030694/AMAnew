@@ -5,6 +5,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in Chandigarh | AMA Legal",
@@ -97,33 +98,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karan Singhania"
-      },
-      "reviewBody": "Living in Sector 17, I was struggling with my credit card debt from multiple banks. AMA Legal Solutions helped me settle my total outstanding of 15 Lakhs for just 7 Lakhs. Exceptional legal support."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Manpreet Kaur"
-      },
-      "reviewBody": "Our business in Mohali was under pressure after my father's surgery expenses. The team at AMA stopped recovery calls from day one and negotiated an OTS at DRT Chandigarh. Highly recommended."
-    }
-  ]
+  }
 };
 
 export default function ChandigarhLoanSettlementPage() {
@@ -421,37 +396,7 @@ export default function ChandigarhLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Chandigarh</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was struggling with multiple credit card debts totaling ₹15 Lakhs. AMA Legal Solutions handled the Sector 17 bank managers professionally and got me a one-time settlement of ₹7 Lakhs. The relief from those calls was the best part."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Karan Singhania</p>
-                          <p className="text-sm text-gray-500">Chandigarh (UT)</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Facing a SARFAESI notice at our Mohali residence was a nightmare. The lawyers at AMA filed a stay in DRT Chandigarh and ultimately negotiated a settlement that saved our family home. Truly experts in their field."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Manpreet Kaur</p>
-                          <p className="text-sm text-gray-500">Mohali</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-chandigarh" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

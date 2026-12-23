@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -155,33 +156,7 @@ export default function TradingLoanSettlementPage() {
       "bestRating": "5",
       "worstRating": "1",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "name": "Life saver for traders",
-        "author": { "@type": "Person", "name": "Arjun Mehta" },
-        "reviewRating": { 
-          "@type": "Rating", 
-          "ratingValue": "5",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "reviewBody": "Lost everything in options trading and had massive loans. AMA Legal Solutions helped me settle with the banks and stopped the recovery calls. Life saver!"
-      },
-      {
-        "@type": "Review",
-        "name": "Highly professional",
-        "author": { "@type": "Person", "name": "Deepak Singh" },
-        "reviewRating": { 
-          "@type": "Rating", 
-          "ratingValue": "5",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "reviewBody": "Their understanding of the financial crisis traders go through is profound. They handled my case with extreme professionalism and got me a great settlement."
-      }
-    ]
+    }
   };
 
   return (
@@ -496,37 +471,7 @@ export default function TradingLoanSettlementPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                     <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">
-                          "The 2024 market volatility wiped me out. I owed a top discount broker 25 lakhs and the recovery calls were making my life a living hell. AMA Legal Solutions took over my case, halted the harassment, and settled the entire debt for 11 lakhs. I can finally sleep again."
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                          <div>
-                            <p className="font-bold text-gray-900">Vikram S.</p>
-                            <p className="text-sm text-gray-500">Trader, Mumbai</p>
-                          </div>
-                        </div>
-                     </div>
-                     <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">
-                          "When the mid cap stocks crashed, my LAS account went into negative. The bank was threatening me with a civil suit. The lawyers at AMA managed to negotiate a One Time Settlement for half of the outstanding amount. Their professionalism and legal knowledge are top tier."
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                          <div>
-                            <p className="font-bold text-gray-900">Anjali K.</p>
-                            <p className="text-sm text-gray-500">Business Owner, Delhi</p>
-                          </div>
-                        </div>
-                     </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="trading-loan-settlement" id="success-stories" />
 
                 {/* FAQ Section */}
                 <section id="faqs" className="scroll-mt-32">

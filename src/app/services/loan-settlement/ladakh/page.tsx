@@ -96,33 +96,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Tsering Dorjee"
-      },
-      "reviewBody": "My guest house loan in Leh was in default due to the off-season. AMA Legal Solutions helped me restructure the debt with SBI."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Mohammad Hussain"
-      },
-      "reviewBody": "Excellent service for Kargil residents. They handled the legal notices professionally."
-    }
-  ]
+  }
 };
 
 export default function LadakhLoanSettlementPage() {

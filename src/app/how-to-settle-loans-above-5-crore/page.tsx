@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -128,33 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-         "@type": "Rating",
-         "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Rajesh Khanna"
-      },
-      "reviewBody": "Our company was facing NCLT proceedings for a 6 crore default. AMA Legal Solutions helped us negotiate a Section 12A withdrawal and settle the debt for 3.5 crores. Their expertise in corporate law is unmatched."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-         "@type": "Rating",
-         "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Sunita Deshmukh"
-      },
-      "reviewBody": "Handling a 5.5 crore NPA was overwhelming till we met the team at AMA. They managed the PSU bank's head office negotiations and secured a manageable OTS for us. Truly professional service."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -495,31 +470,7 @@ export default function HighValueSettlement5CrPage() {
                    </div>
                 </section>
 
-                <section id="success-section" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-10 uppercase tracking-widest italic tracking-tighter underline underline-offset-8 decoration-[#D2A02A]">High-Value Success Stories</h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                         <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                         <p className="text-gray-700 italic mb-6 relative z-10 text-sm md:text-base">
-                           "Our textile unit was facing NCLT admission for a 7.5 crore default. AMA Legal Solutions negotiated a settlement for 4.1 crore. The case was withdrawn, and we are back in production."
-                         </p>
-                         <div className="flex items-center">
-                            <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">AK</div>
-                            <p className="font-bold text-gray-900 text-sm">: Amit K., Ahmedabad</p>
-                         </div>
-                      </div>
-                      <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                         <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                         <p className="text-gray-700 italic mb-6 relative z-10 text-sm md:text-base">
-                           "A 5.2 crore corporate real estate debt was crushing our project. AMA consolidated the debt and secured an OTS for 2.8 crore, saving our project and reputation."
-                         </p>
-                         <div className="flex items-center">
-                            <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">NS</div>
-                            <p className="font-bold text-gray-900 text-sm">: Nigam S., Noida</p>
-                         </div>
-                      </div>
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-to-settle-loans-above-5-crore" id="success-section" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-10 text-center">Frequently Asked Questions</h2>

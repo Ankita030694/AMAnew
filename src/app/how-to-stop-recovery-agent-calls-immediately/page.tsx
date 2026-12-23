@@ -462,29 +462,7 @@ export default function Page() {
 
               <section className="mt-12">
                 <p className="text-2xl font-bold text-gray-900 mb-6">Client Reviews</p>
-                <div className="grid gap-6">
-                  <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
-                    <div className="flex items-center mb-4">
-                      <div className="text-[#D2A02A] flex">★★★★★</div>
-                      <span className="ml-2 font-semibold text-gray-800">Suresh Verma</span>
-                    </div>
-                    <p className="text-gray-700">The recovery agents were calling my office and ruining my reputation. The legal notice sent by AMA Legal Solutions stopped the calls the very next day.</p>
-                  </div>
-                  <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
-                    <div className="flex items-center mb-4">
-                      <div className="text-[#D2A02A] flex">★★★★★</div>
-                      <span className="ml-2 font-semibold text-gray-800">Anita Desai</span>
-                    </div>
-                    <p className="text-gray-700">I was terrified of the constant threats. The lawyers guided me to record the calls and escalate to the RBI, completely silencing the abusive agents.</p>
-                  </div>
-                  <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
-                    <div className="flex items-center mb-4">
-                      <div className="text-[#D2A02A] flex">★★★★★</div>
-                      <span className="ml-2 font-semibold text-gray-800">Vikram Singh</span>
-                    </div>
-                    <p className="text-gray-700">Highly professional service. They not only stopped the harassment immediately but also helped negotiate a fair settlement with the bank.</p>
-                  </div>
-                </div>
+                
               </section>
 
               <div className="lg:hidden mt-12 bg-white p-6 rounded-2xl shadow-sm border border-gray-100">

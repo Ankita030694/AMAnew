@@ -98,60 +98,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Karthik Raja",
-      },
-      reviewBody:
-        "We wanted to start a Chit Fund in Salem. AMA Legal Solutions guided us through the deposit requirements and bylaws drafting. Excellent service.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Senthil Kumar",
-      },
-      reviewBody:
-        "Registering our Nidhi Company in Chennai was smooth with their help. They handled the NDH-4 compliance which is very strict now. We are now operating successfully.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Ramesh Bala",
-      },
-      reviewBody:
-        "Our textile unit in Tirupur faced a DRT case in Coimbatore. Their legal team defended us well and helped negotiate a One Time Settlement (OTS) with the bank.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Ganesh Moorthy",
-      },
-      reviewBody:
-        "They helped us get the Money Lenders License in Madurai. They explained the interest rate caps clearly so we don't violate the Kandhu Vatti Act.",
-    },
-  ],
 };
 
 export default function TamilNaduBankingPage() {

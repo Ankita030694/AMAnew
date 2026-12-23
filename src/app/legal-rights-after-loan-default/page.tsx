@@ -121,33 +121,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "AMA Legal Solutions and Anuj Anand Malik provided exceptional support when I was facing harassment from recovery agents. Their Sector 57 office is highly professional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sonia Verma"
-      },
-      "reviewBody": "Deeply grateful to 8700343611 for helping me understand my rights as a borrower. Anuj Anand Malik is truly an expert in this field."
-    }
-  ]
+  }
 };
 
 export const metadata = {

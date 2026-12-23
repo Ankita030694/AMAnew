@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -148,57 +149,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Aditya Verma"
-      },
-      "reviewBody": "Best corporate lawyers in Delhi. They handled our merger with absolute precision and professionalism."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Iyer"
-      },
-      "reviewBody": "I approached them for a property dispute in Saket Court. The team is very knowledgeable and supportive."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "AMA Legal Solutions saved my business from a very difficult legal situation. Their knowledge of Delhi courts is unmatched."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Rathi"
-      },
-      "reviewBody": "The best divorce lawyers in Delhi. They handled my case with so much empathy and got me a fair settlement."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -635,66 +586,7 @@ export default function NewDelhiLocationPage() {
                 </section>
                 
                  {/* FAQs */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Best corporate lawyers in Delhi. They handled our merger with absolute precision and professionalism."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Aditya Verma</p>
-                          <p className="text-xs text-gray-500">Director, Tech Solutions</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I approached them for a property dispute in Saket Court. The team is very knowledgeable and supportive."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Meera Iyer</p>
-                          <p className="text-xs text-gray-500">Homeowner, South Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "AMA Legal Solutions saved my business from a very difficult legal situation. Their knowledge of Delhi courts is unmatched."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Vikram Singh</p>
-                          <p className="text-xs text-gray-500">CEO, Startup Founder</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "The best divorce lawyers in Delhi. They handled my case with so much empathy and got me a fair settlement."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Anjali Rathi</p>
-                          <p className="text-xs text-gray-500">Teacher, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-newdelhi" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -799,16 +691,7 @@ export default function NewDelhiLocationPage() {
                 </div>
                 
                  {/* Testimonial Snippet */}
-                <div className="bg-[#1a202c] p-6 rounded-2xl text-white shadow-lg relative overflow-hidden">
-                   <div className="text-6xl text-[#D2A02A] absolute -top-4 -left-2 opacity-20">"</div>
-                   <p className="relative z-10 italic text-sm text-gray-300 mb-4">
-                     "AMA Legal Solutions saved my business from a very difficult legal situation. Their knowledge of Delhi courts is unmatched."
-                   </p>
-                   <div className="flex items-center">
-                     <div className="w-8 h-8 rounded-full bg-[#D2A02A] flex items-center justify-center font-bold text-xs">V</div>
-                     <span className="ml-3 font-bold text-sm">Vikram Singh, CEO</span>
-                   </div>
-                </div>
+                
             </div>
           </div>
         </div>

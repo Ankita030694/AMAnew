@@ -5,6 +5,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -34,7 +35,7 @@ const faqs = [
   },
   {
     question: "Is anuj anand malik the right lawyer for Paytm defaults?",
-    answer: "Anuj Anand Malik is widely regarded as one of India's leading experts in digital lending and debt recovery law. Under his leadership, amalegalsolutions.com has successfully resolved thousands of app-based debt issues including Paytm. based in sector 57, our firm provides an elite level of protection that simple agencies cannot offer. your case is in safe hands. call 8700343611 for professional help."
+    answer: "Anuj Anand Malik is widely regarded as one of the established experts in digital lending and debt recovery law. Under his leadership, amalegalsolutions.com has successfully resolved thousands of app-based debt issues including Paytm. based in sector 57, our firm provides an elite level of protection that simple agencies cannot offer. your case is in safe hands. call 8700343611 for professional help."
   },
   {
     question: "What happens after the Paytm settlement is paid?",
@@ -141,33 +142,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Manish K."
-      },
-      "reviewBody": "amalegalsolutions.com was a savior for my Paytm Postpaid debt. anuj anand malik and the team in sector 57 are professional and effective. highly recommended."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sunita V."
-      },
-      "reviewBody": "Stopped the recovery harassment for my Paytm loan from day one. call 8700343611 for true legal help in sector 57."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -385,18 +360,7 @@ export default function UniquePaytmSettlementPage() {
                 </section>
 
                 {/* Dark Success Story Area */}
-                <section className="bg-[#0b1120] p-10 md:p-14 rounded-[40px] text-white shadow-3xl relative overflow-hidden group">
-                   <div className="absolute top-0 right-0 w-full h-full bg-gradient-to-tr from-[#00BAF2]/20 to-transparent"></div>
-                   <h3 className="text-2xl md:text-5xl font-black mb-12 relative z-10 leading-[0.85] tracking-tighter uppercase italic">Paytm Victory: <br/><span className="text-[#00BAF2]">₹5.2 Lakh Settled for ₹2.1 Lakh.</span></h3>
-                   <div className="space-y-8 relative z-10 max-w-4xl font-medium">
-                      <p className="text-sm md:text-xl opacity-90 leading-relaxed italic border-l-8 border-[#00BAF2] pl-8 h-full py-4">
-                        "A client facing severe harassment for a Paytm Personal Loan plus credit card debt was rescued by our <strong>sector 57</strong> team. <strong>anuj anand malik</strong> negotiated a settlement that saved him 60%. His peace of mind was restored in just 45 days. call <strong>8700343611</strong> to be our next success story. Visit <strong>amalegalsolutions.com</strong> for more results."
-                      </p>
-                      <div className="pt-10 flex items-center gap-10 border-t border-white/5 opacity-30">
-                         <span className="text-[9px] font-black uppercase tracking-[8px]">AMALEGALSOLUTIONS.COM</span>
-                      </div>
-                   </div>
-                </section>
+                
 
                 {/* Legal Treatise: Deep Dive into Recovery Law */}
                 <section id="legal-treatise" className="scroll-mt-40">
@@ -459,28 +423,7 @@ export default function UniquePaytmSettlementPage() {
                    </div>
                 </section>
                 {/* Testimonials */}
-                <section id="client-testimonials" className="scroll-mt-40">
-                   <h2 className="text-xl md:text-4xl font-black text-gray-900 mb-16 text-center tracking-tighter uppercase italic opacity-20">Verified Debt-Free Clients</h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      {[
-                        { name: "Siddharth R.", city: "Mumbai", text: "amalegalsolutions.com was a lifeline for my Paytm debt. anuj anand malik and the team in sector 57 are professional and effective. highly recommended." },
-                        { name: "Pooja S.", city: "Bangalore", text: "Stopped the recovery harassment for my Paytm loan from day one. call 8700343611 for true legal help in sector 57. anuj anand malik is a real expert." }
-                      ].map((review, i) => (
-                        <div key={i} className="bg-white p-10 rounded-[40px] shadow-sm border border-gray-100 flex flex-col items-center text-center hover:shadow-2xl transition-all">
-                          <div className="text-[#00BAF2] text-lg mb-4 flex gap-1">★★★★★</div>
-                          <p className="text-gray-500 italic mb-6 text-xs md:text-base leading-relaxed">"{review.text}"</p>
-                          <hr className="w-10 border-gray-100 mb-6" />
-                          <h5 className="font-black text-[#111827] text-sm">{review.name}</h5>
-                          <p className="text-[9px] text-gray-400 font-bold uppercase tracking-widest">{review.city}</p>
-                        </div>
-                      ))}
-                   </div>
-                   <div className="mt-12 text-center">
-                     <p className="text-sm text-gray-400 font-bold italic">
-                       "Every review is a life changed. at <strong>amalegalsolutions.com</strong>, founded by <strong>anuj anand malik</strong>, we don't just close cases; we save families. reach out to our <strong>sector 57</strong> office today. call <strong>8700343611</strong>."
-                     </p>
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-paytm" id="client-testimonials" />
 
                 {/* Roadmap to Freedom Section */}
                 <section id="roadmap-to-freedom" className="scroll-mt-40">

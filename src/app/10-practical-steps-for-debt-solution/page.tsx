@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -99,48 +100,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ravi Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Following these 10 practical steps changed my life. AMA Legal Solutions helped me navigate the loan settlement process seamlessly and stopped the harassment."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The legal process map provided by their team made everything so clear. I was able to secure a great one time settlement for my unsecured debts."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Karan Singh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very professional service. They issued a cease and desist notice that immediately halted the recovery calls. I highly recommend their debt solution strategies."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -387,39 +347,7 @@ export default function TenPracticalStepsForDebtSolutionPage() {
                 </section>
 
                 {/* NEW REVIEW SNIPPET */}
-                <div className="bg-white border border-gray-200 rounded-2xl p-6 md:p-8 my-12 shadow-[0_4px_20px_rgba(0,0,0,0.05)] relative overflow-hidden">
-                  <div className="absolute top-0 left-0 w-2 h-full bg-[#D2A02A]"></div>
-                  <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-8 border-b border-gray-100 pb-4">
-                    <div>
-                      <h3 className="text-2xl font-extrabold text-gray-900 mb-1">Client Reviews</h3>
-                      <p className="text-gray-500 text-sm">Real stories from borrowers who found debt relief.</p>
-                    </div>
-                    <div className="flex items-center mt-4 md:mt-0 bg-yellow-50 px-4 py-2 rounded-full">
-                      <span className="text-yellow-400 text-2xl tracking-widest">★★★★★</span>
-                      <span className="ml-3 text-sm text-gray-800 font-bold">4.6/5 (166 Google Reviews)</span>
-                    </div>
-                  </div>
-                  
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {reviewSchema.review.map((rev, idx) => (
-                      <div key={idx} className="bg-gray-50 rounded-xl p-5 border border-gray-100 hover:shadow-md transition-shadow">
-                        <div className="flex items-center mb-4">
-                          <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#D2A02A] to-[#8c6b1c] flex items-center justify-center text-white font-bold text-lg mr-3 shadow-inner">
-                            {rev.author.name.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-sm">{rev.author.name}</p>
-                            <div className="text-yellow-400 text-xs tracking-widest mt-1">
-                              {"★".repeat(Number(rev.reviewRating.ratingValue))}
-                              {"☆".repeat(5 - Number(rev.reviewRating.ratingValue))}
-                            </div>
-                          </div>
-                        </div>
-                        <p className="text-gray-600 text-sm italic leading-relaxed">"{rev.reviewBody}"</p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
+                <GoogleReviews topic="debt" seed="10-practical-steps-for-debt-solution" />
                 {/* END REVIEW SNIPPET */}
 
                 <section id="resolution-mechanisms" className="scroll-mt-32">

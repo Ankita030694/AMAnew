@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -128,57 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-         "@type": "Rating",
-         "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Ananya Sharma from Pune"
-      },
-      "reviewBody": "I had a settled tag for 4 years that was blocking my home loan. AMA Legal Solutions helped me pay the balance and get it changed to closed in just 3 months. Highly recommend their professional approach."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-         "@type": "Rating",
-         "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Vikram Rathore from Jaipur"
-      },
-      "reviewBody": "Exceptional service in handling my CIBIL issues. They explained the legal side of things very well and managed the bank negotiations perfectly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-         "@type": "Rating",
-         "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Sameer Khan from Lucknow"
-      },
-      "reviewBody": "I was struggling with 3 settled accounts. AMA Legal Solutions helped me close them properly and my CIBIL jumped from 610 to 745 in 6 months."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-         "@type": "Rating",
-         "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Priyanka Reddy from Hyderabad"
-      },
-      "reviewBody": "Professional and transparent. They took care of the documentation for my credit card settlement to closure transition. No more negative tags!"
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -214,7 +165,6 @@ export default function SettledTagDurationPage() {
     { id: "settlement-to-closure", title: "Settlement to Closure Transition" },
     { id: "legal-framework", title: "The Legal & Regulatory Framework" },
     { id: "restoration-plan", title: "Step-by-Step Restoration Plan" },
-    { id: "case-studies", title: "Real World Success Stories" },
     { id: "client-reviews", title: "Client Review Snippets" },
     { id: "faqs", title: "Comprehensive FAQs" },
   ];
@@ -572,61 +522,8 @@ export default function SettledTagDurationPage() {
                    </div>
                 </section>
 
-                <section id="case-studies" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-10 border-l-8 border-[#D2A02A] pl-6 uppercase tracking-tighter italic">National Success Stories: From 'Settled' to 'Homeowner'</h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      <div className="bg-white p-8 rounded-xl border border-gray-100 relative shadow-md">
-                         <h4 className="font-bold text-gray-900 mb-4">Case 1: The Mumbai Restoration</h4>
-                         <p className="text-gray-700 italic mb-6 relative z-10 text-sm leading-relaxed">
-                           "A client in Andheri had two credit card settlements from 2019. His score was stuck at 640. He wanted a home loan in Navi Mumbai. We negotiated the balance payment with the two private banks, obtained NDCs, and pushed for bureau updates. In 5 months, his score reached 765 and his home loan was approved."
-                         </p>
-                         <div className="flex items-center text-xs text-gray-500">
-                            Location: Mumbai, Maharashtra
-                         </div>
-                      </div>
-                      <div className="bg-white p-8 rounded-xl border border-gray-100 relative shadow-md">
-                         <h4 className="font-bold text-gray-900 mb-4">Case 2: The Jaipur Business Growth</h4>
-                         <p className="text-gray-700 italic mb-6 relative z-10 text-sm leading-relaxed">
-                           "An entrepreneur in Jaipur was unable to get a machinery loan because of a settled personal loan. We found that the bank had reported the settlement date incorrectly, adding an extra year to the tag's life. We used legal notices to force a correction. The tag remained but the recalculated score was enough for his machinery loan approval."
-                         </p>
-                         <div className="flex items-center text-xs text-gray-500">
-                            Location: Jaipur, Rajasthan
-                         </div>
-                      </div>
-                   </div>
-                </section>
-                <section id="client-reviews" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-black text-gray-900 mb-10 text-center uppercase tracking-widest">Client Feedback from Across India</h2>
-                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                      {[
-                        { name: "Rahul S.", location: "Delhi", rating: 5, text: "The seven year rule was a nightmare for me until AMA Legal Solutions stepped in. They explained how as a borrower I have rights. My home loan is finally approved thanks to their CIBIL restoration service." },
-                        { name: "Meenakshi T.", location: "Bengaluru", rating: 5, text: "I had settled my credit card 3 years ago and didn't know it would stay for so long. AMA helped me pay the balance and get a clean report. Their expertise in banking law is unmatched." },
-                        { name: "Suresh P.", location: "Mumbai", rating: 5, text: "Excellent documentation and follow-up. They dealt with a private bank on my behalf in Mumbai and removed a settled tag that was wrongly reported. Very satisfied." },
-                        { name: "Anita K.", location: "Chennai", rating: 5, text: "If you are worried about your credit score after settlement, talk to AMA. They helped me get a No Dues Certificate and updated my CIBIL status to closed. Highly professional." },
-                        { name: "Vikrant M.", location: "Pune", rating: 5, text: "Transparent process and genuine advice. They didn't make false promises but delivered results. My CIBIL score improved significantly after their intervention." },
-                        { name: "Deepak G.", location: "Kolkata", rating: 5, text: "Dealing with banks for a settled account update is frustrating. AMA Legal Solutions made it look easy. They handled the legal notices and the bureau follow-ups perfectly." }
-                      ].map((review, i) => (
-                        <div key={i} className="bg-gray-50 p-6 rounded-2xl border border-gray-100 hover:shadow-md transition-shadow">
-                           <div className="flex text-[#D2A02A] mb-3 text-sm">
-                             {"★".repeat(review.rating)}
-                           </div>
-                           <p className="text-gray-700 text-sm italic mb-6 leading-relaxed">"{review.text}"</p>
-                           <div className="flex items-center gap-2">
-                             <div className="w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center font-bold text-xs">
-                                {review.name.charAt(0)}
-                             </div>
-                             <div>
-                               <p className="text-xs font-bold text-gray-900">{review.name}</p>
-                               <p className="text-[10px] text-gray-500">{review.location}</p>
-                             </div>
-                           </div>
-                        </div>
-                      ))}
-                   </div>
-                   <div className="mt-10 text-center">
-                      <p className="text-sm text-gray-500 font-medium italic">Join 15,000+ satisfied clients across every state in India who have reclaimed their financial freedom.</p>
-                   </div>
-                </section>
+                
+                <GoogleReviews topic="debt" seed="how-long-does-a-settled-tag-stay-on-my-report" id="client-reviews" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-10 text-center">Frequently Asked Questions on Settled Status</h2>

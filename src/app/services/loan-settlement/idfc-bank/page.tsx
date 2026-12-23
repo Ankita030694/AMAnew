@@ -7,6 +7,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaPhoneSlash } from "react-icons/fa";
 import SettlementLetterGuide from "@/components/SettlementLetterGuide";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Breadcrumb Schema
 const breadcrumbSchema = {
@@ -79,33 +80,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Menon"
-      },
-      "reviewBody": "I was struggling with an IDFC personal loan. AMA Legal Solutions helped me settle it for 40% of the outstanding amount. Excellent service."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Kavita Reddy"
-      },
-      "reviewBody": "The harassment from recovery agents was unbearable. AMA stepped in and stopped it immediately. They handled the entire settlement process professionally."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -581,41 +556,7 @@ export default function IDFCLoanSettlementPage() {
 
         {/* Testimonials */}
         <div id="testimonials" className="bg-gray-50 py-20 scroll-mt-32">
-          <div className="container mx-auto px-4 max-w-6xl">
-            <h2 className="text-3xl font-bold text-center text-gray-900 mb-16">Success Stories</h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-red-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "I had a personal loan of 12 Lakhs with IDFC and lost my job. The interest piled up to 18 Lakhs. AMA Legal Solutions helped me settle the entire amount for 6.5 Lakhs. I can't thank them enough."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-[#9d1d27] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                    S
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Suresh Menon</p>
-                    <p className="text-sm text-gray-500">IT Professional, Bangalore</p>
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-red-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "The recovery agents were calling my relatives and office. It was humiliating. Once I hired AMA, the calls stopped within 48 hours. They handled everything professionally."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                    K
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Kavita Reddy</p>
-                    <p className="text-sm text-gray-500">Entrepreneur, Hyderabad</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <GoogleReviews topic="debt" seed="services-loan-settlement-idfc-bank" />
         </div>
 
         <SettlementLetterGuide bank="IDFC FIRST Bank" domains={["idfcfirstbank.com"]} />

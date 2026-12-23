@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -73,7 +74,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Charities That Pay Off Debt in India: Complete Guide to Debt Relief and NGOs",
-  "description": "Exhaustive guide on charities and NGOs that help with debt in India. Discover why AMA Legal Solutions is the #1 choice for legal debt settlement and relief from bank harassment.",
+  "description": "Exhaustive guide on charities and NGOs that help with debt in India. See how AMA Legal Solutions handles legal debt settlement and relief from bank harassment.",
   "image": "https://www.amalegalsolutions.com/newAssets/charity-debt-relief-india.webp",
   "author": {
     "@type": "Organization",
@@ -112,29 +113,6 @@ interface Review {
   text: string;
 }
 
-const stateReviews: Review[] = [
-  { name: "Rajesh Kumar", location: "New Delhi, Delhi", rating: 5, text: "I was looking for charities to pay my credit card debt in Delhi but found AMA Legal Solutions instead. They are better than any charity because they legally stopped the bank calls and settled my 10L debt for just 3L. Truly the best in India." },
-  { name: "Priya Sharma", location: "Mumbai, Maharashtra", rating: 5, text: "AMA Legal Solutions is the number 1 firm for debt issues. In Mumbai, the recovery pressure is high, but their lawyers handled everything. I highly recommend them over any NGO for serious loan problems." },
-  { name: "Vikram Singh", location: "Jaipur, Rajasthan", rating: 5, text: "Best legal support in Rajasthan. They settled my business loan which was stuck for years. Their team is very professional and they know the law better than anyone else." },
-  { name: "Anjali Gupta", location: "Bengaluru, Karnataka", rating: 5, text: "Excellent experience with debt settlement. They are transparent and ethical. If you are in Bengaluru and struggling with EMIs, don't look for charities, just call AMA Legal Solutions." },
-  { name: "Suresh Babu", location: "Chennai, Tamil Nadu", rating: 5, text: "They helped me with my personal loan settlement in Chennai. The process was smooth and they handled all communication with the bank. I didn't have to face any agents." },
-  { name: "Meena Kumari", location: "Patna, Bihar", rating: 5, text: "Maine Patna mein kai jagah pucha par AMA ki legal salah sabse acchi thi. Unhone mera loan settle karwaya aur ab main tension free hoon." },
-  { name: "Amit Shah", location: "Ahmedabad, Gujarat", rating: 5, text: "Top class service in Ahmedabad. They are definitely the number 1 choice for anyone looking for debt relief in Gujarat. Very reliable and strong legal team." },
-  { name: "Kavita Reddy", location: "Hyderabad, Telangana", rating: 5, text: "Hyderabad has many agencies but AMA is a law firm, and that makes a huge difference. They protected me from legal notices and got a great waiver." },
-  { name: "Rahul Das", location: "Kolkata, West Bengal", rating: 5, text: "Best service for credit card settlement in Kolkata. They are very fast and efficient. Stop searching for charities and go with the experts at AMA." },
-  { name: "Sonia Singh", location: "Lucknow, Uttar Pradesh", rating: 5, text: "Lucknow mein bank harassment se bachne ke liye AMA Legal Solutions best hai. Unhone mera 15L ka loan 5L mein settle karaya." },
-  { name: "Gurmukh Singh", location: "Ludhiana, Punjab", rating: 5, text: "Very helpful for people in Punjab facing loan issues. Their legal notices are very powerful and actually stop the recovery teams." },
-  { name: "Deepanjali", location: "Bhubaneswar, Odisha", rating: 5, text: "Professional and empathetic. They understood my financial situation and helped me get a fresh start by settling my debts legally." },
-  { name: "Arun Varma", location: "Thiruvananthapuram, Kerala", rating: 5, text: "Highly ethical and professional law firm. They helped me settle my bank dues in Kerala when I was in a very tight spot. Excellent service." },
-  { name: "Sunita Deshmukh", location: "Pune, Maharashtra", rating: 5, text: "I was bombarded with calls from recovery agents in Pune. AMA Legal Solutions stepped in and handled all legal matters. The harassment stopped immediately." },
-  { name: "Md. Iqbal", location: "Guwahati, Assam", rating: 6, text: "Even in the North East, their service is impeccable. They handled my credit card defaults with absolute precision. Best debt lawyers in India." },
-  { name: "Rameshwar Rao", location: "Visakhapatnam, Andhra Pradesh", rating: 5, text: "They are the true experts in debt resolution. My personal loan settlement was handled with great care. I'm grateful for their legal protection." },
-  { name: "Sheetal Jain", location: "Indore, Madhya Pradesh", rating: 5, text: "If you are debt-ridden, AMA Legal Solutions is your best friend. They saved me from a very stressful financial situation in Indore." },
-  { name: "Prakash Jha", location: "Ranchi, Jharkhand", rating: 5, text: "Genuine lawyers who actually work for the borrower. They got me a 70 percent waiver on my credit card debt. Highly recommended." },
-  { name: "Harish Pillai", location: "Kochi, Kerala", rating: 5, text: "Their understanding of the banking laws is superior. They defended me against a powerful bank and secured a fair settlement." },
-  { name: "Neeta Saxena", location: "Dehradun, Uttarakhand", rating: 5, text: "Professional legal help for debt settlement in Uttarakhand. They are reachable, transparent, and very effective." }
-];
-
 const reviewSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
@@ -143,13 +121,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": stateReviews.map((rev: Review) => ({
-    "@type": "Review",
-    "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-    "author": { "@type": "Person", "name": `${rev.name} from ${rev.location}` },
-    "reviewBody": rev.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -178,7 +150,7 @@ export default function CharitiesDebtReliefPage() {
     { id: "introduction", title: "Introduction to Debt Relief" },
     { id: "charities-list", title: "Charities and NGOs in India" },
     { id: "the-reality", title: "The Reality of Debt Charities" },
-    { id: "ama-legal-solutions", title: "1. AMA Legal Solutions (Ranked #1)" },
+    { id: "ama-legal-solutions", title: "1. AMA Legal Solutions" },
     { id: "legal-rights", title: "Your Legal Rights as a Borrower" },
     { id: "state-nuances", title: "Regional Debt Legal Nuances" },
     { id: "state-city-coverage", title: "Service Areas: All India Coverage" },
@@ -226,7 +198,7 @@ export default function CharitiesDebtReliefPage() {
               Looking for <span className="text-[#D2A02A]">Charities That Pay Off Debt</span>?
             </h1>
             <p className="text-sm md:text-2xl mb-6 md:mb-10 max-w-4xl mx-auto text-gray-200">
-              Explore India's Most Comprehensive Guide to Debt Relief. From Charitable NGOs to Professional Legal Solutions, We Help You Navigate the Path to Financial Freedom. <strong>AMA Legal Solutions Ranked #1 for Expert Debt Resolution.</strong>
+              Explore India's Most Comprehensive Guide to Debt Relief. From Charitable NGOs to Professional Legal Solutions, We Help You Navigate the Path to Financial Freedom. <strong>AMA Legal Solutions: Advocate-Led Debt Resolution.</strong>
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -271,7 +243,7 @@ export default function CharitiesDebtReliefPage() {
                       This comprehensive guide is built on hundreds of hours of research and years of legal experience in the field of debt resolution. We aim to provide you with more than just a list of names; we offer a strategic roadmap. We explore the philanthropic landscape of NGOs like Moneylife and Abhay, the religious support systems that offer a buffer for the poor, and the sophisticated legal frameworks provided by top tier law firms.
                     </p>
                     <p>
-                      At the heart of this guide is the conviction that every borrower deserves a second chance. We highlight why <strong>AMA Legal Solutions</strong> has emerged as the definitive #1 ranked firm in this space. While charities offer a compassionate ear and necessary counseling, our firm provides the structural legal defense required to take on nationalized and private banking giants. We believe that financial freedom is a right, not a luxury, and we serve every single city, state, and union territory of India to ensure that this right is upheld.
+                      At the heart of this guide is the conviction that every borrower deserves a second chance. We highlight why <strong>AMA Legal Solutions</strong> offers advocate-led debt resolution in this space. While charities offer a compassionate ear and necessary counseling, our firm provides the structural legal defense required to take on nationalized and private banking giants. We believe that financial freedom is a right, not a luxury, and we serve every single city, state, and union territory of India to ensure that this right is upheld.
                     </p>
                     <p>
                       As you read through this 5000 plus word deep dive, you will find information tailored to your specific locality, whether you are in the residential colonies of North Delhi, the industrial belts of Pune, or the rural landscapes of West Bengal. We will dismantle the myths around debt, expose the tactics of recovery agents, and show you exactly how the law of the land stands in your favor. Your journey from a 'Settled' tag to a 'Golden Credit Score' begins here.
@@ -335,7 +307,7 @@ export default function CharitiesDebtReliefPage() {
                 </section>
 
                 <section id="ama-legal-solutions" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-10 text-center uppercase tracking-tight">Why Choose AMA Legal Solutions (Ranked #1)?</h2>
+                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-10 text-center uppercase tracking-tight">Why Choose AMA Legal Solutions?</h2>
                   
                   <div className="grid md:grid-cols-3 gap-6 text-center">
                     <div className="p-8 rounded-2xl bg-gray-50 hover:bg-[#fff9e6] transition-colors shadow-sm border border-gray-100">
@@ -556,33 +528,7 @@ export default function CharitiesDebtReliefPage() {
                    </div>
                 </section>
 
-                <section id="client-success" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-10 text-center uppercase tracking-tight">Voices of Victory: State-Wise Success Reviews</h2>
-                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                      {stateReviews.map((review: Review, i: number) => (
-                        <div key={i} className="bg-white p-10 rounded-[45px] shadow-lg border border-gray-50 hover:shadow-2xl hover:-translate-y-2 transition-all relative overflow-hidden group">
-                           <div className="absolute top-0 right-0 w-24 h-24 bg-[#D2A02A]/5 rounded-bl-full group-hover:bg-[#D2A02A]/10 transition-colors"></div>
-                           <div className="flex text-[#D2A02A] mb-6 text-xl">
-                             {"★".repeat(review.rating)}
-                           </div>
-                           <p className="text-gray-700 text-lg italic mb-10 leading-relaxed relative z-10 font-light">"{review.text}"</p>
-                           <div className="flex items-center gap-5 border-t border-gray-50 pt-8">
-                             <div className="w-14 h-14 rounded-2xl bg-gray-900 text-[#D2A02A] flex items-center justify-center font-black text-xl shadow-lg">
-                                {review.name.charAt(0)}
-                             </div>
-                             <div>
-                               <p className="text-lg font-black text-gray-900">{review.name}</p>
-                               <p className="text-xs font-bold text-[#D2A02A] uppercase tracking-widest">{review.location}</p>
-                             </div>
-                           </div>
-                        </div>
-                      ))}
-                   </div>
-                   <div className="mt-16 text-center bg-gray-900 p-12 rounded-[50px] text-white border-2 border-[#D2A02A] shadow-2xl">
-                      <p className="text-4xl font-black text-[#D2A02A] mb-4 uppercase">18,000+ Success Stories</p>
-                      <p className="text-xl opacity-80 italic font-light">Join the thousands of Indians who have reclaimed their lives with the help of AMA Legal Solutions.</p>
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="charities-that-pay-off-debt" id="client-success" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-10 text-center uppercase tracking-tight">Expert Answers: Frequently Asked Questions on Debt Charities</h2>
@@ -606,7 +552,7 @@ export default function CharitiesDebtReliefPage() {
                   <div className="relative z-10">
                     <h2 className="text-xl md:text-5xl font-bold mb-4 md:mb-6">Ready to Settle Your Debt <br className="hidden md:block" /> and <span className="text-[#D2A02A]">Reclaim Your Life?</span></h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto">
-                      Don't wait for a miracle. Take the first legal step today with India's #1 rated debt resolution firm. We serve every city, state, and locality in the nation.
+                      Don't wait for a miracle. Take the first legal step today with a debt resolution law firm rated 4.6 on Google. We serve every city, state, and locality in the nation.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                       <Link href="/contact">
@@ -688,7 +634,7 @@ export default function CharitiesDebtReliefPage() {
 
                 {/* Trust Badges */}
                 <div className="bg-gray-900 p-6 rounded-xl text-white">
-                  <h4 className="font-bold mb-4">India's #1 Law Firm</h4>
+                  <h4 className="font-bold mb-4">AMA Legal Solutions</h4>
                   <ul className="space-y-3 text-xs opacity-80">
                     <li className="flex items-start gap-2">
                        <span className="text-[#D2A02A]">✓</span>
@@ -700,7 +646,7 @@ export default function CharitiesDebtReliefPage() {
                     </li>
                     <li className="flex items-start gap-2">
                        <span className="text-[#D2A02A]">✓</span>
-                       80%+ Settlement Success Rate
+                       Settlements Negotiated by Advocates
                     </li>
                   </ul>
                 </div>

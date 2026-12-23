@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -127,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Gupta"
-      },
-      "reviewBody": "I checked many companies but chose AMA because they are lawyers. They handled my Bajaj Finserv loan settlement professionally and legally."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera K."
-      },
-      "reviewBody": "Best advice and transparent fee structure. Unlike other agencies that just wanted money upfront, AMA analyzed my case first."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -203,7 +178,6 @@ export default function BestCompaniesPage() {
     { id: "plans-explained", title: "Settlement Plans Explained" },
     { id: "psychology", title: "Psychology of Recovery" },
     { id: "industry-secrets", title: "Industry Secrets" },
-    { id: "case-studies", title: "Case Studies" },
     { id: "state-laws", title: "State-Wise Laws" },
     { id: "diy-scripts", title: "DIY Scripts" },
     { id: "risks", title: "Risks & Precautions" },
@@ -534,53 +508,7 @@ export default function BestCompaniesPage() {
                 </section>
 
                 {/* Detailed Case Studies */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Case Studies: The Truth Behind Settlements</h2>
-                  <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    Real-world examples illustrate why the choice of company matters. Names have been changed to protect client privacy.
-                  </p>
-
-                  <div className="space-y-8">
-                    <div className="bg-white border border-gray-200 p-6 rounded-xl shadow-sm">
-                      <h3 className="text-xl font-bold text-[#D2A02A] mb-3">Case A: The "Do It Yourself" Disaster</h3>
-                      <p className="text-gray-700 leading-relaxed mb-4">
-                        <strong>Profile:</strong> Arjun, 34, Marketing Manager.<br/>
-                        <strong>Debt:</strong> ₹5 Lakhs on Credit Cards.<br/>
-                        <strong>Action:</strong> Tried to negotiate directly with the bank's recovery agent.
-                      </p>
-                      <p className="text-gray-700 leading-relaxed mb-4">
-                        <strong>Outcome:</strong> The agent promised a 50% waiver verbally. Arjun paid ₹2.5 Lakhs. The agent disappeared. The bank considered the payment as a "partial payment" against interest and penalties. The principal outstanding remained the same. Arjun lost his savings and was still in debt.
-                      </p>
-                      <p className="bg-red-50 text-red-800 p-3 rounded"><strong>Lesson:</strong> Never pay without a formal Settlement Letter vetted by a professional.</p>
-                    </div>
-
-                    <div className="bg-white border border-gray-200 p-6 rounded-xl shadow-sm">
-                      <h3 className="text-xl font-bold text-[#D2A02A] mb-3">Case B: The "Aggregator" Approach</h3>
-                      <p className="text-gray-700 leading-relaxed mb-4">
-                        <strong>Profile:</strong> Simran, 29, Software Engineer.<br/>
-                        <strong>Debt:</strong> ₹8 Lakhs Personal Loan.<br/>
-                        <strong>Action:</strong> Signed up with a popular app-based settlement service.
-                      </p>
-                      <p className="text-gray-700 leading-relaxed mb-4">
-                        <strong>Outcome:</strong> She saved monthly for 6 months. When the bank filed a Section 138 notice, the app support said, "We don't handle court cases." She had to hire a separate lawyer urgently, costing her double. The settlement eventually happened, but the stress was immense.
-                      </p>
-                      <p className="bg-yellow-50 text-yellow-800 p-3 rounded"><strong>Lesson:</strong> Tech platforms are great for savings, but weak on legal defense.</p>
-                    </div>
-
-                    <div className="bg-white border border-gray-200 p-6 rounded-xl shadow-sm">
-                      <h3 className="text-xl font-bold text-[#D2A02A] mb-3">Case C: The AMA Legal Solution</h3>
-                      <p className="text-gray-700 leading-relaxed mb-4">
-                        <strong>Profile:</strong> Mr. Sharma, 45, Small Business Owner.<br/>
-                        <strong>Debt:</strong> ₹45 Lakhs (Multiple Business Loans).<br/>
-                        <strong>Action:</strong> Hired AMA Legal Solutions.
-                      </p>
-                      <p className="text-gray-700 leading-relaxed mb-4">
-                        <strong>Outcome:</strong> AMA issued legal notices to all 4 lenders invoking the "Force Majeure" clause due to business loss. Recovery calls stopped within 48 hours. AMA negotiated a consolidated One Time Settlement (OTS) of ₹18 Lakhs to be paid over 12 months. Mr. Sharma avoided bankruptcy and kept his business running.
-                      </p>
-                      <p className="bg-green-50 text-green-800 p-3 rounded"><strong>Lesson:</strong> Complex, high-value cases require legal expertise, not just a call center.</p>
-                    </div>
-                  </div>
-                </section>
+                
 
 
                 {/* State Wise Nuances */}
@@ -686,37 +614,7 @@ export default function BestCompaniesPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Real Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I had a personal loan of ₹12 Lakhs with HDFC and lost my job. I tried talking to the bank but they didn't listen. AMA Legal Solutions took over, sent a legal notice, and settled it for ₹5.5 Lakhs in 4 installments. Professional and life-saving."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rohan Gupta</p>
-                          <p className="text-sm text-gray-500">Ex-IT Employee, Noida</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was considering another agency, but they asked for a huge fee upfront. AMA Legal's team was transparent. They protected me from 50+ calls a day and settled my credit card dues for 40% of the value."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meera K.</p>
-                          <p className="text-sm text-gray-500">Graphic Designer, Bangalore</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="which-companies-offer-the-best-loan-settlement-plans-for-personal-loans" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

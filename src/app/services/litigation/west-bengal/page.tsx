@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -153,33 +154,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amitava Roy"
-      },
-      "reviewBody": "We engaged AMA Legal Solutions for a complex property dispute involving Thika Tenancy issues in North Kolkata. Their understanding of the local land laws is profound. They guided us through the High Court proceedings with great clarity."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Dasgupta"
-      },
-      "reviewBody": "Highly professional team for commercial litigation. They handled our arbitration enforcement matter in the Calcutta High Court efficiently. The lawyers are accessible and very strategic in their approach."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -592,37 +567,7 @@ export default function WestBengalLitigationPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="client-success" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was struggling to evict a tenant who hadn't paid rent for years. AMA Legal Solutions filed a suit under the new Tenancy Act and secured an eviction decree within a reasonable time. Their strategy was flawless."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Subhash Bose</p>
-                          <p className="text-sm text-gray-500">Landlord, South Kolkata</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Our manufacturing unit faced a closure notice from the pollution control board. AMA filed a Writ Petition and obtained a stay order, allowing us to rectify the issues and stay in business. They are lifesavers."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajiv Agarwal</p>
-                          <p className="text-sm text-gray-500">Industrialist, Howrah</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="services-litigation-west-bengal" id="client-success" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

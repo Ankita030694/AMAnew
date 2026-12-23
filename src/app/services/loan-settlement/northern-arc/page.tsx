@@ -8,6 +8,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaMobileAlt, FaFileContract, FaGavel, FaHandHoldingUsd, FaShieldAlt, FaCheckCircle, FaExclamationTriangle, FaChartLine, FaUserShield, FaBalanceScale } from "react-icons/fa";
 import { MdSmartphone, MdOutlinePayments, MdSecurity, MdCreditScore } from "react-icons/md";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -121,21 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit S."
-      },
-      "reviewBody": "I had a huge debt from Slice which was funded by Northern Arc. AMA Legal Solutions handled the arbitration notice and settled the loan for 45% of the amount."
-    }
-  ]
+  }
 };
 
 export default function NorthernArcLoanSettlementPage() {
@@ -448,35 +435,7 @@ export default function NorthernArcLoanSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Real Stories, Real Relief</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
-                  <p className="text-gray-600 italic mb-6">
-                    "I was using a Slice card and lost my job. The bill was ₹45,000 but with late fees, they demanded ₹85,000. I was terrified of the legal notices. AMA Legal Solutions took over, spoke to Northern Arc, and settled the whole thing for ₹25,000. It was a huge weight off my shoulders."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-10 h-10 bg-teal-100 rounded-full flex items-center justify-center font-bold text-teal-600">A</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Amit S.</h4>
-                      <p className="text-xs text-gray-500">Graphic Designer, Bangalore</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
-                  <p className="text-gray-600 italic mb-6">
-                    "I had taken a personal loan from KreditBee. The recovery agents were calling my office reception. It was humiliating. I contacted AMA Legal Solutions. Within 48 hours, the harassment stopped. We settled the loan in 3 installments. Highly professional service."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600">P</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Priya K.</h4>
-                      <p className="text-xs text-gray-500">HR Manager, Mumbai</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-northern-arc" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

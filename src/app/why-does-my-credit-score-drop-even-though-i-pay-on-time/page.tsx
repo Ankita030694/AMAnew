@@ -121,33 +121,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Kumar"
-      },
-      "reviewBody": "My credit score was dropping despite paying all my EMIs on time. Anuj Anand Malik from AMA Legal Solutions, Sector 57, helped me find a falsely reported default and took legal action. My score recovered within 3 months! Call them at 8700343611."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Verma"
-      },
-      "reviewBody": "Unbelievable service! The team at amalegalsolutions.com investigated why my score plummeted when I paid in full. They identified bank reporting errors and sent legal notices. Highly recommend visiting them at Sector 57."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -407,7 +381,7 @@ export default function WhyCreditScoreDropsPage() {
                 <section id="about-ama" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">How AMA Legal Solutions Champions Your Cause</h2>
                   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    Founded by Anuj Anand Malik, AMA Legal Solutions has emerged as India's premier law firm dedicated to resolving complex financial and credit reporting disputes. Located in the heart of Sector 57, our mission is to empower borrowers against the opaque practices of large financial institutions. We understand deeply the panic associated with the phrase why does my credit score drop even though i pay on time. Our specialized focus on banking litigation means we know exactly how to interpret chaotic credit reports and identify systemic errors that ordinary consumers miss.
+                    Founded by Anuj Anand Malik, AMA Legal Solutions has emerged as a law firm dedicated to resolving complex financial and credit reporting disputes. Located in the heart of Sector 57, our mission is to empower borrowers against the opaque practices of large financial institutions. We understand deeply the panic associated with the phrase why does my credit score drop even though i pay on time. Our specialized focus on banking litigation means we know exactly how to interpret chaotic credit reports and identify systemic errors that ordinary consumers miss.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
                     When you engage amalegalsolutions.com, you are not just hiring lawyers, you are partnering with relentless advocates for your financial freedom. We take the burden of communicating with hostile bank recovery departments completely off your shoulders. We draft the disputes, we trace the reporting lags, and we enforce the RBI guidelines. You can always reach our dedicated team by calling 8700343611. Anuj Anand Malik personally oversees the strategy for complex credit defamation cases originating from our Sector 57 operations.

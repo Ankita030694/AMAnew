@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { metadata as loanMetadata } from "../services/loan-settlement/page";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -129,33 +130,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Iyer"
-      },
-      "reviewBody": "Excellent guidance on the tax treatment of my business loan waiver. The team explained the impact of Section 28(iv) and helped me plan my ITR properly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meenakshi Das"
-      },
-      "reviewBody": "I was confused about the tax on my credit card settlement. AMA Legal Solutions provided clear, professional advice that saved me from future litigation."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -559,37 +534,7 @@ export default function TaxImplicationsPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-5xl font-black text-gray-900 mb-8 leading-tight">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "AMA Legal Solutions provided exceptional clarity on the tax implications of my business loan waiver. Their team guided me through Section 28(iv) changes, saving me from potential penalties. Highly professional!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Amit Varma</p>
-                          <p className="text-sm text-gray-500">Business Owner, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was worried about the tax hit on my credit card settlement. The tax experts at AMA explained why it's a capital receipt and helped me document it correctly in my ITR. Phenomenal service!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Suresh Iyer</p>
-                          <p className="text-sm text-gray-500">IT Professional, Chennai</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="what-are-the-income-tax-implications-of-a-settled-debt-amount" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -680,10 +625,7 @@ export default function TaxImplicationsPage() {
                 </div>
 
                 {/* Review Snippet Placeholder */}
-                <div className="bg-yellow-50 p-6 rounded-2xl border border-yellow-100 italic text-gray-600 text-sm">
-                  "AMA Legal Solutions provided exceptional clarity on the tax implications of my credit card settlement. Highly professional team!"
-                  <p className="font-bold text-gray-900 mt-3 not-italic">, Amit Varma, Mumbai</p>
-                </div>
+                
             </div>
           </div>
         </div>

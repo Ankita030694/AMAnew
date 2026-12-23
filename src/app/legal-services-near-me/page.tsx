@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -88,28 +89,6 @@ const faqs = [
   }
 ];
 
-// Review data
-const reviews = [
-  {
-    author: "Vikram Malhotra",
-    location: "Gurugram",
-    reviewBody: "I needed urgent legal services for a corporate compliance issue. AMA Legal Solutions handled it with impressive speed and attention to detail. Highly professional team.",
-    ratingValue: 5
-  },
-  {
-    author: "Sneha Kapoor",
-    location: "Pune",
-    reviewBody: "Finding reliable legal help near me was always a hassle until I found them. Their online consultation for my property verification was thorough and saved me a lot of travel time.",
-    ratingValue: 5
-  },
-  {
-    author: "Rahul Dravid",
-    location: "Indore",
-    reviewBody: "Excellent service for family court matters. They explained every legal step clearly and kept me informed throughout. Very supportive advocates.",
-    ratingValue: 5
-  }
-];
-
 // Breadcrumb Schema
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -183,19 +162,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "author": {
-      "@type": "Person",
-      "name": rev.author
-    },
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": rev.ratingValue
-    },
-    "reviewBody": rev.reviewBody
-  }))
+  }
 };
 
 // Service Schema
@@ -641,32 +608,7 @@ export default function LegalServicesPage() {
                 </section>
 
                 {/* Reviews */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-10 text-center underline decoration-[#D2A02A] decoration-3 underline-offset-4">Client Testimonials</h2>
-                  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {reviews.map((rev, idx) => (
-                      <div key={idx} className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative hover:border-[#D2A02A] transition-all">
-                        <div className="flex text-[#D2A02A] mb-4">
-                          {[...Array(rev.ratingValue)].map((_, i) => <span key={i}>★</span>)}
-                        </div>
-                        <p className="text-gray-700 italic mb-6">"{rev.reviewBody}"</p>
-                        <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold">{rev.author[0]}</div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-sm">{rev.author}</p>
-                            <p className="text-xs text-gray-500">{rev.location}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-8 text-center">
-                    <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-gray-200 shadow-sm text-xs font-medium">
-                      <span className="flex text-[#D2A02A]">★★★★★</span>
-                      <span className="text-gray-900">4.6/5 based on 166 Google reviews</span>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="legal-services-near-me" id="reviews" />
 
                 {/* Final CTA */}
                 <section className="bg-gradient-to-br from-[#2D3748] to-[#1a202c] rounded-3xl p-8 md:p-16 text-center text-white relative overflow-hidden shadow-2xl">

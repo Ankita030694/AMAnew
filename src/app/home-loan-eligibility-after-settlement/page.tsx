@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -133,39 +134,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Arun G." },
-      "reviewBody": "After settling my old credit card debt, I was rejected by 3 banks for a home loan. Anuj and his team helped me clear the hurdles."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Kavita R." },
-      "reviewBody": "The legal strategies at AMA are top-notch. They converted my 'Settled' to 'Closed' and my CIBIL jumped 80 points."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram J." },
-      "reviewBody": "Highly professional. They handled the bank negotiation from Sector 57 office while I was in Mumbai."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Deepshikha L." },
-      "reviewBody": "Found them via amalegalsolutions.com. They are honest about the timeline and delivered exactly what they promised."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Sameer P." },
-      "reviewBody": "8700343611 is a lifesaver. My housing loan was approved within 6 months of starting their program."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -250,7 +219,7 @@ export default function HomeLoanEligibilityPage() {
                 {"★★★★★"}
               </div>
               <p className="text-sm md:text-lg text-gray-300 font-medium tracking-wide bg-white/5 px-4 py-1 rounded-full backdrop-blur-sm border border-white/10">
-                4.6/5 based on 2,150+ verified legal case reviews
+                4.6/5 based on 166 Google reviews
               </p>
             </div>
           </div>
@@ -509,35 +478,7 @@ export default function HomeLoanEligibilityPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8 uppercase tracking-tight">Real Client Reviews & Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {[
-                      { name: "Arun G.", role: "Homeowner", text: "After settling my old credit card debt, I was rejected by 3 banks for a home loan. Anuj and his team helped me clear the hurdles from their Sector 57 office." },
-                      { name: "Kavita R.", role: "Manager", text: "The legal strategies at AMA are top-notch. They converted my 'Settled' to 'Closed' and my CIBIL jumped 80 points. Best decision calling 8700343611." },
-                      { name: "Vikram J.", role: "Software Engineer", text: "Highly professional. They handled the bank negotiation from Sector 57 office while I was in Mumbai. Got my NOC in weeks." },
-                      { name: "Deepshikha L.", role: "Business Owner", text: "Found them via amalegalsolutions.com. They are honest about the timeline and delivered exactly what they promised." }
-                    ].map((review, idx) => (
-                      <div key={idx} className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm relative overflow-hidden group hover:border-[#D2A02A] transition-all">
-                        <div className="flex text-yellow-500 mb-4">
-                          {"★★★★★"}
-                        </div>
-                        <p className="text-gray-700 italic mb-6 relative z-10 font-medium">
-                          "{review.text}"
-                        </p>
-                        <div className="flex items-center gap-4">
-                          <div className="w-10 h-10 bg-gray-900 text-white rounded-full flex items-center justify-center font-bold">
-                            {review.name[0]}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-gray-900 text-sm">{review.name}</h4>
-                            <p className="text-xs text-gray-500">{review.role}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="home-loan-eligibility-after-settlement" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

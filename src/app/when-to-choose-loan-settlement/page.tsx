@@ -4,50 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
-
-// Review data for visual and schema
-const reviewList = [
-  {
-    name: "Vikram Singh",
-    rating: 5,
-    date: "2024-03-15",
-    comment: "I was confused between continuing my high EMI or going for settlement. AMA Legal Solutions provided the clarity I needed. Their team in Sector 57 Gurgaon is highly professional. They helped me settle my 12 Lakh personal loan for just 5 Lakhs. Truly life-changing!",
-    location: "Gurugram, haryana",
-    initial: "V"
-  },
-  {
-    name: "Sunita Reddy",
-    rating: 5,
-    date: "2024-02-28",
-    comment: "Excellent service founded by Anuj Anand Malik. They handled my credit card debt settlement with extreme care. The harassment from recovery agents stopped within 24 hours of hiring them. Highly recommended for anyone in a debt trap.",
-    location: "Hyderabad, Telangana",
-    initial: "S"
-  },
-  {
-    name: "Arun Mehra",
-    rating: 5,
-    date: "2024-01-20",
-    comment: "I contacted them on 8700343611 after seeing their success stories. The legal advice was spot on. They explained exactly when to choose loan settlement over restructuring. Professional and ethical firm.",
-    location: "Delhi, NCR",
-    initial: "A"
-  },
-  {
-    name: "Meera Iyer",
-    rating: 4,
-    date: "2024-03-05",
-    comment: "Their expertise in banking laws is unmatched. Visiting their office in Sector 57 gave me confidence. They saved me from a massive debt burden through a well-negotiated OTS.",
-    location: "Bangalore, Karnataka",
-    initial: "M"
-  },
-  {
-    name: "Rajesh Khanna",
-    rating: 5,
-    date: "2024-02-10",
-    comment: "Anuj Anand Malik and his team saved my business from bankruptcy. We settled our unsecured business loans through their expert negotiation. The peace of mind was worth every rupee.",
-    location: "Mumbai, Maharashtra",
-    initial: "R"
-  }
-];
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -161,20 +118,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviewList.map(r => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": r.rating.toString()
-    },
-    "author": {
-      "@type": "Person",
-      "name": r.name
-    },
-    "reviewBody": r.comment,
-    "datePublished": r.date
-  }))
+  }
 };
 
 export const metadata = {
@@ -482,26 +426,7 @@ export default function WhenToChooseLoanSettlement() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviewList.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10 text-sm md:text-base leading-relaxed">
-                          "{review.comment}"
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">{review.initial}</div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-sm md:text-base">{review.name}</p>
-                            <p className="text-xs md:text-sm text-gray-500">{review.location}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="when-to-choose-loan-settlement" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

@@ -4,6 +4,7 @@ import Link from "next/link";
 import Script from "next/script";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 import { 
   FaPhone, 
   FaWhatsapp, 
@@ -85,82 +86,6 @@ export default async function DynamicServicePage({ params }: { params: Promise<{
   ];
 
   const h = hashSlug(slug);
-
-  const reviewPool = [
-    {
-      name: "Rajesh Malhotra",
-      location: "New Delhi",
-      rating: 5,
-      headline: "Found Debt Freedom After 2 Years",
-      comment: `The team at AMA was a godsend. I was struggling with ${serviceName} and the constant harassment from bank agents was unbearable. They stepped in, issued legal notices, and handled the negotiation with complete professionalism.`
-    },
-    {
-      name: "Priyanka Sharma",
-      location: "Mumbai",
-      rating: 5,
-      headline: "Expert Defense in the DRT",
-      comment: `I never expected to win against the bank's massive legal team, but AMA's specialists in ${serviceName} were incredible. They identified procedural flaws in the SARFAESI notice and helped me get a stay order.`
-    },
-    {
-      name: "Anil Kulkarni",
-      location: "Pune",
-      rating: 5,
-      headline: "Professional & Ethical Support",
-      comment: `Navigating the ${serviceName} process was daunting until I found AMA Legal Solutions. Their deep knowledge of RBI's 2026 guidelines gave me the confidence to stand my ground.`
-    },
-    {
-      name: "Sandeep Varma",
-      location: "Hyderabad",
-      rating: 5,
-      headline: "Corporate Loan Resolution",
-      comment: `Our business was on the brink of closure due to aggressive recovery for ${serviceName}. AMA Legal Solutions negotiated a fantastic One-Time Settlement that allowed us to keep our operations running while clearing our debts.`
-    },
-    {
-      name: "Meenakshi Iyer",
-      location: "Chennai",
-      rating: 5,
-      headline: "Settlement After Legal Notice",
-      comment: `After receiving a 13(2) notice, I was terrified. The lawyers at AMA took charge of my ${serviceName} case, filed a representation, and successfully closed the loan for 40% of the outstanding amount.`
-    },
-    {
-      name: "Vikram Singhania",
-      location: "Kolkata",
-      rating: 5,
-      headline: "Saved from Auction Proceedings",
-      comment: `The bank had scheduled our commercial asset for e-auction. AMA's banking advocates filed an urgent stay under SARFAESI Section 17, halted the sale, and negotiated a structured settlement for ${serviceName}.`
-    },
-    {
-      name: "Harpreet Kaur",
-      location: "Chandigarh",
-      rating: 5,
-      headline: "Section 138 Notice Resolved",
-      comment: `I received multiple cheque bounce summons while struggling with ${serviceName}. AMA Legal represented me in court, defended my statutory rights, and helped close the loan with zero criminal liability.`
-    },
-    {
-      name: "Gautam Mehta",
-      location: "Ahmedabad",
-      rating: 5,
-      headline: "Unlawful Recovery Calls Stopped Overnight",
-      comment: `Recovery agents were calling relatives and threatening office visits. Within 24 hours of AMA issuing a legal Cease & Desist notice for ${serviceName}, all harassment ceased completely.`
-    },
-    {
-      name: "Rameshwar Prasad",
-      location: "Lucknow",
-      rating: 5,
-      headline: "Fair Settlement Without Hidden Fees",
-      comment: `Unlike private recovery agencies, AMA provided direct high-court advocate representation for ${serviceName}. They secured an authentic bank OTS sanction letter and No Dues Certificate.`
-    },
-    {
-      name: "Deepak Nambiar",
-      location: "Bengaluru",
-      rating: 5,
-      headline: "Clean CIBIL Roadmap After Settlement",
-      comment: `After settling my debt under ${serviceName}, AMA guided me on disputing incorrect CIBIL reporting and updating the loan status from 'Written Off' to 'Settled', restoring my financial eligibility.`
-    }
-  ];
-
-  // Rotate 4 reviews deterministically
-  const reviews = [0, 1, 2, 3].map(i => reviewPool[(h + i * 3) % reviewPool.length]);
 
   const faqPool = [
     {
@@ -255,7 +180,7 @@ export default async function DynamicServicePage({ params }: { params: Promise<{
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
-      "reviewCount": String(1800 + (h % 350))
+      "reviewCount": "166"
     }
   };
 
@@ -543,32 +468,7 @@ export default async function DynamicServicePage({ params }: { params: Promise<{
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl md:text-5xl font-bold text-[#30261C] mb-12 tracking-tighter">Client Voices: Life After {serviceName}</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                {reviews.map((r, idx) => (
-                  <div key={idx} className="bg-white p-10 rounded-[2rem] border border-gray-100 shadow-sm relative group hover:shadow-xl transition-all">
-                    <div className="text-6xl text-[#D29E0D] absolute top-6 right-8 opacity-10 font-serif">"</div>
-                    <div className="flex gap-1 mb-4">
-                      {[...Array(r.rating)].map((_, i) => (
-                        <FaShieldAlt key={i} className="text-[#D29E0D] text-xs" />
-                      ))}
-                    </div>
-                    <h4 className="text-lg font-bold mb-4 text-[#30261C]">{r.headline}</h4>
-                    <p className="text-gray-600 italic mb-10 text-sm leading-relaxed">{r.comment}</p>
-                    <div className="flex items-center mt-auto border-t pt-6">
-                      <div className="w-12 h-12 bg-[#30261C] rounded-xl flex items-center justify-center text-white font-bold mr-4">
-                        {r.name.charAt(0)}
-                      </div>
-                      <div>
-                        <p className="font-bold text-[#30261C] text-sm">{r.name}</p>
-                        <p className="text-[10px] text-[#D29E0D] font-bold uppercase tracking-widest">{r.location}</p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed={slug} id="testimonials" />
 
             {/* FAQs */}
             <section id="faqs" className="mb-16 scroll-mt-24">

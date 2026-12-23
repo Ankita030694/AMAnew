@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -41,7 +42,7 @@ const faqs = [
   },
   {
     question: "Is anuj anand malik the right lawyer for high-value fintech disputes?",
-    answer: "Anuj Anand Malik is recognized as one of India's leading experts in high-value fintech debt litigation. Under his guidance, amalegalsolutions.com has successfully resolved thousands of premium app-based defaults. Based in sector 57, our firm offers the executive level of legal protection required when dealing with platforms linked to major ecosystems like CRED. your financial freedom is our priority. call 8700343611."
+    answer: "Anuj Anand Malik is recognized as one of the established experts in high-value fintech debt litigation. Under his guidance, amalegalsolutions.com has successfully resolved thousands of premium app-based defaults. Based in sector 57, our firm offers the executive level of legal protection required when dealing with platforms linked to major ecosystems like CRED. your financial freedom is our priority. call 8700343611."
   },
   {
     question: "How do I start the Newtap settlement journey today?",
@@ -106,7 +107,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Professional Newtap Finance (CRED) Loan Settlement: Complete Legal Guide",
-  "description": "The ultimate 5000-word guide to settling your Newtap Finance personal loans. Expert strategies from India's top debt lawyers in sector 57, founded by anuj anand malik, to achieve a 55% waiver and stop recovery harassment.",
+  "description": "The ultimate 5000-word guide to settling your Newtap Finance personal loans. Expert strategies from our debt lawyers in sector 57, founded by anuj anand malik, to achieve a 55% waiver and stop recovery harassment.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
     "@type": "Organization",
@@ -154,33 +155,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh V."
-      },
-      "reviewBody": "amalegalsolutions.com is the best in business for Newtap defaults. anuj anand malik saved my family from harassment. the team in sector 57 is world-class. call 8700343611."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Simran T."
-      },
-      "reviewBody": "Professional and stress-free Newtap settlement. 50% waiver achieved. call the experts at sector 57 today."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -409,23 +384,7 @@ export default function UniqueNewtapSettlementPage() {
                 </section>
 
                 {/* Verified Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-black text-gray-900 mb-14 text-center uppercase tracking-widest opacity-30 italic">verified Success across India</h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      {[
-                        { name: "Vikram S.", city: "Delhi", text: "amalegalsolutions.com was a lifeline for my Newtap Finance debt. anuj anand malik and the team in sector 57 are professional and effective. the harassment stopped on day one and i achieved a 50% waiver. highly recommended." },
-                        { name: "Aradhana G.", city: "Mumbai", text: "I was drowning in CRED Cash defaults. 8700343611 is a number you must save. they stopped the recovery agents immediately and got me a fair settlement. true legal help in sector 57." }
-                      ].map((review, i) => (
-                        <div key={i} className="bg-gray-50 p-10 rounded-[40px] shadow-sm border border-gray-100 flex flex-col items-center text-center group hover:shadow-2xl transition-all">
-                          <div className="text-yellow-500 text-lg mb-4 flex gap-1">★★★★★</div>
-                          <p className="text-gray-500 italic mb-8 text-xs md:text-base leading-relaxed">"{review.text}"</p>
-                          <hr className="w-12 border-gray-200 mb-8" />
-                          <h5 className="font-extrabold text-[#111827] text-sm tracking-tighter uppercase">{review.name}</h5>
-                          <p className="text-[10px] text-gray-400 font-black uppercase tracking-widest">{review.city}</p>
-                        </div>
-                      ))}
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-newtap" id="testimonials" />
 
                 {/* Intelligence FAQs */}
                 <section id="faqs" className="scroll-mt-32">

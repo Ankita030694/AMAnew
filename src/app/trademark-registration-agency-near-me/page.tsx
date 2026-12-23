@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaStar, FaQuoteLeft, FaCheckCircle, FaExclamationTriangle, FaFileAlt, FaBalanceScale, FaUserShield, FaGlobeAmericas, FaSearchPlus, FaGavel, FaMapMarkerAlt, FaShieldAlt, FaCertificate, FaBuilding, FaGlobe } from "react-icons/fa";
 import { Metadata } from 'next';
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   alternates: {
@@ -223,44 +224,8 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Dr. Ananya Sharma" },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "reviewBody": "The forensic search performed by this agency saved us from a costly trademark battle. Highly recommended for any serious business."
-    }
-  ]
-};
-
-// Visual Reviews Data
-const visualReviews = [
-  {
-    name: "Dr. Ananya Sharma",
-    role: "Proprietor",
-    content: "Having an agency near me made all the difference. Their forensic search found a phonetically similar mark we had completely missed. Their intervention saved us from a certain rejection.",
-    rating: 5,
-    verified: true
-  },
-  {
-    name: "Rajesh Malhotra",
-    role: "Managing Director",
-    content: "The expertise of this agency in Madrid Protocol filings is unmatched. We expanded our brand to 5 countries seamlessly through their guidance. A true strategic partner.",
-    rating: 5,
-    verified: true
-  },
-  {
-    name: "Vikram Sethi",
-    role: "Director",
-    content: "The legal arguments prepared by their attorneys for our Section 11 objection were brilliant. They turned a 'refused' application into a 'registered' success story.",
-    rating: 5,
-    verified: true
   }
-];
+};
 
 export default function TrademarkAgencyPage() {
   const tocSections = [
@@ -470,33 +435,7 @@ export default function TrademarkAgencyPage() {
                 </section>
 
                 {/* Visual Reviews Section */}
-                <section id="reviews" className="scroll-mt-32 bg-gray-50 p-6 md:p-12 rounded-2xl">
-                    <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8 text-center uppercase tracking-widest">Global Success Stories</h2>
-                    <div className="grid md:grid-cols-3 gap-6">
-                        {visualReviews.map((review, idx) => (
-                            <div key={idx} className="bg-white p-5 rounded-xl shadow-md border border-gray-100 flex flex-col justify-between">
-                                <div>
-                                    <div className="flex gap-1 text-amber-500 mb-3 text-sm">
-                                        {[...Array(review.rating)].map((_, i) => <FaStar key={i} size={14} />)}
-                                    </div>
-                                    <FaQuoteLeft className="text-gray-200 text-3xl mb-2" />
-                                    <p className="text-xs md:text-sm text-gray-600 italic mb-4">"{review.content}"</p>
-                                </div>
-                                <div className="flex items-center gap-3">
-                                    <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-400">
-                                        <FaUserShield size={20} />
-                                    </div>
-                                    <div>
-                                        <h4 className="text-xs font-bold text-gray-900 flex items-center">
-                                            {review.name} {review.verified && <FaCheckCircle className="text-green-500 ml-1 text-[10px]" />}
-                                        </h4>
-                                        <p className="text-[10px] text-gray-500 uppercase">{review.role}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="trademark-registration-agency-near-me" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -546,7 +485,7 @@ export default function TrademarkAgencyPage() {
               <div className="bg-[#0d1b2a] p-6 rounded-2xl shadow-xl relative overflow-hidden text-white border border-white/5">
                 <h3 className="text-lg font-bold mb-3 relative z-10">Protect Your Identity</h3>
                 <p className="text-gray-400 mb-6 text-xs relative z-10 leading-relaxed">
-                  Join 25,000+ businesses protected by AMA Legal. Our forensic results ensure your brand is registration ready.
+                  Protect your brand with AMA Legal. Our forensic results ensure your brand is registration ready.
                 </p>
                 <a 
                   href="tel:+918700343611" 

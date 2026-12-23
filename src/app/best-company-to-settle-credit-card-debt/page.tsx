@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ravi Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was overwhelmed by five different credit cards and harassing recovery agents. Choosing AMA Legal Solutions was the best decision. They stopped the calls and settled my debt professionally without any hidden upfront fees."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "A highly transparent process. I had almost fallen for a fake agency before finding AMA. They guided me legally, negotiated a fantastic settlement, and protected my rights throughout."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amit Patel"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very solid legal backing. The team made the bank negotiate fairly. My only regret is not finding this company earlier to save myself months of stress."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -434,20 +394,7 @@ export default function BestCompanyToSettleCreditCardDebt() {
               </section>
 
               {/* Reviews */}
-              <section className="mt-12 border-t pt-8">
-                <h2 className="text-2xl font-bold text-gray-900 mb-6">Client Success Stories</h2>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  {reviewSchema.review.map((rev, index) => (
-                    <div key={index} className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                      <div className="flex text-[#D2A02A] mb-3">
-                        {"★".repeat(parseInt(rev.reviewRating.ratingValue))}
-                      </div>
-                      <p className="text-gray-700 text-sm mb-4 italic">"{rev.reviewBody}"</p>
-                      <p className="text-gray-900 font-bold text-sm">- {rev.author.name}</p>
-                    </div>
-                  ))}
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="best-company-to-settle-credit-card-debt" />
 
             </article>
 

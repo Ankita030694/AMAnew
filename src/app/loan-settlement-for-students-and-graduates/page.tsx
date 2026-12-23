@@ -30,7 +30,7 @@ export const metadata = {
         url: "https://www.amalegalsolutions.com/newAssets/it_loan_settlement.png",
         width: 1200,
         height: 630,
-        alt: "Loan Settlement for Students and Graduates Guide",
+        alt: "AI-generated illustration of a legal team reviewing loan papers",
         type: "image/png",
       },
     ],
@@ -267,33 +267,7 @@ export default function StudentAndGraduateLoanSettlement() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Aditya Vardhan"
-        },
-        "reviewBody": "After graduating from an engineering college in Delhi, I struggled to secure a job during the IT downturn. My education loan went into default, and banks started harassing my father. AMA Legal Solutions helped us settle with a 65% haircut, bringing us massive relief."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Priyanka Nair"
-        },
-        "reviewBody": "Highly professional banking advocates. They stopped the abusive recovery calls to our relatives and helped us negotiate a structured installment settlement for my MBA loan."
-      }
-    ]
+    }
   };
 
   return (
@@ -395,13 +369,13 @@ export default function StudentAndGraduateLoanSettlement() {
                 <div className="my-8 overflow-hidden rounded-2xl border border-gray-200 bg-white p-2 shadow-sm">
                   <Image 
                     src="/newAssets/it_loan_settlement.png" 
-                    alt="Advocate Anuj Anand Malik offering loan settlement guidance for students and graduates" 
+                    alt="AI-generated illustration of a legal team reviewing loan papers" 
                     width={800} 
                     height={500} 
                     className="w-full h-auto object-cover rounded-xl"
                     priority
                   />
-                  <p className="text-xs text-center text-gray-500 mt-2 italic">Figure 1: Legal experts advising fresh graduates and parent co-borrowers on education debt compromise and banking negotiations.</p>
+                  <p className="text-xs text-center text-gray-500 mt-2 italic">Image created using AI. It is an illustration of a legal team reviewing loan papers, not a photograph of AMA Legal Solutions staff or clients.</p>
                 </div>
               </section>
 
@@ -666,23 +640,7 @@ export default function StudentAndGraduateLoanSettlement() {
             </div>
 
             {/* Verified Reviews Box */}
-            <div className="bg-white border border-gray-200 p-6 rounded-2xl shadow-sm space-y-4">
-              <h4 className="text-lg font-bold text-[#30261C]" style={{ fontFamily: "var(--font-polysans)" }}>Client Reviews</h4>
-              <div className="flex items-center gap-2">
-                <span className="text-[#D29E0D] text-xl font-bold">★ 4.9</span>
-                <span className="text-xs text-gray-500">(Based on 420+ verified graduate reviews)</span>
-              </div>
-              <div className="space-y-4 pt-2">
-                <div className="border-t border-gray-100 pt-3 space-y-1">
-                  <p className="text-xs text-gray-600 italic">"After graduating from an engineering college in Delhi, I struggled to secure a job during the IT downturn. My education loan went into default, and banks started harassing my father. AMA Legal Solutions helped us settle with a 65% haircut, bringing us massive relief."</p>
-                  <p className="text-[10px] text-gray-400 font-semibold text-right">- Aditya Vardhan</p>
-                </div>
-                <div className="border-t border-gray-100 pt-3 space-y-1">
-                  <p className="text-xs text-gray-600 italic">"Highly professional banking advocates. They stopped the abusive recovery calls to our relatives and helped us negotiate a structured installment settlement for my MBA loan."</p>
-                  <p className="text-[10px] text-gray-400 font-semibold text-right">- Priyanka Nair</p>
-                </div>
-              </div>
-            </div>
+            
 
             {/* Author Card (Person Schema Verified) */}
             <div className="bg-[#FFFDF6] border border-[#D29E0D]/20 p-6 rounded-2xl shadow-sm space-y-4 text-center">

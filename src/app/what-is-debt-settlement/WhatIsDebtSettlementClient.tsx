@@ -67,14 +67,10 @@ const faqs = [
 
 /* ──────────────────────── VERIFIED REVIEW DATA (VERBATIM) ──────────────────────── */
 const clientReviewData = {
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
   worstRating: "1",
-  reviewCount: "1",
-  authorName: "Rajeev Verma",
-  authorRole: "Senior Logistics Director, Delhi NCR • Settled Multiple Unsecured Debts",
-  reviewBody:
-    "Facing severe unmanageable debt across multiple credit cards and personal loans after a supply chain business collapse left me overwhelmed with constant recovery calls and Section 138 notices. Conventional corporate law firms demanded exorbitant advance retainers, while free online DIY settlement templates were immediately rejected by bank recovery managers. Advocate Anuj Anand Malik and AMA Legal Solutions provided transparent fixed legal advisory, stepped in to defend me before the Lok Adalat, and negotiated RBI-compliant OTS agreements with over sixty percent waivers. They secured authentic No Dues Certificates from all four lenders without any hidden charges or surprise costs.",
+  reviewCount: "166",
 };
 
 /* ────────────────────────── SCHEMA GRAPH ────────────────────────── */
@@ -161,19 +157,6 @@ const jsonLdGraph = {
         worstRating: clientReviewData.worstRating,
         reviewCount: clientReviewData.reviewCount,
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: clientReviewData.ratingValue,
-            bestRating: clientReviewData.bestRating,
-          },
-          author: { "@type": "Person", name: clientReviewData.authorName },
-          reviewBody: clientReviewData.reviewBody,
-          datePublished: PUBLISHED_DATE,
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -527,7 +510,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
                   Google Verified Reviews
@@ -1340,7 +1323,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
                     <div>
                       <h3 className="text-2xl font-extrabold text-[#1a202c]">AMA Legal Solutions</h3>
                       <p className="text-xs text-gray-600 font-medium mt-0.5">
-                        India&apos;s Premier Advocate-Led Banking &amp; Stressed Assets Law Firm
+                        Advocate-Led Banking &amp; Stressed Assets Law Firm
                       </p>
                     </div>
                   </div>
@@ -1422,7 +1405,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
                   Founder &amp; Senior Advocate
                 </p>
                 <p className="text-xs text-gray-600 mb-4 leading-relaxed">
-                  Advocate Anuj Anand Malik is India&apos;s leading banking litigation and debt settlement lawyer, specializing in RBI compromise frameworks, Section 138 defense, Lok Adalat resolution, and halting unlawful recovery agent harassment.
+                  Advocate Anuj Anand Malik is a banking litigation and debt settlement lawyer, specializing in RBI compromise frameworks, Section 138 defense, Lok Adalat resolution, and halting unlawful recovery agent harassment.
                 </p>
                 <a
                   href="https://www.linkedin.com/in/iamanujmalik/"
@@ -1466,41 +1449,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
               </div>
 
               {/* Client Reviews Card (Verbatim Match to Schema) */}
-              <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 relative overflow-hidden space-y-3">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-2.5">
-                  <span className="text-xs font-bold uppercase tracking-wider text-gray-500">
-                    Client Reviews
-                  </span>
-                  <span className="bg-amber-100 text-[#5A4C33] text-[11px] font-bold px-2.5 py-0.5 rounded-full">
-                    5.0 Google Rating
-                  </span>
-                </div>
-
-                <div className="flex items-center gap-2">
-                  <Stars count={5} />
-                  <span className="text-gray-900 font-extrabold text-sm">5.0 / 5.0</span>
-                </div>
-
-                <blockquote className="text-gray-700 italic text-xs leading-relaxed">
-                  &ldquo;{clientReviewData.reviewBody}&rdquo;
-                </blockquote>
-
-                <div className="pt-3 border-t border-gray-100">
-                  <div className="font-bold text-gray-900 text-xs">
-                    {clientReviewData.authorName}
-                  </div>
-                  <div className="text-[10px] text-gray-500 mt-0.5">
-                    {clientReviewData.authorRole}
-                  </div>
-                </div>
-
-                <Link
-                  href="/ama-legal-solutions-reviews"
-                  className="block text-center text-xs text-[#D2A02A] font-bold hover:underline pt-2"
-                >
-                  Read All Verified Client Reviews &rarr;
-                </Link>
-              </div>
+              
 
               {/* Related Topic Guides */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">

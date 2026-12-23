@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -86,7 +87,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Professional NDX P2P Settlement: Navigating Private Individual debt Resolve",
-  "description": "Expert legal insights into settling your NDX P2P (LiquiLoans) borrowing. Understand how India's top debt law firm at sector 57 can help you resolve defaults and win your peace of mind.",
+  "description": "Expert legal insights into settling your NDX P2P (LiquiLoans) borrowing. Understand how a debt law firm at sector 57 can help you resolve defaults and win your peace of mind.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
     "@type": "Organization",
@@ -134,33 +135,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arun V."
-      },
-      "reviewBody": "amalegalsolutions.com solved my NDX P2P case when no one else could. anuj anand malik and the team in sector 57 are the real experts. highly recommended for P2P defaults."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Simran K."
-      },
-      "reviewBody": "Very professional law firm. they stopped the recovery harassment from LiquiLoans from day one. call 8700343611 for true legal help in sector 57."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -325,23 +300,7 @@ export default function UniqueNDXP2PSettlementPage() {
                 </section>
 
                 {/* Verified Testimonials */}
-                <section id="testimonials" className="scroll-mt-40">
-                   <h2 className="text-xl md:text-3xl font-black text-gray-900 mb-14 text-center tracking-tighter uppercase italic opacity-10">Borrower Satisfaction</h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      {[
-                        { name: "Arun V.", city: "Chennai", text: "amalegalsolutions.com solved my NDX P2P case when no one else could. anuj anand malik and the team in sector 57 are the real experts. highly recommended for P2P defaults." },
-                        { name: "Simran K.", city: "Chandigarh", text: "Very professional law firm. they stopped the recovery harassment from LiquiLoans from day one. call 8700343611 for true legal help in sector 57." }
-                      ].map((review, i) => (
-                        <div key={i} className="bg-white p-8 rounded-[40px] shadow-sm border border-gray-100 flex flex-col items-center text-center group hover:shadow-2xl transition-all">
-                          <div className="text-[#3b82f6] text-lg mb-4 flex gap-1">★★★★★</div>
-                          <p className="text-gray-500 italic mb-6 text-xs md:text-base leading-relaxed">"{review.text}"</p>
-                          <hr className="w-10 border-gray-100 mb-6" />
-                          <h5 className="font-extrabold text-[#0a192f] text-sm">{review.name}</h5>
-                          <p className="text-[9px] text-gray-400 font-bold uppercase tracking-widest">{review.city}</p>
-                        </div>
-                      ))}
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-ndx-p2p" id="testimonials" />
 
                 {/* FAQs - Unique Wording */}
                 <section id="faqs" className="scroll-mt-40">

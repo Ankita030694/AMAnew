@@ -7,6 +7,7 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaCreditCard, FaHandHoldingUsd, FaShieldAlt, FaPhoneAlt, FaBalanceScale, FaExclamationTriangle, FaUserTie, FaRegCheckCircle, FaBook, FaLandmark, FaMoneyBillWave, FaGavel, FaPlane, FaGlobeAmericas, FaBriefcase } from "react-icons/fa";
 import { MdCreditScore, MdMoneyOff, MdWarning } from "react-icons/md";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -113,21 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Malhotra"
-      },
-      "reviewBody": "I had a massive outstanding on my Amex Platinum Charge Card. The legal team at AMA Legal Solutions handled the arbitration and settled the debt for 40% of the value. Truly professional."
-    }
-  ]
+  }
 };
 
 export default function AmericanExpressSettlementPage() {
@@ -363,14 +350,7 @@ export default function AmericanExpressSettlementPage() {
                     <strong>Your Defense:</strong> Under RBI guidelines, you have the right to be treated with respect. Harassment is illegal. Once you hire <strong>AMA Legal Solutions</strong>, we take over all communication. You can simply direct them to speak to your lawyer.
                   </p>
                 </div>
-                <div className="md:w-1/2 bg-gray-50 p-6 rounded-xl border border-gray-200">
-                  <FaShieldAlt className="text-5xl text-[#006FCF] mb-4" />
-                  <h3 className="font-bold text-lg mb-4">We Stop the Calls</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">
-                    "I was receiving 20 calls a day from Amex agents. It was affecting my business. AMA Legal Solutions sent a notice of representation, and the calls stopped immediately. We then negotiated a settlement peacefully."
-                  </p>
-                  <p className="text-right text-xs font-bold mt-4">- A Satisfied Client</p>
-                </div>
+                
               </div>
             </section>
 
@@ -527,41 +507,7 @@ export default function AmericanExpressSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Client Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#006FCF]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#006FCF] text-xl mr-2">★★★★★</div>
-                  </div>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I had a massive outstanding on my Amex Platinum Charge Card due to a business failure. The legal team at AMA Legal Solutions handled the arbitration and settled the debt for 40% of the value. Truly professional."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">S</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Siddharth Malhotra</h4>
-                      <p className="text-xs text-gray-500">Entrepreneur, Mumbai</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#006FCF]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#006FCF] text-xl mr-2">★★★★★</div>
-                  </div>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "Amex agents were visiting my office. It was embarrassing. AMA Legal Solutions intervened, stopped the visits, and helped me close the card with a one-time payment. I can finally focus on my work."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">R</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Rajesh Gupta</h4>
-                      <p className="text-xs text-gray-500">Consultant, Delhi</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-american-express" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

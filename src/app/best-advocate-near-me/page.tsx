@@ -2,45 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
-
-// Review data for rendering and Schema
-const reviews = [
-  {
-    author: "Rajesh Khanna",
-    dateValue: "2024-01-15",
-    reviewBody: "Exceptional legal advice on a complex property dispute in Delhi. The team at AMA Legal Solutions was thorough, professional, and helped me resolve the matter through strategic mediation, saving me years of litigation.",
-    ratingValue: 5,
-    location: "New Delhi"
-  },
-  {
-    author: "Priya Sharma",
-    dateValue: "2024-01-22",
-    reviewBody: "I was struggling with bank harassment for a loan I couldn't pay due to medical emergencies. Their advocates negotiated a fair OTS for me. They are truly the best advocates for loan settlement.",
-    ratingValue: 5,
-    location: "Mumbai"
-  },
-  {
-    author: "Anil Deshmukh",
-    dateValue: "2024-02-01",
-    reviewBody: "Highly skilled criminal defense lawyers. They helped our family during a very difficult time with an anticipatory bail application. Their knowledge of the CrPC is impressive.",
-    ratingValue: 5,
-    location: "Pune"
-  },
-  {
-    author: "Meera Iyer",
-    dateValue: "2024-02-10",
-    reviewBody: "Secured our trademark registration in record time. The IPR team is very knowledgeable and kept us updated at every step of the process. Excellent corporate legal services.",
-    ratingValue: 5,
-    location: "Bengaluru"
-  },
-  {
-    author: "Sanjeev Gupta",
-    dateValue: "2024-02-15",
-    reviewBody: "The best experience with civil litigation. They handled my partition suit with great sensitivity and technical precision. I highly recommend their legal services for family matters.",
-    ratingValue: 5,
-    location: "Chandigarh"
-  }
-];
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -200,22 +162,7 @@ const reviewSchema = {
     "reviewCount": "166",
     "bestRating": "5",
     "worstRating": "1"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "author": {
-      "@type": "Person",
-      "name": rev.author
-    },
-    "datePublished": rev.dateValue,
-    "reviewBody": rev.reviewBody,
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": rev.ratingValue,
-      "bestRating": "5",
-      "worstRating": "1"
-    }
-  }))
+  }
 };
 
 export const metadata = {
@@ -355,35 +302,7 @@ export default function BestAdvocatePage() {
                 </section>
 
                 {/* Client Reviews Section - NEW Visual Review Snippets */}
-                <section id="client-reviews" className="scroll-mt-32 py-4">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8 text-center underline decoration-[#D2A02A] decoration-3 underline-offset-4">Success Stories & Client Reviews</h2>
-                  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {reviews.map((rev, idx) => (
-                      <div key={idx} className="bg-gray-50 p-5 rounded-xl border border-gray-100 shadow-sm flex flex-col justify-between hover:border-[#D2A02A] transition-all">
-                        <div>
-                          <div className="flex text-[#D2A02A] mb-3 text-sm">
-                            {[...Array(rev.ratingValue)].map((_, i) => (
-                              <span key={i}>★</span>
-                            ))}
-                          </div>
-                          <p className="text-xs md:text-sm text-gray-700 italic mb-4 leading-relaxed">
-                            "{rev.reviewBody}"
-                          </p>
-                        </div>
-                        <div className="border-t pt-3 flex justify-between items-center text-[10px] md:text-xs">
-                          <span className="font-bold text-gray-900">{rev.author}</span>
-                          <span className="text-gray-500">{rev.location}</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-8 text-center">
-                    <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-gray-200 shadow-sm text-xs font-medium">
-                      <span className="flex text-[#D2A02A]">★★★★★</span>
-                      <span className="text-gray-900">4.6/5 based on 166 Google reviews</span>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="best-advocate-near-me" id="client-reviews" />
 
                 {/* Our Legal Expertise */}
                 <section id="our-expertise" className="scroll-mt-32">

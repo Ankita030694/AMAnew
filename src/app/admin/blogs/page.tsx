@@ -1346,7 +1346,7 @@ const BlogsDashboard = () => {
                         AI Writeup Auto-Generator (ChatGPT)
                       </h3>
                       <p className="text-slate-500 text-[11px] mt-0.5 leading-relaxed normal-case">
-                        Paste the raw writeup or primary keyword below. ChatGPT will automatically draft the title, subtitle, slug, detailed rich blog post, 10+ FAQ schemas, and 5+ client reviews.
+                        Paste the raw writeup or primary keyword below. ChatGPT will automatically draft the title, subtitle, slug, detailed rich blog post and 10+ FAQ schemas. It does not write reviews: posts show reviews from the Google profile.
                       </p>
                     </div>
                   </div>

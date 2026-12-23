@@ -5,10 +5,8 @@ import Image from "next/image";
 /* ─── logo pools split across two rows ─── */
 const ROW_1_LOGOS = [
   "/newAssets/clientLogos/16.png",
-  "/newAssets/clientLogos/3.png",
   "/newAssets/clientLogos/10.png",
   "/newAssets/clientLogos/1.png",
-  "/newAssets/clientLogos/7.png",
   "/newAssets/clientLogos/14.png",
   "/newAssets/clientLogos/9.png",
   "/newAssets/clientLogos/4.png",
@@ -31,11 +29,9 @@ const INVERTED_LOGOS = [
 
 const LOGO_NAMES: Record<string, string> = {
   "/newAssets/clientLogos/16.png": "Globaton",
-  "/newAssets/clientLogos/3.png": "HDFC Bank",
   "/newAssets/clientLogos/11.png": "Billcut",
   "/newAssets/clientLogos/10.png": "9Consultants",
   "/newAssets/clientLogos/1.png": "BCB",
-  "/newAssets/clientLogos/7.png": "Hero Fincorp",
   "/newAssets/clientLogos/14.png": "SettleLoans",
   "/newAssets/clientLogos/9.png": "Born Hi",
   "/newAssets/clientLogos/4.png": "IPR Karo",

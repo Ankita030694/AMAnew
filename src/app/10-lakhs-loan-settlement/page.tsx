@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -128,58 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Verma"
-      },
-      "reviewBody": "AMA Legal Solutions helped me settle my 10 lakh personal loan from HDFC. They stopped the recovery calls within 2 days and got a 55% waiver. The process was stress-free and professional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meenal Gupta"
-      },
-      "reviewBody": "Professional and transparent. They handled my credit card debt of 12 lakhs very effectively. Highly recommended for anyone in financial trouble. They saved me from a major financial crisis."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Sharma"
-      },
-      "reviewBody": "I was drowning in multiple personal loans totaling around 10 lakhs. AMA Legal Solutions consolidated my cases and negotiated a settlement that I could actually afford. Highly grateful."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Singh"
-      },
-      "reviewBody": "The recovery agents were calling my office and neighbors. AMA's legal notice stopped them immediately. They eventually settled my 8.5 lakh loan for just 3.2 lakhs. A life saver!"
-    }
-
-  ]
+  }
 };
 
 export const metadata = {
@@ -203,36 +153,6 @@ export const metadata = {
 };
 
 export default function TenLakhsLoanSettlement() {
-  const reviews = [
-    {
-      name: "Sandeep Verma",
-      location: "New Delhi",
-      rating: 5,
-      text: "AMA Legal Solutions helped me settle my 10 lakh personal loan from HDFC. They stopped the recovery calls within 2 days and got a 55% waiver. The process was stress-free and professional.",
-      date: "January 2025"
-    },
-    {
-      name: "Meenal Gupta",
-      location: "Mumbai",
-      rating: 5,
-      text: "Professional and transparent. They handled my credit card debt of 12 lakhs very effectively. Highly recommended for anyone in financial trouble. They saved me from a major financial crisis.",
-      date: "February 2025"
-    },
-    {
-      name: "Rahul Sharma",
-      location: "Bengaluru",
-      rating: 5,
-      text: "I was drowning in multiple personal loans totaling around 10 lakhs. AMA Legal Solutions consolidated my cases and negotiated a settlement that I could actually afford. Highly grateful.",
-      date: "February 2025"
-    },
-    {
-        name: "Anjali Singh",
-        location: "Pune",
-        rating: 5,
-        text: "The recovery agents were calling my office and neighbors. AMA's legal notice stopped them immediately. They eventually settled my 8.5 lakh loan for just 3.2 lakhs. A life saver!",
-        date: "December 2024"
-    }
-  ];
 
   const tocSections = [
     { id: "intro", title: "Introduction" },
@@ -688,37 +608,7 @@ export default function TenLakhsLoanSettlement() {
                 </section>
 
                 {/* Success Stories / Review Snippets */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8">Verified Review Snippets & Success Stories</h2>
-                  <p className="text-lg text-gray-600 mb-10">
-                    Real stories from real clients who successfully settled their 10 lakhs+ loans with our expert legal help.
-                  </p>
-                  
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    {reviews.map((review, idx) => (
-                      <div key={idx} className="bg-gray-50 p-8 rounded-[2rem] border border-gray-100 shadow-sm hover:shadow-md transition-shadow relative">
-                        <div className="absolute top-8 right-8 text-[#D2A02A] opacity-20">
-                          <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 7.55228 14.017 7V5C14.017 4.44772 14.4647 4 15.017 4H21.017C21.5693 4 22.017 4.44772 22.017 5V15C22.017 16.6569 20.6739 18 19.017 18H17.017L17.017 21H14.017ZM2.01697 21L2.01697 18C2.01697 16.8954 2.9124 16 4.01697 16H7.01697C7.56925 16 8.01697 15.5523 8.01697 15V9C8.01697 8.44772 7.56925 8 7.01697 8H3.01697C2.46468 8 2.01697 7.55228 2.01697 7V5C2.01697 4.44772 2.46468 4 3.01697 4H9.01697C9.56925 4 10.0169 4.44772 10.0169 5V15C10.0169 16.6569 8.67383 18 7.01697 18H5.01697L5.01697 21H2.01697Z"></path>
-                          </svg>
-                        </div>
-                        <div className="flex gap-1 mb-4">
-                          {[...Array(review.rating)].map((_, i) => (
-                            <span key={i} className="text-[#D2A02A]">★</span>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic mb-6 leading-relaxed relative z-10">"{review.text}"</p>
-                        <div className="flex justify-between items-center">
-                          <div>
-                            <h4 className="font-bold text-gray-900">{review.name}</h4>
-                            <p className="text-sm text-gray-500">{review.location}</p>
-                          </div>
-                          <span className="text-xs font-bold text-gray-400 uppercase tracking-widest">{review.date}</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="10-lakhs-loan-settlement" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -760,7 +650,7 @@ export default function TenLakhsLoanSettlement() {
                             </a>
                         </div>
                         <p className="mt-12 text-sm opacity-60 font-medium italic">
-                            *AMA Legal Solutions: India's Trusted Debt Settlement Partners. Over 10,000+ Cases Resolved.*
+                            *AMA Legal Solutions: India's Trusted Debt Settlement Partners. Rated 4.6 on Google.*
                         </p>
                     </div>
                 </section>
@@ -807,18 +697,7 @@ export default function TenLakhsLoanSettlement() {
                 </div>
 
                 {/* Review Snippet Visualization */}
-                <div className="bg-[#fff9e6] p-6 rounded-2xl border border-[#ffe080]">
-                    <div className="flex items-center gap-2 mb-3">
-                        <div className="flex text-[#D2A02A]">
-                            {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
-                        </div>
-                        <span className="font-black text-gray-900 text-sm">4.6/5</span>
-                    </div>
-                    <p className="text-xs text-gray-700 italic leading-relaxed">
-                        "AMA Legal Solutions resolved my 10 lakh HDFC loan in 4 months. Saved me from total bankruptcy."
-                    </p>
-                    <p className="text-[10px] text-gray-500 mt-2 font-bold uppercase tracking-widest">: Sandeep Verma, Delhi</p>
-                </div>
+                
             </div>
           </div>
         </div>

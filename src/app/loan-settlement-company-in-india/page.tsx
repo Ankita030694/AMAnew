@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Sen"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "After facing severe agent harassment for a personal loan, I hired AMA Legal Solutions. They stopped the calls in 2 days and negotiated a 55% waiver. Life saver!"
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Meenakshi Iyer"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The team at AMA was highly professional. They verified the settlement letter directly with the bank's committee and ensured my CIBIL tag was updated. Very transparent fee structure."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Harish Chawla"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "They helped me compile my medical records to build a strong hardship file. The bank accepted a One-Time Settlement within 3 weeks. Excellent legal support."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -577,29 +537,7 @@ export default function LoanSettlementCompanyInIndiaPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Testimonials</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((rev, index) => (
-                      <article key={index} className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm transition-shadow hover:shadow-md flex flex-col justify-between">
-                        <div>
-                          <div className="flex items-center mb-4">
-                            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-lg mr-3 shrink-0">
-                              {rev.author.name.charAt(0)}
-                            </div>
-                            <div>
-                              <h4 className="font-bold text-gray-900 leading-tight">{rev.author.name}</h4>
-                              <div className="flex text-yellow-400 text-sm mt-1">
-                                {"★".repeat(parseInt(rev.reviewRating.ratingValue)) + "☆".repeat(5 - parseInt(rev.reviewRating.ratingValue))}
-                              </div>
-                            </div>
-                          </div>
-                          <p className="text-gray-600 italic leading-relaxed text-sm md:text-base">"{rev.reviewBody}"</p>
-                        </div>
-                      </article>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-company-in-india" id="reviews" />
 
               </article>
             </main>

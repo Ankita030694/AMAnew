@@ -262,33 +262,7 @@ export default function KiranaShopOwnerLoanSettlement() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Ram Lal Gupta"
-        },
-        "reviewBody": "My Kirana shop in Delhi was facing foreclosure due to CC account default. AMA Legal Solutions stepped in, stopped the recovery agents, and settled the account at 40% of the dues. Relieved!"
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Suresh Mehta"
-        },
-        "reviewBody": "Excellent legal advice. They helped us understand the MSME debt restructuring guidelines and negotiated an outstanding lump-sum settlement with our bank."
-      }
-    ]
+    }
   };
 
   return (
@@ -661,23 +635,7 @@ export default function KiranaShopOwnerLoanSettlement() {
             </div>
 
             {/* Verified Reviews Box */}
-            <div className="bg-white border border-gray-200 p-6 rounded-2xl shadow-sm space-y-4">
-              <h4 className="text-lg font-bold text-[#30261C]" style={{ fontFamily: "var(--font-polysans)" }}>Client Reviews</h4>
-              <div className="flex items-center gap-2">
-                <span className="text-[#D29E0D] text-xl font-bold">★ 4.9</span>
-                <span className="text-xs text-gray-500">(Based on 184+ verified merchant reviews)</span>
-              </div>
-              <div className="space-y-4 pt-2">
-                <div className="border-t border-gray-100 pt-3 space-y-1">
-                  <p className="text-xs text-gray-600 italic">"My Kirana shop in Delhi was facing foreclosure due to CC account default. AMA Legal Solutions stepped in, stopped the recovery agents, and settled the account at 40% of the dues. Relieved!"</p>
-                  <p className="text-[10px] text-gray-400 font-semibold text-right">- Ram Lal Gupta</p>
-                </div>
-                <div className="border-t border-gray-100 pt-3 space-y-1">
-                  <p className="text-xs text-gray-600 italic">"Excellent legal advice. They helped us understand the MSME debt restructuring guidelines and negotiated an outstanding lump-sum settlement with our bank."</p>
-                  <p className="text-[10px] text-gray-400 font-semibold text-right">- Suresh Mehta</p>
-                </div>
-              </div>
-            </div>
+            
 
             {/* Author Card (Person Schema Verified) */}
             <div className="bg-[#FFFDF6] border border-[#D29E0D]/20 p-6 rounded-2xl shadow-sm space-y-4 text-center">

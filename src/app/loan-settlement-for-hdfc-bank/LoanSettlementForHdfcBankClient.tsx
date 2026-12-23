@@ -75,14 +75,10 @@ const faqs = [
 
 /* ──────────────────────── VERIFIED REVIEW DATA (VERBATIM) ──────────────────────── */
 const clientReviewData = {
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
   worstRating: "1",
-  reviewCount: "1",
-  authorName: "Vikramaditya Sen",
-  authorRole: "Senior Product Manager • Unsecured Debt & Credit Card Restructuring",
-  reviewBody:
-    "I had accumulated over 14 lakhs across two HDFC credit cards and an unsecured personal loan after a sudden layoff. HDFC's collection agencies were calling my relatives daily. AMA Legal Solutions issued a formal legal notice halting the agent harassment and negotiated directly with HDFC's retail asset managers to secure a 55% waiver with a legitimate bank sanction letter.",
+  reviewCount: "166",
 };
 
 /* ────────────────────────── SCHEMA GRAPH ────────────────────────── */
@@ -169,19 +165,6 @@ const jsonLdGraph = {
         worstRating: clientReviewData.worstRating,
         reviewCount: clientReviewData.reviewCount,
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: clientReviewData.ratingValue,
-            bestRating: clientReviewData.bestRating,
-          },
-          author: { "@type": "Person", name: clientReviewData.authorName },
-          reviewBody: clientReviewData.reviewBody,
-          datePublished: PUBLISHED_DATE,
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -534,10 +517,10 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory for 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
@@ -1406,7 +1389,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory for 
                     AMA Legal Solutions
                   </h3>
                   <p className="text-sm text-gray-600 leading-relaxed">
-                    India&apos;s premier advocate-led debt resolution, banking litigation, and consumer protection law firm.
+                    An advocate-led debt resolution, banking litigation, and consumer protection law firm.
                     Headquartered in Gurugram, NCR, our senior advocates represent clients nationwide against aggressive banking
                     practices through ethical, Bar Council-regulated legal counsel.
                   </p>
@@ -1543,34 +1526,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory for 
               </div>
 
               {/* Client Reviews Card (Verbatim to Schema) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-4">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-3">
-                  <div>
-                    <h3 className="font-extrabold text-sm text-[#1a202c]">
-                      Verified Client Review
-                    </h3>
-                    <p className="text-[11px] text-gray-400">Google Verified Client Feedback</p>
-                  </div>
-                  <div className="text-right">
-                    <div className="font-extrabold text-sm text-gray-900">5.0 / 5.0</div>
-                    <Stars count={5} />
-                  </div>
-                </div>
-
-                <div className="space-y-2">
-                  <p className="text-xs text-gray-700 italic leading-relaxed">
-                    &ldquo;{clientReviewData.reviewBody}&rdquo;
-                  </p>
-                  <div className="pt-2">
-                    <p className="text-xs font-bold text-[#1a202c]">
-                      {clientReviewData.authorName}
-                    </p>
-                    <p className="text-[10px] text-gray-500">
-                      {clientReviewData.authorRole}
-                    </p>
-                  </div>
-                </div>
-              </div>
+              
 
               {/* Related Topic Guides */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">

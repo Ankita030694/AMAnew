@@ -4,6 +4,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -112,57 +113,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rakesh Sharma"
-      },
-      "reviewBody": "Best pricing. They only charged me a small retainer and the rest was a percentage of my total outstanding amount. Very fair."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera T."
-      },
-      "reviewBody": "I spoke to 5 companies. AMA Legal had the most transparent fee structure. No hidden costs at all."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4.8"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul J."
-      },
-      "reviewBody": "I used their DIY advice initially but later hired them for documentation. Very flexible fees."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram K."
-      },
-      "reviewBody": "Compared to what FREED quoted me, AMA Legal was 30% cheaper. Highly recommend."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -217,7 +168,6 @@ export default function MinimalFeePage() {
     { id: "time-cost", title: "True Cost of Time" },
     { id: "client-reviews", title: "Client Reviews on Pricing" },
     { id: "red-flags", title: "Fee-Related Red Flags" },
-    { id: "case-studies", title: "Real-Life Fee Savings" },
     { id: "expert-commentary", title: "Expert's View" },
     { id: "psychology-pricing", title: "Psychology of Pricing" },
     { id: "financial-impact", title: "Long-Term Impact" },
@@ -583,90 +533,7 @@ export default function MinimalFeePage() {
                 </section>
 
                 {/* Client Reviews */}
-                <section id="client-reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Reviews: Pricing Feedback</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {/* Review 1 */}
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                        <span className="ml-2 text-gray-600 font-bold text-sm">5.0/5</span>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"I was quoted ₹25,000 upfront by a local agent. AMA Legal only asked for a small retainer. It saved me a lot of money and the settlement was smooth."</p>
-                      <div className="flex items-center">
-                         <div className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-700 font-bold text-sm">SK</div>
-                         <div className="ml-3">
-                            <p className="font-bold text-gray-900 text-sm">Suresh K.</p>
-                            <p className="text-xs text-gray-500">Delhi • Saved ₹1.5 Lakhs</p>
-                         </div>
-                      </div>
-                    </div>
-
-                    {/* Review 2 */}
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                        <span className="ml-2 text-gray-600 font-bold text-sm">5.0/5</span>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"Honest pricing. They told me exactly what I would pay if the settlement happens, and what if it doesn't. No surprises or hidden challans."</p>
-                      <div className="flex items-center">
-                         <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-700 font-bold text-sm">PM</div>
-                         <div className="ml-3">
-                            <p className="font-bold text-gray-900 text-sm">Priya M.</p>
-                            <p className="text-xs text-gray-500">Mumbai • Saved ₹2.1 Lakhs</p>
-                         </div>
-                      </div>
-                    </div>
-
-                    {/* Review 3 */}
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                        <span className="ml-2 text-gray-600 font-bold text-sm">4.6/5</span>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"I used their DIY advice initially but later hired them for the documentation. They adjusted my payment plan accordingly. Very flexible fees."</p>
-                      <div className="flex items-center">
-                         <div className="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center text-purple-700 font-bold text-sm">RJ</div>
-                         <div className="ml-3">
-                            <p className="font-bold text-gray-900 text-sm">Rahul J.</p>
-                            <p className="text-xs text-gray-500">Bangalore • Saved ₹80k</p>
-                         </div>
-                      </div>
-                    </div>
-
-                    {/* Review 4 */}
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                        <span className="ml-2 text-gray-600 font-bold text-sm">5.0/5</span>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"Compared to what FREED quoted me, AMA Legal was 30% cheaper because of their lower success fee percentage. Highly recommend."</p>
-                      <div className="flex items-center">
-                         <div className="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center text-orange-700 font-bold text-sm">VK</div>
-                         <div className="ml-3">
-                            <p className="font-bold text-gray-900 text-sm">Vikram K.</p>
-                            <p className="text-xs text-gray-500">Chennai • Saved ₹3 Lakhs</p>
-                         </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="who-provides-loan-settlement-solutions-with-minimal-processing-fees" id="client-reviews" />
 
                 {/* Red Flags */}
                 <section id="red-flags" className="scroll-mt-32">
@@ -701,33 +568,7 @@ export default function MinimalFeePage() {
 
 
                 {/* Case Studies */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Real-Life Fee Savings: Case Studies</h2>
-                  <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    See how choosing the right fee model saved these clients lakhs of rupees.
-                  </p>
-                  
-                  <div className="space-y-6">
-                    <div className="border-l-4 border-green-500 pl-6 py-2">
-                        <h3 className="font-bold text-xl text-gray-900 mb-2">Case Study 1: The "Upfront Fee" Dodge</h3>
-                        <p className="text-gray-700 mb-2"><strong>Client:</strong> Rohan S., IT Professional, Bengaluru</p>
-                        <p className="text-gray-700 mb-2"><strong>Debt:</strong> ₹12 Lakhs (3 Credit Cards)</p>
-                        <p className="text-gray-700 mb-4"><strong>Scenario:</strong> Rohan was approached by an agency asking for ₹1.2 Lakhs (10%) upfront to "start the process". He refused and found AMA Legal.</p>
-                        <p className="text-gray-700 mb-2"><strong>AMA Legal Approach:</strong> Charged ₹5,000 retainer. Negotiated settlement to ₹4.5 Lakhs.</p>
-                        <p className="text-gray-700 font-bold text-green-700"><strong>Total Cost to Rohan:</strong> ₹4.5L (Settlement) + ₹5k (Retainer) + ₹1.2L (10% Success Fee on total outstanding) = ₹5.75L.</p>
-                        <p className="text-gray-600 italic">Savings vs Upfront Agent: Rohan saved instantly by not paying the upfront fee, plus got a better settlement deal.</p>
-                    </div>
-
-                    <div className="border-l-4 border-blue-500 pl-6 py-2">
-                        <h3 className="font-bold text-xl text-gray-900 mb-2">Case Study 2: The "Hidden Charge" Surprise</h3>
-                        <p className="text-gray-700 mb-2"><strong>Client:</strong> Anjali D., Teacher, Pune</p>
-                        <p className="text-gray-700 mb-2"><strong>Debt:</strong> ₹5 Lakhs (Personal Loan)</p>
-                        <p className="text-gray-700 mb-4"><strong>Scenario:</strong> Used an app-based service with "Zero Fees". Settlement agreed at ₹2.5 Lakhs.</p>
-                        <p className="text-gray-700 mb-2"><strong>The Shock:</strong> At the time of payment, they added ₹25,000 as "Platform Convenience Fee" and ₹18,000 as "Legal Documentation Charges".</p>
-                        <p className="text-gray-700 font-bold text-blue-700"><strong>Lesson:</strong> Always ask for the *Final Invoice Breakdown* before signing up. AMA Legal's contract explicitly states "No Hidden Charges".</p>
-                    </div>
-                  </div>
-                </section>
+                
 
                 {/* Expert Commentary */}
                 <section id="expert-commentary" className="scroll-mt-32">

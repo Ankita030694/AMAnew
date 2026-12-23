@@ -116,60 +116,6 @@ const page = () => {
       "ratingValue": "4.6",
       "reviewCount": "166",
     },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Kumaravel P.",
-        },
-        "reviewBody":
-          "We run a Chit Fund in Villianur. The registration process was complex, but AMA Legal Solutions handled the Registrar of Chits efficiently. Their ongoing compliance support is excellent.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Jean-Pierre M.",
-        },
-        "reviewBody":
-          "As an NRI based in France, I had issues with my property loan and FEMA regulations. Their team guided me through the legalities and resolved the bank dispute.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Lakshmi Narayanan",
-        },
-        "reviewBody":
-          "Getting a subsidy from PIPDIC required perfect documentation. They prepared our project report and legal due diligence, helping us secure the capital investment subsidy.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Ramesh Gupta",
-        },
-        "reviewBody":
-          "Our hotel faced a SARFAESI notice from a bank. AMA Legal Solutions represented us in DRT Chennai and got a stay, giving us time to settle the loan.",
-      },
-    ],
   };
 
   return (

@@ -3,6 +3,7 @@ import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaSyncAlt, FaClipboardCheck, FaExclamationCircle, FaUserShield, FaHistory, FaCheckCircle, FaStar, FaQuoteLeft, FaQuestionCircle } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Comprehensive FAQ data for Trademark Status
 const faqs = [
@@ -126,15 +127,7 @@ const reviewSchema = {
   "name": "Trademark Status Recovery Service",
   "description": "Expert legal assistance to recover 'Objected', 'Abandoned', or 'Refused' trademarks in the Indian Registry.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Sethi" },
-      "reviewBody": "My trademark was 'Objected' and my previous lawyer missed the deadline. AMA Legal Solutions helped me restore and successfully advertise it within 3 months."
-    }
-  ]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
 };
 
 export const metadata = {
@@ -546,26 +539,7 @@ export default function TrademarkStatusPage() {
                 </section>
 
                 {/* Review Section */}
-                <section id="reviews" className="scroll-mt-32 border-t border-gray-100 pt-16">
-                  <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-10 leading-tight">Trademark Success Stories: Status Recovery & Rescue</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-white p-10 rounded-[3rem] border border-gray-100 shadow-sm relative group hover:shadow-2xl transition-all duration-500 overflow-hidden">
-                        <div className="absolute top-0 right-0 p-4 opacity-5 bg-[#bf9848] rounded-bl-[3rem]"><FaQuoteLeft className="text-6xl text-[#bf9848]" /></div>
-                        <div className="relative z-10 text-gray-700 italic mb-8 leading-[1.8] text-lg">
-                          "{review.reviewBody}"
-                        </div>
-                        <div className="flex items-center gap-6">
-                           <div className="w-14 h-14 bg-[#0d1b2a] rounded-full flex items-center justify-center text-[#bf9848] text-xl shadow-inner"><FaUserShield /></div>
-                           <div>
-                              <p className="font-black text-gray-900 text-xl">{review.author.name}</p>
-                              <div className="flex text-[#bf9848] text-sm gap-1 mt-1"><FaStar /><FaStar /><FaStar /><FaStar /><FaStar /></div>
-                           </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-trademark-status" id="reviews" />
 
                 {/* FAQ Section */}
                 <section id="faqs" className="scroll-mt-32 border-t border-gray-100 pt-16">
@@ -631,9 +605,9 @@ export default function TrademarkStatusPage() {
 
                <div className="bg-[#fffcf5] p-8 rounded-3xl border border-[#bf9848]/10 text-center">
                   <FaStar className="text-[#bf9848] text-4xl mx-auto mb-4" />
-                  <h4 className="font-bold text-gray-900 mb-2">98.4% Success</h4>
+                  <h4 className="font-bold text-gray-900 mb-2">Objections and Restorations</h4>
                   <p className="text-xs text-gray-500 leading-relaxed">
-                     In Objection replies and Restoration petitions filed in 2025-26.
+                     We draft objection replies and file restoration petitions. The Registry decides each one on its merits.
                   </p>
                </div>
             </div>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaHandHoldingUsd, FaReceipt, FaExclamationCircle } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -161,33 +162,7 @@ export default function CashLoanRepaymentGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Legal Compliance Advisory for Borrowers",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Excellent guidance on cash limits. Saved me from a huge penalty!"
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Verma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The information about Section 269T was very clear and helpful for my business loan."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-        "reviewBody": "Very detailed article. Now I know why my bank was insisting on a cheque."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Meera Iyer" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Professional advice that every borrower in India should read."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -510,25 +485,7 @@ export default function CashLoanRepaymentGuide() {
               </div>
             </section>
 
-            <section id="case-studies" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Real World Case Studies</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I paid my last five installments of thirty thousand each in cash because my bank account was frozen. I didn't know about Section 269T. AMA Legal Solutions helped me present my case to the tax authorities as a genuine hardship, and we were able to get the penalty waived."
-                  </p>
-                  <p className="font-bold text-sm">Vikram R., Bengaluru</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "An agent took fifty thousand cash from me and gave a fake receipt. The bank sued me for default. AMA Legal Solutions used the evidence I had recorded to prove the agent's identity and forced the bank to adjust the amount and stop the legal proceedings."
-                  </p>
-                  <p className="font-bold text-sm">Sunita M., Lucknow</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="can-loan-repayment-be-done-in-cash" id="case-studies" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

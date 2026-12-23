@@ -3,6 +3,7 @@ import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaSearch, FaMicroscope, FaExclamationTriangle, FaCheckDouble, FaGlobe, FaShieldAlt, FaStar, FaQuoteLeft } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Comprehensive FAQ data for Trademark Search
 const faqs = [
@@ -126,15 +127,7 @@ const reviewSchema = {
   "name": "Professional Trademark Search Report",
   "description": "Comprehensive attorney-led search report covering all 45 classes, phonetic similarity, and Vienna classification.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Arjun Khanna" },
-      "reviewBody": "Their search report saved us from a potential lawsuit. We were about to launch with a name that had a phonetic conflict we didn't see on our own."
-    }
-  ]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
 };
 
 export const metadata = {
@@ -500,31 +493,7 @@ export default function TrademarkSearchPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="reviews" className="scroll-mt-32 border-t border-gray-100 pt-16">
-                  <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-8 leading-tight">Client Success: Why We Rank #1</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-8 rounded-[2rem] border border-gray-100 relative group hover:bg-white hover:shadow-2xl transition-all duration-500">
-                        <FaQuoteLeft className="text-5xl text-[#bf9848] opacity-10 absolute top-8 left-8" />
-                        <div className="relative z-10">
-                          <div className="flex text-[#bf9848] mb-4">
-                            {[...Array(5)].map((_, i) => <FaStar key={i} />)}
-                          </div>
-                          <p className="text-gray-700 italic mb-6 leading-relaxed">"{review.reviewBody}"</p>
-                          <div className="flex items-center gap-4">
-                            <div className="w-12 h-12 bg-[#0d1b2a] rounded-full flex items-center justify-center text-white font-bold group-hover:scale-110 transition-transform">
-                              {review.author.name.charAt(0)}
-                            </div>
-                            <div>
-                               <p className="font-black text-gray-900">{review.author.name}</p>
-                               <p className="text-xs text-gray-400 uppercase tracking-widest">Verified Client</p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-trademark-search" id="reviews" />
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-32 border-t border-gray-100 pt-16">

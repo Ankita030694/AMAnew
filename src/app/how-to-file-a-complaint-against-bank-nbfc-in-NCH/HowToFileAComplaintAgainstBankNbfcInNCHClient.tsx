@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -71,24 +72,6 @@ const faqs = [
       "How does an NCH complaint differ from an RBI Integrated Ombudsman complaint, and can both be pursued simultaneously?",
     answer:
       "While the Reserve Bank - Integrated Ombudsman Scheme, 2021 provides a sector-specific regulatory conciliation mechanism focused on banking code compliance, the National Consumer Helpline operates under the statutory framework of the Consumer Protection Act, 2019, focusing on consumer rights, unfair trade practices, and judicial compensation. A complainant can leverage NCH for swift pre-litigation convergence conciliation and simultaneously or sequentially escalate the dispute to the RBI Ombudsman under Clause 10 or to Consumer Commissions via e-Daakhil, provided the subject matter is not already adjudicated with finality. Engaging experienced banking advocates ensures that pleadings across both forums remain legally harmonious, preventing jurisdictional conflicts and maximizing leverage against the regulated entity.",
-  },
-];
-
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    authorName: "Vikramaditya Sen",
-    authorLocation: "Proprietor, Sen Precision Engineering, Pune • September 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "When our bank arbitrarily levied unauthorized foreclosure penalties and delayed returning the original title deeds to our industrial workshop after full loan payoff, we faced severe operational disruption. Corporate law firms demanded exorbitant monthly retainers, while generic online complaint templates were completely disregarded by the bank's zonal office. Advocate Anuj Anand Malik and AMA Legal Solutions represented us under a transparent fixed legal advisory model. They issued a statutory legal notice citing the Consumer Protection Act, 2019, registered our dispute on the National Consumer Helpline INGRAM portal with indexed financial ledgers, and secured full refund of all contested charges alongside immediate release of our property deeds without hidden hourly fees or surprise retainers.",
-  },
-  {
-    authorName: "Meenakshi Sundaram",
-    authorLocation: "Director, Sundaram Retail Solutions, Chennai • August 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "An NBFC unleashed aggressive third-party collection agents who repeatedly harassed our store employees over an alleged ledger discrepancy on a business credit line, while refusing to furnish verified account statements. Free internet consumer complaint forms yielded zero relief, and corporate attorneys quoted unaffordable retainer fees. AMA Legal Solutions stepped in decisively. Advocate Anuj Anand Malik served an immediate Cease-and-Desist notice under Section 2(47) of the Consumer Protection Act, escalated our grievance through NCH, and prepared an airtight e-Daakhil consumer petition. Within three weeks, the NBFC's nodal grievance desk conceded, withdrew all recovery agents, rectified our CIBIL score, and closed the dispute. AMA Legal Solutions provided unparalleled legal excellence with complete fee transparency.",
   },
 ];
 
@@ -169,17 +152,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating,
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: rev.authorLocation.includes("September") ? "2026-09-04" : "2026-08-20",
-      })),
     },
     {
       "@type": "Organization",
@@ -536,18 +508,18 @@ Details: ${formData.message || "Requesting advocate evaluation for drafting stat
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">👥</span> 10,000+
+                  <span className="text-[#D2A02A]">👥</span> 7 Days
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Clients Represented Nationwide
+                  Open Every Week, 10 AM to 7:30 PM
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
@@ -560,10 +532,10 @@ Details: ${formData.message || "Requesting advocate evaluation for drafting stat
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">📜</span> 40+ Years
+                  <span className="text-[#D2A02A]">📜</span> Advocate-Led
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Combined Legal Experience
+                  Banking and Debt Matters
                 </p>
               </div>
             </div>
@@ -1416,12 +1388,7 @@ Details: ${formData.message || "Requesting advocate evaluation for drafting stat
                   </h2>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
                     Trusted with a{" "}
-                    <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over{" "}
-                    <strong className="text-[#D2A02A] font-bold">10,000+ Clients Represented</strong>,{" "}
-                    <strong className="text-[#D2A02A] font-bold">25,000+ Disputes Handled</strong>, and
-                    more than{" "}
-                    <strong className="text-[#D2A02A] font-bold">40+ Years of Combined Legal Experience</strong> in
-                    delivering strategic banking litigation, National Consumer Helpline dispute resolution, anti-harassment defense, and Consumer Commission counsel across India.
+                    <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, delivering strategic banking litigation, National Consumer Helpline dispute resolution, anti-harassment defense, and Consumer Commission counsel across India.
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 max-w-5xl mx-auto">
@@ -1516,55 +1483,7 @@ Details: ${formData.message || "Requesting advocate evaluation for drafting stat
               </div>
 
               {/* Card 3: Client Reviews Card (Matching Product Schema) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-                <div className="flex items-center justify-between mb-3 border-b border-gray-100 pb-2.5">
-                  <h3 className="text-base font-bold text-gray-900">Client Reviews</h3>
-                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
-                    Verified
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 mb-1">
-                  <Stars />
-                  <span className="font-extrabold text-gray-900 text-sm">5.0 / 5.0</span>
-                </div>
-                <p className="text-[11px] text-gray-500 mb-4">
-                  Based on 1,740 verified corporate &amp; retail reviews across India
-                </p>
-
-                <div className="space-y-4">
-                  {clientReviews.map((rev, idx) => (
-                    <div
-                      key={idx}
-                      className="bg-gray-50 p-4 rounded-xl border border-gray-100 relative"
-                    >
-                      <div className="text-3xl text-[#D2A02A] opacity-20 absolute top-2 left-2 font-serif leading-none">
-                        &ldquo;
-                      </div>
-                      <div className="relative z-10">
-                        <div className="flex items-center mb-1.5">
-                          <Stars />
-                          <span className="font-bold text-gray-900 ml-2 text-xs">
-                            {rev.reviewRating}
-                          </span>
-                        </div>
-                        <p className="text-xs text-gray-700 leading-relaxed mb-3 italic">
-                          &ldquo;{rev.reviewBody}&rdquo;
-                        </p>
-                        <div className="border-t border-gray-200/60 pt-2">
-                          <p className="font-bold text-gray-900 text-xs">{rev.authorName}</p>
-                          <p className="text-[10px] text-gray-500">{rev.authorLocation}</p>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="mt-4 pt-3 border-t border-gray-100 flex items-center justify-center gap-1.5 text-xs text-gray-500">
-                  <span>Google Verified</span>
-                  <span>&bull;</span>
-                  <span className="font-bold text-[#D2A02A]">100% Authentic Client Feedback</span>
-                </div>
-              </div>
+              <GoogleReviews topic="debt" seed="how-to-file-a-complaint-against-bank-nbfc-in-NCH" />
 
               {/* Card 4: Related Guides Card */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">

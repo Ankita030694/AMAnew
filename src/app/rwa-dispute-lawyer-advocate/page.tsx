@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Our RWA president was behaving like a dictator, arbitrarily increasing fees. AMA Legal Solutions helped us draft a strong legal notice that immediately put a stop to the harassment. Outstanding support."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Nisha Agarwal"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I faced severe issues when the society committee tried to block my tenant from moving in. A single legal intervention from their expert advocate resolved the matter within two days."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ramesh Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very professional service. They explained the Societies Registration Act to us clearly and guided our group of residents on how to legally remove the corrupt committee members."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -204,7 +164,6 @@ export default function RWADisputeLawyerPage() {
     { id: "drafting-notice", title: "Drafting a Legal Notice" },
     { id: "filing-complaint", title: "Filing a Complaint" },
     { id: "costs-and-timelines", title: "Costs and Timelines" },
-    { id: "case-studies", title: "Real-World Case Studies" },
   ];
 
   const breadcrumbItems = [
@@ -473,43 +432,7 @@ export default function RWADisputeLawyerPage() {
                 </p>
               </section>
 
-              <section id="case-studies" className="scroll-mt-32">
-                <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Real-World Case Studies of Defeating RWA Harassment</h2>
-                <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                  Theoretical legal knowledge must be translated into practical application. Examining real world cases demonstrates how the law is effectively utilized to protect residents. These case studies highlight the common tactics employed by rogue committees and the specific legal remedies that successfully dismantled their arbitrary actions. They serve as a blueprint for residents facing similar challenges.
-                </p>
-                
-                {/* Case Study Visual */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
-                  <div className="bg-white border border-slate-200 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                    <div className="flex items-center gap-3 mb-4">
-                      <span className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-100 text-blue-700 font-bold">1</span>
-                      <h4 className="font-bold text-lg text-gray-900">The Illegal Maintenance Hike</h4>
-                    </div>
-                    <p className="text-sm text-gray-600 mb-3"><strong>The Conflict:</strong> An association in Gurgaon arbitrarily raised maintenance fees by forty percent without convening a General Body Meeting, threatening to cut power for non compliance.</p>
-                    <p className="text-sm text-gray-600"><strong>The Resolution:</strong> Our legal team served a statutory notice and simultaneously filed a petition with the Registrar. A stay order was secured, nullifying the hike and strictly prohibiting any disconnection of essential services.</p>
-                  </div>
-                  
-                  <div className="bg-white border border-slate-200 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                    <div className="flex items-center gap-3 mb-4">
-                      <span className="flex h-8 w-8 items-center justify-center rounded-full bg-green-100 text-green-700 font-bold">2</span>
-                      <h4 className="font-bold text-lg text-gray-900">Tenant Discrimination Defeated</h4>
-                    </div>
-                    <p className="text-sm text-gray-600 mb-3"><strong>The Conflict:</strong> A managing committee passed a resolution barring bachelors and tenants from using the society club and swimming pool, citing arbitrary moral grounds.</p>
-                    <p className="text-sm text-gray-600"><strong>The Resolution:</strong> A civil suit was filed citing a violation of the right to equality and peaceful enjoyment of property. The court struck down the resolution, declaring it ultra vires and discriminatory, restoring full access to the tenants.</p>
-                  </div>
-                </div>
-
-                <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                  These cases illustrate the power of strategic legal action. In the first instance, the committee attempted to bypass the democratic process mandated by the bye laws. The swift intervention involving the Registrar halted their illegal taxation. It established the principle that financial decisions must adhere to statutory procedures. The threat of service disconnection, a common intimidation tactic, was neutralized by the overarching legal protection of essential services.
-                </p>
-                <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                  In the second case, the committee attempted to enforce discriminatory social policing. The civil court intervention affirmed that bye laws cannot contravene fundamental rights. Associations cannot create arbitrary classes of residents to deny access to facilities that are maintained through collective funds. This case serves as a vital precedent for tenants facing unwarranted restrictions from conservative or overzealous committees.
-                </p>
-                <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                  The overarching lesson from these real world applications is that residents are not powerless. The legal system, while sometimes perceived as slow, is robust and designed to protect individual rights against organized overreach. Engaging a specialized advocate ensures that your grievances are articulated within the correct legal framework, drastically increasing the probability of a favorable and swift resolution. Do not capitulate to harassment; assert your legal rights and demand accountability.
-                </p>
-              </section>
+              
 
               {/* FAQs Section */}
               <section className="mt-12 pt-8 border-t border-slate-200">
@@ -525,22 +448,7 @@ export default function RWADisputeLawyerPage() {
               </section>
 
               {/* Reviews Section */}
-              <section className="mt-12 pt-8 border-t border-slate-200">
-                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Success Stories</h2>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  {reviewSchema.review.map((review, index) => (
-                    <div key={index} className="bg-white rounded-xl p-6 border border-slate-200 shadow-sm">
-                      <div className="flex items-center gap-1 text-[#D2A02A] mb-3">
-                        {[...Array(parseInt(review.reviewRating.ratingValue))].map((_, i) => (
-                          <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        ))}
-                      </div>
-                      <p className="text-gray-700 italic mb-4 text-sm">"{review.reviewBody}"</p>
-                      <p className="font-bold text-gray-900 text-sm">{review.author.name}</p>
-                    </div>
-                  ))}
-                </div>
-              </section>
+              <GoogleReviews topic="legal" seed="rwa-dispute-lawyer-advocate" />
 
             </article>
 

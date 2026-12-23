@@ -232,7 +232,7 @@ export async function POST(request: Request) {
             return NextResponse.json({ error: 'Primary Keyword is required' }, { status: 400 });
         }
 
-        let coreInstructions = "You are a senior legal SEO, AEO strategist and counsel for AMA Legal Solutions (India). Write in an authoritative, highly informative, and practical tone suitable for India's leading law firm.";
+        let coreInstructions = "You are a senior legal SEO, AEO strategist and counsel for AMA Legal Solutions (India). Write in an authoritative, highly informative, and practical tone suitable for our law firm.";
         let targetWordCount = 3500; // Fallback only if no profile exists and no word count is found in instructions
 
         try {
@@ -469,7 +469,7 @@ POSITIVE TOPIC SCOPE & DOMAIN INTEGRITY
    - Confine 100% of your legal analysis, statutory citations, and procedural commentary strictly to the domain and search intent of: "${primaryKeyword}".
    - Every paragraph, statutory reference, and practical tip must directly inform someone searching specifically for "${primaryKeyword}".
 2. ROLE OF AMA LEGAL SOLUTIONS:
-   - Represent AMA Legal Solutions as India's premier advocate-led law firm with specialized advocates handling "${primaryKeyword}".
+   - Represent AMA Legal Solutions as an advocate-led law firm with specialized advocates handling "${primaryKeyword}".
    - Highlight that AMA Legal Solutions provides registered advocate counsel, customized legal drafting, and pan-India court representation under the Advocates Act, 1961.
    - If evaluating service options or providers, highlight the critical advantage of registered advocate counsel (advocate-client privilege under Section 126 Evidence Act, full court appearance standing) over unregulated commercial intermediaries.
 

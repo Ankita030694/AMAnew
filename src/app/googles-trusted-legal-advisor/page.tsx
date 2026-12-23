@@ -3,6 +3,7 @@ import Image from "next/image";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Schema Data
 const breadcrumbSchema = {
@@ -10,14 +11,14 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.amalegalsolutions.com" },
-    { "@type": "ListItem", "position": 2, "name": "Google's Trusted Legal Advisor", "item": "https://www.amalegalsolutions.com/googles-trusted-legal-advisor" }
+    { "@type": "ListItem", "position": 2, "name": "Legal Advisor Rated 4.6 on Google", "item": "https://www.amalegalsolutions.com/googles-trusted-legal-advisor" }
   ]
 };
 
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Google's Trusted Legal Advisor: AMA Legal Solutions - Expert Legal Services across India",
+  "headline": "AMA Legal Solutions: A Legal Advisor Rated 4.6 on Google",
   "description": "Comprehensive legal solutions by AMA Legal Solutions, your trusted partner for loan settlement, trademark registration, civil law, and NRI services in every city of India.",
   "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
   "author": { "@type": "Organization", "name": "AMA Legal Solutions" },
@@ -55,16 +56,12 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
   "description": "Expert legal consultancy services across India, specializing in loan settlement, IPR, and civil litigation.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-  "review": [
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Vikram Singh" }, "reviewBody": "AMA Legal Solutions truly is the most trusted legal advisor I have found online. Their app is a game changer for getting quick legal advice." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Ananya Sharma" }, "reviewBody": "Excellent professionalism and very deep knowledge of trademark laws. They helped me secure my brand name within months." }
-  ]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
 };
 
 export const metadata = {
-  title: "Google's Trusted Legal Advisor | AMA Legal Solutions India",
-  description: "AMA Legal Solutions: Google's trusted legal advisor for loan settlement, trademark, and civil law across all Indian states. Book your legal consultation today.",
+  title: "Legal Advisor Rated 4.6 on Google | AMA Legal Solutions",
+  description: "AMA Legal Solutions, rated 4.6 on Google by 166 reviewers: legal advice on loan settlement, trademark, and civil law across all Indian states. Book your legal consultation today.",
   keywords: ["googles-trusted-legal-advisor", "best law firm in india", "top legal advisor india", "loan settlement services", "trademark registration experts", "civil law firms in india", "nri legal help", "legal advice online india"],
   alternates: { canonical: 'https://www.amalegalsolutions.com/googles-trusted-legal-advisor' },
 };
@@ -92,7 +89,7 @@ export default function GooglesTrustedLegalAdvisorPage() {
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Google's Trusted Legal Advisor", href: "/googles-trusted-legal-advisor" },
+    { label: "Legal Advisor Rated 4.6 on Google", href: "/googles-trusted-legal-advisor" },
   ];
 
   return (
@@ -112,7 +109,7 @@ export default function GooglesTrustedLegalAdvisorPage() {
           ></div>
           <div className="relative z-20 container mx-auto px-4 py-12 md:py-32 text-center">
             <h1 className="text-2xl md:text-6xl font-bold mb-4 md:mb-6 leading-tight mt-10">
-              Google's <span className="text-[#D2A02A]">Trusted Legal Advisor</span> for India
+              A Legal Advisor <span className="text-[#D2A02A]">Rated 4.6 on Google</span>
             </h1>
             <p className="text-sm md:text-2xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
               Empowering individuals and businesses with world class legal solutions. AMA Legal Solutions is your premier partner for loan settlement, intellectual property, and civil litigation in every corner of India.
@@ -185,7 +182,7 @@ export default function GooglesTrustedLegalAdvisorPage() {
                 
                 {/* Introduction */}
                 <section id="intro" className="scroll-mt-36">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 border-l-4 border-[#D2A02A] pl-6">Google's Trusted Legal Advisor - Navigating Indian Law with Certainty</h2>
+                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 border-l-4 border-[#D2A02A] pl-6">A Legal Advisor Rated 4.6 on Google by Its Clients</h2>
                   <div className="prose max-w-none text-gray-700 space-y-8 text-base md:text-lg font-normal">
                     <p>
                         In an era where information is abundant but clarity is rare, finding a <strong>trusted legal advisor</strong> in India can be a daunting task. AMA Legal Solutions has emerged as a beacon of reliability and legal excellence, often cited as a premier choice for those searching for expert legal counsel on digital platforms. Our firm, founded with the vision of democratizing legal access while maintaining the highest standards of professional integrity, has successfully bridged the gap between complex legal statutes and the everyday needs of the Indian citizenry.
@@ -272,7 +269,7 @@ export default function GooglesTrustedLegalAdvisorPage() {
                   <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 border-l-4 border-[#D2A02A] pl-6">Loan Settlement Excellence: A Path to Financial Freedom</h2>
                   <div className="prose max-w-none text-gray-700 space-y-8 text-base md:text-lg">
                     <p>
-                        In the current economic climate, debt can quickly become unmanageable. AMA Legal Solutions has established itself as India's premier firm for <strong>loan settlement</strong>. We understand that debt is not just a financial issue but a legal one that affects your peace of mind and dignity. Our team of expert lawyers specializes in helping honest borrowers who have defaulted on their loans due to circumstances beyond their control.
+                        In the current economic climate, debt can quickly become unmanageable. AMA Legal Solutions has established itself as a firm for <strong>loan settlement</strong>. We understand that debt is not just a financial issue but a legal one that affects your peace of mind and dignity. Our team of expert lawyers specializes in helping honest borrowers who have defaulted on their loans due to circumstances beyond their control.
                     </p>
                     <p>
                         Our approach to loan settlement is unique. We don't just act as intermediaries; we act as your legal shield. We formally represent you to your creditors, ensuring that all communications are routed through our legal office. This immediately stops the incessant and often illegal harassment from recovery agents, allowing you to focus on rebuilding your life while we handle the negotiations.
@@ -559,40 +556,7 @@ export default function GooglesTrustedLegalAdvisorPage() {
                 </section>
 
                 {/* Client Reviews */}
-                <section id="reviews" className="scroll-mt-36">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-12 border-l-4 border-[#D2A02A] pl-6">Voices of Our Clients</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                    {[
-                      { name: "Vikram Singh", location: "New Delhi", text: "I was struggling with trademark registration for my new startup. AMA Legal Solutions handled the entire process and even countered an objection successfully. Truly Google's most trusted advisor.", rating: 5 },
-                      { name: "Priya Malhotra", location: "Chandigarh", text: "The loan settlement service provided by this firm saved my family from financial ruin. They stopped the harassment from agents and secured a fair OTS. Highly recommended.", rating: 5 },
-                      { name: "Sanjay Gupta", location: "Dubai (NRI)", text: "Drafting my Indian Will from abroad was a major concern. The NRI team at AMA made it seamless and explained every legal detail clearly. Five stars!", rating: 5 },
-                      { name: "Ananya Sharma", location: "Mumbai", text: "Professional, transparent, and very effective. Their mobile app makes tracking my case so easy. Best law firm experience I've had in India.", rating: 5 }
-                    ].map((review, i) => (
-                      <div key={i} className="bg-white p-10 rounded-[2rem] shadow-lg border border-gray-100 h-full flex flex-col hover:shadow-xl transition-all duration-300">
-                        <div className="flex items-center mb-6">
-                          <div className="flex text-[#D2A02A]">
-                            {[...Array(review.rating)].map((_, i) => <span key={i} className="text-2xl">★</span>)}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-8 flex-grow text-lg font-light">"{review.text}"</p>
-                        <div className="flex items-center mt-auto pt-6 border-t border-gray-50">
-                          <div className="w-14 h-14 bg-[#30261C] rounded-full flex items-center justify-center text-white font-bold mr-5 text-xl">
-                            {review.name.charAt(0)}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-gray-900 text-lg mb-1">{review.name}</h4>
-                            <p className="text-gray-500 font-semibold uppercase tracking-widest text-xs">{review.location}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-12 text-center p-10 bg-[#fffdf4] rounded-[2.5rem] border-2 border-dashed border-[#D2A02A] max-w-3xl mx-auto shadow-sm">
-                    <p className="text-gray-900 font-bold text-xl md:text-2xl leading-tight">
-                        Rated 4.6/5 based on 166 Google Reviews
-                    </p>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="googles-trusted-legal-advisor" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-36">
@@ -619,7 +583,7 @@ export default function GooglesTrustedLegalAdvisorPage() {
                   <div className="relative z-10">
                     <h2 className="text-2xl md:text-5xl font-bold mb-8 leading-tight">Take the First Step Today</h2>
                     <p className="text-lg md:text-2xl opacity-90 mb-12 max-w-3xl mx-auto font-light leading-relaxed">
-                        Don't let legal uncertainty hold you back. Partner with India's most trusted legal firm and experience the power of professional legal solutions.
+                        Don't let legal uncertainty hold you back. Partner with our legal firm and experience the power of professional legal solutions.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
                       <Link href="/contact">

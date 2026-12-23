@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -103,19 +104,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Sandeep Verma" },
-      "reviewBody": "AMA Legal Solutions helped me settle my car loan with a private bank. The bank was threatening to repossess my car despite my financial issues. AMA stepped in, stopped the harassment, and got me a 50 percent waiver. Highly recommended for any car loan issues."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Priya Sharma" },
-      "reviewBody": "I was overwhelmed with multiple loan defaults. The team at AMA handled my car loan settlement professionally. They even helped me with the paperwork for hypothecation removal after the settlement. Very transparent and effective service."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -636,35 +625,7 @@ export default function CarLoanSettlementPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8 text-center uppercase tracking-tighter">Real Stories of Vehicle Debt Resolution</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-                    <div className="bg-white p-6 md:p-8 rounded-xl border border-gray-100 shadow-sm relative italic">
-                        <p className="text-gray-700 text-sm md:text-base mb-6 leading-relaxed">
-                            "I had a car loan with a top private bank and lost my job during the recession. The bank's agents were calling me every hour and even visited my parents' home. AMA Legal Solutions interceded immediately. They stopped the harassment and negotiated a One Time Settlement at 45 percent of my outstanding. I finally have my car and my peace back."
-                        </p>
-                        <div className="flex items-center gap-4 not-italic">
-                            <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600">RV</div>
-                            <div>
-                                <p className="font-bold text-gray-900 text-sm">Rahul Vats</p>
-                                <p className="text-xs text-gray-500">Bangalore, Karnataka</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="bg-white p-6 md:p-8 rounded-xl border border-gray-100 shadow-sm relative italic">
-                        <p className="text-gray-700 text-sm md:text-base mb-6 leading-relaxed">
-                            "After my small business in Jaipur struggled, I couldn't pay my SUV's EMIs. The bank threatened to repossess it. AMA's team not only stopped the repossession but also pointed out the bank's failure to provide proper notices. This leveraged a 55 percent waiver for me. Their legal knowledge is truly remarkable."
-                        </p>
-                        <div className="flex items-center gap-4 not-italic">
-                            <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600">MS</div>
-                            <div>
-                                <p className="font-bold text-gray-900 text-sm">Manav Singh</p>
-                                <p className="text-xs text-gray-500">Jaipur, Rajasthan</p>
-                            </div>
-                        </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="car-loan-settlement" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 pb-12">

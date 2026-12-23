@@ -7,6 +7,7 @@ import FaqSection from "./FaqSection";
 import Image from "next/image";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
 import { nextNationalLokAdalat } from "@/data/nationalLokAdalat";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const pageTitle = `Loan Settlement in Lok Adalat: Next Date ${nextNationalLokAdalat.short}`;
 const pageDescription = `Settle a bank loan or credit card in Lok Adalat. Next National Lok Adalat: ${nextNationalLokAdalat.short}. Process, documents, notices, zero court fees and advocate support.`;
@@ -606,37 +607,7 @@ export default function LokAdalatLoanSettlementPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Real Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I had a personal loan of ₹8 Lakhs that ballooned to ₹14 Lakhs due to interest. I lost my job during the pandemic. AMA Legal Solutions represented me in the National Lok Adalat. They negotiated a settlement of ₹4.5 Lakhs. It was a huge relief."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Singh</p>
-                          <p className="text-sm text-gray-500">Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My credit card dues were causing me sleepless nights. The bank was threatening legal action. The team at AMA guided me to the Lok Adalat. The process was dignified, and I settled for 35% of the claimed amount."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anjali Mehta</p>
-                          <p className="text-sm text-gray-500">Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-lok-adalat" id="success-stories" />
 
                 {/* FAQs */}
                 <FaqSection />

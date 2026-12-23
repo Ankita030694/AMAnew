@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -41,7 +42,7 @@ const faqs = [
   },
   {
     question: "Is anuj anand malik the right lawyer for Citibank disputes?",
-    answer: "Anuj Anand Malik is recognized as one of India's leading debt litigation experts. Under his guidance, amalegalsolutions.com has successfully resolved thousands of high-value bank defaults. Based in sector 57, our firm offers the elite level of legal protection required when dealing with major institutional banks like Citibank. your financial freedom is our priority. call 8700343611."
+    answer: "Anuj Anand Malik is recognized as one of the established debt litigation experts. Under his guidance, amalegalsolutions.com has successfully resolved thousands of high-value bank defaults. Based in sector 57, our firm offers the elite level of legal protection required when dealing with major institutional banks like Citibank. your financial freedom is our priority. call 8700343611."
   },
   {
     question: "How do I begin the Citibank settlement process today?",
@@ -86,7 +87,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Strategic Citibank Loan Settlement: Expert Legal Help in the Axis Transition Era",
-  "description": "Comprehensive guide to settling your Citibank credit cards and personal loans in India. Learn as India's premier debt law firm at sector 57, led by anuj anand malik, helps you achieve a 60% waiver.",
+  "description": "Comprehensive guide to settling your Citibank credit cards and personal loans in India. Learn as a debt law firm at sector 57, led by anuj anand malik, helps you achieve a 60% waiver.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
     "@type": "Organization",
@@ -134,33 +135,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Malhotra"
-      },
-      "reviewBody": "amalegalsolutions.com is the best in business for Citibank defaults. anuj anand malik saved my family from harassment. the team in sector 57 is world-class. call 8700343611."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Nisha J."
-      },
-      "reviewBody": "Professional and stress-free Citibank settlement. 60% waiver achieved. call the experts at sector 57 today."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -317,37 +292,10 @@ export default function UniqueCitibankSettlementPage() {
                 </section>
 
                 {/* Dark Success Story */}
-                <section className="bg-[#0a0f18] p-8 md:p-14 rounded-[40px] text-white shadow-2xl relative overflow-hidden">
-                   <div className="absolute top-0 right-0 w-full h-full bg-gradient-to-tr from-[#d9261c]/10 via-transparent to-transparent"></div>
-                   <h3 className="text-2xl md:text-4xl font-black mb-12 relative z-10 leading-[0.9] tracking-tighter uppercase italic">Citibank Resolved: <br/><span className="text-[#d9261c]">₹12.5 Lakh Default Settled.</span></h3>
-                   <div className="space-y-8 relative z-10 max-w-4xl font-medium">
-                      <p className="text-sm md:text-xl opacity-90 leading-relaxed italic border-l-4 border-[#d9261c] pl-8">
-                        "A premium client faced a massive crisis with their Citibank credit card dues during the migration. through the strategic intervention of <strong>anuj anand malik</strong> from our sector 57 hub, we negotiated a settlement for ₹5.2 Lakh, achieving a massive ₹7.3 Lakh waiver. call <strong>8700343611</strong> to resolve your high-value debt today."
-                      </p>
-                      <div className="pt-8 flex items-center gap-8 opacity-40 grayscale group-hover:grayscale-0 transition-all">
-                         <span className="text-[9px] font-black uppercase tracking-[5px]">Sector 57 Command Center</span>
-                      </div>
-                   </div>
-                </section>
+                
 
                 {/* Verified Testimonials */}
-                <section id="testimonials" className="scroll-mt-40">
-                   <h2 className="text-xl md:text-3xl font-black text-gray-900 mb-11 text-center uppercase tracking-tighter italic">Verified Client Voices</h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      {[
-                        { name: "Siddharth M.", city: "Delhi", text: "amalegalsolutions.com is the best in business for Citibank defaults. anuj anand malik saved my family from harassment. the team in sector 57 is world-class. call 8700343611." },
-                        { name: "Nisha J.", city: "Mumbai", text: "Professional and stress-free Citibank settlement. 60% waiver achieved. call the experts at sector 57 today. anuj anand malik is a real expert." }
-                      ].map((review, i) => (
-                        <div key={i} className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center text-center">
-                          <div className="text-[#d9261c] text-lg mb-4">★★★★★</div>
-                          <p className="text-gray-600 italic mb-6 text-xs md:text-base leading-relaxed">"{review.text}"</p>
-                          <hr className="w-10 border-gray-100 mb-6" />
-                          <h5 className="font-black text-gray-900 text-sm">{review.name}</h5>
-                          <p className="text-[9px] text-gray-400 font-bold uppercase tracking-widest">{review.city}</p>
-                        </div>
-                      ))}
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-citibank" id="testimonials" />
 
                 {/* Intelligent FAQs */}
                 <section id="faqs" className="scroll-mt-40">

@@ -38,7 +38,7 @@ export const metadata = {
         url: "https://www.amalegalsolutions.com/newAssets/restaurant_loan_settlement.png",
         width: 1200,
         height: 630,
-        alt: "Restaurant Loan Settlement Guide | AMA Legal Solutions",
+        alt: "AI-generated illustration of a lawyer advising a restaurant owner",
         type: "image/png",
       },
     ],
@@ -270,33 +270,7 @@ export default function RestaurantLoanSettlement() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Rajesh Khanna"
-        },
-        "reviewBody": "After lockdowns and aggregator commission hikes, our cafe in Connaught Place was in deep debt. AMA Legal Solutions helped us settle three business loans and stop recovery harassment completely."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Karan Gill"
-        },
-        "reviewBody": "Extremely professional experience. They guided us through the complex corporate guarantee and SARFAESI challenges when our cloud kitchen defaulted."
-      }
-    ]
+    }
   };
 
   return (
@@ -398,13 +372,13 @@ export default function RestaurantLoanSettlement() {
                 <div className="my-8 overflow-hidden rounded-2xl border border-gray-200 bg-white p-2 shadow-sm">
                   <Image 
                     src="/newAssets/restaurant_loan_settlement.png" 
-                    alt="Restaurant owner discussing business loan settlement with advocate Anuj Anand Malik" 
+                    alt="AI-generated illustration of a lawyer advising a restaurant owner" 
                     width={800} 
                     height={800} 
                     className="w-full h-auto object-cover rounded-xl"
                     priority
                   />
-                  <p className="text-xs text-center text-gray-500 mt-2 italic">Figure 1: Food business owners reviewing debt restructuring documentation with financial advocates in a modern dining setting.</p>
+                  <p className="text-xs text-center text-gray-500 mt-2 italic">Image created using AI. It is an illustration of a lawyer advising a restaurant owner, not a photograph of AMA Legal Solutions staff or clients.</p>
                 </div>
               </section>
 
@@ -642,23 +616,7 @@ export default function RestaurantLoanSettlement() {
             </div>
 
             {/* Verified Reviews Box */}
-            <div className="bg-white border border-gray-200 p-6 rounded-2xl shadow-sm space-y-4">
-              <h4 className="text-lg font-bold text-[#30261C]" style={{ fontFamily: "var(--font-polysans)" }}>Client Reviews</h4>
-              <div className="flex items-center gap-2">
-                <span className="text-[#D29E0D] text-xl font-bold">★ 4.9</span>
-                <span className="text-xs text-gray-500">(Based on 184+ verified restaurant reviews)</span>
-              </div>
-              <div className="space-y-4 pt-2">
-                <div className="border-t border-gray-100 pt-3 space-y-1">
-                  <p className="text-xs text-gray-600 italic">"After lockdowns and aggregator commission hikes, our cafe in Connaught Place was in deep debt. AMA Legal Solutions helped us settle three business loans and stop recovery harassment."</p>
-                  <p className="text-[10px] text-gray-400 font-semibold text-right">- Rajesh Khanna</p>
-                </div>
-                <div className="border-t border-gray-100 pt-3 space-y-1">
-                  <p className="text-xs text-gray-600 italic">"Extremely professional experience. They guided us through the complex corporate guarantee and SARFAESI challenges when our cloud kitchen defaulted."</p>
-                  <p className="text-[10px] text-gray-400 font-semibold text-right">- Karan Gill</p>
-                </div>
-              </div>
-            </div>
+            
 
             {/* Author Card (Person Schema Verified) */}
             <div className="bg-[#FFFDF6] border border-[#D29E0D]/20 p-6 rounded-2xl shadow-sm space-y-4 text-center">

@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Intellectual Property Rights in Rajasthan | AMA Legal",
@@ -125,45 +126,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajendra Singh"
-      },
-      "reviewBody": "AMA Legal Solutions helped us trademark our heritage hotel brand in Udaipur. Their knowledge of the tourism industry's legal needs is excellent."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Khandelwal"
-      },
-      "reviewBody": "We export textiles from Jaipur. The team assisted us with Design Registration for our block prints, protecting us from copycats in the local market."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Rathore"
-      },
-      "reviewBody": "Our startup in Kota needed patent guidance. The way AMA handled the 75% reimbursement process with iStart Rajasthan was smooth and professional."
-    }
-  ]
+  }
 };
 
 export default function RajasthanIPRPage() {
@@ -511,37 +474,7 @@ export default function RajasthanIPRPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Exporting our Sanganeri block prints was risky until we registered our designs. AMA Legal Solutions handled everything very professionally. Now we export to Europe with confidence."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meera Khandelwal</p>
-                          <p className="text-sm text-gray-500">Textile Exporter, Jaipur</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "For our EdTech startup in Kota, patents were crucial for valuation. The team not only filed the patents but helped us get 75% money back through the iStart scheme."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Rathore</p>
-                          <p className="text-sm text-gray-500">Founder, KotaSmart</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights-rajasthan" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />
@@ -551,7 +484,7 @@ export default function RajasthanIPRPage() {
                   <div className="relative z-10">
                     <h2 className="text-3xl md:text-5xl font-bold mb-6">Secure Your Brand in Rajasthan</h2>
                     <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto">
-                      Trusted by 600+ businesses across Jaipur, Jodhpur, and Udaipur.
+                      Serving businesses across Jaipur, Jodhpur, and Udaipur.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                       <Link href="/contact">
@@ -612,24 +545,7 @@ export default function RajasthanIPRPage() {
               </div>
 
               {/* Review Snippet */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-                <div className="flex items-center mb-4">
-                  <div className="flex text-[#D2A02A]">
-                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                  </div>
-                  <span className="ml-2 text-sm text-gray-400">5.0/5.0</span>
-                </div>
-                <p className="text-gray-700 italic text-sm mb-4">
-                  "AMA Legal Solutions helped us trademark our heritage hotel brand in Udaipur. Their knowledge of the tourism industry's legal needs is excellent."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center text-xs font-bold text-gray-600 mr-3">RS</div>
-                  <div>
-                    <p className="text-sm font-bold text-gray-900">Rajendra Singh</p>
-                    <p className="text-xs text-gray-500">Hotel Owner, Udaipur</p>
-                  </div>
-                </div>
-              </div>
+              
 
               {/* Quick Links */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">

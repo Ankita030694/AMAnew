@@ -110,30 +110,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Rajesh Sharma"},
-      "datePublished": "2026-05-12",
-      "reviewBody": "Saved my business from fake agencies and helped me settle legally.",
-      "reviewRating": {"@type": "Rating", "bestRating": "5", "ratingValue": "5", "worstRating": "1"}
-    },
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Amit Kumar"},
-      "datePublished": "2026-04-20",
-      "reviewBody": "Professional lawyers who stopped the recovery harassment instantly.",
-      "reviewRating": {"@type": "Rating", "bestRating": "5", "ratingValue": "5", "worstRating": "1"}
-    },
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Sneha Gupta"},
-      "datePublished": "2026-06-05",
-      "reviewBody": "Transparent process with a formal legal agreement. Highly recommended.",
-      "reviewRating": {"@type": "Rating", "bestRating": "5", "ratingValue": "4.5", "worstRating": "1"}
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -174,7 +151,6 @@ export default function DebtResolutionCompanyPage() {
     { id: "red-flags-how-to-identify-fraudulent-debt-settlement-services", title: "Red Flags: How to Identify Fraudulent Debt Settlement Services" },
     { id: "the-step-by-step-legal-debt-resolution-process", title: "The Step-by-Step Legal Debt Resolution Process" },
     { id: "debt-resolution-agency-vs-independent-banking-lawyers", title: "Debt Resolution Agency vs. Independent Banking Lawyers" },
-    { id: "success-story-avoiding-a-financial-scam", title: "Success Story: Avoiding a Financial Scam" },
     { id: "faqs", title: "Frequently Asked Questions (FAQs)" }
   ];
 
@@ -329,31 +305,7 @@ export default function DebtResolutionCompanyPage() {
                   </p>
                 </section>
 
-                <section id="success-story-avoiding-a-financial-scam" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Success Story: Avoiding a Financial Scam</h2>
-                  <div className="bg-[#f9f5e8] p-8 rounded-xl border border-[#D2A02A] relative mb-8 shadow-sm">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-800 italic mb-4 relative z-10 leading-relaxed">
-                      "I almost lost fifty thousand rupees to a fake online agency that promised to erase my credit card debt entirely. Thankfully, I consulted AMA Legal Solutions before paying. Their lawyers explained the actual legal process, stopped the bank's daily harassment within forty eight hours, and eventually negotiated a genuine settlement that saved my business. Having a real lawyer made all the difference."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-[#1a202c] rounded-full flex items-center justify-center text-white font-bold mr-4 text-xl">R</div>
-                      <div>
-                        <p className="font-bold text-gray-900 text-lg">Rajesh Sharma</p>
-                        <p className="text-sm text-gray-600">Gurugram, Haryana</p>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="mb-4">
-                    Consider the case of Rajesh Sharma, a small business owner in Gurugram, who accumulated over twenty five lakhs in unsecured business loans and credit card debt following a severe market downturn. Overwhelmed by daily harassment from recovery agents, Rajesh initially approached an online debt resolution company that promised a guaranteed seventy percent waiver within thirty days, demanding an upfront fee of fifty thousand rupees without any formal agreement. Sensing a red flag, Rajesh decided to seek a second opinion and consulted the banking lawyers at AMA Legal Solutions.
-                  </p>
-                  <p className="mb-4">
-                    Our legal team immediately reviewed his case, explaining the legal impossibility of guaranteed waivers and identifying the online agency as a likely scam. We took over Rajesh's case, immediately issuing legal notices to the respective banks to halt the illegal recovery harassment. We then compiled a comprehensive financial hardship file, documenting his business losses with audited statements. Over the next four months, our lawyers negotiated directly with the banks' regional asset recovery heads, eventually securing legitimate, legally binding settlements across his accounts at an average waiver of forty five percent.
-                  </p>
-                  <p className="mb-4">
-                    By choosing qualified legal representation over a fraudulent agency, Rajesh not only saved fifty thousand rupees in fake upfront fees but also secured a genuine resolution to his financial crisis. He received official No Dues Certificates from all his lenders and is now successfully rebuilding his credit score. His story serves as a powerful reminder of the importance of due diligence and the value of professional legal counsel when navigating the complex and often treacherous landscape of debt resolution.
-                  </p>
-                </section>
+                
 
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">
                   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions (FAQs)</h2>

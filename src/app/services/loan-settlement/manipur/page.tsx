@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -137,33 +138,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ibemhal Devi"
-      },
-      "reviewBody": "My handloom business in Imphal was shut down due to the curfew. I couldn't pay my loan. AMA Legal Solutions helped me explain my situation to the bank and settled the loan for a very low amount. They are very helpful."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Tomba Singh"
-      },
-      "reviewBody": "I was very worried about my KCC loan because I couldn't go to my farm in the buffer zone. The lawyers at AMA helped me get relief under the government scheme. Thank you for saving my land."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -407,37 +382,7 @@ export default function ManipurLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Manipur</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I lost my shop in the riots and had no income. The bank kept calling. AMA Legal Solutions stepped in and stopped the harassment. They negotiated a settlement that I could afford. I am very grateful."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">I</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ibemhal Devi</p>
-                          <p className="text-sm text-gray-500">Small Business Owner, Imphal</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My farm is in a sensitive zone, and I couldn't farm this year. I was terrified of losing my land due to the KCC loan. AMA lawyers helped me explain this to the bank and got my loan restructured."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">T</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Tomba Singh</p>
-                          <p className="text-sm text-gray-500">Farmer, Thoubal</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-manipur" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

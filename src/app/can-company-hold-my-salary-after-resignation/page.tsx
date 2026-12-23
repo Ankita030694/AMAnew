@@ -102,15 +102,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram S." },
-      "reviewBody": "AMA Legal Solutions helped me recover my 2-month salary which my boss was holding for 'asset clearance' despite me returning everything. Their legal notice worked instantly."
-    }
-  ]
+  }
 };
 
 export const metadata = {

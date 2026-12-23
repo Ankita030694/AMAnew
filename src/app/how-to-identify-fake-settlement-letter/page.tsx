@@ -122,33 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Deshmukh"
-      },
-      "reviewBody": "I almost paid 2 Lakhs to a scammer for my ICICI loan. AMA Legal Solutions in Sector 57 verified the letter and told me it was fake. Saved my hard-earned money. Thank you Anuj Anand Malik!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sita Ramaswamy"
-      },
-      "reviewBody": "Excellent guidance on how to spot fake letters. The team at amalegalsolutions.com is very professional and empathetic. Calling 8700343611 saved me from a huge disaster."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -323,13 +297,7 @@ export default function FakeSettlementLetterGuidePage() {
                       <svg width="100" height="100" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H16.017C14.9124 8 14.017 7.10457 14.017 6V5C14.017 3.89543 14.9124 3 16.017 3H21.017C22.1216 3 23.017 3.89543 23.017 5V15C23.017 18.3137 20.3307 21 17.017 21H14.017ZM1 15V5C1 3.89543 1.89543 3 3 3H8C9.10457 3 10 3.89543 10 5V6C10 7.10457 9.10457 8 8 8H5C4.44772 8 4 8.44772 4 9V15C4 15.5523 4.44772 16 5 16H8C9.10457 16 10 16.8954 10 18V21H7C3.68629 21 1 18.3137 1 15Z" /></svg>
                    </div>
                    <div className="flex-shrink-0 bg-gradient-to-br from-[#D2A02A] to-[#b88a22] w-24 h-24 rounded-full flex items-center justify-center text-white font-bold text-4xl shadow-lg z-10">R</div>
-                   <div className="relative z-10">
-                      <div className="flex text-yellow-500 mb-4 gap-1 text-2xl">★★★★★</div>
-                      <p className="text-gray-900 text-xl font-semibold italic leading-relaxed">
-                        "I was about to pay 1.5 Lakhs for a fake SBI letter I got on WhatsApp. The team at <strong>AMA Legal Solutions</strong> in <strong>Sector 57</strong> checked it and found it was made on a free online editor. <strong>Anuj Anand Malik</strong> personally guided me. They are lifesavers!" 
-                      </p>
-                      <p className="mt-6 text-gray-500 font-bold text-lg uppercase tracking-widest">- Rahul Deshmukh, Pune</p>
-                   </div>
+                   
                 </div>
 
                 {/* Anatomy of Real Letter */}
@@ -617,7 +585,7 @@ export default function FakeSettlementLetterGuidePage() {
                         {[1,2,3,4,5].map(s => <span key={s} className="text-yellow-400 text-xl">★</span>)}
                      </div>
                      <p className="text-xs text-gray-400 font-black uppercase tracking-widest">
-                        Trusted by 10,000+ borrowers
+                        Rated 4.6 on Google
                      </p>
                   </div>
                </div>

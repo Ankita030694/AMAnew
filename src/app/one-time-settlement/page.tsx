@@ -122,48 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "AMA Legal Solutions guided me through the complex OTS process for my business loan. Their understanding of RBI provisioning rules helped me secure a 55 percent waiver on my principal amount. Truly exceptional service."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Kavita Rao"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was facing severe harassment from bank recovery agents over an unsecured personal loan. The legal team stepped in, stopped the harassment, and structured a legally binding settlement that saved my financial future."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amitabh Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Their strategic approach to negotiating after my account was classified as an NPA was eye opening. They ensured the No Dues Certificate was ironclad. Highly recommended for anyone facing overwhelming bank debt."
-    }
-  ]
+  }
 };
 
 export const metadata = {

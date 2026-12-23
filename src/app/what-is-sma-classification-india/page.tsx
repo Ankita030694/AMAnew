@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // JSON-LD Schemas
 const breadcrumbSchema = {
@@ -107,48 +108,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "My loan was classified as SMA-2, and the bank was threatening immediate legal action. AMA Legal Solutions stepped in and negotiated a brilliant settlement plan right before it turned into an NPA."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ramesh Iyer"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Clear guidance on my SMA status. I didn't even know what SMA-0 meant until their team explained the RBI guidelines to me and helped me restructure my debt effectively."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Professional and fast. They managed my communication with the bank during the critical SMA-1 phase and prevented my credit report from being completely ruined."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -375,13 +335,7 @@ export default function SMAClassificationPage() {
                   </p>
                   
                   {/* Visual Implementation: Case Study */}
-                  <div className="my-8 bg-green-50 border border-green-200 p-6 rounded-lg shadow-sm">
-                    <h4 className="text-lg font-bold text-green-900 mb-2">Case Study: Navigating SMA-2 Successfully</h4>
-                    <p className="text-sm text-gray-700 mb-2"><strong>Profile:</strong> A small business owner with a ₹15 Lakh unsecured business loan.</p>
-                    <p className="text-sm text-gray-700 mb-2"><strong>Situation:</strong> Cash flow issues resulted in missing two consecutive EMIs, pushing the account to SMA-2 (65 days overdue). The bank issued a pre-NPA warning letter threatening legal action.</p>
-                    <p className="text-sm text-gray-700 mb-2"><strong>Action Taken:</strong> Instead of ignoring the notices, the borrower engaged legal experts. A formal representation was made to the bank highlighting temporary distress. They proposed a restructuring plan extending the tenure to reduce the EMI burden, backed by projected revenue charts.</p>
-                    <p className="text-sm text-gray-700"><strong>Outcome:</strong> The bank accepted the restructuring just 5 days before the 90-day NPA threshold. The account was regularized, avoiding legal battles and saving the borrower's business credit profile.</p>
-                  </div>
+                  
 
                   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
                     In the SMA-2 phase, the bank's primary objective is risk mitigation and aggressive recovery. They view the account as highly probable to default entirely. You will receive final warning notices, often drafted by the bank's legal department, explicitly stating the consequences of failing to clear the dues by the 90th day.
@@ -512,26 +466,7 @@ export default function SMAClassificationPage() {
                   </div>
                 </section>
 
-                <section id="reviews" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div className="bg-[#1a202c] text-white p-6 rounded-xl shadow-md">
-                      <div className="flex text-[#D2A02A] mb-3">★★★★★</div>
-                      <p className="text-gray-300 text-sm mb-4">"My loan was classified as SMA-2, and the bank was threatening immediate legal action. AMA Legal Solutions stepped in and negotiated a brilliant settlement plan right before it turned into an NPA."</p>
-                      <p className="font-bold text-sm"> Suresh Gupta</p>
-                    </div>
-                    <div className="bg-[#1a202c] text-white p-6 rounded-xl shadow-md">
-                      <div className="flex text-[#D2A02A] mb-3">★★★★☆</div>
-                      <p className="text-gray-300 text-sm mb-4">"Clear guidance on my SMA status. I didn't even know what SMA-0 meant until their team explained the RBI guidelines to me and helped me restructure my debt effectively."</p>
-                      <p className="font-bold text-sm"> Ramesh Iyer</p>
-                    </div>
-                    <div className="bg-[#1a202c] text-white p-6 rounded-xl shadow-md">
-                      <div className="flex text-[#D2A02A] mb-3">★★★★★</div>
-                      <p className="text-gray-300 text-sm mb-4">"Professional and fast. They managed my communication with the bank during the critical SMA-1 phase and prevented my credit report from being completely ruined."</p>
-                      <p className="font-bold text-sm"> Neha Sharma</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="what-is-sma-classification-india" id="reviews" />
 
               </div>
             </div>

@@ -130,69 +130,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Manish Gupta"
-      },
-      "reviewBody": "I was confused about the moratorium rules during the lockdown. AMA Legal Solutions provided clear guidance that saved me from extra interest costs. Their team is very professional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Rao"
-      },
-      "reviewBody": "Excellent service. They helped me understand the difference between a holiday and a waiver. Very transparent and helpful team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karan Malhotra"
-      },
-      "reviewBody": "Highly recommended for debt advice. They analyzed my loan and advised me against the moratorium as I had the funds, which saved me lakhs in interest. Honesty at its best."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Deepak Verma"
-      },
-      "reviewBody": "The lawyers at AMA are very knowledgeable about RBI guidelines. They helped me fight a rejection from my bank and got my moratorium approved."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Deshmukh"
-      },
-      "reviewBody": "Empathy and expertise combined. They helped our family through a very tough financial phase with their debt restructuring advice."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -264,7 +202,7 @@ export default function LoanMoratoriumMeaningPage() {
               Understanding <span className="text-[#D2A02A]">Loan Moratorium</span>: Your Complete Guide
             </h1>
             <p className="text-sm md:text-2xl mb-6 md:mb-10 max-w-4xl mx-auto text-gray-200">
-              Navigate the complexities of payment deferment, RBI guidelines, and long-term financial impacts with expert legal insights from India's leading debt advisors.
+              Navigate the complexities of payment deferment, RBI guidelines, and long-term financial impacts with expert legal insights from our debt advisors.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -818,7 +756,7 @@ export default function LoanMoratoriumMeaningPage() {
                       </a>
                     </div>
                     <p className="mt-10 text-xs md:text-base opacity-60 italic">
-                      Trusted by 10,000+ Borrowers Across India • Legally Protected • Fully Confidential
+                      Rated 4.6 on Google • Legally Protected • Fully Confidential
                     </p>
                   </div>
                 </section>

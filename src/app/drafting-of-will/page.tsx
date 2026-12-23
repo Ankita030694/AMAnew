@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -120,45 +121,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anita Deshmukh"
-      },
-      "reviewBody": "Excellent service. The legal team helped me draft a complex will involving multiple properties in different states. Very professional and the price is amazing."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Khanna"
-      },
-      "reviewBody": "AMA Legal Solutions made the process of drafting my Will incredibly simple. The lawyers were patient and explained every legal term. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sundaram"
-      },
-      "reviewBody": "Professional and ensured my Will was compliant with local High Court rules in Chennai. Great service at an affordable price."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -528,64 +491,7 @@ export default function DraftingOfWillPage() {
 
 
                 {/* Verified Client Reviews Section */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-10 border-l-4 border-[#D2A02A] pl-6">Verified Client Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {[
-                      {
-                        name: "Rajesh Khanna",
-                        location: "Delhi",
-                        text: "AMA Legal Solutions made the process of drafting my Will incredibly simple. The lawyers were patient and explained every legal term. Highly recommended for anyone looking for peace of mind.",
-                        rating: 5
-                      },
-                      {
-                        name: "Priya Sundaram",
-                        location: "Chennai",
-                        text: "I was worried about the probate requirements in Chennai. The team at AMA handled everything professionally and ensured my Will was compliant with local High Court rules. Great service at an affordable price.",
-                        rating: 5
-                      },
-                      {
-                        name: "Amitabh Shah",
-                        location: "Mumbai",
-                        text: "The digital legacy part was something I hadn't thought about. They helped me secure my crypto assets and digital accounts in my Will. Very forward-thinking law firm.",
-                        rating: 5
-                      },
-                      {
-                        name: "Sarabjit Singh",
-                        location: "Chandigarh",
-                        text: "Excellent support for the registration process at the Sub-Registrar's office. They guided me through every step. The flat fee of ₹2999 is very transparent.",
-                        rating: 5
-                      }
-                    ].map((review, i) => (
-                      <div key={i} className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col h-full hover:shadow-md transition-shadow">
-                        <div className="flex items-center mb-4">
-                          <div className="flex text-[#D2A02A]">
-                            {[...Array(review.rating)].map((_, i) => (
-                              <span key={i} className="text-xl">★</span>
-                            ))}
-                          </div>
-                          <span className="ml-2 text-sm text-gray-500 font-medium">Verified Client</span>
-                        </div>
-                        <p className="text-gray-700 italic mb-6 flex-grow">"{review.text}"</p>
-                        <div className="flex items-center mt-auto">
-                          <div className="w-10 h-10 bg-[#30261C] rounded-full flex items-center justify-center text-white font-bold mr-3">
-                            {review.name.charAt(0)}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-gray-900 leading-none">{review.name}</h4>
-                            <p className="text-xs text-gray-500 mt-1">{review.location}, India</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-8 text-center">
-                    <p className="text-sm text-gray-500 flex items-center justify-center gap-2">
-                      <span className="flex text-[#D2A02A]">★★★★★</span>
-                      Average 4.6/5 based on 166 Google reviews
-                    </p>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="drafting-of-will" id="reviews" />
 
                 {/* FAQs */}
 

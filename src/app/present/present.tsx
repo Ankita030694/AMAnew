@@ -296,10 +296,10 @@ const PresentPage = () => {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative z-10">
             {[
-              { label: "Cases Won", value: "95%", icon: "" },
-              { label: "Client Satisfaction", value: "98%", icon: "" },
-              { label: "Legal Professionals", value: "120+", icon: "" },
-              { label: "Years Combined Experience", value: "850+", icon: "" }
+              { label: "Google Rating", value: "4.6", icon: "" },
+              { label: "Google Reviews", value: "166", icon: "" },
+              { label: "Days Open Each Week", value: "7", icon: "" },
+              { label: "Office in Gurugram", value: "1", icon: "" }
             ].map((stat, index) => (
               <motion.div 
                 key={stat.label}

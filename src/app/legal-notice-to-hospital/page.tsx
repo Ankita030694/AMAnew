@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -130,33 +131,7 @@ const reviewSchema = {
     "bestRating": "5",
     "worstRating": "1",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "name": "Justice after surgery",
-      "author": { "@type": "Person", "name": "Amit Verma" },
-      "reviewRating": { 
-        "@type": "Rating", 
-        "ratingValue": "5",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "reviewBody": "AMA Legal Solutions helped me get justice after a botched surgery. Their expertise in medical laws is unmatched in India."
-    },
-    {
-      "@type": "Review",
-      "name": "Powerful legal notice",
-      "author": { "@type": "Person", "name": "Sneha Kapoor" },
-      "reviewRating": { 
-        "@type": "Rating", 
-        "ratingValue": "5",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "reviewBody": "The legal notice they drafted was so powerful that the hospital agreed to an out-of-court settlement within 15 days."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -366,39 +341,7 @@ export default function LegalNoticeHospitalPage() {
                 </section>
 
                 {/* Review Snippets */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories & Review Snippets</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 leading-relaxed">
-                        "AMA Legal Solutions helped me get justice after a botched surgery. Their expertise in medical laws is unmatched in India. The hospital settled within weeks of receiving the notice."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Amit Verma</p>
-                          <p className="text-sm text-gray-500">Verified Client</p>
-                        </div>
-                        <div className="ml-auto flex text-yellow-400">★★★★★</div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 leading-relaxed">
-                        "The legal notice they drafted was so powerful that the hospital agreed to an out-of-court settlement within 15 days. Truly grateful for their professional support."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sneha Kapoor</p>
-                          <p className="text-sm text-gray-500">Verified Client</p>
-                        </div>
-                        <div className="ml-auto flex text-yellow-400">★★★★★</div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="legal-notice-to-hospital" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

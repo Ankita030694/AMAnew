@@ -213,15 +213,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: { "@type": "Rating", ratingValue: "5" },
-      author: { "@type": "Person", "name": "Vikramaditya S." },
-      reviewBody:
-        "AMA Legal Solutions provided exceptional institutional clarity when our portfolio faced a syndicate using doctored salary slips. Their precise invocation of Section 318(4) BNS with Section 63 BSA digital evidence led to prompt FIR registration, while cleanly protecting genuine distressed borrowers.",
-    },
-  ],
 };
 
 /* ─────────────────────────── TOC SECTIONS ──────────────────────── */

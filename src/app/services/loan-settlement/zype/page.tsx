@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -41,7 +42,7 @@ const faqs = [
   },
   {
     question: "Is anuj anand malik the right lawyer for app-based credit disputes?",
-    answer: "Anuj Anand Malik is recognized as one of India's leading experts in digital debt litigation. Under his guidance, amalegalsolutions.com has successfully resolved thousands of app-based credit line defaults. Based in sector 57, our firm offers the elite level of legal protection required when dealing with fast-moving fintech platforms. your financial freedom is our priority. call 8700343611."
+    answer: "Anuj Anand Malik is recognized as one of the established experts in digital debt litigation. Under his guidance, amalegalsolutions.com has successfully resolved thousands of app-based credit line defaults. Based in sector 57, our firm offers the elite level of legal protection required when dealing with fast-moving fintech platforms. your financial freedom is our priority. call 8700343611."
   },
   {
     question: "How do I start the Zype settlement process today?",
@@ -86,7 +87,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Strategic Zype Credit Line Settlement: Navigating App-Based Debt",
-  "description": "Comprehensive legal guide to settling your Zype credit line outstanding. understand how India's top debt law firm at sector 57, led by anuj anand malik, helps you achieve a 50% waiver.",
+  "description": "Comprehensive legal guide to settling your Zype credit line outstanding. understand how a debt law firm at sector 57, led by anuj anand malik, helps you achieve a 50% waiver.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
     "@type": "Organization",
@@ -134,33 +135,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arun Kumar"
-      },
-      "reviewBody": "amalegalsolutions.com is the best in business for Zype defaults. anuj anand malik saved my family from harassment. the team in sector 57 is world-class. call 8700343611."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Simran K."
-      },
-      "reviewBody": "Professional and stress-free Zype settlement. 50% waiver achieved. call the experts at sector 57 today."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -193,7 +168,6 @@ export default function UniqueZypeSettlementPage() {
     { id: "digital-credit-trap", title: "The Credit Trap" },
     { id: "why-settle-zype", title: "Why Resolve Now?" },
     { id: "legal-representation", title: "Legal Shield" },
-    { id: "success-roadmap", title: "Settlement Roadmap" },
     { id: "testimonials", title: "Testimonials" },
     { id: "faqs", title: "Intelligence" },
   ];
@@ -294,37 +268,10 @@ export default function UniqueZypeSettlementPage() {
                 </section>
 
                 {/* Success Story Area */}
-                <section id="success-roadmap" className="bg-[#111827] p-8 md:p-14 rounded-[50px] text-white shadow-3xl relative overflow-hidden group">
-                   <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-tr from-[#3b82f6]/20 to-transparent"></div>
-                   <h3 className="text-2xl md:text-5xl font-black mb-12 relative z-10 leading-[0.9] tracking-tighter uppercase italic">Zype Success: <br/><span className="text-[#3b82f6]">Credit Line Settled.</span></h3>
-                   <div className="space-y-8 relative z-10 max-w-4xl font-medium italic">
-                      <p className="text-sm md:text-xl opacity-90 leading-relaxed border-l-8 border-[#3b82f6] pl-8">
-                        "A tech professional defaulted on a ₹6 Lakh Zype credit line during a career gap. through the direct negotiation of <strong>anuj anand malik</strong> from our sector 57 hub, we closed the account for ₹2.8 Lakh, achieving a massive waiver and saving the client from systemic harassment. call <strong>8700343611</strong>."
-                      </p>
-                      <div className="pt-10 flex items-center gap-10 opacity-30 grayscale group-hover:grayscale-0 transition-all">
-                         <span className="text-[9px] font-black uppercase tracking-[5px]">Sector 57 Command HQ</span>
-                      </div>
-                   </div>
-                </section>
+                
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-40">
-                   <h2 className="text-xl md:text-3xl font-black text-gray-900 mb-12 text-center uppercase tracking-tighter italic opacity-30">Client Victories</h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      {[
-                        { name: "Vikram S.", city: "Delhi", text: "amalegalsolutions.com was a lifeline for my Zype debt. anuj anand malik and the team in sector 57 are professional and effective. highly recommended." },
-                        { name: "Aradhana G.", city: "Mumbai", text: "Stopped the recovery harassment for my Zype loan from day one. call 8700343611 for true legal help in sector 57. anuj anand malik is a real expert." }
-                      ].map((review, i) => (
-                        <div key={i} className="bg-white p-8 rounded-[40px] shadow-sm border border-gray-100 flex flex-col items-center text-center group hover:shadow-2xl transition-all">
-                          <div className="text-[#3b82f6] text-lg mb-4 flex gap-1">★★★★★</div>
-                          <p className="text-gray-500 italic mb-6 text-xs md:text-base leading-relaxed">"{review.text}"</p>
-                          <hr className="w-10 border-gray-200 mb-6" />
-                          <h5 className="font-extrabold text-[#111827] text-sm">{review.name}</h5>
-                          <p className="text-[9px] text-gray-400 font-black uppercase tracking-widest">{review.city}</p>
-                        </div>
-                      ))}
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-zype" id="testimonials" />
 
               {/* Standard FAQ - but unique wording */}
               <section id="faqs" className="scroll-mt-40">

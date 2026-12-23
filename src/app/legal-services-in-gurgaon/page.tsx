@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -121,33 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Excellent legal support! AMA Legal Solutions handled my property dispute in Gurgaon with great professionalism. Their team helped me get my possession back from the builder."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Megha Sharma"
-      },
-      "reviewBody": "I highly recommend AMA Legal Solutions for corporate matters. They drafted our startup contracts and handled compliance perfectly. Best law firm in Gurgaon."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -438,7 +413,7 @@ export default function LegalServicesInGurgaonPage() {
                     </p>
                     <h3 className="text-xl md:text-2xl font-bold text-gray-900 mt-8">H-RERA Complaints and Litigation</h3>
                     <p className="text-base md:text-lg leading-relaxed">
-                      Since the implementation of the Real Estate (Regulation and Development) Act (RERA) in Haryana, homebuyers have gained a powerful tool for grievance redressal. We specialize in filing and pursuing complaints before the Haryana Real Estate Regulatory Authority (Gurugram Bench). Whether it is a claim for refund of investment or compensation for delay in possession, our RERA experts have a high success rate in achieving favorable orders for our clients.
+                      Since the implementation of the Real Estate (Regulation and Development) Act (RERA) in Haryana, homebuyers have gained a powerful tool for grievance redressal. We specialize in filing and pursuing complaints before the Haryana Real Estate Regulatory Authority (Gurugram Bench). Whether it is a claim for refund of investment or compensation for delay in possession, our RERA experts have experience in achieving favorable orders for our clients.
                     </p>
                     <h3 className="text-xl md:text-2xl font-bold text-gray-900 mt-8">Property Due Diligence and Title Verification</h3>
                     <p className="text-base md:text-lg leading-relaxed">
@@ -600,51 +575,7 @@ export default function LegalServicesInGurgaonPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="client-testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-10 border-l-4 border-[#D2A02A] pl-6">Trusted by the People of Gurgaon</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                      <p className="text-gray-700 italic mb-6 leading-relaxed">"I was facing a very difficult time with a builder in Gurgaon who was not giving me possession even after 5 years. The team at AMA Legal Solutions filed a RERA complaint and got me a full refund with interest. They are truly the best property lawyers in Gurgaon."</p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-[#D2A02A] font-bold text-xl mr-4 border-2 border-[#D2A02A]">VS</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Singh</p>
-                          <p className="text-sm text-gray-500">Resident, Sector 56, Gurgaon</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                      <p className="text-gray-700 italic mb-6 leading-relaxed">"As a startup founder, I needed solid legal advice but was on a tight budget. AMA Legal Solutions provided excellent support for our incorporation and trademark registration. Their transparency and professional approach are unmatched in Gurgaon."</p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-[#D2A02A] font-bold text-xl mr-4 border-2 border-[#D2A02A]">MS</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Megha Sharma</p>
-                          <p className="text-sm text-gray-500">Tech Entrepreneur, Cyber Hub</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                      <p className="text-gray-700 italic mb-6 leading-relaxed">"My family was going through a very tough divorce battle. The lawyers at AMA handled our case with great sensitivity and care. They helped us reach an amicable settlement that protected our children's future. Forever grateful for their support."</p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-[#D2A02A] font-bold text-xl mr-4 border-2 border-[#D2A02A]">AK</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anand Kumar</p>
-                          <p className="text-sm text-gray-500">Corporate Employee, Sector 45</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                      <p className="text-gray-700 italic mb-6 leading-relaxed">"My business was stuck in a debt cycle and recovery agents were harassing us. AMA's loan settlement experts negotiated an OTS with the bank and stopped all harassment. They saved our business from bankruptcy."</p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-[#D2A02A] font-bold text-xl mr-4 border-2 border-[#D2A02A]">RJ</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ritesh Jain</p>
-                          <p className="text-sm text-gray-500">Business Owner, Udyog Vihar</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="legal-services-in-gurgaon" id="client-testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

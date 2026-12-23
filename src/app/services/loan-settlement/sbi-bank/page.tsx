@@ -8,6 +8,7 @@ import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUnivers
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
 import SettlementLetterGuide from "@/components/SettlementLetterGuide";
 import BankSettlementFacts from "@/components/BankSettlementFacts";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Breadcrumb Schema
 const breadcrumbSchema = {
@@ -80,33 +81,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewBody": "I was unable to pay my SBI personal loan due to job loss. AMA Legal Solutions helped me settle it under the Rinn Samadhan scheme with a 45% waiver. Excellent service."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewBody": "My SBI credit card debt was spiraling out of control. Their team handled the harassment and negotiated a fair settlement. Highly recommended for anyone in debt."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -701,41 +676,7 @@ export default function SBILoanSettlementPage() {
         </div>
 
         {/* Testimonials Section */}
-        <div id="testimonials" className="container mx-auto px-4 py-20 max-w-6xl scroll-mt-32">
-          <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Client Success Stories</h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-              <div className="text-6xl text-blue-100 absolute top-4 left-4">"</div>
-              <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                "I had a 12 Lakh SBI personal loan. After my business failed, I couldn't pay. AMA Legal Solutions stopped the recovery calls and settled the loan for 5.5 Lakhs under the OTS scheme. It was a lifesaver."
-              </p>
-              <div className="flex items-center">
-                <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                  R
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900">Rajesh Kumar</p>
-                  <p className="text-sm text-gray-500">Entrepreneur, Delhi</p>
-                </div>
-              </div>
-            </div>
-            <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-              <div className="text-6xl text-blue-100 absolute top-4 left-4">"</div>
-              <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                "My SBI credit card outstanding was 3 Lakhs. I was paying minimum due for years. AMA's team negotiated a one-time payment of 90k. I finally feel free."
-              </p>
-              <div className="flex items-center">
-                <div className="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                  S
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900">Sneha Gupta</p>
-                  <p className="text-sm text-gray-500">Teacher, Bangalore</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <GoogleReviews topic="debt" seed="services-loan-settlement-sbi-bank" id="testimonials" />
 
         <SettlementLetterGuide bank="SBI" domains={["sbi.co.in", "sbicard.com"]} note="SBI credit cards are issued by SBI Cards and Payment Services, so a card settlement letter comes from SBI Card (sbicard.com), while personal loan settlements come from the bank (sbi.co.in)." />
 

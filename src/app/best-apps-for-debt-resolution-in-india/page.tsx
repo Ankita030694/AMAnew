@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sunil Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I almost fell for a fake app that promised instant relief. Thankfully, I contacted professional lawyers instead. The team handled my case legally and got my bank to issue a proper NOC without any harassment."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Meera Kapoor"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "After wasting time trying to find an app to solve my credit card issues, I realized I needed real legal experts. The negotiation process was smooth, and my debt was successfully settled within two months."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent guidance on how to avoid predatory digital platforms. They explained the legal process clearly and helped me settle my personal loan securely without compromising my personal data."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -479,21 +439,7 @@ export default function BestAppsForDebtResolutionPage() {
                 </div>
               </section>
 
-              <section className="mt-12 bg-[#fcf8f2] p-6 rounded-xl border border-[#D2A02A]">
-                <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">Client Reviews</h2>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  {reviewSchema.review.map((review, index) => (
-                    <div key={index} className="bg-white p-4 rounded-lg shadow-sm border border-gray-100 flex flex-col h-full">
-                      <div className="flex items-center mb-3">
-                        <div className="flex text-yellow-400 text-lg">★★★★★</div>
-                        <span className="ml-2 text-sm text-gray-500 font-semibold">{review.reviewRating.ratingValue}/5</span>
-                      </div>
-                      <p className="text-gray-700 text-sm italic mb-4 flex-grow">"{review.reviewBody}"</p>
-                      <p className="text-gray-900 font-bold text-sm text-right">- {review.author.name}</p>
-                    </div>
-                  ))}
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="best-apps-for-debt-resolution-in-india" />
             </article>
 
             <aside className="hidden lg:block sticky top-24" aria-label="Author Profile">

@@ -101,33 +101,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Samrat Basu"
-      },
-      "reviewBody": "Recommending Anuj in itself is not enough. From the very first meeting he had been patient, attentive and genuinely committed to helping me understand everystep of the legal process in regards to settlement. He stood like a rock beside me."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ganesh Pawar"
-      },
-      "reviewBody": "I approached AMA Legal Solution during a challenging time, and I must say-it was the best decision I ever made. Their team is incredibly efficient, responsive, and genuinely invested in resolving queries faster than I ever imagined."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -206,7 +180,7 @@ export default function LoanSettlementForEveryonePage() {
                     </svg>
                   ))}
                 </div>
-                <span className="text-[10px] md:text-sm font-medium tracking-wide">4.6/5 Rating | 1250+ Cases Settled</span>
+                <span className="text-[10px] md:text-sm font-medium tracking-wide">4.6/5 Rating | 166 Google Reviews</span>
               </div>
             </div>
 
@@ -565,7 +539,7 @@ export default function LoanSettlementForEveryonePage() {
                   ))}
                 </div>
                 <p className="text-sm font-bold text-gray-900 mb-1">4.6 / 5.0</p>
-                <p className="text-xs text-gray-500 mb-6">Based on 1250+ Verified Cases</p>
+                <p className="text-xs text-gray-500 mb-6">Based on 166 Google Reviews</p>
                 
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Need Urgent Help?</h3>
                 <p className="text-gray-600 mb-6 text-sm">

@@ -96,33 +96,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Mohanty"
-      },
-      "reviewBody": "AMA Legal Solutions guided us through the complex process of GI registration for our handicraft society in Puri. Their expertise in Odisha's cultural heritage laws is impressive."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Patnaik"
-      },
-      "reviewBody": "Best trademark lawyers in Bhubaneswar. They helped me register my startup's logo and protected it from infringement."
-    }
-  ]
+  }
 };
 
 export default function OdishaIPRPage() {
@@ -303,7 +277,7 @@ export default function OdishaIPRPage() {
                       <div className="flex-shrink-0 w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white text-xl font-bold">3</div>
                       <div>
                         <h4 className="text-xl font-bold text-gray-900 mb-2">Examination & Reply</h4>
-                        <p className="text-gray-700">If the Registrar raises an objection, we draft a comprehensive legal reply. Our expertise ensures a high success rate in overcoming common objections like "descriptive" or "similar" marks.</p>
+                        <p className="text-gray-700">If the Registrar raises an objection, we draft a comprehensive legal reply. Our reply addresses common objections like "descriptive" or "similar" marks.</p>
                       </div>
                     </div>
                     <div className="flex flex-col md:flex-row gap-6 items-start">

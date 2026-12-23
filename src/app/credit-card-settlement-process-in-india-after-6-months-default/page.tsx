@@ -3,10 +3,9 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [{'q': 'What happens to a credit card after 6 months of non-payment in India?', 'a': 'After six months of non-payment, Indian banks classify the credit card account as a loss asset and write it off from their active books. The debt is then transferred to third-party recovery agencies for collection, which opens up significant negotiation leverage for a high settlement waiver.'}, {'q': 'Can I negotiate a credit card settlement directly with the bank after 180 days?', 'a': "While you can attempt to negotiate directly, banks often delegate accounts older than 180 days to external recovery agencies. However, you can still approach the bank's regional asset recovery branch directly or use legal counsel to bypass aggressive agencies and secure a formal, binding settlement."}, {'q': 'What is the maximum waiver I can get on a 6-month defaulted credit card?', 'a': 'On a six-month defaulted credit card, borrowers can typically negotiate waivers ranging from fifty to seventy percent of the total outstanding amount. The final percentage depends on your documented financial hardship, the principal amount, and the negotiation strategy used during the settlement discussions.'}, {'q': 'Does credit card settlement after 180 days stop legal notices?', 'a': 'Yes, successfully executing a formal credit card settlement stops all legal notices. Once the compromise agreement is signed and the agreed amount is paid, the bank issues a No Dues Certificate, which legally terminates any ongoing arbitration or civil recovery proceedings permanently.'}, {'q': 'Is the waived amount in a credit card settlement taxable in India?', 'a': "Yes, under Section 41(1) of the Income Tax Act, any waived debt amount from a credit card settlement is technically considered a taxable benefit. It should be declared under the head 'Income from Other Sources' while filing your annual income tax returns to avoid future tax scrutiny."}, {'q': 'Can third-party recovery agencies file a criminal case after 6 months?', 'a': 'No, third-party recovery agencies cannot file a criminal case for a standard credit card default. A credit card default is strictly a civil breach of contract. They cannot issue arrest warrants, and any threats of police action or imprisonment are completely illegal and baseless.'}, {'q': 'How long will a written-off credit card affect my CIBIL score?', 'a': 'A written-off or settled credit card will negatively impact your CIBIL score for up to seven years. During this period, securing unsecured loans will be highly difficult, though you can slowly rebuild your creditworthiness by using secured credit cards responsibly over time.'}];
-
-const reviews = [{'name': 'Sanjay Kapoor', 'rating': '5', 'body': "I had a massive credit card default that crossed the six-month mark. The harassment was unbearable. The legal team at AMA Legal Solutions stepped in, negotiated a 65 percent waiver directly with the bank's regional office, and stopped all recovery calls within days. Outstanding service."}, {'name': 'Priyanka Mehta', 'rating': '5', 'body': 'After losing my job, my credit card bills piled up for over 180 days. I thought I would be sued. AMA Legal Solutions guided me through the formal hardship letter process and secured a very affordable settlement. Their expertise in banking law is unmatched.'}];
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -76,20 +75,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "author": {
-      "@type": "Person",
-      "name": review.name
-    },
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating,
-      "bestRating": "5"
-    },
-    "reviewBody": review.body
-  }))
+  }
 };
 
 const legalServiceSchema = {
@@ -358,27 +344,7 @@ export default function CreditCardSettlementPage() {
 
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    {reviews.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">
-                          "{review.body}"
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">
-                            {review.name.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900">{review.name}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="credit-card-settlement-process-in-india-after-6-months-default" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">

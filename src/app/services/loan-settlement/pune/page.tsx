@@ -97,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Sharma"
-      },
-      "reviewBody": "As an IT professional in Hinjewadi, I was trapped in credit card debt. AMA Legal Solutions helped me settle for 35% of the total amount. Professional and transparent."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Deshmukh"
-      },
-      "reviewBody": "Best loan settlement lawyers in Pune. They stopped the recovery agent calls and helped me get a fresh start financially."
-    }
-  ]
+  }
 };
 
 export default function PuneLoanSettlementPage() {

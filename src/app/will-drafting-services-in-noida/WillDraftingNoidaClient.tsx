@@ -100,13 +100,9 @@ const tocSections = [
 
 /* ────────────────────────── SCHEMA DATA ────────────────────────── */
 const clientReviewData = {
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
-  reviewCount: "1",
-  authorName: "Vikramaditya Sharma",
-  authorTitle: "Senior Corporate Director & Resident, Sector 128, Noida Expressway • Verified Client",
-  reviewBody:
-    "Structuring our family succession across multiple high-value properties in Noida—including our residential apartment in Jaypee Greens on the Noida Expressway, a commercial office suite in Sector 62, and ancestral land in Greater Noida—presented substantial regulatory complexity. Our primary concerns were navigating NOIDA Authority leasehold transfer protocols (Transfer of Memorandum), preventing future family disputes, and avoiding expensive corporate firm hourly retainers. AMA Legal Solutions provided unparalleled legal advisory. Advocate Anuj Anand Malik personally structured an airtight, court-admissible will tailored to Uttar Pradesh and NOIDA Authority bylaws. His team handled the entire attestation and Sub-Registrar registration at Sector 33 Noida with remarkable professionalism. Their transparent fixed legal advisory gave us total clarity and peace of mind without any surprise charges. For anyone seeking elite will drafting services in Noida, AMA Legal Solutions is the premier choice.",
+  reviewCount: "166",
 };
 
 const jsonLdGraph = {
@@ -175,12 +171,6 @@ const jsonLdGraph = {
         ratingValue: clientReviewData.ratingValue,
         bestRating: clientReviewData.bestRating,
         reviewCount: clientReviewData.reviewCount,
-      },
-      review: {
-        "@type": "Review",
-        reviewRating: { "@type": "Rating", ratingValue: "5.0", bestRating: "5" },
-        author: { "@type": "Person", name: clientReviewData.authorName },
-        reviewBody: clientReviewData.reviewBody,
       },
     },
     {
@@ -1131,12 +1121,7 @@ export default function WillDraftingNoidaClient() {
                   </h3>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
                     Serving Noida, Gautam Buddha Nagar, and clients across Delhi-NCR and globally with a{" "}
-                    <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over{" "}
-                    <strong className="text-[#D2A02A] font-bold">10,000+ Clients Served</strong>,{" "}
-                    <strong className="text-[#D2A02A] font-bold">25,000+ Cases Handled</strong>, and
-                    more than{" "}
-                    <strong className="text-[#D2A02A] font-bold">40+ Years of Combined Legal Experience</strong> in
-                    providing strategic testamentary drafting, estate planning, and succession advisory across Uttar Pradesh and India.
+                    <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, providing strategic testamentary drafting, estate planning, and succession advisory across Uttar Pradesh and India.
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 max-w-5xl mx-auto">
@@ -1208,40 +1193,7 @@ export default function WillDraftingNoidaClient() {
               </div>
 
               {/* Client Reviews */}
-              <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                <h3 className="text-lg font-bold text-gray-900 mb-4 border-b border-gray-100 pb-2">Client Reviews</h3>
-                <div className="flex items-center gap-2 mb-1">
-                  <Stars />
-                  <span className="font-extrabold text-gray-900">5.0</span>
-                </div>
-                <p className="text-xs text-gray-500 mb-4">Based on verified client reviews</p>
-                <div className="space-y-4">
-                  <div className="bg-gray-50 p-4 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] opacity-20 absolute top-3 left-3 font-serif leading-none">&ldquo;</div>
-                    <div className="relative z-10">
-                      <div className="flex items-center mb-2">
-                        <Stars />
-                        <span className="font-bold text-gray-900 ml-2 text-xs">5.0</span>
-                      </div>
-                      <p className="text-gray-700 italic text-xs mb-3">
-                        &ldquo;{clientReviewData.reviewBody}&rdquo;
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 mr-2 text-xs font-bold">
-                          {clientReviewData.authorName.charAt(0)}
-                        </div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-xs">{clientReviewData.authorName}</p>
-                          <p className="text-[10px] text-gray-500">{clientReviewData.authorTitle}</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <Link href="/ama-legal-solutions-reviews" className="block text-center text-xs text-[#D2A02A] hover:underline mt-4">
-                  Read All Reviews →
-                </Link>
-              </div>
+              
 
               {/* Quick links */}
               <div className="bg-white border border-gray-100 rounded-xl p-5 shadow-sm">

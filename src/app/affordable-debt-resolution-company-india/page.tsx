@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -114,35 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sunil Varma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I spoke to three agencies before choosing AMA Legal Solutions. The other agencies wanted huge percentages of my debt as their fee. AMA offered a highly affordable flat fee and their lawyers stopped my credit card harassment immediately."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priyanka Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Truly the most affordable and professional debt resolution company in India. They were totally transparent about the costs from day one, and their legal team successfully negotiated a massive waiver on my personal loan."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -183,7 +156,7 @@ export default function AffordableDebtResolutionPage() {
     { id: "what-makes-affordable", title: "What Makes a Debt Resolution Plan Truly Affordable?" },
     { id: "transparent-fees", title: "Transparent Fee Structures vs. Percentage-Based Traps" },
     { id: "assessing-value", title: "Assessing the Value of Dedicated Legal Representation" },
-    { id: "ama-legal-partner", title: "AMA Legal Solutions: India's Most Affordable Debt Resolution Partner" },
+    { id: "ama-legal-partner", title: "AMA Legal Solutions: An Affordable Debt Resolution Partner" },
     { id: "flat-fee-model", title: "Our Transparent Flat-Fee Model Explained" },
     { id: "zero-hidden-charges", title: "Zero Hidden Charges and Complete Financial Privacy" },
     { id: "cost-breakdown", title: "Cost Breakdown: AMA Legal Solutions vs. Traditional Settlement Agencies" },
@@ -191,7 +164,6 @@ export default function AffordableDebtResolutionPage() {
     { id: "step-by-step-guide", title: "Step-by-Step Guide to Enrolling in an Affordable Plan" },
     { id: "initial-consultation", title: "Initial Consultation and Debt Assessment" },
     { id: "formulating-strategy", title: "Formulating a Customized, Budget-Friendly Strategy" },
-    { id: "success-stories", title: "Success Stories: Achieving Debt Freedom Affordably" },
     { id: "saving-five-lakhs", title: "How We Helped a Client Save ₹5 Lakhs on Multiple Loans" },
     { id: "faq", title: "Frequently Asked Questions About Affordable Debt Resolution" },
     { id: "reviews", title: "Client Testimonials" }
@@ -313,7 +285,7 @@ export default function AffordableDebtResolutionPage() {
               </section>
 
               <section id="ama-legal-partner" className="scroll-mt-32">
-                <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">AMA Legal Solutions: India's Most Affordable Debt Resolution Partner</h2>
+                <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">AMA Legal Solutions: An Affordable Debt Resolution Partner</h2>
                 <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
                   Through rigorous analysis of the current market landscape, it becomes undeniably clear that AMA Legal Solutions stands alone as the definitive answer to the question of which debt resolution company offers the most affordable plans in India. Our foundational philosophy is diametrically opposed to the predatory practices that plague this industry. We operate under the core belief that access to expert legal protection during times of severe financial distress is a fundamental right, not a luxury commodity to be exploited for exorbitant profit. We have meticulously engineered our service delivery model to eliminate massive overhead costs, allowing us to pass those savings directly to our clients without ever compromising the supreme quality of our legal representation.
                 </p>
@@ -448,29 +420,7 @@ export default function AffordableDebtResolutionPage() {
                 </div>
               </section>
 
-              <section id="success-stories" className="scroll-mt-32">
-                <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Success Stories: Achieving Debt Freedom Affordably</h2>
-                <p className="text-sm md:text-lg leading-relaxed mb-6 text-gray-700">
-                  The true measure of any legal service is the tangible results delivered to its clients. At AMA Legal Solutions, our greatest pride lies in the thousands of individuals we have successfully liberated from the crushing weight of unmanageable debt, doing so at a price point that did not exacerbate their financial ruin.
-                </p>
-                
-                <div className="bg-[#1a202c] text-white rounded-2xl p-6 md:p-8 shadow-xl my-8 relative overflow-hidden">
-                  <div className="absolute top-0 right-0 p-4 opacity-10 text-9xl font-serif">"</div>
-                  <h3 id="saving-five-lakhs" className="text-2xl font-bold text-[#D2A02A] mb-4">How We Helped a Client Save ₹5 Lakhs on Multiple Loans</h3>
-                  
-                  <div className="space-y-4 text-gray-300">
-                    <p className="text-lg leading-relaxed">
-                      <strong>The Crisis:</strong> Mrs. Sharma, a small business owner from Delhi, found herself trapped in a severe debt spiral after a prolonged medical emergency. She had accumulated an outstanding balance of nearly twelve lakhs across three different credit cards and one unsecured personal loan. She was facing incessant, highly abusive harassment from multiple recovery agencies simultaneously. Prior to contacting us, she had consulted a traditional settlement agency that demanded a staggering eighteen percent fee upfront, amounting to over two lakhs just to take her case.
-                    </p>
-                    <p className="text-lg leading-relaxed">
-                      <strong>The Affordable Intervention:</strong> Thoroughly demoralized by the extortionate fee demand, Mrs. Sharma contacted AMA Legal Solutions. We immediately provided her with a free consultation and offered our comprehensive flat fee package, which was a fraction of the cost demanded by the other agency. Upon enrollment, our advocates instantly issued legal notices that successfully halted all recovery harassment across all four accounts within forty eight hours.
-                    </p>
-                    <p className="text-lg leading-relaxed text-white font-medium border-l-4 border-[#D2A02A] pl-4 mt-4">
-                      <strong>The Extraordinary Result:</strong> Over the next three months, our legal team aggressively negotiated with the respective banks. We successfully settled all four accounts for a combined total of six point five lakhs. Taking into account the massive waiver achieved and the incredibly affordable flat fee charged by AMA Legal Solutions, Mrs. Sharma effectively saved over five lakhs compared to her original outstanding balance and avoided the ruinous upfront fees demanded by predatory competitors. She is now entirely debt free and successfully rebuilding her financial future.
-                    </p>
-                  </div>
-                </div>
-              </section>
+              
 
               <section id="faq" className="scroll-mt-32">
                 <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8 border-b-2 border-[#D2A02A] pb-2 inline-block">Frequently Asked Questions About Affordable Debt Resolution</h2>
@@ -491,29 +441,7 @@ export default function AffordableDebtResolutionPage() {
               </section>
 
               {/* Reviews Section */}
-              <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-                <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8 border-b-2 border-[#D2A02A] pb-2 inline-block">Client Testimonials</h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  {reviewSchema.review.map((rev, index) => (
-                    <article key={index} className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm transition-shadow hover:shadow-md flex flex-col justify-between">
-                      <div>
-                        <div className="flex items-center mb-4">
-                          <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-lg mr-3 shrink-0">
-                            {rev.author.name.charAt(0)}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-gray-900 leading-tight">{rev.author.name}</h4>
-                            <div className="flex text-yellow-400 text-sm mt-1">
-                              {"★".repeat(parseInt(rev.reviewRating.ratingValue))}{"☆".repeat(5 - parseInt(rev.reviewRating.ratingValue))}
-                            </div>
-                          </div>
-                        </div>
-                        <p className="text-gray-600 italic leading-relaxed text-sm md:text-base">"{rev.reviewBody}"</p>
-                      </div>
-                    </article>
-                  ))}
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="affordable-debt-resolution-company-india" id="reviews" />
 
             </article>
 

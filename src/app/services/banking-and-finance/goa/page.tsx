@@ -99,60 +99,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Anthony D'Souza",
-      },
-      reviewBody:
-        "We needed legal structuring for a boutique hotel project finance. AMA Legal Solutions handled the loan syndication and due diligence flawlessly. Their knowledge of Portuguese Civil Code implications on property mortgage was crucial.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Rajesh Naik",
-      },
-      reviewBody:
-        "As a Nidhi Company in Margao, we were facing compliance issues. The team guided us through the NDH-4 filing process and helped us restructure our loan portfolio.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Sima Fernandes",
-      },
-      reviewBody:
-        "Excellent support for our NBFC registration. They managed the RBI liaison in Mumbai effectively and got us our CoR without any major hassles.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Vijay Kamat",
-      },
-      reviewBody:
-        "We engaged them for a DRT matter regarding a resort property auction. Their aggressive representation helped us secure a stay and negotiate a settlement.",
-    },
-  ],
 };
 
 export default function GoaBankingPage() {

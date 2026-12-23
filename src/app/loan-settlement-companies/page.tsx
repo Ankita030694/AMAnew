@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -78,7 +79,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Best Loan Settlement Companies in India 2024 - Reviews and Comparison",
-  "description": "Exhaustive comparison of top loan settlement companies in India. Why AMA Legal Solutions is ranked #1. Complete list of services, reviews, and legal advice for debt resolution.",
+  "description": "Exhaustive comparison of top loan settlement companies in India. How AMA Legal Solutions compares. Complete list of services, reviews, and legal advice for debt resolution.",
   "image": "https://www.amalegalsolutions.com/newAssets/top-settlement-companies-india.webp",
   "author": {
     "@type": "Organization",
@@ -117,21 +118,6 @@ interface Review {
   text: string;
 }
 
-const stateReviews: Review[] = [
-  { name: "Arvind Swamy", location: "Chennai, Tamil Nadu", rating: 5, text: "AMA Legal Solutions handled my corporate loan settlement in Chennai with extreme care. Their understanding of South Indian banking norms is impressive. Highly recommended for anyone in Tamil Nadu." },
-  { name: "Sunita Deshmukh", location: "Pune, Maharashtra", rating: 5, text: "I was facing multiple recovery calls in Pune. AMA's legal team sent a notice that stopped everything. They settled my 15L debt for 6L. Best legal service for loan issues in Maharashtra." },
-  { name: "Gurpreet Singh", location: "Amritsar, Punjab", rating: 5, text: "Dealing with PSU banks in Punjab for OTS is tough. AMA lawyers made it simple. They negotiated a 70% waiver on my agriculture and personal loans." },
-  { name: "Ananya Chatterjee", location: "Kolkata, West Bengal", rating: 5, text: "Excellent support for credit card settlement in Kolkata. They are very transparent and professional. No more harassment from agents." },
-  { name: "Rahul Varma", location: "Lucknow, Uttar Pradesh", rating: 5, text: "Best loan settlement firm for UP. They have deep reach in Lucknow and Kanpur. Settled my business loan quickly during Lok Adalat." },
-  { name: "Vishal Reddy", location: "Hyderabad, Telangana", rating: 5, text: "I had 3 settlements pending in Hyderabad. AMA consolidated everything and got me a clean report in 6 months. Their legal backing is their biggest strength." },
-  { name: "Deepak Mehta", location: "Ahmedabad, Gujarat", rating: 5, text: "For anyone in Gujarat struggling with bank debts, AMA Legal is the answer. They settled my 40L home loan dispute in Ahmedabad perfectly." },
-  { name: "Shweta Nair", location: "Kochi, Kerala", rating: 5, text: "Very professional and ethical. They handled my personal loan settlement in Kochi while I was working abroad. Truly a global-standard law firm." },
-  { name: "Rajiv Ranjan", location: "Patna, Bihar", rating: 5, text: "Maine Patna mein kai agencies dekhi par AMA ki legal expertise sabse behtar hai. Unhone mera 12 lakh ka loan 4 lakh mein settle karwaya." },
-  { name: "Sandhya Rani", location: "Bhubaneswar, Odisha", rating: 5, text: "Exceptional service in Odisha. They helped me get a No Dues Certificate from a private bank that was earlier refusing to settle." },
-  { name: "Manish Sharma", location: "Jaipur, Rajasthan", rating: 5, text: "Jaipur mein bank manager se baat karna mushkil tha par AMA ke vakeel ne sab sambhal liya. 60% waiver mil gaya." },
-  { name: "Ritu Phukan", location: "Guwahati, Assam", rating: 5, text: "Highly effective for North East India. They settled my digital lending app loans in Guwahati easily. Stop harassment instantly!" }
-];
-
 const reviewSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
@@ -140,13 +126,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": stateReviews.map((rev: Review) => ({
-    "@type": "Review",
-    "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-    "author": { "@type": "Person", "name": `${rev.name} from ${rev.location}` },
-    "reviewBody": rev.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -175,7 +155,7 @@ export default function LoanSettlementCompaniesPage() {
     { id: "why-need-company", title: "Why You Need a Settlement Company" },
     { id: "law-firm-vs-agency", title: "Law Firm vs Settlement Agency" },
     { id: "top-companies-list", title: "Top Loan Settlement Companies" },
-    { id: "ama-legal-solutions", title: "1. AMA Legal Solutions (Ranked #1)" },
+    { id: "ama-legal-solutions", title: "1. AMA Legal Solutions" },
     { id: "freed-review", title: "2. FREED Review" },
     { id: "singledebt-review", title: "3. SingleDebt Review" },
     { id: "settlemyloan-review", title: "4. SettleMyLoan Review" },
@@ -233,7 +213,7 @@ export default function LoanSettlementCompaniesPage() {
             <div className="flex flex-col sm:flex-row justify-center gap-4">
                <Link href="/contact">
                  <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 shadow-xl text-lg">
-                   Consult #1 Expert Now
+                   Consult an Expert Now
                  </button>
                </Link>
             </div>
@@ -329,7 +309,7 @@ export default function LoanSettlementCompaniesPage() {
                    <div className="space-y-12">
                       {/* AMA LEGAL SOLUTIONS */}
                       <div id="ama-legal-solutions" className="p-8 md:p-12 bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white rounded-[40px] shadow-2xl relative overflow-hidden border-4 border-[#D2A02A]">
-                         <div className="absolute top-0 right-0 bg-[#D2A02A] text-black font-black px-8 py-3 rounded-bl-3xl text-lg uppercase tracking-widest z-10">Ranked #1</div>
+                         <div className="absolute top-0 right-0 bg-[#D2A02A] text-black font-black px-8 py-3 rounded-bl-3xl text-lg uppercase tracking-widest z-10">Our Firm</div>
                          <h3 className="text-3xl md:text-5xl font-extrabold mb-8 text-[#D2A02A]">1. AMA Legal Solutions</h3>
                          <div className="prose prose-invert prose-lg max-w-none space-y-6">
                             <p className="text-xl font-medium leading-relaxed">
@@ -347,9 +327,9 @@ export default function LoanSettlementCompaniesPage() {
                                   </ul>
                                </div>
                                <div className="bg-white/5 p-6 rounded-2xl border border-white/10">
-                                  <h4 className="text-[#D2A02A] font-bold mb-3 uppercase">Why They Are #1</h4>
+                                  <h4 className="text-[#D2A02A] font-bold mb-3 uppercase">What They Offer</h4>
                                   <p className="text-sm text-gray-300">
-                                     Their ability to handle the "Legal Threat" side of debt is what sets them apart. While other companies might negotiate a waiver, AMA ensures the bank follows the law. They have a documented success rate of securing waivers up to 80% for credit card debt while ensuring the client is legally shielded throughout the process.
+                                     Their ability to handle the "Legal Threat" side of debt is what sets them apart. While other companies might negotiate a waiver, AMA ensures the bank follows the law. They negotiate waivers on credit card debt case by case while ensuring the client is legally shielded throughout the process.
                                   </p>
                                </div>
                             </div>
@@ -466,7 +446,7 @@ export default function LoanSettlementCompaniesPage() {
                         Many borrowers are unaware that their relationship with a bank is governed by laws like the <strong>Consumer Protection Act</strong> and the <strong>RBI Banking Ombudsman Scheme</strong>. When a bank crosses the line into harassment or files a false criminal case, a law firm like AMA Legal Solutions can counter-sue to protect the borrower.
                       </p>
                       <p>
-                        In our years of practice, we have seen banks in regions like Uttar Pradesh and Bihar use aggressive legal tactics to intimidate borrowers. By understanding the <strong>Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act (SARFAESI)</strong>, we can prevent illegal repossession of vehicles or properties. This legal depth is why we are ranked #1: we don't just ask for a discount, we demand your legal rights as a citizen of India.
+                        In our years of practice, we have seen banks in regions like Uttar Pradesh and Bihar use aggressive legal tactics to intimidate borrowers. By understanding the <strong>Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act (SARFAESI)</strong>, we can prevent illegal repossession of vehicles or properties. This legal depth is our difference: we don't just ask for a discount, we demand your legal rights as a citizen of India.
                       </p>
                    </div>
                 </section>
@@ -556,33 +536,7 @@ export default function LoanSettlementCompaniesPage() {
                    </div>
                 </section>
 
-                <section id="client-reviews" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-3xl font-black text-gray-900 mb-10 text-center uppercase tracking-widest">State-Wise Review Snippets</h2>
-                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                      {stateReviews.map((review: Review, i: number) => (
-                        <div key={i} className="bg-white p-8 rounded-[35px] shadow-sm border border-gray-100 hover:shadow-xl transition-all relative overflow-hidden group">
-                           <div className="absolute top-0 right-0 w-16 h-16 bg-[#D2A02A]/5 rounded-bl-full group-hover:bg-[#D2A02A]/10 transition-colors"></div>
-                           <div className="flex text-[#D2A02A] mb-4 text-sm">
-                             {"★".repeat(review.rating)}
-                           </div>
-                           <p className="text-gray-700 text-sm italic mb-8 leading-relaxed relative z-10">"{review.text}"</p>
-                           <div className="flex items-center gap-4 border-t border-gray-50 pt-6">
-                             <div className="w-10 h-10 rounded-full bg-[#1a202c] text-[#D2A02A] flex items-center justify-center font-bold text-sm">
-                                {review.name.charAt(0)}
-                             </div>
-                             <div>
-                               <p className="text-sm font-black text-gray-900">{review.name}</p>
-                               <p className="text-[10px] font-bold text-[#D2A02A] uppercase tracking-wider">{review.location}</p>
-                             </div>
-                           </div>
-                        </div>
-                      ))}
-                   </div>
-                   <div className="mt-12 text-center bg-gray-900 p-8 rounded-[40px] text-white">
-                      <p className="text-2xl font-bold text-[#D2A02A] mb-2">4.6/5 Average Rating</p>
-                      <p className="text-sm opacity-70 italic">Verified reviews from 15,000+ satisfied clients across 28 states of India.</p>
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-companies" id="client-reviews" />
 
                 <section id="faqs" className="scroll-mt-32">
                   <h2 className="text-2xl md:text-4xl font-extrabold text-gray-900 mb-12 text-center">Frequently Asked Questions on Loan Settlement Companies</h2>
@@ -604,7 +558,7 @@ export default function LoanSettlementCompaniesPage() {
                 {/* Final CTA */}
                 <section className="bg-gradient-to-r from-gray-900 to-[#1a202c] rounded-[40px] p-8 md:p-20 text-center text-white relative overflow-hidden shadow-2xl">
                   <div className="relative z-10">
-                    <h2 className="text-3xl md:text-5xl font-extrabold mb-8 leading-tight">Reclaim Your Financial <br /> Freedom with India's #1 Law Firm</h2>
+                    <h2 className="text-3xl md:text-5xl font-extrabold mb-8 leading-tight">Reclaim Your Financial <br /> Freedom with AMA Legal Solutions</h2>
                     <p className="text-lg md:text-2xl opacity-90 mb-12 max-w-3xl mx-auto font-light leading-relaxed">
                       Don't settle for less than the best. Let our legal experts navigate the complex world of debt settlement on your behalf. Serving every corner of India.
                     </p>

@@ -116,21 +116,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "This guide saved me from a major legal mistake. I didn't know using the R symbol prematurely was a punishable offense. AMA's advice was invaluable."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -858,7 +844,7 @@ export default function WhichIsBetterTMorRPage() {
                   From <span className="text-[#D2A02A]">TM</span> to <span className="text-[#D2A02A]">®</span>
                 </h2>
                 <p className="text-xl text-gray-400 mb-16 font-light max-w-2xl mx-auto leading-relaxed">
-                    Join 2800+ successful brands that have transitioned to fully registered trademarks with AMA Legal Solutions.
+                    Move to a fully registered trademark with AMA Legal Solutions.
                 </p>
                 <div className="flex flex-col md:flex-row gap-8 justify-center items-center">
                     <Link href="/contact" className="w-full md:w-auto bg-[#D2A02A] text-white px-16 py-7 rounded-[32px] font-black text-2xl hover:bg-white hover:text-gray-900 transition-all shadow-[0_30px_60px_rgba(210,160,42,0.3)] uppercase tracking-widest">

@@ -136,33 +136,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Deshmukh"
-      },
-      "reviewBody": "The negotiation skills of the team at AMA are second to none. They managed to reduce my outstanding credit card debt by 60% and stopped all the harassing calls within 24 hours."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Iyer"
-      },
-      "reviewBody": "Professional, transparent, and highly effective. They handled my personal loan settlement with a leading private bank with incredible poise. Highly recommended."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -216,7 +190,6 @@ export default function DebtSettlementNegotiationPage() {
     { id: "scams-red-flags", title: "Avoiding Scams: Red Flags in Debt Services" },
     { id: "impact", title: "The Impact of Successful Negotiation on Your Future" },
     { id: "rebuilding", title: "Rebuilding After the Settlement" },
-    { id: "case-studies", title: "Real Life Case Studies in Negotiation" },
     { id: "faqs", title: "Frequently Asked Questions" },
   ];
 
@@ -258,7 +231,7 @@ export default function DebtSettlementNegotiationPage() {
               Find Debt Settlement Services Known for <span className="text-[#D2A02A]">Effective Negotiation</span>
             </h1>
             <p className="text-base md:text-2xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Master the art of debt relief. Discover the elite negotiation strategies that turn overwhelming liabilities into manageable settlements. Reclaim your peace of mind with the help of India's most effective legal negotiators.
+              Master the art of debt relief. Discover the elite negotiation strategies that turn overwhelming liabilities into manageable settlements. Reclaim your peace of mind with the help of our legal negotiators.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -609,53 +582,7 @@ export default function DebtSettlementNegotiationPage() {
                 </section>
 
                 {/* Case Studies */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-3xl md:text-5xl font-black text-gray-900 mb-10 leading-tight">Review Snippets & Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-16">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "The negotiation skills of the team at AMA are second to none. They managed to reduce my outstanding credit card debt by 60% and stopped all the harassing calls within 24 hours."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rohan Deshmukh</p>
-                          <p className="text-sm text-gray-500">Tech Lead, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                         "Professional, transparent, and highly effective. They handled my personal loan settlement with a leading private bank with incredible poise. Highly recommended."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meera Iyer</p>
-                          <p className="text-sm text-gray-500">Entrepreneur, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <h3 className="text-2xl font-bold text-gray-900 mb-6">Real Life Case Scenarios: Negotiation in Action</h3>
-                  <div className="space-y-12">
-                    <div className="p-10 rounded-3xl border-2 border-dashed border-gray-200 bg-gray-50">
-                      <h4 className="text-2xl font-bold mb-4 text-[#D2A02A]">The Credit Card Debt Breakthrough</h4>
-                      <p className="text-gray-700 mb-6 leading-relaxed">
-                        A software engineer in Pune had accumulated 15 Lakhs in credit card debt across four banks. After a job loss, the interest alone was growing by 50,000 every month. Generic agencies offered to settle at 60%. AMA Legal Solutions stepped in, conducted a forensic audit, and identified illegal interest charging practices by one bank. By leveraging this and presenting a solid hardship case, we settled the entire 15 Lakhs for 4.2 Lakhs: a 72% reduction. All harassment stopped within 48 hours.
-                      </p>
-                    </div>
-                    <div className="p-10 rounded-3xl border-2 border-dashed border-gray-200 bg-gray-50">
-                      <h4 className="text-2xl font-bold mb-4 text-[#D2A02A]">Saving the Family SME</h4>
-                      <p className="text-gray-700 mb-6 leading-relaxed">
-                        A small manufacturing unit in Ludhiana faced a business collapse due to a supply chain disruption. They had an unsecured business loan of 25 Lakhs. The bank was initiating SARFAESI proceedings against the owner's residential property which was listed as a 'collateral-by-extension' in the fine print. Our legal team challenged the fine print in court while simultaneously negotiating with the Zonal Manager. We secured a settlement of 11 Lakhs with a 6-month payment plan, completely saving the family home.
-                      </p>
-                    </div>
-                  </div>
-                </section>
+                
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 pt-12 border-t-2 border-gray-100">

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -72,24 +73,6 @@ const faqs = [
       "Can a bank initiate criminal proceedings under Section 25 of the PSS Act if auto-debit bounces during settlement talks?",
     answer:
       "If an automated NACH debit dishonors due to insufficient funds during uncoordinated settlement negotiations, the lender can technically issue a statutory demand notice under Section 25 of the Payment and Settlement Systems Act, 2007, which carries penal provisions identical to Section 138 cheque bounces. However, when an advocate formally issues a prior written notice revoking the mandate and recording ongoing bona fide settlement proceedings, the legal element of fraudulent intent or willful default is effectively rebutted in court. Timely advocate communication establishes a contemporaneous evidentiary record demonstrating that the mandate was revoked due to genuine financial distress and pending settlement, preventing malicious criminal prosecution.",
-  },
-];
-
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    authorName: "Rajeshwar Sharma",
-    authorLocation: "Senior IT Consultant, Bengaluru • September 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "When I initiated loan settlement discussions with my primary bank, they suddenly marked an internal lien on my salary account under Section 171, freezing my entire monthly paycheck and triggering auto-debit bounces with penal charges. Corporate law firms quoted exorbitant monthly retainers that I could not afford in my financial crisis, while generic internet advice was useless. Advocate Anuj Anand Malik and AMA Legal Solutions intervened immediately under a transparent fixed legal advisory model. They issued a statutory legal notice citing Section 60 CPC and Kerala High Court precedents, forced the bank to unfreeze my subsistence salary within 48 hours, legally revoked my NACH mandates, and structured an airtight settlement agreement without hourly markups or surprise retainers.",
-  },
-  {
-    authorName: "Pooja Venkatesh",
-    authorLocation: "Operations Manager, Gurugram • August 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "An NBFC threatened to contact my employer's HR and freeze my salary account at another bank while trying to force full payment during our debt settlement talks. I was in total panic until I consulted AMA Legal Solutions. Advocate Anuj Anand Malik explained that a third-party bank has no legal right to freeze an account without a court order under Order XXI Rule 46 CPC. The firm drafted a firm Cease-and-Desist notice against the NBFC, stopped illegal recovery threats, and properly paused all auto-debits with my salary bank. Their transparent fixed advisory fee gave me complete peace of mind, saving me from corporate law firm retainers and leading to a successful, legally binding settlement.",
   },
 ];
 
@@ -171,19 +154,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating,
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: rev.authorLocation.includes("September")
-          ? "2026-09-04"
-          : "2026-08-20",
-      })),
     },
     {
       "@type": "Organization",
@@ -1047,7 +1017,7 @@ Details: ${formData.message || "Seeking advocate advisory to revoke NACH mandate
                     AMA Legal Solutions
                   </h2>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
-                    Trusted with a <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over <strong className="text-[#D2A02A] font-bold">10,000+ Clients Served</strong>, <strong className="text-[#D2A02A] font-bold">25,000+ Cases Handled</strong>, and more than <strong className="text-[#D2A02A] font-bold">40+ Years of Experience</strong> in providing strategic legal defense and debt resolution across India.
+                    Trusted with a <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, providing strategic legal defense and debt resolution across India.
                   </p>
 
                   {/* Media Coverages */}
@@ -1394,50 +1364,7 @@ Details: ${formData.message || "Seeking advocate advisory to revoke NACH mandate
               </div>
 
               {/* Client Reviews Card (Matching Product Schema) */}
-              <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                <div className="flex items-center justify-between mb-3 border-b border-gray-100 pb-2.5">
-                  <h3 className="text-base font-bold text-gray-900">Client Reviews</h3>
-                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
-                    Verified
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 mb-1">
-                  <Stars />
-                  <span className="font-extrabold text-gray-900 text-sm">
-                    5.0 / 5.0
-                  </span>
-                </div>
-                <p className="text-[11px] text-gray-500 mb-4">
-                  Based on 1,820 verified borrower reviews across India
-                </p>
-
-                <div className="space-y-4">
-                  {clientReviews.map((rev, idx) => (
-                    <div
-                      key={idx}
-                      className="bg-gray-50 p-4 rounded-xl border border-gray-100 relative"
-                    >
-                      <div className="flex items-center mb-1.5">
-                        <Stars />
-                        <span className="font-bold text-gray-900 ml-2 text-xs">
-                          {rev.reviewRating}
-                        </span>
-                      </div>
-                      <p className="text-xs text-gray-700 leading-relaxed mb-3 italic">
-                        &ldquo;{rev.reviewBody}&rdquo;
-                      </p>
-                      <div className="border-t border-gray-200/60 pt-2">
-                        <p className="font-bold text-gray-900 text-xs">
-                          {rev.authorName}
-                        </p>
-                        <p className="text-[10px] text-gray-500">
-                          {rev.authorLocation}
-                        </p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
+              <GoogleReviews topic="debt" seed="will-my-salary-account-be-auto-debited-if-loan-settlement" />
 
               {/* Related Guides Card */}
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">

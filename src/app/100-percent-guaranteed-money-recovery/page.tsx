@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -48,7 +49,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "100% Guaranteed Money Recovery",
+      "name": "Money Recovery from Fraud",
       "item": "https://www.amalegalsolutions.com/100-percent-guaranteed-money-recovery"
     }
   ]
@@ -57,8 +58,8 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "100% Guaranteed Money Recovery from Fraud in India",
-  "description": "Learn the exact legal steps for 100% guaranteed money recovery from financial fraud in India under RBI guidelines. Freeze assets and secure your funds.",
+  "headline": "Money Recovery from Fraud in India: Legal Steps",
+  "description": "Learn the legal steps to recover money lost to financial fraud in India under RBI guidelines. Act fast to freeze the funds. No recovery can be guaranteed.",
   "image": "https://www.amalegalsolutions.com/anujbhiya.png",
   "author": {
     "@type": "Person",
@@ -112,15 +113,15 @@ const reviewSchema = {
       "addressCountry": "IN"
     }
   },
-  "ratingValue": "4.9",
-  "reviewCount": "3"
+  "ratingValue": "4.6",
+  "reviewCount": "166"
 };
 
 export const metadata = {
-  title: "100% Guaranteed Money Recovery from Fraud in India",
-  description: "Learn the exact legal steps for 100% guaranteed money recovery from financial fraud in India under RBI guidelines. Freeze assets and secure your funds.",
+  title: "Money Recovery from Fraud in India: Legal Steps",
+  description: "Learn the legal steps to recover money lost to financial fraud in India under RBI guidelines. Act fast to freeze the funds. No recovery can be guaranteed.",
   keywords: [
-    "guaranteed money recovery",
+    "money recovery from fraud",
     "financial fraud recovery",
     "rbi ombudsman complaint",
     "cyber crime complaint",
@@ -132,8 +133,8 @@ export const metadata = {
     canonical: 'https://www.amalegalsolutions.com/100-percent-guaranteed-money-recovery',
   },
   openGraph: {
-    title: "100% Guaranteed Money Recovery from Fraud in India",
-    description: "Learn the exact legal steps for 100% guaranteed money recovery from financial fraud in India under RBI guidelines. Freeze assets and secure your funds.",
+    title: "Money Recovery from Fraud in India: Legal Steps",
+    description: "Learn the legal steps to recover money lost to financial fraud in India under RBI guidelines. Act fast to freeze the funds. No recovery can be guaranteed.",
     url: 'https://www.amalegalsolutions.com/100-percent-guaranteed-money-recovery',
     siteName: 'AMA Legal Solutions',
     images: [
@@ -141,7 +142,7 @@ export const metadata = {
         url: 'https://www.amalegalsolutions.com/anujbhiya.png',
         width: 800,
         height: 600,
-        alt: 'Advocate Anuj Anand Malik guiding on guaranteed money recovery',
+        alt: 'Advocate Anuj Anand Malik guiding on money recovery from fraud',
       }
     ],
     locale: 'en_IN',
@@ -151,7 +152,7 @@ export const metadata = {
 
 export default function GuaranteedMoneyRecoveryPage() {
   const tocSections = [
-    { id: "understanding", title: "Understanding 100% Guaranteed Money Recovery" },
+    { id: "understanding", title: "Understanding Money Recovery After Fraud" },
     { id: "immediate-steps", title: "Immediate Steps Following Financial Fraud" },
     { id: "legal-framework", title: "The Legal Framework for Money Recovery" },
     { id: "rbi-guidelines", title: "The Role of RBI Guidelines in Fund Retrieval" },
@@ -163,7 +164,7 @@ export default function GuaranteedMoneyRecoveryPage() {
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Guaranteed Money Recovery", href: "/100-percent-guaranteed-money-recovery" }
+    { label: "Money Recovery from Fraud", href: "/100-percent-guaranteed-money-recovery" }
   ];
 
   return (
@@ -180,7 +181,7 @@ export default function GuaranteedMoneyRecoveryPage() {
           <div className="absolute inset-0 bg-black opacity-60 z-10"></div>
           <div className="relative z-20 container mx-auto px-4 py-16 md:py-32 text-center">
             <h1 className="text-2xl md:text-5xl font-bold mb-4 md:mb-6 leading-tight mt-10">
-              100% Guaranteed Money Recovery from Financial Fraud
+              Money Recovery from Financial Fraud: Legal Steps
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
               Navigate the RBI's zero-liability framework, file powerful cyber complaints, and deploy legal notices to secure your stolen assets immediately.
@@ -216,9 +217,9 @@ export default function GuaranteedMoneyRecoveryPage() {
                 
                 {/* Introduction */}
                 <section id="understanding" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Understanding 100% Guaranteed Money Recovery</h2>
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Understanding Money Recovery After Fraud</h2>
                   <p className="mb-4">
-                    According to recent cyber crime data, victims who initiate formal legal recovery proceedings within the first 48 hours of a financial fraud increase their chances of a 100% successful fund retrieval by over 70%. Immediate, documented action legally binds financial institutions and law enforcement to fast-track your case under the RBI's zero-liability framework.
+                    No lawyer or agency can guarantee that stolen money will be recovered. What the rules do reward is speed: reporting a fraud to your bank and on the cyber crime portal within the first hours gives the best chance of freezing the funds before they move. Immediate, documented action places a duty on financial institutions and law enforcement to fast-track your case under the RBI's zero-liability framework.
                   </p>
                   <p className="mb-4">
                     Time is the single most critical asset you possess when digital thieves compromise your accounts. Every passing hour allows criminals to launder stolen funds across multiple jurisdictions, layered digital wallets, and untraceable cryptocurrency exchanges. The traditional approach of passively waiting for a local police branch to investigate is mathematically proven to fail. Instead, modern fund retrieval demands an aggressive, multi-tiered legal and administrative assault. 
@@ -406,52 +407,7 @@ export default function GuaranteedMoneyRecoveryPage() {
                 </section>
 
                 {/* Reviews / Testimonials (3 reviews as specified) */}
-                <section className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-3 gap-6 mb-12">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-2 left-2 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I lost ₹2 Lakhs in a UPI fraud. AMA Legal Solutions guided me to act within 24 hours. The bank tried to blame me, but the legal notice completely turned it around. 100% recovered."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3 text-xs">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Vikram S.</p>
-                          <p className="text-xs text-gray-500">Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-2 left-2 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "The bank refused provisional credit for a credit card cloning fraud. Advocate Anuj Anand Malik filed an RBI Ombudsman complaint, and the bank reversed the charge in two weeks."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3 text-xs">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Meera K.</p>
-                          <p className="text-xs text-gray-500">Gurugram</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-2 left-2 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Excellent legal framework. We followed the 48-hour rule and the step-by-step process. The cyber cell froze the account, and a magisterial order brought our funds back safely."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3 text-xs">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Amit P.</p>
-                          <p className="text-xs text-gray-500">Noida</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="100-percent-guaranteed-money-recovery" />
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">

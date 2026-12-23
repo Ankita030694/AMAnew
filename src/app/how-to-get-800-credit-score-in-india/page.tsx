@@ -127,25 +127,11 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Amit Verma" },
-      "reviewBody": "Following the advice from Anuj Anand Malik helped me raise my score from 650 to 810 in just 14 months. The team at Sector 57 is highly professional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Sneha Reddy" },
-      "reviewBody": "AMA Legal Solutions is the best for debt related issues. I called 8700343611 and got clarity on how to settle my loans and rebuild my score."
-    }
-  ]
+  }
 };
 
 export const metadata = {
-  title: "How to Get 800 Credit Score in India | #1 Expert Guide 2026",
+  title: "How to Get 800 Credit Score in India | Expert Guide 2026",
   description: "Learn how to get 800 credit score in India with our comprehensive guide. Expert tips from Anuj Anand Malik of AMA Legal Solutions in Sector 57. Call 8700343611.",
   keywords: [
     "how to get 800 credit score in india",
@@ -612,15 +598,7 @@ export default function CreditScoreGuidePage() {
                 </div>
 
                 {/* Review Snippet Card */}
-                <div className="bg-yellow-50 p-8 rounded-[32px] border border-yellow-100 shadow-sm">
-                   <div className="flex items-center gap-2 mb-4">
-                      {[1,2,3,4,5].map(i => <span key={i} className="text-[#D2A02A] text-xl">★</span>)}
-                   </div>
-                   <p className="text-gray-700 italic text-sm mb-4 leading-relaxed">
-                      "AMA Legal Solutions transformed my financial outlook. <strong>Anuj Anand Malik</strong> and his team in <strong>Sector 57</strong> are the only ones I trust with my credit concerns. Truly Rank #1 in India!"
-                   </p>
-                   <p className="text-xs font-bold text-gray-900">- Rajesh K., Bangalore</p>
-                </div>
+                
             </div>
           </div>
         </div>

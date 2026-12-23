@@ -235,28 +235,6 @@ const faqs = [
     }
 ];
 
-// Testimonials data
-const testimonials = [
-  {
-    name: "Vikram Singh",
-    location: "New Delhi",
-    rating: 5,
-    text: "I had 15 pending challans amounting to ₹12,000. Through AMA's guidance in the Lok Adalat, I managed to clear everything for just ₹1,500. The process was smooth and saved me from multiple court visits."
-  },
-  {
-    name: "Ananya Rao",
-    location: "Hyderabad",
-    rating: 5,
-    text: "Highly recommend AMA Legal Solutions for challan disposal. They explained the difference between virtual courts and Lok Adalats perfectly. Settled my overhead camera challans in one go."
-  },
-  {
-    name: "Sarthak Goel",
-    location: "Pune",
-    rating: 5,
-    text: "Professional and efficient. My vehicle was impounded due to multiple pending challans. AMA helped me get the case to the Special Lok Adalat and secured a release order immediately."
-  }
-];
-
 // Breadcrumb Schema
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -316,7 +294,6 @@ export default function ChallanLokAdalatPage() {
     { id: "virtual-vs-physical", title: "Virtual vs Physical" },
     { id: "legal-framework", title: "Legal Framework (MV Act)" },
     { id: "preparation", title: "How to Prepare?" },
-    { id: "reviews", title: "Success Stories" },
     { id: "faqs", title: "55+ FAQs" },
   ];
 
@@ -397,7 +374,7 @@ export default function ChallanLokAdalatPage() {
                     <div className="flex -space-x-3">
                         {[1,2,3,4].map(i => <div key={i} className="w-10 h-10 rounded-full border-2 border-[#D2A02A] bg-gray-600 flex items-center justify-center text-[10px] font-bold">U{i}</div>)}
                     </div>
-                    <p className="text-gray-300 text-sm font-semibold">10,000+ Challans Settled</p>
+                    <p className="text-gray-300 text-sm font-semibold">Open 7 Days a Week</p>
                 </div>
             </div>
           </div>
@@ -813,60 +790,7 @@ export default function ChallanLokAdalatPage() {
                 </section>
 
                 {/* Case Studies / Reviews */}
-                <section id="reviews" className="scroll-mt-32">
-                    <h2 className="text-xl md:text-4xl font-black text-gray-900 mb-12 text-center">Success Stories: Triumphs in Lok Adalat</h2>
-                    <div className="grid md:grid-cols-1 gap-12">
-                        {[
-                            {
-                                title: "Case 1: The Fleet Management Victory",
-                                context: "A Delhi-based logistics firm had 450+ pending challans across its fleet of 50 trucks. The total penalty amount sitting on the Vahan portal was exceeding ₹18 Lakhs. This was preventing their permit renewals.",
-                                strategy: "AMA Legal Solutions grouped these challans by vehicle category and violation type. We identified 120+ duplicate notices and another 80 where the 'No Entry' signs were misleading.",
-                                outcome: "In the Special Traffic Lok Adalat, we secured an overall waiver of 68%. The entire pool was settled for ~₹5.8 Lakhs, and all vehicles were cleared within 4 working days.",
-                                icon: <FaCheckCircle className="text-green-500" />
-                            },
-                            {
-                                title: "Case 2: Recovering an Impounded Vehicle",
-                                context: "Rahul's SUV was impounded in Pune for 'Drunk Driving' and 'Reckless Driving'. The court-sent challans had been pending for 14 months, and a summons had already been issued.",
-                                strategy: "We move an application to bring his case to the Lok Adalat. While 'Drunk Driving' is tough, we highlighted that it was a first-time offence and he had already served a 14-month vehicle-less period.",
-                                outcome: "The Judge passed a compassionate order. Rahul paid the fine for reckless driving, got a strong warning for the other charge, and the vehicle was ordered for immediate release.",
-                                icon: <FaStar className="text-[#D2A02A]" />
-                            },
-                            {
-                                title: "Case 3: The NRI Dilemma (Remote Settlement)",
-                                context: "A vehicle owner living in London discovered 15 'Speeding' challans on his family car in Bangalore during a routine Vahan Check. He couldn't travel back just for a court appearance.",
-                                strategy: "We utilized the E-Lok Adalat / Virtual Court integration for Karnataka. Representing him via a Power of Attorney (PoA), we presented evidence that the driver was different in all cases.",
-                                outcome: "Success! The Judge waived 50% of the fine. The total of ₹15,000 was brought down to ₹7,500, paid online, and the Vahan records were cleared without the client ever leaving London.",
-                                icon: <FaGlobe className="text-blue-500" />
-                            },
-                            {
-                                title: "Case 4: The 2nd Hand Buyer's Nightmare",
-                                context: "Sneha bought a used luxury sedan, only to find ₹45,000 in pending challans from the previous owner's tenure. Transaction was stuck as ownership transfer was blocked.",
-                                strategy: "We filed a pre-litigation application in the Lok Adalat, showing the 'Sale Affidavit' and the date of ownership transfer. We argued that the liability should follow the driver at the time of offense.",
-                                outcome: "While the law usually attaches fine to the vehicle, the Judge allowed a 'Conditional Settlement' where Sneha paid a heavily discounted 'Compounding Fee' of ₹12,000 to unblock the transfer immediately.",
-                                icon: <FaCreditCard className="text-red-500" />
-                            }
-                        ].map((caseStudy, i) => (
-                            <div key={i} className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-2xl relative overflow-hidden group hover:scale-[1.01] transition-all">
-                                <div className="absolute top-0 right-0 p-8 text-8xl opacity-5 text-gray-200">{caseStudy.icon}</div>
-                                <h3 className="text-2xl md:text-3xl font-black text-gray-900 mb-10 border-b-4 border-gray-100 pb-6">{caseStudy.title}</h3>
-                                <div className="grid md:grid-cols-3 gap-12">
-                                    <div>
-                                        <h4 className="font-bold text-[#D2A02A] mb-4 uppercase text-xs tracking-widest italic">The Challenge</h4>
-                                        <p className="text-sm text-gray-500 leading-relaxed font-medium">{caseStudy.context}</p>
-                                    </div>
-                                    <div>
-                                        <h4 className="font-bold text-blue-600 mb-4 uppercase text-xs tracking-widest italic">Our Strategy</h4>
-                                        <p className="text-sm text-gray-500 leading-relaxed font-medium">{caseStudy.strategy}</p>
-                                    </div>
-                                    <div>
-                                        <h4 className="font-bold text-green-600 mb-4 uppercase text-xs tracking-widest italic">The Win</h4>
-                                        <p className="text-sm text-gray-500 leading-relaxed font-black">{caseStudy.outcome}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </section>
+                
 
                 {/* Legal Glossary */}
                 <section id="glossary" className="scroll-mt-32">

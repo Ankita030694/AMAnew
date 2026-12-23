@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaBalanceScale, FaClock, FaClipboardList, FaFileInvoice, FaLandmark, FaUserCheck, FaSearchDollar, FaShieldVirus, FaBalanceScaleRight, FaHandshake, FaUserShield, FaCheckDouble } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -164,33 +165,7 @@ export default function DishonouredChequeGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Dishonoured Cheque Recovery Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram Singh" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions helped me recover 12 lakhs from a bounced cheque. Their notice for for dishonoured cheque was so effective that the other party paid within 15 days."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha Reddy" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Professional and fast. They handled the entire Section 138 process for me. I highly recommend them for any debt recovery or cheque bounce issues."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Manish Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The team is very knowledgeable. They guided me through the 30-day timeline perfectly and ensured I received interim compensation from the court."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Anjali Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was worried about the court process, but AMA's lawyers made it simple. Their strategic approach to the legal notice led to a quick settlement."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -588,25 +563,7 @@ export default function DishonouredChequeGuide() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Success Stories: Real Recoveries, Real Results</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I had three cheques totaling 15 lakhs from a vendor that all bounced. He kept giving me empty promises. AMA Legal Solutions sent a notice for for dishonoured cheque, and when he still didn't pay, they filed the case in just 45 days. The pressure of the summons was so great that he paid the entire amount along with my legal fees just to get the case withdrawn."
-                  </p>
-                  <p className="font-bold text-sm">Rajiv M., Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "After my friend refused to return a personal loan and his cheque bounced, I thought I'd never see my money again. AMA guided me through the Section 138 process perfectly. We got 2 lakhs as interim compensation within four months, and the rest followed soon after. They are the best in the business for cheque bounce cases."
-                  </p>
-                  <p className="font-bold text-sm">Sunil K., Mumbai</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="notice-for-for-dishonoured-cheque" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

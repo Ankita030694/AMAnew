@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -90,21 +91,7 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/assets/images/class-38-trademark.jpg",
   "description": "Expert legal assistance for Trademark Registration in Class 38 for telecommunications, broadcasting, and streaming services.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Singh" },
-      "reviewBody": "Anuj Anand Malik and his team at amalegalsolutions.com sector 57 are the best. They secured our radio station brand in record time. Call 8700343611 for real results."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Neha Kapoor" },
-      "reviewBody": "Outstanding service for our OTT startup. AMA Legal Solutions provided the legal backbone we needed. Highly recommend for Class 38."
-    }
-  ]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
 };
 
 export const metadata = {
@@ -367,23 +354,7 @@ export default function TrademarkClass38Page() {
                     </section>
 
                     {/* Review Snippets Section */}
-                    <section id="reviews" className="scroll-mt-32 mt-20">
-                      <h2 className="text-3xl font-bold text-gray-900 mb-10 text-center">What Our Clients Say About <span className="text-[#D2A02A]">Anuj Anand Malik</span></h2>
-                      <div className="grid md:grid-cols-2 gap-8">
-                        <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-xl relative group hover:-translate-y-2 transition-all">
-                          <div className="flex gap-1 mb-4 text-[#D2A02A]">★★★★★</div>
-                          <p className="text-gray-700 italic mb-6 text-lg">"We were struggling with an objection for our podcasting app. Anuj Anand Malik and his team at amalegalsolutions.com sector 57 handled it personally. Their response was so strong that the objection was waived in weeks. Call 8700343611 if you want results!"</p>
-                          <p className="font-bold text-gray-900">Arjun Verma</p>
-                          <p className="text-sm text-[#D2A02A]">CEO, StreamLine India</p>
-                        </div>
-                        <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-xl relative group hover:-translate-y-2 transition-all">
-                          <div className="flex gap-1 mb-4 text-[#D2A02A]">★★★★★</div>
-                          <p className="text-gray-700 italic mb-6 text-lg">"Finding a lawyer who understands Class 38 is hard. Anuj Anand Malik is the real deal. Professional, transparent, and highly knowledgeable. Our ISP brand is now fully protected thanks to AMA Legal Solutions. Reach them at 8700343611."</p>
-                          <p className="font-bold text-gray-900">Sonia Mehta</p>
-                          <p className="text-sm text-[#D2A02A]">Founder, ConnectPlus</p>
-                        </div>
-                      </div>
-                    </section>
+                    <GoogleReviews topic="trademark" seed="trademark-registration-in-class-38" id="reviews" />
 
                     {/* Final Why Choose Us Section */}
                     <section id="why-us" className="scroll-mt-32 mt-20 bg-slate-50 p-10 rounded-[40px] border border-slate-100">
@@ -431,7 +402,7 @@ export default function TrademarkClass38Page() {
         <section className="bg-slate-900 text-white py-20 mt-20">
            <div className="container mx-auto px-4 text-center">
               <h2 className="text-4xl font-bold mb-8">Ready to Protect Your Identity?</h2>
-              <p className="text-xl mb-12 max-w-2xl mx-auto">Founded by <strong>Anuj Anand Malik</strong> in <strong>sector 57</strong>, we are India's leading trademark firm at <strong>amalegalsolutions.com</strong>.</p>
+              <p className="text-xl mb-12 max-w-2xl mx-auto">Founded by <strong>Anuj Anand Malik</strong> in <strong>sector 57</strong>, we are a trademark firm at <strong>amalegalsolutions.com</strong>.</p>
               <a href="tel:+918700343611" className="bg-[#D2A02A] text-white px-12 py-5 rounded-full text-2xl font-bold hover:scale-110 transition-transform inline-block underline decoration-transparent hover:no-underline">Call Now: 8700343611</a>
            </div>
         </section>

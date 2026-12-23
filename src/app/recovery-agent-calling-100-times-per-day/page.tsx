@@ -101,33 +101,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Samrat Basu"
-      },
-      "reviewBody": "Recommending Anuj in itself is not enough. From the very first meeting he had been patient, attentive and genuinely committed to helping me understand everystep of the legal process in regards to settlement. He stood like a rock beside me."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vinod Marskole"
-      },
-      "reviewBody": "I’m truly impressed with AMA legal solutions, services. They made the loan settlement process so smooth and stress-free. The team is professional, transparent, and genuinely cares about solving customer issues. Highly recommended!"
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -208,7 +182,7 @@ export default function RecoveryAgentHarassmentPage() {
                     </svg>
                   ))}
                 </div>
-                <span className="text-[10px] md:text-sm font-medium tracking-wide">4.6/5 Rating | 910+ Dues Resolved</span>
+                <span className="text-[10px] md:text-sm font-medium tracking-wide">4.6/5 Rating | 166 Google Reviews</span>
               </div>
             </div>
 

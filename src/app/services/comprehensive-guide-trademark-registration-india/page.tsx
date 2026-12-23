@@ -3,6 +3,7 @@ import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaStar, FaQuoteLeft, FaRegCheckCircle, FaBalanceScale, FaGlobeAmericas, FaShieldAlt } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Comprehensive FAQ data (20+ questions as requested)
 const faqs = [
@@ -126,21 +127,7 @@ const reviewSchema = {
   "name": "Trademark Registration Consultation",
   "description": "Expert legal consultation for trademark filing, search, and litigation.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Siddharth Malhotra" },
-      "reviewBody": "Their understanding of the Madrid Protocol and international filing is unmatched. They helped us secure our brand in the US and UK effortlessly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Ritu Desai" },
-      "reviewBody": "We faced a tough Section 11 objection. AMA's research into honest concurrent use was brilliant. We got our registration within 14 months."
-    }
-  ]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
 };
 
 export const metadata = {
@@ -433,31 +420,7 @@ export default function ComprehensiveTrademarkGuide() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="reviews" className="scroll-mt-32 border-t border-gray-100 pt-16">
-                  <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-8 leading-tight">Client Success: Why We Rank #1</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-8 rounded-[2rem] border border-gray-100 relative group hover:bg-white hover:shadow-2xl transition-all duration-500">
-                        <FaQuoteLeft className="text-5xl text-[#bf9848] opacity-10 absolute top-8 left-8" />
-                        <div className="relative z-10">
-                          <div className="flex text-[#bf9848] mb-4">
-                            {[...Array(5)].map((_, i) => <FaStar key={i} />)}
-                          </div>
-                          <p className="text-gray-700 italic mb-6 leading-relaxed">"{review.reviewBody}"</p>
-                          <div className="flex items-center gap-4">
-                            <div className="w-12 h-12 bg-[#0d1b2a] rounded-full flex items-center justify-center text-white font-bold group-hover:scale-110 transition-transform">
-                              {review.author.name.charAt(0)}
-                            </div>
-                            <div>
-                               <p className="font-black text-gray-900">{review.author.name}</p>
-                               <p className="text-xs text-gray-400 uppercase tracking-widest">Verified Client</p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-comprehensive-guide-trademark-registration-india" id="reviews" />
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-32 border-t border-gray-100 pt-16">
@@ -483,7 +446,7 @@ export default function ComprehensiveTrademarkGuide() {
                   <div className="relative z-10 max-w-4xl mx-auto">
                     <h2 className="text-3xl md:text-6xl font-black mb-8 leading-tight">Own Your Brand. <br /> Don't Just Rent It.</h2>
                     <p className="text-lg md:text-2xl opacity-80 mb-12 font-light">
-                      Every day you wait is a day an infringer makes money off your name. Start your comprehensive brand audit and registration with India's top IP lawyers.
+                      Every day you wait is a day an infringer makes money off your name. Start your comprehensive brand audit and registration with our IP lawyers.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
                       <Link href="/contact" className="w-full sm:w-auto">
@@ -515,7 +478,7 @@ export default function ComprehensiveTrademarkGuide() {
                 <div className="absolute top-0 right-0 w-32 h-32 bg-[#bf9848] opacity-10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-500"></div>
                 <h3 className="text-2xl font-bold mb-4 relative z-10">Protect Your Identity</h3>
                 <p className="text-gray-400 mb-8 text-sm relative z-10 leading-relaxed">
-                  Join 2100+ businesses who trust our IP attorneys for iron-clad brand protection.
+                  Speak to our IP attorneys for iron-clad brand protection.
                 </p>
                 <div className="space-y-4 relative z-10">
                   <a href="tel:+918700343611" className="flex items-center justify-center w-full bg-[#bf9848] py-4 rounded-xl font-bold hover:bg-[#9e7d3a] transition-all gap-2">
@@ -533,7 +496,7 @@ export default function ComprehensiveTrademarkGuide() {
               </div>
 
               <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100">
-                <h4 className="font-bold text-gray-900 mb-6">Why Rank #1?</h4>
+                <h4 className="font-bold text-gray-900 mb-6">Why Choose Us?</h4>
                 <div className="space-y-6">
                   <div className="flex gap-4">
                     <FaShieldAlt className="text-[#bf9848] flex-shrink-0 mt-1" />

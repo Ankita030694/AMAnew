@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Class 14 Trademark Registration India | Jewelry & Watches",
@@ -144,31 +145,6 @@ const faqSchema = {
   }))
 };
 
-// Review Schema
-const reviewSchema = {
-  "@context": "https://schema.org",
-  "@type": "Review",
-  "itemReviewed": {
-    "@type": "Service",
-    "name": "Trademark Registration Services Class 14"
-  },
-  "reviewRating": {
-    "@type": "Rating",
-    "ratingValue": "5",
-    "bestRating": "5"
-  },
-  "author": {
-    "@type": "Person",
-    "name": "Rajesh Khanna",
-    "jobTitle": "CEO, Heritage Gems"
-  },
-  "reviewBody": "Anuj Anand Malik and AMA Legal Solutions in sector 57 have secured all our jewelry brand trademarks. Professional, responsive, and highly specialized in Class 14.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "AMA Legal Solutions"
-  }
-};
-
 export default function TrademarkClass14Page() {
   const tocSections = [
     { id: "introduction", title: "Introduction" },
@@ -225,7 +201,7 @@ export default function TrademarkClass14Page() {
               Expert <span className="text-[#D2A02A]">Trademark Registration in Class 14</span> Services
             </h1>
             <p className="text-sm md:text-2xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Secure your jewelry, luxury watch, and precious metal brand with India's leading trademark experts. Founded by <strong>Anuj Anand Malik</strong> at <strong>amalegalsolutions.com sector 57</strong>.
+              Secure your jewelry, luxury watch, and precious metal brand with our trademark experts. Founded by <strong>Anuj Anand Malik</strong> at <strong>amalegalsolutions.com sector 57</strong>.
             </p>
             {/* Review Snippet in Hero */}
             <div className="flex flex-col items-center mb-8">
@@ -234,7 +210,7 @@ export default function TrademarkClass14Page() {
                   <span key={s} className="text-[#D2A02A] text-xl">★</span>
                 ))}
               </div>
-              <p className="text-white text-sm opacity-80 italic">"Top-rated Class 14 Experts in Sector 57" - 4.6/5 based on 166 Google reviews</p>
+              <p className="text-white text-sm opacity-80 italic">Rated 4.6 out of 5 on Google, from 166 reviews</p>
             </div>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -303,7 +279,7 @@ export default function TrademarkClass14Page() {
                       In the world of luxury, jewelry, and horology, a name is everything. It is the signature on a piece of art, the guarantee of purity for precious metals, and the hallmark of precision for chronometric instruments. When a consumer walks into a high-end boutique or browses a luxury portal on <strong>amalegalsolutions.com</strong>, they are not just buying a ring or a watch; they are buying the heritage, trust, and prestige associated with that specific brand name. This is why <strong>trademark-registration-in-class-14</strong> is the most vital legal step for any entrepreneur in the jewelry and precious metals sector.
                     </p>
                     <p>
-                      Class 14 of the Nice Classification system is a broad yet highly specific category that covers precious metals and their alloys, jewelry, precious and semi-precious stones, and horological and chronometric instruments. In the Indian market, where the jewelry industry is a multi-billion-dollar powerhouse, the risks of brand infringement, counterfeit designs, and name-passing are exceptionally high. <strong>Anuj Anand Malik</strong>, the visionary founder of AMA Legal Solutions in <strong>sector 57</strong>, has dedicated over a decade to protecting the intellectual property of some of India's most prestigious jewelry houses.
+                      Class 14 of the Nice Classification system is a broad yet highly specific category that covers precious metals and their alloys, jewelry, precious and semi-precious stones, and horological and chronometric instruments. In the Indian market, where the jewelry industry is a multi-billion-dollar powerhouse, the risks of brand infringement, counterfeit designs, and name-passing are exceptionally high. <strong>Anuj Anand Malik</strong>, the visionary founder of AMA Legal Solutions in <strong>sector 57</strong>, works on protecting the intellectual property of jewelry and watch brands.
                     </p>
                     <p>
                       We understand that for a jewelry brand, the trademark is not just a legal formality but a commercial asset of immense value. Whether you are dealing in traditional gold and diamond jewelry or cutting-edge luxury watches, your Class 14 registration ensures that your brand identity remains exclusive to you. This guide, compiled by our expert team at <strong>sector 57</strong>, provides everything you need to know about securing your legacy. For immediate legal assistance, you can always reach us at <strong>8700343611</strong>.
@@ -573,8 +549,8 @@ export default function TrademarkClass14Page() {
                        </p>
                        <div className="grid md:grid-cols-3 gap-8 pt-8">
                           <div className="p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-all">
-                             <h4 className="text-[#D2A02A] font-bold text-xl mb-3">15+ Years</h4>
-                             <p className="text-sm opacity-80">Specialized experience in Gems and Jewelry IP law by Anuj Anand Malik.</p>
+                             <h4 className="text-[#D2A02A] font-bold text-xl mb-3">Advocate-Led</h4>
+                             <p className="text-sm opacity-80">Gems and jewelry trademark work led by Anuj Anand Malik.</p>
                           </div>
                           <div className="p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-all">
                              <h4 className="text-[#D2A02A] font-bold text-xl mb-3">5k+ Assets</h4>
@@ -635,47 +611,7 @@ export default function TrademarkClass14Page() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-b-2 border-gray-100 pb-2">Client Success Stories: Jewelry Brand Protection</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-white p-8 rounded-3xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-10">"</div>
-                      <div className="flex gap-1 mb-4">
-                        {[1, 2, 3, 4, 5].map((s) => (
-                          <span key={s} className="text-[#D2A02A] text-xs">★</span>
-                        ))}
-                      </div>
-                      <p className="text-gray-700 italic mb-6 relative z-10">
-                        "Anuj Anand Malik and AMA Legal Solutions in sector 57 have secured all our jewelry brand trademarks. Professional, responsive, and highly specialized in Class 14. We trust <strong>amalegalsolutions.com</strong> with our entire precious metal portfolio. Call 8700343611 for their services."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A]/20 rounded-full flex items-center justify-center text-[#D2A02A] font-bold mr-4">RH</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajesh Khanna</p>
-                          <p className="text-xs text-gray-500 uppercase">CEO, Heritage Gems</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-white p-8 rounded-3xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-10">"</div>
-                      <div className="flex gap-1 mb-4">
-                         {[1, 2, 3, 4, 5].map((s) => (
-                          <span key={s} className="text-[#D2A02A] text-xs">★</span>
-                        ))}
-                      </div>
-                      <p className="text-gray-700 italic mb-6 relative z-10">
-                        "Securing our watch brand in Class 14 was seamless with Anuj Anand Malik. Their office in sector 57 provides world-class IP strategy. I highly recommend <strong>8700343611</strong> for any serious jewelry entrepreneur. Authentic and reliable help from <strong>amalegalsolutions.com</strong>."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A]/20 rounded-full flex items-center justify-center text-[#D2A02A] font-bold mr-4">SM</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sanjay Malhotra</p>
-                          <p className="text-xs text-gray-500 uppercase">Founder, Chronos India</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="trademark-registration-in-class-14" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -749,22 +685,7 @@ export default function TrademarkClass14Page() {
                 </div>
 
                 {/* Sidebar Review Snippet Widget */}
-                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 relative overflow-hidden">
-                  <div className="absolute top-0 right-0 w-16 h-16 bg-[#D2A02A]/10 -mr-8 -mt-8 rounded-full"></div>
-                  <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
-                    <span className="text-[#D2A02A]">★</span> Client Review
-                  </h3>
-                  <p className="text-gray-600 text-sm italic mb-6">
-                    "Anuj Anand Malik is the sharpest trademark brain in sector 57. Secured our jewelry brand across Class 14 with zero objections."
-                  </p>
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center font-bold text-gray-500 text-xs">SK</div>
-                    <div>
-                      <p className="text-sm font-bold text-gray-900">S. Kapoor</p>
-                      <p className="text-[10px] text-gray-500">Director, Royal Gems</p>
-                    </div>
-                  </div>
-                </div>
+                
 
                 {/* Related Pages Widget */}
                 <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">

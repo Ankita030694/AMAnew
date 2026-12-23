@@ -1,7 +1,6 @@
 // src/app/sitemap.xml/route.ts
 // import { MetadataRoute } from 'next'
 import { adminDb } from '@/lib/firebase-admin'
-import { successStories } from '@/data/success-stories'
 import { locationData } from '@/app/lawyer-by-city/locationData'
 import { harassmentBanks } from '@/data/harassmentBanks'
 import { harassmentCities } from '@/data/harassmentCities'
@@ -841,12 +840,6 @@ export async function GET(): Promise<Response> {
     lastModified: toSafeIsoString(article.lastModifiedSource, STATIC_ROUTES_LASTMOD),
   }))
 
-  // Build dynamic success story routes
-  const successStoryRoutes = successStories.map(story => ({
-    url: `${baseUrl}/success-stories/${story.slug}`,
-    lastModified: SUCCESS_STORIES_LASTMOD,
-  }))
-
   // Build lawyer-by-city routes
   const lawyerByCityRoutes = locationData.map(loc => ({
     url: `${baseUrl}/lawyer-by-city/${loc.slug}`,
@@ -871,7 +864,6 @@ export async function GET(): Promise<Response> {
     ...loanSettlementServiceRoutes,
     ...blogRoutes,
     ...articleRoutes,
-    ...successStoryRoutes,
     ...lawyerByCityRoutes
   ].filter(route => {
     const pathname = route.url.replace(baseUrl, '').toLowerCase() || '/'

@@ -85,33 +85,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Sharma"
-      },
-      "reviewBody": "Navi agents were calling my parents. AMA Legal Solutions sent a notice and the calls stopped within 48 hours. Settled my 5 Lakh loan for 2.2 Lakhs."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewBody": "I received an arbitration notice from Navi. I was scared. AMA's lawyer attended the hearing online and helped me close the case."
-    }
-  ]
+  }
 };
 
 export const metadata = {

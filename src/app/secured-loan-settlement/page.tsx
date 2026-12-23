@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -368,21 +369,7 @@ export default function SecuredLoanSettlementPage() {
                 </section>
 
                 {/* Success Story */}
-                <section id="success-case" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-4xl font-bold text-gray-900 mb-12 text-center">Triumphs of Legal Strategy: Saving Properties</h2>
-                   <div className="space-y-12">
-                      <div className="bg-white p-10 rounded-3xl shadow-sm border border-gray-100 relative overflow-hidden group">
-                         <div className="absolute top-0 right-10 transform -translate-y-1/2 bg-[#D2A02A] text-white px-6 py-1 rounded-full font-bold shadow-lg">40% Interest Waiver</div>
-                         <h4 className="text-xl font-bold mb-4 text-gray-900">V. Sharma: Saving a Family Home from Auction</h4>
-                         <p className="text-base text-gray-700 leading-relaxed mb-4">"My home in Delhi was scheduled for auction by a private bank for a debt of 1.2 Crores. I was devastated. The team at AMA Legal Solutions identified that the possession notice had not been published in the correct newspapers as per the law. They filed an SA in the DRT, got an interim stay, and then negotiated a settlement of 85 Lakhs. My family still lives in that home today."</p>
-                      </div>
-                      <div className="bg-white p-10 rounded-3xl shadow-sm border border-gray-100 relative overflow-hidden group">
-                         <div className="absolute top-0 right-10 transform -translate-y-1/2 bg-[#D2A02A] text-white px-6 py-1 rounded-full font-bold shadow-lg">35% Principal Relief</div>
-                         <h4 className="text-xl font-bold mb-4 text-gray-900">M. Enterprises: Industrial Unit Resolution</h4>
-                         <p className="text-base text-gray-700 leading-relaxed">"Our factory was under SARFAESI for a business loan default of 4.5 Crores. With AMA's help, we presented a restructuring and settlement plan to the Zonal Office. Their legal knowledge of the MSME guidelines and current banking OTS policies helped us settle for 2.9 Crores, allowing us to restart our business with a clean slate."</p>
-                      </div>
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="secured-loan-settlement" id="success-case" />
 
                 {/* FAQ Section */}
                 <section id="faqs" className="scroll-mt-32 border-t pt-20 border-gray-100">

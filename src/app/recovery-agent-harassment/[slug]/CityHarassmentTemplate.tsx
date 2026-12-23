@@ -33,7 +33,6 @@ export default function CityHarassmentTemplate({ city }: { city: HarassmentCity 
     { id: "procedural-steps", title: `Step-by-Step Reporting Protocol` },
     { id: "residential-protection", title: `Stopping Doorstep Visits` },
     { id: "cyber-extortion", title: `Cyber Cell & Digital Defamation` },
-    { id: "case-study", title: `Case Study: ${city.name} Enforcement` },
     { id: "settlement-leverage", title: `OTS Settlement Leverage` },
     { id: "advocate-role", title: `Why Retain Legal Counsel` },
     { id: "faqs", title: `Frequently Asked Questions` },
@@ -251,29 +250,7 @@ export default function CityHarassmentTemplate({ city }: { city: HarassmentCity 
               </section>
 
               {/* SECTION 7: Case Study */}
-              <section id="case-study" className="scroll-mt-24 space-y-4">
-                <h2 className="text-2xl md:text-3xl font-bold text-[#30261C] border-b pb-3" style={{ fontFamily: "var(--font-polysans)" }}>
-                  Case Study: {dynamicContent.caseStudy.title}
-                </h2>
-                <div className="bg-white border border-[#D29E0D]/30 rounded-2xl p-6 md:p-8 shadow-md space-y-4 my-6">
-                  <div>
-                    <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Client Profile</span>
-                    <p className="font-bold text-[#30261C] m-0">{dynamicContent.caseStudy.borrowerProfile}</p>
-                  </div>
-                  <div>
-                    <h5 className="font-bold text-[#30261C] text-sm uppercase tracking-wide text-red-600 mb-1">Harassment Challenge</h5>
-                    <p className="text-sm text-gray-600 m-0">{dynamicContent.caseStudy.challenge}</p>
-                  </div>
-                  <div>
-                    <h5 className="font-bold text-[#30261C] text-sm uppercase tracking-wide text-blue-700 mb-1">Legal Action Taken</h5>
-                    <p className="text-sm text-gray-600 m-0">{dynamicContent.caseStudy.legalAction}</p>
-                  </div>
-                  <div className="bg-[#FAF8F5] p-4 rounded-xl border border-[#D29E0D]/20">
-                    <h5 className="font-bold text-[#30261C] text-sm uppercase tracking-wide text-green-700 mb-1">Final Resolution</h5>
-                    <p className="text-sm font-medium text-gray-800 m-0">{dynamicContent.caseStudy.resolution}</p>
-                  </div>
-                </div>
-              </section>
+              
 
               {/* SECTION 8: Settlement Leverage */}
               <section id="settlement-leverage" className="scroll-mt-24 space-y-4">

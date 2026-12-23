@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in Kerala | AMA Legal",
@@ -96,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Abdul Majeed"
-      },
-      "reviewBody": "I returned from Dubai after losing my job and had a huge personal loan. AMA Legal Solutions helped me negotiate with the bank in Malappuram and settle it for a manageable amount."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Thomas Mathew"
-      },
-      "reviewBody": "My rubber plantation in Kottayam was in loss, and I couldn't pay my agricultural loan. The lawyers helped me get a waiver on interest through the Lok Adalat."
-    }
-  ]
+  }
 };
 
 export default function KeralaLoanSettlementPage() {
@@ -473,37 +448,7 @@ export default function KeralaLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Kerala</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I returned from Dubai after losing my job and had a huge personal loan. AMA Legal Solutions helped me negotiate with the bank in Malappuram and settle it for a manageable amount."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Abdul Majeed</p>
-                          <p className="text-sm text-gray-500">Malappuram</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My rubber plantation in Kottayam was in loss, and I couldn't pay my agricultural loan. The lawyers helped me get a waiver on interest through the Lok Adalat."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">T</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Thomas Mathew</p>
-                          <p className="text-sm text-gray-500">Kottayam</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-kerala" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

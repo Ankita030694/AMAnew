@@ -4,6 +4,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -122,33 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewBody": "Despite a default 3 years ago, AMA helped me understand the legal path to clear my record and get a loan from a reputable NBFC. Highly recommended!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewBody": "The detailed guide and legal advice on recovery harassment were life savers. I finally negotiated a settlement and obtained my NOC."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -232,37 +207,6 @@ export default function CibilDefaulterLoanPage() {
     { name: "Foreclosure Impact on CIBIL", href: "/does-foreclosure-of-loan-affect-cibil" },
     { name: "SBI Loan Settlement", href: "/services/loan-settlement/sbi-bank" },
     { name: "ICICI Bank Settlement", href: "/services/loan-settlement/icici-bank" },
-  ];
-
-  const reviews = [
-    {
-      name: "Amitabh Sharma",
-      location: "Delhi NCR",
-      rating: 5,
-      text: "I was drowning in debt and harassment. AMA's team not only stopped the illegal calls but helped me finalize a full closure that saved my credit score. Today, I have a clean report and zero debt.",
-      date: "December 2024"
-    },
-    {
-      name: "Sneha Reddy",
-      location: "Bengaluru",
-      rating: 5,
-      text: "I never thought I could get a loan with a 580 score. Following AMA's advice, I secured a gold loan for consolidation and improved my score to 720 in just 8 months. Professional and transparent service!",
-      date: "January 2025"
-    },
-    {
-      name: "Vikram Malhotra",
-      location: "Mumbai",
-      rating: 4,
-      text: "Excellent legal guidance regarding recovery agents. They tried to visit my office, but AMA's legal notice stopped them instantly. I've now cleared all my defaults.",
-      date: "February 2025"
-    },
-    {
-      name: "Anjali Gupta",
-      location: "Jaipur",
-      rating: 5,
-      text: "The debt audit provided by AMA was eye-opening. They found errors in my CIBIL report that had been dragging my score down for years. Corrected and resolved within 45 days!",
-      date: "November 2024"
-    }
   ];
 
   return (
@@ -618,35 +562,7 @@ export default function CibilDefaulterLoanPage() {
                    </div>
                 </section>
 
-                <section id="success-stories" className="scroll-mt-32">
-                  <header className="mb-12">
-                     <h2 className="text-2xl md:text-5xl font-black text-gray-900 mb-6 leading-tight">What Our Clients Say: Verified Review Snippets</h2>
-                     <p className="text-xl text-gray-500 font-light">Real stories from individuals who successfully navigated the CIBIL default maze with our legal guidance.</p>
-                  </header>
-                  
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    {reviews.map((review, idx) => (
-                      <div key={idx} className="bg-gradient-to-br from-white to-gray-50 p-8 rounded-[32px] border border-gray-100 shadow-sm relative group hover:shadow-xl transition-all duration-500">
-                        <div className="absolute top-6 right-8 text-gray-200 group-hover:text-[#D2A02A]/20 transition-colors">
-                          <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 7.55228 14.017 7V5C14.017 4.44772 14.4647 4 15.017 4H21.017C21.5693 4 22.017 4.44772 22.017 5V15C22.017 16.6569 20.6739 18 19.017 18H17.017L17.017 21H14.017ZM2.01697 21L2.01697 18C2.01697 16.8954 2.9124 16 4.01697 16H7.01697C7.56925 16 8.01697 15.5523 8.01697 15V9C8.01697 8.44772 7.56925 8 7.01697 8H3.01697C2.46468 8 2.01697 7.55228 2.01697 7V5C2.01697 4.44772 2.46468 4 3.01697 4H9.01697C9.56925 4 10.0169 4.44772 10.0169 5V15C10.0169 16.6569 8.67383 18 7.01697 18H5.01697L5.01697 21H2.01697Z"></path></svg>
-                        </div>
-                        <div className="flex gap-1 mb-4">
-                          {[...Array(review.rating)].map((_, i) => (
-                            <span key={i} className="text-[#D2A02A] text-lg">★</span>
-                          ))}
-                        </div>
-                        <p className="text-gray-600 font-light italic mb-6 leading-relaxed">"{review.text}"</p>
-                        <div>
-                          <h6 className="text-lg font-black text-gray-900">{review.name}</h6>
-                          <div className="flex justify-between items-center text-xs text-gray-400 font-medium uppercase tracking-widest mt-1">
-                            <span>{review.location}</span>
-                            <span>{review.date}</span>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="which-bank-provide-personal-loan-for-cibil-defaulters" id="success-stories" />
 
                 <section id="checklist" className="scroll-mt-32">
                    <h2 className="text-2xl md:text-4xl font-black text-gray-900 mb-8 tracking-tight">The CIBIL Defaulter's Survival and Recovery Checklist</h2>

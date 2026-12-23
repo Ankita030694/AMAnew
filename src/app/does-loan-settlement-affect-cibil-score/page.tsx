@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaCreditCard, FaHome, FaCalculator, FaHistory, FaUserGraduate, FaGlobe } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -171,33 +172,7 @@ export default function LoanSettlementCIBILGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "CIBIL Score Recovery Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajiv M." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions helped me convert my settled status to closed. My home loan was approved last month!"
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Anjali S." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Excellent guidance on rebuilding my CIBIL score after a difficult personal loan settlement."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram K." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The legal notice they sent stopped recovery calls immediately. Now I am on a path to credit recovery."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha P." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Transparent and professional. They negotiated an 80% waiver for my credit card debt."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -558,25 +533,7 @@ export default function LoanSettlementCIBILGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Victory Stories: Reclaiming Financial Freedom</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I had a business loan settled in 2020. AMA negotiated with the bank, I paid the remainder, and my CIBIL tag was removed. I finally got my home loan!"
-                  </p>
-                  <p className="font-bold text-sm">Rajiv M., Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Being an NRI, I couldn't visit India to settle my old debts. AMA handled everything. My Indian credit score is now clean. Highly recommended."
-                  </p>
-                  <p className="font-bold text-sm">Vikram K., Sydney</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="does-loan-settlement-affect-cibil-score" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

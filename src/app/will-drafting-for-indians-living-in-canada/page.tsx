@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -119,27 +120,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Sandeep Gill" },
-      "reviewBody": "Excellent service. My family in Brampton and I were worried about our Punjab properties. AMA handled everything perfectly and registered our will remotely."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Meera Iyer" },
-      "reviewBody": "Highly professional. They helped me navigate the complex Hindu Succession Act for my Mumbai flat while I was in Toronto. The team is very knowledgeable."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Rajiv Khanna" },
-      "reviewBody": "The best legal firm for NRIs. Their understanding of both Canadian and Indian laws is unmatched. They saved us from a potential revocation trap."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -537,37 +518,7 @@ export default function WillDraftingCanadaPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was struggling to manage my ancestral property in Ludhiana from Brampton. AMA Legal Solutions drafted a bulletproof Indian will and handled the registration without me having to travel. Their remote coordination is flawless."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sandeep Gill</p>
-                          <p className="text-sm text-gray-500">Business Owner, Brampton</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Expert guidance on the 'Revocation Trap'. My Canadian lawyer had no idea about it, but the AMA team ensured my Indian and Canadian wills work in harmony. Highly recommended for all OCIs in Toronto."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meera Iyer</p>
-                          <p className="text-sm text-gray-500">Software Engineer, Toronto</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="will-drafting-for-indians-living-in-canada" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 pt-10">

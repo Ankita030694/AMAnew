@@ -102,33 +102,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewBody": "Extremely detailed guide. I managed to negotiate my HDFC card debt from 1.5 lakhs to 45k (a 70% discount on accrued interest and charges) by following their advice on getting the written settlement letter on the official letterhead."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Neha Gupta"
-      },
-      "reviewBody": "The information about the difference between principal and accrued interest is very accurate. I was able to secure a One-Time Settlement (OTS) for my outstanding balance with HDFC directly via their grievance email. Highly recommended."
-    }
-  ]
+  }
 };
 
 export const metadata = {

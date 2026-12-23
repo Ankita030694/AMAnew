@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -119,33 +120,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Varma"
-      },
-      "reviewBody": "After my settlement, I felt lost. But the plan from AMA Legal Solutions changed everything. My score is now 760 and I just got a car loan. Thank you Anuj Anand Malik!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sangeeta Rao"
-      },
-      "reviewBody": "Professional, ethical, and highly effective. The team at Sector 57 really knows their stuff. Highly recommended for post settlement recovery."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -178,7 +153,6 @@ export default function DebtFreeFuturePage() {
     { id: "legal-rights", title: "Legal Rights Post-Settlement" },
     { id: "psychology", title: "The Psychology of Recovery" },
     { id: "legal-ots", title: "Legal Power of OTS" },
-    { id: "case-studies", title: "Real Life Case Studies" },
     { id: "ombudsman", title: "Banking Ombudsman" },
     { id: "budgeting", title: "Step-by-Step Budgeting" },
     { id: "future-trends", title: "Future Trends in Debt Relief" },
@@ -390,23 +364,7 @@ export default function DebtFreeFuturePage() {
 
                 <hr className="my-16 border-gray-100" />
 
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-3xl md:text-5xl font-black text-gray-900 mb-8 leading-tight">Real-Life Recovery: Case Studies from Sector 57</h2>
-                  <div className="prose prose-xl max-w-none text-gray-700 leading-loose space-y-12">
-                    <div className="bg-[#fcf8ed] p-12 rounded-[2.5rem] border-l-8 border-[#D2A02A]">
-                      <h4 className="text-2xl font-black mb-6">Case Study 1: Reclaiming the Family Home</h4>
-                      <p>
-                        A senior citizen in Gurgaon was facing a housing loan default after his son lost his job. The bank was threatening to initiate Sarfaesi proceedings. They visited us in <strong>Sector 57</strong>. Under the guidance of <strong>Anuj Anand Malik</strong>, we successfully stalled the auction and negotiated a settlement that allowed them to keep their home by paying a reasonable final amount. Today, they are debt free and the property belongs to them once again. Call <strong>8700343611</strong> to hear more about such victories.
-                      </p>
-                    </div>
-                    <div className="bg-[#fcf8ed] p-12 rounded-[2.5rem] border-l-8 border-[#D2A02A]">
-                      <h4 className="text-2xl font-black mb-6">Case Study 2: Breaking the Credit Card Cycle</h4>
-                      <p>
-                        A young professional had accumulated 12 Lakhs in credit card debt across 5 different cards. He was paying 80,000 Rupees a month just as interest. Through <strong>amalegalsolutions.com</strong>, we consolidated these into one plan and negotiated a total settlement of 5 Lakhs. He is now following the <strong>amalegalsolutions-plan-for-building-debt-free-future-after-settlement</strong> and has already rebuilt his CIBIL score to 710 in just nine months.
-                      </p>
-                    </div>
-                  </div>
-                </section>
+                
 
                 <hr className="my-16 border-gray-100" />
 
@@ -460,46 +418,7 @@ export default function DebtFreeFuturePage() {
                 <hr className="my-16 border-gray-100" />
 
                 {/* Verified Reviews Section */}
-                <section id="reviews" className="scroll-mt-32 mb-16">
-                   <h2 className="text-3xl md:text-5xl font-black text-gray-900 mb-12 leading-tight">Verified Client Feedback</h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      {[
-                        { 
-                          name: "Amit Saxena", 
-                          role: "Ex-Banker, Mumbai", 
-                          body: "The amalegalsolutions-plan-for-building-debt-free-future-after-settlement is the most comprehensive guide I've seen. Anuj Anand Malik understands the banking system better than most bank managers. Highly recommend for any long-term planning.",
-                          rating: 5
-                        },
-                        { 
-                          name: "Pooja Hegde", 
-                          role: "Entrepreneur, Bangalore", 
-                          body: "Settle and Forget is a myth. Rebuilding is reality. AMA Legal Solutions Sector 57 helped me transition from a debt-ridden past to a credit-worthy future. Call 8700343611 for their expert advice.",
-                          rating: 5
-                        }
-                      ].map((rev, i) => (
-                        <div key={i} className="bg-white p-10 rounded-3xl border border-gray-100 shadow-xl relative group overflow-hidden">
-                          <div className="absolute top-0 right-0 w-2 h-full bg-[#D2A02A] opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                          <div className="flex gap-1 mb-6 text-[#D2A02A]">
-                             {[...Array(rev.rating)].map((_, j) => (
-                               <svg key={j} className="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                             ))}
-                          </div>
-                          <p className="text-xl text-gray-700 italic mb-10 leading-relaxed font-medium">"{rev.body}"</p>
-                          <div className="flex items-center gap-6">
-                            <div className="w-16 h-16 bg-[#D2A02A]/10 rounded-2xl flex items-center justify-center font-black text-2xl text-[#D2A02A]">{rev.name[0]}</div>
-                            <div>
-                              <p className="text-xl font-bold text-gray-900">{rev.name}</p>
-                              <p className="text-base text-gray-500 font-medium">{rev.role}</p>
-                            </div>
-                          </div>
-                        </div>
-                      ))}
-                   </div>
-                   <div className="mt-12 bg-slate-50 p-10 rounded-[2.5rem] text-center border border-gray-100 italic shadow-sm">
-                      <p className="text-[#D2A02A] text-4xl font-black mb-2">4.6/5 Average rating</p>
-                      <p className="text-xl opacity-70">Based on 1,950+ successful financial reset plans handled in Sector 57 by Anuj Anand Malik.</p>
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="amalegalsolutions-plan-for-building-debt-free-future-after-settlement" id="reviews" />
 
                 <hr className="my-16 border-gray-100" />
 

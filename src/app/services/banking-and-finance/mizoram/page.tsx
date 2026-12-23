@@ -116,60 +116,6 @@ const page = () => {
       "ratingValue": "4.6",
       "reviewCount": "166",
     },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Zothanpuii",
-        },
-        "reviewBody":
-          "I had only a Periodic Patta for my land, and the bank refused my housing loan. AMA Legal Solutions guided me through the process of converting it to an LSC with the Revenue Department.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Lalremruata",
-        },
-        "reviewBody":
-          "We run a bamboo processing unit. Applying for the National Bamboo Mission subsidy was confusing. They handled the paperwork and legal agreements perfectly.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Vanlalhriata",
-        },
-        "reviewBody":
-          "As a private lender, I wanted to be 100% legal. They helped me get the Money Lenders License from the DC office and drafted proper loan agreements.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Rualthankhuma",
-        },
-        "reviewBody":
-          "My business faced a SARFAESI notice. I was worried about losing my shop. Their team represented me in DRT Guwahati and got a stay order.",
-      },
-    ],
   };
 
   return (

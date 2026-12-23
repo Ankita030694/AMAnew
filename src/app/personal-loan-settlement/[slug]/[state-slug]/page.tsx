@@ -208,17 +208,6 @@ export default async function BankStateSettlementPage({ params }: { params: Prom
     ]
   };
 
-  const reviewSchema = {
-    review: [
-      {
-        reviewRating: {
-          ratingValue: "5"
-        },
-        reviewBody: `${state.economicContext} The local agents were unbearable, but AMA Legal Solutions utilized the ${state.policeAuthority} guidelines to stop the harassment and secured a fantastic settlement.`
-      }
-    ]
-  };
-
   const tocSections = [
     { id: "introduction", title: `Understanding ${bank.name} Debt in ${state.name}` },
     { id: "local-jurisdiction", title: `Legal Jurisdiction in ${state.name}` },
@@ -404,24 +393,7 @@ export default async function BankStateSettlementPage({ params }: { params: Prom
 
             <aside className="hidden lg:block space-y-8 sticky top-24">
               {/* Client Success Stories */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-                <h3 className="text-xl font-bold text-gray-900 mb-6">Client Success Stories in {state.name}</h3>
-                <div className="space-y-6">
-                  {reviewSchema.review.map((rev: any, index: number) => (
-                    <div key={index} className="bg-gray-50 p-4 rounded-lg border border-gray-100 relative">
-                      <div className="flex text-[#D2A02A] mb-2">
-                        {Array.from({ length: Number(rev.reviewRating.ratingValue) }).map((_, i) => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <p className="text-gray-700 italic text-sm mb-3">"{rev.reviewBody}"</p>
-                      <p className="font-bold text-gray-900 text-sm">- Verified Client, {state.name}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
+              
 
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
                 <h3 className="text-xl font-bold text-gray-900 mb-4 pb-2 border-b border-gray-100">About the Author</h3>

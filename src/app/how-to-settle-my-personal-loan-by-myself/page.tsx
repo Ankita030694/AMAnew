@@ -123,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ravi Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Using this comprehensive guide, I successfully negotiated my personal loan down by 45 percent. Doing it myself saved me the massive fees that settlement agencies were demanding. The steps outlined here are precise and incredibly effective."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was overwhelmed by recovery agent calls after losing my job. This article taught me exactly how to handle them and how to structure my hardship letter. I secured my NOC last week without paying a single rupee to middlemen."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Patel"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "A highly detailed and practical resource. The advice on identifying fake settlement letters was crucial. I almost paid into a fraudulent account, but the red flags section saved me. Highly recommended for anyone in debt."
-    }
-  ]
+  }
 };
 
 export const metadata = {

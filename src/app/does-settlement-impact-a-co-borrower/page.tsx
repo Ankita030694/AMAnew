@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -123,33 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "My brother stopped paying his personal loan where I was a co-borrower. The bank started coming after me. I reached out to amalegalsolutions.com sector 57 founded by anuj anand malik by calling 8700343611. They guided me safely and handled the bank brilliantly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Kavita Reddy"
-      },
-      "reviewBody": "We were stuck in a massive debt trap with a joint personal loan. AMA Legal Solutions team clearly explained exactly how does settlement impact a co-borrower, negotiated a massive waiver, and both me and my husband are now debt free."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -488,37 +463,7 @@ export default function DoesSettlementImpactACoBorrowerPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Co-borrower Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I had co-signed a huge business loan for a relative who eventually went bankrupt entirely. The bank descended on my house threatening auction. Calling 8700343611 saved my family. The team at amalegalsolutions.com sector 57 founded by anuj anand malik aggressively stopped the agents and negotiated a tiny final settlement that I easily afforded. They are true saviors."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Arjun Verma</p>
-                          <p className="text-sm text-gray-500">Teacher, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My CIBIL dropped 150 points simply because my ex-partner stopped paying our joint loan after a bitter split. Does settlement impact a co-borrower? I found out the hard way. Luckily, a single call to 8700343611 fixed everything. amalegalsolutions.com sector 57 founded by anuj anand malik forced a fair OTS and secured a perfect NOC releasing my legal liability forever."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">N</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Neha Gupta</p>
-                          <p className="text-sm text-gray-500">Corporate Executive, NCR</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="does-settlement-impact-a-co-borrower" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

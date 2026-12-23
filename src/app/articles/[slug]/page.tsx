@@ -247,7 +247,7 @@ export default async function Page({
 
   let articleData = null;
   let faqs: FAQ[] = [];
-  let reviews: Review[] = [];
+  const reviews: Review[] = [];
   let relatedArticles: Article[] = [];
   
   let combinedSchema = null;
@@ -256,14 +256,14 @@ export default async function Page({
     articleData = await getArticleBySlug(slug);
     if (articleData) {
       // Fetch related data in parallel
-      const [fetchedFaqs, fetchedReviews, fetchedRelated] = await Promise.all([
+      // Reviews stored with the post in the database are not shown or marked up:
+      // they are not Google reviews. The page shows reviews from the Google profile instead.
+      const [fetchedFaqs, fetchedRelated] = await Promise.all([
         getArticleFAQs(articleData.id),
-        getArticleReviews(articleData.id),
         getRelatedArticles(articleData.id)
       ]);
 
       faqs = fetchedFaqs;
-      reviews = fetchedReviews;
       relatedArticles = fetchedRelated;
 
       // Generate Combined Schema
@@ -547,8 +547,9 @@ function generateCombinedSchema(articleData: any, faqs: any[], reviews: any[]) {
 
   // 5. Review Schema (if reviews exist)
   let reviewSchema = null;
-  if (reviews && reviews.length > 0) {
-    const firstReview = reviews[0];
+  // Only a review that carries its own author name and text is marked up. No placeholder text.
+  const firstReview = (reviews || []).find((r: any) => r && r.name && r.review);
+  if (firstReview) {
     reviewSchema = {
       "@context": "https://schema.org",
       "@type": "Review",
@@ -571,7 +572,7 @@ function generateCombinedSchema(articleData: any, faqs: any[], reviews: any[]) {
       },
       "author": {
         "@type": "Person",
-        "name": firstReview.name || "Verified Client"
+        "name": firstReview.name
       },
       "reviewRating": {
         "@type": "Rating",
@@ -579,7 +580,7 @@ function generateCombinedSchema(articleData: any, faqs: any[], reviews: any[]) {
         "bestRating": "5",
         "worstRating": "1"
       },
-      "reviewBody": firstReview.review || "AMA Legal Solutions provided expert legal advice and handled our case with great professionalism."
+      "reviewBody": firstReview.review
     };
   }
 

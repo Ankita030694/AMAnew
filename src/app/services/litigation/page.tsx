@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Extensive FAQ data for rendering and Schema
 const faqs = [
@@ -167,33 +168,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewBody": "AMA Legal Solutions handled our property dispute with exceptional skill. Their strategic approach in the High Court led to a favorable judgment after years of deadlock. Highly recommended for complex civil litigation."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anita Desai"
-      },
-      "reviewBody": "We engaged them for a corporate commercial dispute. Their team was thorough, professional, and very aggressive in protecting our interests. The settlement we reached was far better than we anticipated."
-    }
-  ]
+  }
 };
 
 // WebPage Schema
@@ -640,44 +615,7 @@ export default function LitigationPage() {
                 </section>
 
                 {/* Reviews */}
-                <section id="client-reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gradient-to-br from-white to-gray-50 p-8 rounded-xl border border-gray-100 shadow-sm relative">
-                      <div className="text-6xl text-gray-100 absolute top-4 left-4 font-serif">"</div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 text-lg leading-relaxed">
-                        AMA Legal Solutions handled our property dispute with exceptional skill. Their strategic approach in the High Court led to a favorable judgment after years of deadlock. Highly recommended for complex civil litigation.
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajesh Kumar</p>
-                          <p className="text-sm text-gray-500">Real Estate Developer, Delhi</p>
-                          <div className="flex text-[#D2A02A] text-sm mt-1">
-                            ★★★★★
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gradient-to-br from-white to-gray-50 p-8 rounded-xl border border-gray-100 shadow-sm relative">
-                      <div className="text-6xl text-gray-100 absolute top-4 left-4 font-serif">"</div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 text-lg leading-relaxed">
-                        We engaged them for a corporate commercial dispute. Their team was thorough, professional, and very aggressive in protecting our interests. The settlement we reached was far better than we anticipated.
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anita Desai</p>
-                          <p className="text-sm text-gray-500">Director, Tech Solutions</p>
-                          <div className="flex text-[#D2A02A] text-sm mt-1">
-                            ★★★★★
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-litigation" id="client-reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

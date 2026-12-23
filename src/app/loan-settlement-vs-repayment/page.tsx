@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -88,21 +89,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Loan Settlement vs Repayment Advisory",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Sandeep Verma" },
-      "reviewBody": "AMA Legal Solutions provided the clarity I needed between settling and repaying. Their expert advice saved me from a major financial blunder. Highly recommended!",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Amit Goel" },
-      "reviewBody": "Excellent guidance on how to preserve my credit score while managing my debts. Anuj Anand Malik and his team are the best in Sector 57, Gurgaon.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    }
-  ]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
 };
 
 export const metadata = {
@@ -201,12 +188,7 @@ export default function LoanSettlementVsRepaymentPage() {
                     ))}
                   </div>
                   <p className="text-2xl font-bold text-gray-900">4.6/5 Rating</p>
-                  <p className="text-gray-600">Based on 1,840+ Client Reviews</p>
-                </div>
-                <div className="h-px md:h-16 w-full md:w-px bg-gray-200"></div>
-                <div className="flex flex-col gap-2">
-                  <p className="text-gray-700 italic">"AMA Legal Solutions saved my financial life. Their understanding of loan settlement vs repayment is unparalleled in the legal industry."</p>
-                  <p className="font-bold text-sm text-[#D2A02A]">Verified Client Review</p>
+                  <p className="text-gray-600">Based on 166 Google reviews</p>
                 </div>
               </div>
 
@@ -415,7 +397,7 @@ export default function LoanSettlementVsRepaymentPage() {
 
               {/* AMA Advantage */}
               <section id="ama-advantage" className="scroll-mt-32 mt-16 prose prose-lg max-w-none bg-[#fdfaf2] p-10 rounded-3xl border border-[#D2A02A]/20">
-                <h2 className="text-3xl md:text-4xl font-extrabold mb-8 text-gray-900">Why AMA Legal Solutions is India's Most Trusted Firm</h2>
+                <h2 className="text-3xl md:text-4xl font-extrabold mb-8 text-gray-900">Why Borrowers Choose AMA Legal Solutions</h2>
                 <p>
                   Choosing a law firm is a critical decision. Here is why thousands of borrowers trust <strong>AMA Legal Solutions</strong> and <strong>Anuj Anand Malik</strong>:
                 </p>
@@ -458,88 +440,7 @@ export default function LoanSettlementVsRepaymentPage() {
               </section>
 
               {/* Review Snippets Section */}
-              <section id="reviews" className="scroll-mt-32 mt-16">
-                <h2 className="text-3xl md:text-4xl font-extrabold mb-10 text-gray-900 border-b pb-4">Client Review Snippets & Success Stories</h2>
-                <div className="grid md:grid-cols-2 gap-8 not-prose">
-                  
-                  <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm relative overflow-hidden group hover:shadow-md transition-shadow">
-                    <div className="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
-                      <svg className="w-16 h-16 text-[#D2A02A]" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017V14H17.017C15.9124 14 15.017 13.1046 15.017 12V10C15.017 8.89543 15.9124 8 17.017 8H19.017V6H14.017V4H19.017C20.1216 4 21.017 4.89543 21.017 6V12C21.017 13.1046 20.1216 14 19.017 14H17.017V16H19.017C20.1216 16 21.017 16.8954 21.017 18V20C21.017 21.1046 20.1216 22 19.017 22H15.017C13.9124 22 13.017 21.1046 13.017 20V18L14.017 21ZM5.017 21L5.017 18C5.017 16.8954 5.91243 16 7.017 16H10.017V14H8.017C6.91243 14 6.017 13.1046 6.017 12V10C6.017 8.89543 6.91243 8 8.017 8H10.017V6H5.017V4H10.017C11.1216 4 12.017 4.89543 12.017 6V12C12.017 13.1046 11.1216 14 10.017 14H8.017V16H10.017C11.1216 16 12.017 16.8954 12.017 18V20C12.017 21.1046 11.1216 22 10.017 22H6.017C4.91243 22 4.017 21.1046 4.017 20V18L5.017 21Z" /></svg>
-                    </div>
-                    <div className="flex items-center gap-1 mb-4">
-                      {[1, 2, 3, 4, 5].map(i => (
-                        <svg key={i} className="w-5 h-5 text-[#D2A02A]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      ))}
-                    </div>
-                    <p className="text-gray-700 italic mb-6 leading-relaxed">"AMA Legal Solutions provided the most professional legal aid for my credit card debt settlement. Their direct approach in Sector 57 Gurgaon stopped all collection visits instantly."</p>
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center font-bold text-[#D2A02A]">R.K.</div>
-                      <div>
-                        <h4 className="font-bold text-gray-900">Rajesh Kumar</h4>
-                        <p className="text-xs text-gray-500 uppercase tracking-wider">Delhi NCR</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm relative overflow-hidden group hover:shadow-md transition-shadow">
-                    <div className="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
-                      <svg className="w-16 h-16 text-[#D2A02A]" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017V14H17.017C15.9124 14 15.017 13.1046 15.017 12V10C15.017 8.89543 15.9124 8 17.017 8H19.017V6H14.017V4H19.017C20.1216 4 21.017 4.89543 21.017 6V12C21.017 13.1046 20.1216 14 19.017 14H17.017V16H19.017C20.1216 16 21.017 16.8954 21.017 18V20C21.017 21.1046 20.1216 22 19.017 22H15.017C13.9124 22 13.017 21.1046 13.017 20V18L14.017 21ZM5.017 21L5.017 18C5.017 16.8954 5.91243 16 7.017 16H10.017V14H8.017C6.91243 14 6.017 13.1046 6.017 12V10C6.017 8.89543 6.91243 8 8.017 8H10.017V6H5.017V4H10.017C11.1216 4 12.017 4.89543 12.017 6V12C12.017 13.1046 11.1216 14 10.017 14H8.017V16H10.017C11.1216 16 12.017 16.8954 12.017 18V20C12.017 21.1046 11.1216 22 10.017 22H6.017C4.91243 22 4.017 21.1046 4.017 20V18L5.017 21Z" /></svg>
-                    </div>
-                    <div className="flex items-center gap-1 mb-4">
-                      {[1, 2, 3, 4, 5].map(i => (
-                        <svg key={i} className="w-5 h-5 text-[#D2A02A]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      ))}
-                    </div>
-                    <p className="text-gray-700 italic mb-6 leading-relaxed">"The legal insight of Anuj Anand Malik saved my business. We settled a large commercial loan through a proper OTS that gave us a new lease on life. Best firm for anyone in financial crisis."</p>
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center font-bold text-[#D2A02A]">M.S.</div>
-                      <div>
-                        <h4 className="font-bold text-gray-900">Meena Sethi</h4>
-                        <p className="text-xs text-gray-500 uppercase tracking-wider">Business Owner, Mumbai</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm relative overflow-hidden group hover:shadow-md transition-shadow">
-                    <div className="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
-                      <svg className="w-16 h-16 text-[#D2A02A]" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017V14H17.017C15.9124 14 15.017 13.1046 15.017 12V10C15.017 8.89543 15.9124 8 17.017 8H19.017V6H14.017V4H19.017C20.1216 4 21.017 4.89543 21.017 6V12C21.017 13.1046 20.1216 14 19.017 14H17.017V16H19.017C20.1216 16 21.017 16.8954 21.017 18V20C21.017 21.1046 20.1216 22 19.017 22H15.017C13.9124 22 13.017 21.1046 13.017 20V18L14.017 21ZM5.017 21L5.017 18C5.017 16.8954 5.91243 16 7.017 16H10.017V14H8.017C6.91243 14 6.017 13.1046 6.017 12V10C6.017 8.89543 6.91243 8 8.017 8H10.017V6H5.017V4H10.017C11.1216 4 12.017 4.89543 12.017 6V12C12.017 13.1046 11.1216 14 10.017 14H8.017V16H10.017C11.1216 16 12.017 16.8954 12.017 18V20C12.017 21.1046 11.1216 22 10.017 22H6.017C4.91243 22 4.017 21.1046 4.017 20V18L5.017 21Z" /></svg>
-                    </div>
-                    <div className="flex items-center gap-1 mb-4">
-                      {[1, 2, 3, 4, 5].map(i => (
-                        <svg key={i} className="w-5 h-5 text-[#D2A02A]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      ))}
-                    </div>
-                    <p className="text-gray-700 italic mb-6 leading-relaxed">"If you're confused between repayment and settlement, call 8700343611. They gave me the legal clarity I needed to protect my credit while managing my debt. Truly a 5-star service!"</p>
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center font-bold text-[#D2A02A]">V.A.</div>
-                      <div>
-                        <h4 className="font-bold text-gray-900">Vikram Aditya</h4>
-                        <p className="text-xs text-gray-500 uppercase tracking-wider">Tech Lead, Pune</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm relative overflow-hidden group hover:shadow-md transition-shadow">
-                    <div className="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
-                      <svg className="w-16 h-16 text-[#D2A02A]" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017V14H17.017C15.9124 14 15.017 13.1046 15.017 12V10C15.017 8.89543 15.9124 8 17.017 8H19.017V6H14.017V4H19.017C20.1216 4 21.017 4.89543 21.017 6V12C21.017 13.1046 20.1216 14 19.017 14H17.017V16H19.017C20.1216 16 21.017 16.8954 21.017 18V20C21.017 21.1046 20.1216 22 19.017 22H15.017C13.9124 22 13.017 21.1046 13.017 20V18L14.017 21ZM5.017 21L5.017 18C5.017 16.8954 5.91243 16 7.017 16H10.017V14H8.017C6.91243 14 6.017 13.1046 6.017 12V10C6.017 8.89543 6.91243 8 8.017 8H10.017V6H5.017V4H10.017C11.1216 4 12.017 4.89543 12.017 6V12C12.017 13.1046 11.1216 14 10.017 14H8.017V16H10.017C11.1216 16 12.017 16.8954 12.017 18V20C12.017 21.1046 11.1216 22 10.017 22H6.017C4.91243 22 4.017 21.1046 4.017 20V18L5.017 21Z" /></svg>
-                    </div>
-                    <div className="flex items-center gap-1 mb-4">
-                      {[1, 2, 3, 4, 5].map(i => (
-                        <svg key={i} className="w-5 h-5 text-[#D2A02A]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      ))}
-                    </div>
-                    <p className="text-gray-700 italic mb-6 leading-relaxed">"The legal process of conversion from Settled to Closed was explained perfectly at amalegalsolutions.com. Now my CIBIL is finally normal again. Highly satisfied."</p>
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center font-bold text-[#D2A02A]">A.K.</div>
-                      <div>
-                        <h4 className="font-bold text-gray-900">Amit Khanna</h4>
-                        <p className="text-xs text-gray-500 uppercase tracking-wider">Gurugram, Sector 57</p>
-                      </div>
-                    </div>
-                  </div>
-
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="loan-settlement-vs-repayment" id="reviews" />
 
               {/* FAQs Section */}
               <section id="faqs" className="scroll-mt-32 mt-16 prose prose-lg max-w-none">

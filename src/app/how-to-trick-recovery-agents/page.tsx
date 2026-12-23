@@ -115,35 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The strategies and legal notices provided by AMA Legal Solutions completely stopped the daily harassment calls I was getting. I learned my rights and finally gained peace of mind."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I did not know how to handle the aggressive collection agents until I read their guide and hired them. Their legal process map is flawless and they shielded me completely."
-    }
-  ]
+  }
 };
 
 export const metadata = {

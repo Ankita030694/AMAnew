@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Extensive FAQ data for rendering and Schema
 const faqs = [
@@ -153,33 +154,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "We needed urgent injunction against a counterfeiter in Sadar Bazar. AMA Legal Solutions moved the Delhi High Court swiftly and got us a John Doe order in record time."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Sharma"
-      },
-      "reviewBody": "Excellent guidance for our fintech startup in Gurgaon. They handled our trademark and patent filings seamlessly. The SIPP scheme benefits were explained clearly."
-    }
-  ]
+  }
 };
 
 // WebPage Schema
@@ -637,44 +612,7 @@ export default function DelhiIPRPage() {
                 </section>
 
                 {/* Reviews */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gradient-to-br from-white to-gray-50 p-8 rounded-xl border border-gray-100 shadow-sm relative">
-                      <div className="text-6xl text-gray-100 absolute top-4 left-4 font-serif">"</div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 text-lg leading-relaxed">
-                        We needed urgent injunction against a counterfeiter in Sadar Bazar. AMA Legal Solutions moved the Delhi High Court swiftly and got us a John Doe order in record time. Their knowledge of the local courts is impressive.
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Singh</p>
-                          <p className="text-sm text-gray-500">Director, Singh Electronics</p>
-                          <div className="flex text-[#D2A02A] text-sm mt-1">
-                            ★★★★★
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gradient-to-br from-white to-gray-50 p-8 rounded-xl border border-gray-100 shadow-sm relative">
-                      <div className="text-6xl text-gray-100 absolute top-4 left-4 font-serif">"</div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 text-lg leading-relaxed">
-                        Excellent guidance for our fintech startup in Gurgaon. They handled our trademark and patent filings seamlessly. The SIPP scheme benefits were explained clearly, saving us a lot of money.
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anjali Sharma</p>
-                          <p className="text-sm text-gray-500">Co-Founder, PayEasy Tech</p>
-                          <div className="flex text-[#D2A02A] text-sm mt-1">
-                            ★★★★★
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights-delhi" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 mb-12">
@@ -699,7 +637,7 @@ export default function DelhiIPRPage() {
                   <div className="relative z-10">
                     <h2 className="text-3xl md:text-5xl font-bold mb-6">Protect Your Intellectual Property in Delhi</h2>
                     <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto font-light">
-                      Don't leave your brand vulnerable. Partner with Delhi's top IP experts today.
+                      Don't leave your brand vulnerable. Partner with our IP experts today.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                       <Link href="/contact">

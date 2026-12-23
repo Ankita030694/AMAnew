@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaHandshake, FaFileContract, FaCreditCard, FaBriefcase } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -162,33 +163,7 @@ export default function FreelanceRecoveryGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Freelance Payment Recovery Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Arjun M." },
-        "reviewBody": "AMA Legal Solutions helped me recover 3 lakhs from a client who ghosted me for 6 months. The legal notice worked wonders!",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya S." },
-        "reviewBody": "As a designer, I was lost when my client refused to pay. AMA guided me through the MSME Samadhaan process and I got my money with interest.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Karan V." },
-        "reviewBody": "Professional and fast. They sent the notice within 24 hours and the client settled the invoice the next day. Highly recommended.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Neha R." },
-        "reviewBody": "I didn't think I could do anything without a formal contract, but AMA used my email logs to get my payment recovered. Truly life-saving.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -526,25 +501,7 @@ export default function FreelanceRecoveryGuide() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Success Stories: Triumphs in the Gig Economy</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was ghosted by a US-based client for 4 months. AMA Legal Solutions sent a notice that actually got through to their India office. I got my 2.5 lakh payment within a week. Absolutely incredible service."
-                  </p>
-                  <p className="font-bold text-sm">Vikram R., Bengaluru</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A local startup refused to pay my final project fees. AMA helped me register for MSME and file a complaint. The council's intervention forced them to settle with full interest. Don't let them bully you!"
-                  </p>
-                  <p className="font-bold text-sm">Sunita M., Hyderabad</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="legal-notice-for-freelance-payment-recovery" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

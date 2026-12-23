@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -45,34 +46,6 @@ const faqs = [
   {
     question: "What is the difference between the TM and R symbols?",
     answer: "The TM symbol is used for an unregistered trademark that is either in use or for which an application has been filed. it indicates that you claim ownership of the mark. The R symbol (registered) can ONLY be used once you have received the formal Registration Certificate from the Registry. Using the R symbol without a valid certificate is a legal offense in India."
-  }
-];
-
-// Visual Review Snippets Data
-const reviews = [
-  {
-    id: 1,
-    author: "Rohan Mehra",
-    rating: 5,
-    text: "I was confused about the trademark classes for my software business. The team at AMA Legal Solutions guided me perfectly and I received my registration certificate in just 8 months. Highly professional service.",
-    date: "2024-01-10",
-    location: "Pune"
-  },
-  {
-    id: 2,
-    author: "Ishita Gupta",
-    rating: 5,
-    text: "Getting a trademark certificate seemed like a nightmare after my first application was rejected. AMA Legal managed the objection reply and got my brand registered. I wish I had consulted them earlier.",
-    date: "2023-12-05",
-    location: "Hyderabad"
-  },
-  {
-    id: 3,
-    author: "Karan Verma",
-    rating: 5,
-    text: "Excellent support for my startup. They helped us get the MSME subsidy on trademark fees and handled everything end to end. The digital certificate download was seamless with their help.",
-    date: "2024-01-25",
-    location: "Gurgaon"
   }
 ];
 
@@ -155,19 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(r => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": r.rating.toString()
-    },
-    "author": {
-      "@type": "Person",
-      "name": r.author
-    },
-    "reviewBody": r.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -591,30 +552,7 @@ export default function TrademarkCertificatePage() {
                 </section>
 
                 {/* Reviews */}
-                <section id="reviews" className="scroll-mt-32 pt-16 border-t-2 border-gray-100">
-                  <h2 className="text-xl md:text-3xl font-black text-gray-900 mb-10 uppercase tracking-tighter">Client Success Stories</h2>
-                   <div className="grid md:grid-cols-3 gap-6">
-                      {reviews.map((r) => (
-                        <div key={r.id} className="bg-gray-50 p-6 rounded-3xl border border-gray-100 flex flex-col justify-between hover:bg-white hover:shadow-2xl transition-all group">
-                           <div>
-                              <div className="flex text-[#FBBF24] mb-3 text-lg">
-                                {[...Array(r.rating)].map((_, i) => (
-                                  <span key={i}>★</span>
-                                ))}
-                              </div>
-                              <p className="text-gray-700 text-xs italic mb-4 leading-relaxed">"{r.text}"</p>
-                           </div>
-                           <div className="border-t border-gray-200 pt-4">
-                              <p className="font-black text-gray-900 uppercase tracking-widest text-[10px]">{r.author}</p>
-                              <div className="flex justify-between text-[8px] text-gray-500 mt-2 font-bold uppercase tracking-widest">
-                                 <span>{r.location}</span>
-                                 <span>{r.date}</span>
-                              </div>
-                           </div>
-                        </div>
-                      ))}
-                   </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="how-can-i-get-trademark-certificate" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 pt-16 border-t-2 border-gray-100">

@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -117,51 +118,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rahul S."
-      },
-      "datePublished": "2023-10-15",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "AMA Legal Solutions helped me navigate a very difficult financial situation when I lost my job in Bangalore. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya M."
-      },
-      "datePublished": "2023-11-02",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Professional and empathetic service. They successfully negotiated with my bank in Mumbai to reduce the outstanding amount."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram K."
-      },
-      "datePublished": "2024-01-20",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4.8",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very knowledgeable team. They stopped the harassment from recovery agents in Delhi and provided a clear path to becoming debt-free."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -465,32 +422,7 @@ export default function Top20CitiesLoanDefaultsPage() {
               </section>
 
               {/* Reviews UI */}
-              <section className="mt-12">
-                <h3 className="text-xl font-bold text-gray-900 mb-6">Client Reviews</h3>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                    <div className="flex items-center mb-4">
-                      <div className="text-yellow-400 font-bold text-lg mr-2">★★★★★</div>
-                      <span className="text-gray-600 text-sm">Rahul S.</span>
-                    </div>
-                    <p className="text-gray-700 italic text-sm">&quot;AMA Legal Solutions helped me navigate a very difficult financial situation when I lost my job in Bangalore. Highly recommended.&quot;</p>
-                  </div>
-                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                    <div className="flex items-center mb-4">
-                      <div className="text-yellow-400 font-bold text-lg mr-2">★★★★★</div>
-                      <span className="text-gray-600 text-sm">Priya M.</span>
-                    </div>
-                    <p className="text-gray-700 italic text-sm">&quot;Professional and empathetic service. They successfully negotiated with my bank in Mumbai to reduce the outstanding amount.&quot;</p>
-                  </div>
-                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                    <div className="flex items-center mb-4">
-                      <div className="text-yellow-400 font-bold text-lg mr-2">★★★★★</div>
-                      <span className="text-gray-600 text-sm">Vikram K.</span>
-                    </div>
-                    <p className="text-gray-700 italic text-sm">&quot;Very knowledgeable team. They stopped the harassment from recovery agents in Delhi and provided a clear path to becoming debt-free.&quot;</p>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="top-20-cities-facing-personal-loan-defaults" />
             </article>
 
             <aside className="hidden lg:block sticky top-24">

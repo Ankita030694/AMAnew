@@ -163,33 +163,7 @@ export default function IllegalTerminationGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Illegal Termination Legal Assistance",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit K." },
-        "reviewBody": "After being suddenly fired without notice, AMA Legal Solutions helped me send a powerful legal notice. The company settled and paid my 3 months salary plus compensation within 2 weeks.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya M." },
-        "reviewBody": "Expert lawyers who understand the Industrial Disputes Act. They guided me through the entire process and I was reinstated in my job with full back wages.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rahul S." },
-        "reviewBody": "The best legal service for employees in India. They handled my wrongful termination case with extreme professionalism. Highly recommended.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha L." },
-        "reviewBody": "AMA Legal Solutions made a very complex legal battle feel simple. Their legal notice was so strong that the HR department immediately called me for a settlement.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

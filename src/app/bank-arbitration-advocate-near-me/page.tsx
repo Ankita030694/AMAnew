@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Finding a reliable bank arbitration advocate near me was extremely stressful until I contacted AMA Legal Solutions. They filed an immediate objection to the arbitrator and saved my property from illegal attachment."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Meera Iyer"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The cost breakdown was completely transparent. The legal team explained every aspect of the Section 9 application clearly. I highly recommend their services for anyone facing aggressive bank recovery tactics."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ravi Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very professional and highly knowledgeable about the arbitration process. Their strategic approach completely dismantled the bank's unilateral case against my unsecured business loan."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -202,7 +162,6 @@ export default function BankArbitrationAdvocatePage() {
     { id: "legal-defence-strategy", title: "3-Step Legal Defence Strategy Against Section 21 Notices" },
     { id: "cost-breakdown", title: "Cost Breakdown of Hiring an Arbitration Advocate" },
     { id: "red-flags-list", title: "Red Flags List: How to Spot Fake Legal Advisors" },
-    { id: "case-study", title: "Case Study: Reversing a Forty Lakh Unsecured Loan Arbitration" },
     { id: "faq", title: "Frequently Asked Questions" }
   ];
 
@@ -421,28 +380,7 @@ export default function BankArbitrationAdvocatePage() {
                   </div>
                 </section>
 
-                <section id="case-study" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Case Study: Reversing a Forty Lakh Unsecured Loan Arbitration</h2>
-                  
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    To truly understand the profound impact of hiring the right professional, consider a recent case handled by our specialized team. The client, a successful small business owner, had taken an unsecured business loan of forty lakh rupees. Due to unforeseen market disruptions, the business suffered severe cash flow issues, leading to missed EMI payments. The bank, without any warning, invoked the arbitration clause and unilaterally appointed a retired bank executive as the sole arbitrator.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    The client was absolutely terrified when he received the formal Section 21 notice demanding immediate payment of the entire principal amount plus massive, accumulated penalties. The bank also filed a Section 9 application seeking to instantly freeze the clients current business accounts, which would have completely destroyed his ongoing operations and forced immediate bankruptcy.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    Our team immediately sprang into action. We filed an urgent, highly detailed objection to the Section 9 application in the local district court. We provided robust financial evidence demonstrating that freezing the accounts was completely disproportionate and would cause irreparable harm. The judge agreed with our comprehensive legal arguments and utterly rejected the banks request to freeze the accounts.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    Simultaneously, we filed a rigorous challenge against the arbitrators jurisdiction under Section 12, citing blatant bias and a clear conflict of interest due to the arbitrators long standing financial relationship with the bank. Faced with a fiercely contested legal battle and the denial of their interim relief, the banks legal department realized they could not easily railroad the client.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    Within weeks, the bank entirely dropped their aggressive arbitration stance and agreed to enter into sincere settlement negotiations. Our team successfully negotiated a structured, one time settlement that completely waived all illegal penalties and significantly reduced the principal amount. The client saved his business, protected his personal assets, and avoided a disastrous financial collapse, all because he chose to hire specialized local representation immediately.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    This powerful case study vividly illustrates that a proactive, aggressive legal defense is absolutely necessary when facing corporate financial institutions. By expertly leveraging the procedural safeguards within the Arbitration and Conciliation Act, a competent advocate can completely reverse the power dynamics of a financial dispute.
-                  </p>
-                </section>
+                
 
                 <section id="faq" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Frequently Asked Questions</h2>
@@ -456,24 +394,7 @@ export default function BankArbitrationAdvocatePage() {
                   </div>
                 </section>
 
-                <section className="mt-12">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Client Reviews and Experiences</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {reviewSchema.review.map((rev, idx) => (
-                      <div key={idx} className="bg-white border border-gray-200 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                        <div className="flex items-center mb-4">
-                          <div className="text-[#D2A02A] flex">
-                            {[...Array(parseInt(rev.reviewRating.ratingValue))].map((_, i) => (
-                              <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4">"{rev.reviewBody}"</p>
-                        <p className="text-gray-900 font-bold">- {rev.author.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="bank-arbitration-advocate-near-me" />
                 
               </div>
             </article>

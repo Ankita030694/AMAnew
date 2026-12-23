@@ -6,6 +6,7 @@ import Script from "next/script";
 import { useState } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -136,24 +137,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-          author: { "@type": "Person", name: "Deepak Sharma" },
-          reviewBody:
-            "My HDFC personal loan was written off in 2023 after I lost my job. Advocate Anuj Anand Malik helped me negotiate a one-time settlement, get an NOC, and dispute the written-off tag on CIBIL. Within 45 days the status was updated to Closed. Absolutely professional and result-oriented.",
-          datePublished: "2026-06-14",
-        },
-        {
-          "@type": "Review",
-          reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-          author: { "@type": "Person", name: "Priya Nair" },
-          reviewBody:
-            "I was devastated seeing 'Loan Written Off' on my credit report for a credit card I had already paid partially. AMA Legal Solutions filed an RBI Ombudsman complaint on my behalf and the bank corrected the entry within 30 days. I cannot thank Anuj Sir enough for his prompt action.",
-          datePublished: "2026-05-22",
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -925,12 +908,7 @@ export default function WrittenOffCreditReportClient() {
                   </h2>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
                     Trusted with a{" "}
-                    <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over{" "}
-                    <strong className="text-[#D2A02A] font-bold">10,000+ Clients Served</strong>,{" "}
-                    <strong className="text-[#D2A02A] font-bold">25,000+ Cases Handled</strong>, and
-                    more than{" "}
-                    <strong className="text-[#D2A02A] font-bold">40+ Years of Experience</strong> in
-                    providing strategic legal defense and debt resolution across India.
+                    <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, providing strategic legal defense and debt resolution across India.
                   </p>
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 max-w-5xl mx-auto">
                     <Link href="/loan-settlement" className="px-3 py-2.5 border-2 border-[#D2A02A] text-[#5A4C33] font-bold rounded-lg hover:bg-[#D2A02A] hover:text-white transition-all text-center text-xs md:text-sm flex items-center justify-center">
@@ -1003,40 +981,7 @@ export default function WrittenOffCreditReportClient() {
               </div>
 
               {/* Reviews */}
-              <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                <h3 className="text-lg font-bold text-gray-900 mb-4 border-b border-gray-100 pb-2">Client Reviews</h3>
-                <div className="flex items-center gap-2 mb-1">
-                  <Stars />
-                  <span className="font-extrabold text-gray-900">4.9</span>
-                </div>
-                <p className="text-xs text-gray-500 mb-4">Based on 166 Google reviews</p>
-                <div className="space-y-4">
-                  {[
-                    { name: "Deepak Sharma", text: "Advocate Anuj helped me get the written-off tag removed from CIBIL in 45 days. Absolutely professional and result-oriented." },
-                    { name: "Priya Nair", text: "AMA filed an RBI Ombudsman complaint for me. Bank corrected the entry in 30 days. Cannot thank Anuj Sir enough!" },
-                  ].map((r) => (
-                    <div key={r.name} className="bg-gray-50 p-4 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] opacity-20 absolute top-3 left-3 font-serif leading-none">&ldquo;</div>
-                      <div className="relative z-10">
-                        <div className="flex items-center mb-2">
-                          <Stars />
-                          <span className="font-bold text-gray-900 ml-2 text-xs">5.0</span>
-                        </div>
-                        <p className="text-gray-700 italic text-xs mb-3">&ldquo;{r.text}&rdquo;</p>
-                        <div className="flex items-center">
-                          <div className="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 mr-2 text-xs font-bold">
-                            {r.name[0]}
-                          </div>
-                          <p className="font-bold text-gray-900 text-xs">{r.name}</p>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                <Link href="/ama-legal-solutions-reviews" className="block text-center text-xs text-[#D2A02A] hover:underline mt-4">
-                  Read All Reviews →
-                </Link>
-              </div>
+              <GoogleReviews topic="debt" seed="how-to-remove-a-written-off-status-from-a-credit-report" />
 
               {/* Quick links */}
               <div className="bg-white border border-gray-100 rounded-xl p-5 shadow-sm">

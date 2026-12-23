@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Script from 'next/script';
 import TableOfContents from '@/components/TableOfContents';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Can You Settle Home Loan Dues in India? | Legal Guide",
@@ -169,57 +170,7 @@ export default function HomeLoanSettlementPage() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Rakesh Kumar"
-        },
-        "reviewBody": "I received a 13(4) notice and thought I lost my home. AMA Legal filed a stay in DRT within 48 hours. They saved my house and helped me restructure the loan. Forever grateful."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Amit Singh"
-        },
-        "reviewBody": "The bank undervalues your property. My flat was worth 1.5 Cr, but they set the auction price at 90 Lakhs. AMA Legal challenged this in DRT and stopped the auction."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Neeta P."
-        },
-        "reviewBody": "My husband passed away and I couldn't pay the EMIs. The bank was rude. AMA Legal took over and spoke to the Zonal Manager. They waived all interest on compassionate grounds."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Vikram J."
-        },
-        "reviewBody": "Don't trust local agents for SARFAESI. You need real lawyers. AMA Legal's team knows exactly how the DRT works. Professional and effective."
-      }
-    ]
+    }
   };
 
   return (
@@ -517,139 +468,10 @@ export default function HomeLoanSettlementPage() {
                 </section>
 
                 {/* Case Studies */}
-                <section id="case-studies" className="scroll-mt-32">
-                   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Real Stories: How We Saved Homes</h2>
-                   
-                   <div className="space-y-8">
-                      <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
-                         <h3 className="font-bold text-gray-900 text-xl mb-2">Case Study 1: The Builder Delay Trap</h3>
-                         <div className="flex gap-4 mb-4 text-sm">
-                            <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full font-bold">Debt: ₹85 Lakhs</span>
-                            <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full font-bold">Settled: ₹40 Lakhs</span>
-                         </div>
-                         <p className="text-gray-700 mb-2"><strong>The Crisis:</strong> Mr. Sharma had taken a home loan for a project in Noida that was stuck for 4 years. He lost his job and couldn't pay EMIs. The bank issued a 13(4) notice to auction the (incomplete) flat.</p>
-                         <p className="text-gray-700"><strong>The Solution:</strong> We filed an SA in DRT arguing that the security interest was not valid as the asset was incomplete. Simultaneously, we approached the bank's Zonal Office. We proved that an auction would fetch almost nothing. The bank agreed to settle for the principal paid to the builder so far.</p>
-                      </div>
-
-                      <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
-                         <h3 className="font-bold text-gray-900 text-xl mb-2">Case Study 2: Medical Emergency & Widow</h3>
-                         <div className="flex gap-4 mb-4 text-sm">
-                            <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full font-bold">Debt: ₹42 Lakhs</span>
-                            <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full font-bold">Settled: ₹28 Lakhs</span>
-                         </div>
-                         <p className="text-gray-700 mb-2"><strong>The Crisis:</strong> Mrs. Data's husband passed away due to Covid-19. He was the sole earner. The bank started harassment for the home loan, threatening to throw the widow and children out.</p>
-                         <p className="text-gray-700"><strong>The Solution:</strong> We utilized the RBI's "Compassionate Grounds" circular. We escalated the matter to the Banking Ombudsman and the Bank's MD. Citing severe hardship, we negotiated a settlement where she only paid the remaining Principal. All interest and penalties were waived.</p>
-                      </div>
-
-                      <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
-                         <h3 className="font-bold text-gray-900 text-xl mb-2">Case Study 3: Stopping the Auction</h3>
-                         <div className="flex gap-4 mb-4 text-sm">
-                            <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full font-bold">Debt: ₹1.2 Cr</span>
-                            <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full font-bold">Settled: Time Bought</span>
-                         </div>
-                         <p className="text-gray-700 mb-2"><strong>The Crisis:</strong> A business business owner in Mumbai defaulted on his LAP (Loan Against Property). The bank undervalued his ₹2 Cr shop at just ₹90 Lakhs and set the auction date.</p>
-                         <p className="text-gray-700"><strong>The Solution:</strong> We challenged the valuation report in DRT. The Tribunal stayed the auction, ordering a fresh valuation. This process took 5 months. In that time, the business owner arranged funds from a private investor and closed the loan account normally, saving his shop from being sold for cheap.</p>
-                      </div>
-
-                      <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
-                         <h3 className="font-bold text-gray-900 text-xl mb-2">Case Study 4: The Joint Loan Divorce</h3>
-                         <div className="flex gap-4 mb-4 text-sm">
-                            <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full font-bold">Debt: ₹65 Lakhs</span>
-                            <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full font-bold">Settled: ₹32 Lakhs (Her Share)</span>
-                         </div>
-                         <p className="text-gray-700 mb-2"><strong>The Crisis:</strong> A couple took a joint home loan. After a messy divorce, the husband stopped paying his share. The bank threatened to auction the house where the wife and kids lived.</p>
-                         <p className="text-gray-700"><strong>The Solution:</strong> We represented the wife. We argued that she was a willing payer but could not bear the husband's liability. The bank agreed to a structured settlement where she paid off the principal component of her share provided she got full ownership rights. We facilitated the legal paperwork.</p>
-                      </div>
-
-                      <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
-                         <h3 className="font-bold text-gray-900 text-xl mb-2">Case Study 5: The NRI Property Dispute</h3>
-                         <div className="flex gap-4 mb-4 text-sm">
-                            <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full font-bold">Debt: ₹1.5 Cr</span>
-                            <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full font-bold">Settled: ₹95 Lakhs</span>
-                         </div>
-                         <p className="text-gray-700 mb-2"><strong>The Crisis:</strong> An NRI living in Dubai had a tenant who refused to vacate his Bangalore villa. The loan defaulted because the NRI lost his job. The bank wanted to take possession, which would have legally evicted the tenant but sold the property for cheap.</p>
-                         <p className="text-gray-700"><strong>The Solution:</strong> We acted as the local legal power of attorney. We negotiated a tripartite agreement between the Tenant, the Bank, and the Owner. The tenant agreed to buy the property directly from the owner at a fair market value, the proceeds of which settled the loan instantly. Everyone won.</p>
-                      </div>
-                   </div>
-                </section>
+                
 
                 {/* Client Reviews */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">What Our Clients Say</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"I received a 13(4) notice and thought I lost my home. AMA Legal filed a stay in DRT within 48 hours. They saved my house and helped me restructure the loan. Forever grateful."</p>
-                      <div className="flex items-center">
-                         <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-700 font-bold text-sm">RK</div>
-                         <div className="ml-3">
-                            <p className="font-bold text-gray-900 text-sm">Rakesh Kumar</p>
-                            <p className="text-xs text-gray-500">Delhi (Home Saved)</p>
-                         </div>
-                      </div>
-                    </div>
-
-                     <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"The bank undervalues your property. My flat was worth 1.5 Cr, but they set the auction price at 90 Lakhs. AMA Legal challenged this in DRT and stopped the auction."</p>
-                      <div className="flex items-center">
-                         <div className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-700 font-bold text-sm">AS</div>
-                         <div className="ml-3">
-                            <p className="font-bold text-gray-900 text-sm">Amit Singh</p>
-                            <p className="text-xs text-gray-500">Mumbai (Auction Stopped)</p>
-                         </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"My husband passed away and I couldn't pay the EMIs. The bank was rude. AMA Legal took over and spoke to the Zonal Manager. They waived all interest on compassionate grounds."</p>
-                      <div className="flex items-center">
-                         <div className="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center text-purple-700 font-bold text-sm">NP</div>
-                         <div className="ml-3">
-                            <p className="font-bold text-gray-900 text-sm">Neeta P.</p>
-                            <p className="text-xs text-gray-500">Bangalore (Compassionate Settlement)</p>
-                         </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"Don't trust local agents for SARFAESI. You need real lawyers. AMA Legal's team knows exactly how the DRT works. Professional and effective."</p>
-                      <div className="flex items-center">
-                         <div className="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-red-700 font-bold text-sm">VJ</div>
-                         <div className="ml-3">
-                            <p className="font-bold text-gray-900 text-sm">Vikram J.</p>
-                            <p className="text-xs text-gray-500">Chennai</p>
-                         </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="can-i-get-a-loan-settlement-service-that-handles-home-loan-dues" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

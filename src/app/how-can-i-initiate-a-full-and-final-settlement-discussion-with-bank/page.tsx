@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -113,7 +114,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Loan Settlement Negotiation Service",
   "image": "https://www.amalegalsolutions.com/services/loan-settlement.png",
-  "description": "Award winning legal assistance for initiating and closing full and final settlements with banks in India.",
+  "description": "Legal assistance for initiating and closing full and final settlements with banks in India.",
   "brand": {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
@@ -122,33 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amitabh Saxena"
-      },
-      "reviewBody": "AMA Legal Solutions helped me initiate a discussion with my bank after I lost my business. They drafted a perfect hardship letter that the bank manager couldn't ignore. I settled for 35 percent of my total dues."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewBody": "I was terrified of the recovery calls. AMA took over and initiated the formal settlement process. The calls stopped within 48 hours and I got my NDC in two months. Highly professional."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -250,7 +225,7 @@ export default function InitiateSettlementPage() {
                  <svg key={s} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
                ))}
              </div>
-             <p className="text-sm font-bold text-gray-800">Rated 4.6/5 by 2,150+ debt-stressed families</p>
+             <p className="text-sm font-bold text-gray-800">Rated 4.6/5 on Google (166 reviews)</p>
              <div className="h-4 w-px bg-gray-200 hidden md:block"></div>
              <p className="text-sm text-gray-600 font-medium italic">Verified Results • Legal Representation • RBI Compliant</p>
           </div>
@@ -484,37 +459,7 @@ export default function InitiateSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8 border-b-4 border-gray-50 pb-4">Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-6 md:p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20 italic">\"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm md:text-lg leading-relaxed">
-                        \"AMA Legal Solutions helped me initiate a discussion with my bank after I lost my business. They drafted a perfect hardship letter that the bank manager couldn't ignore. I settled for 35 percent of my total dues.\"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Amitabh Saxena</p>
-                          <p className="text-xs text-gray-500 italic">Business Owner, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-6 md:p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20 italic">\"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm md:text-lg leading-relaxed">
-                        \"I was terrified of the recovery calls. AMA took over and initiated the formal settlement process. The calls stopped within 48 hours and I got my NDC in two months. Highly professional.\"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Priya Sharma</p>
-                          <p className="text-xs text-gray-500 italic">Professional, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-can-i-initiate-a-full-and-final-settlement-discussion-with-bank" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

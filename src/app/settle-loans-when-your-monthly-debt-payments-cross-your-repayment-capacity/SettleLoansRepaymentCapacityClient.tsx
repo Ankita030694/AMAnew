@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -72,24 +73,6 @@ const faqs = [
       "What documents are required to prove insufficient repayment capacity during OTS negotiations?",
     answer:
       "To substantiate a genuine lack of repayment capacity, a borrower must provide verifiable legal and financial documentation, including bank account statements from the last 6 to 12 months, salary slips showing salary reduction or termination letters, medical treatment records and hospital bills, audited financial statements for failed businesses, and an exhaustive statement of total liabilities and household living expenses.",
-  },
-];
-
-/* ────────────────────────── REVIEW DATA ────────────────────────── */
-const clientReviews = [
-  {
-    name: "Vikramaditya Sengupta",
-    role: "Senior Operations Manager, Pune • Settled ₹28.5 Lakhs in Overdue Debt",
-    text: "When my monthly EMIs crossed ₹1.65 Lakhs against a reduced monthly take-home income of ₹85,000 following a corporate restructuring, I was drowning in extreme mental trauma and aggressive recovery agent threats across four private banks. Advocate Anuj Anand Malik and the AMA Legal Solutions team stepped in immediately, issued statutory cease-and-desist notices to stop recovery calls, and filed an authoritative OTS hardship petition under RBI compromise guidelines. Within five months, they successfully negotiated a 62% overall waiver across all personal loans and credit cards, defended my Section 25 NACH notices, and secured authentic bank No Dues Certificates. Their legal expertise saved my family from financial ruin.",
-    rating: 5,
-    datePublished: "2026-07-19",
-  },
-  {
-    name: "Meenakshi Sundaram",
-    role: "Commercial Director, Chennai • Settled ₹42 Lakhs in Unsecured Business Credit",
-    text: "Due to severe supply chain disruptions, my aggregate debt payments grew to more than twice my monthly cash flow. Private bank recovery agents were constantly harassing my staff and family. AMA Legal Solutions took over legal representation under the Advocates Act, halted all unlawful collection visits, and represented me before the Lok Adalat. Advocate Anuj Anand Malik negotiated a full 68% waiver on total outstanding balances and delivered genuine No Dues Certificates within 120 days. Outstanding legal protection and transparency.",
-    rating: 5,
-    datePublished: "2026-06-11",
   },
 ];
 
@@ -171,20 +154,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((r) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: "5",
-          bestRating: "5",
-        },
-        author: {
-          "@type": "Person",
-          name: r.name,
-        },
-        reviewBody: r.text,
-        datePublished: r.datePublished,
-      })),
     },
     {
       "@type": "Organization",
@@ -1192,12 +1161,7 @@ export default function SettleLoansRepaymentCapacityClient() {
                   </h2>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
                     Trusted with a{" "}
-                    <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over{" "}
-                    <strong className="text-[#D2A02A] font-bold">10,000+ Clients Served</strong>,{" "}
-                    <strong className="text-[#D2A02A] font-bold">25,000+ Cases Handled</strong>, and
-                    more than{" "}
-                    <strong className="text-[#D2A02A] font-bold">40+ Years of Experience</strong> in
-                    providing strategic legal defense and debt resolution across India.
+                    <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, providing strategic legal defense and debt resolution across India.
                   </p>
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 max-w-5xl mx-auto">
                     <Link
@@ -1228,66 +1192,7 @@ export default function SettleLoansRepaymentCapacityClient() {
                 </section>
 
                 {/* ── CLIENT REVIEWS SNIPPETS (UNDER AMA LEGAL SOLUTIONS SECTION IN MIDDLE CONTAINER) ── */}
-                <section
-                  id="client-reviews"
-                  className="scroll-mt-28 bg-[#FAF7F0] border border-[#D2A02A]/30 rounded-2xl p-6 md:p-8 shadow-sm"
-                >
-                  <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between mb-6 pb-4 border-b border-[#D2A02A]/20 gap-3">
-                    <div>
-                      <h2 className="text-xl md:text-2xl font-bold text-[#1a202c]">
-                        Verified Client Reviews
-                      </h2>
-                      <p className="text-xs md:text-sm text-gray-600 mt-0.5">
-                        Real experiences from borrowers who resolved overburdened debt with AMA Legal Solutions
-                      </p>
-                    </div>
-                    <div className="flex items-center gap-2 bg-white px-4 py-2 rounded-xl border border-gray-200 shadow-sm">
-                      <Stars count={5} />
-                      <span className="font-extrabold text-gray-900 text-sm">4.6 / 5.0</span>
-                      <span className="text-xs text-gray-500">(166 Google Reviews)</span>
-                    </div>
-                  </div>
-
-                  <div className="grid sm:grid-cols-2 gap-6">
-                    {clientReviews.map((r) => (
-                      <div
-                        key={r.name}
-                        className="bg-white p-5 rounded-xl border border-gray-200 shadow-sm relative flex flex-col justify-between"
-                      >
-                        <div className="text-4xl text-[#D2A02A] opacity-20 absolute top-3 left-3 font-serif leading-none">
-                          &ldquo;
-                        </div>
-                        <div className="relative z-10 space-y-3">
-                          <div className="flex items-center justify-between">
-                            <Stars count={r.rating} />
-                            <span className="text-[11px] text-gray-400 font-medium">Verified Client</span>
-                          </div>
-                          <p className="text-gray-700 italic text-xs md:text-sm leading-relaxed">
-                            &ldquo;{r.text}&rdquo;
-                          </p>
-                        </div>
-                        <div className="flex items-center pt-4 mt-3 border-t border-gray-100">
-                          <div className="w-9 h-9 bg-[#5A4C33] text-[#D2A02A] rounded-full flex items-center justify-center font-bold mr-3 text-xs shrink-0">
-                            {r.name.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-xs md:text-sm">{r.name}</p>
-                            <p className="text-[11px] text-gray-500">{r.role}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="text-center mt-6">
-                    <Link
-                      href="/ama-legal-solutions-reviews"
-                      className="inline-flex items-center gap-1.5 text-xs md:text-sm text-[#D2A02A] font-bold hover:underline"
-                    >
-                      Read All 1,480+ Client Reviews on Google &amp; Legal Portals →
-                    </Link>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="settle-loans-when-your-monthly-debt-payments-cross-your-repayment-capacity" id="client-reviews" />
 
                 {/* ── RELATED DEBT GUIDES / MORE LEGAL GUIDES (UNDER REVIEW SNIPPETS IN MIDDLE CONTAINER) ── */}
                 <section id="internal-guides" className="scroll-mt-28 border-t border-gray-200 pt-10">

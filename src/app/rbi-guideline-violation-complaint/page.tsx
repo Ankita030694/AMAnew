@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -162,33 +163,7 @@ export default function RBIViolationGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "RBI Complaint Legal Assistance",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Arun Kumar" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions helped me file an RBI complaint when my bank refused to stop recovery harassment. The calls stopped within 48 hours!"
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Expert guidance on the RBI CMS portal. I was able to get my unauthorized credit card charges reversed thanks to their advice."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram Singh" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Very professional. They understood the legal nuances of the Master Circular on Recovery Agents and protected my rights."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Megha Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "If you are facing bank harassment, don't wait. These guys know the RBI rules better than the bankers themselves."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -510,25 +485,7 @@ export default function RBIViolationGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Real Victories: Case Studies in Banking Justice</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A private bank was charging me penalties even after I paid the full amount. Their staff was rude and ignored my emails. AMA helped me file a complaint on the CMS portal. The Ombudsman ordered the bank to refund all penalties and pay me 25,000 for mental agony. Truly grateful!"
-                  </p>
-                  <p className="font-bold text-sm">Sanjay R., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Recovery agents called my sister and told her I was going to jail. I was shattered. AMA Legal Solutions sent a notice to the bank's Nodal Officer citing the RBI Master Circular. Within two days, I got a written apology and the harassment stopped permanently."
-                  </p>
-                  <p className="font-bold text-sm">Anjali D., Pune</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="rbi-guideline-violation-complaint" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

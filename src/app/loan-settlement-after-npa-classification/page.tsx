@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -87,19 +88,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Rajesh Kumar" },
-      "reviewBody": "After my business loan became an NPA, I was terrified of losing my property. amalegalsolutions.com and Anuj Anand Malik helped me settle the debt for 50 percent of the principal. Truly the best in Gurgaon."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Suman Devi" },
-      "reviewBody": "I was receiving constant harassment from agents after my personal loan default. I called 8700343611 and the team at sector 57 took over. The calls stopped within 24 hours and my settlement was finalized in a month."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -326,7 +315,7 @@ export default function LoanSettlementNPAPage() {
                         We provide end to end support, starting from the analysis of your bank notices to the final collection of the No Objection Certificate. Our methodology involves high level representations to the bank's management, ensuring that your case is heard by decision makers rather than local branch officials who may follow rigid rules. Our success rate in <strong>loan settlement after NPA classification</strong> is unmatched in the industry.
                     </p>
                     <p>
-                        Trust is the cornerstone of our practice. We never take any money on behalf of the bank; all your settlement payments go directly to the bank. Our fee structure is transparent and performance-based, meaning we are incentivized to get you the biggest waiver possible. This client-centric model has made <strong>amalegalsolutions.com</strong> the most trusted name in debt relief. Call <strong>8700343611</strong> to join the ranks of our successful clients.
+                        Trust is the cornerstone of our practice. We never take any money on behalf of the bank; all your settlement payments go directly to the bank. Our fee structure is transparent and performance-based, meaning we are incentivized to get you the biggest waiver possible. This client-centric model has made <strong>amalegalsolutions.com</strong> a name borrowers turn to for debt relief. Call <strong>8700343611</strong> to join the ranks of our successful clients.
                     </p>
                   </div>
                 </section>
@@ -439,33 +428,7 @@ export default function LoanSettlementNPAPage() {
                 </section>
 
                 {/* Case Studies */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-4xl font-bold text-gray-900 mb-6 uppercase tracking-tighter">Review Snippets and Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm col-span-1 md:col-span-2 text-justify">
-                      <h4 className="text-2xl font-bold text-[#D2A02A] mb-4 text-left">Case Study: The 1.2 Crore Business Loan Settlement</h4>
-                      <p className="text-gray-700 mb-4 italic">
-                        "I owned a factory in Manesar that faced a major downturn in 2023. My loan of 1.2 Crore was marked as an NPA, and the bank sent a SARFAESI notice to my home in Gurgaon. I was devastated. A friend recommended amalegalsolutions.com. Anuj Anand Malik personally reviewed my file and identified that the bank had charged excess penal interest. They negotiated with the regional manager for three months. Result: We settled the entire loan for 65 Lakhs as a one-time payment. I saved my home and my dignity. I cannot thank the team in sector 57 enough. If you are in trouble, call 8700343611." - Vikram S., Gurgaon
-                      </p>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 italic relative">
-                      <p className="text-lg text-gray-600 mb-6">"My personal loan of 15 Lakhs was dragging me down after I lost my job. The agents were calling my siblings. amalegalsolutions.com stopped the harassment in two days and settled for 6 Lakhs. Best decision of my life. Anuj Anand Malik is a true savior for the middle class."</p>
-                      <p className="font-bold text-gray-900 uppercase tracking-widest text-sm">Anjali P., Delhi</p>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 italic relative">
-                      <p className="text-lg text-gray-600 mb-6">"The professional team at sector 57 handled my IDFC first bank settlement with amazing speed. They are definitely the experts in NPA cases. Transparent and honest throughout. Their 8700343611 helpline is extremely responsive."</p>
-                      <p className="font-bold text-gray-900 uppercase tracking-widest text-sm">Manish G., Noida</p>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 italic relative">
-                        <p className="text-lg text-gray-600 mb-6">"I was receiving threat calls every hour. amalegalsolutions.com gave me the legal shield I needed. Their physical office in sector 57 gave me the confidence that I was in safe hands. Settled my 40 Lakh debt for half the amount."</p>
-                        <p className="font-bold text-gray-900 uppercase tracking-widest text-sm">Suresh K., Faridabad</p>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 italic relative">
-                        <p className="text-lg text-gray-600 mb-6">"The best law firm for debt settlement in India. Anuj Anand Malik's expertise is visible in the way they handle the banks. 8700343611 is the only number you need if you have an NPA account. Highly professional and result oriented."</p>
-                        <p className="font-bold text-gray-900 uppercase tracking-widest text-sm">Priyanka M., Mumbai</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-after-npa-classification" id="case-studies" />
 
                 {/* FAQ Section */}
                 <section id="faqs" className="scroll-mt-32 pb-12">

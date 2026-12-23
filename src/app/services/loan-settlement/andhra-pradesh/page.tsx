@@ -5,6 +5,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in Andhra Pradesh | Legal Debt Relief | AMA",
@@ -103,33 +104,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Venkatesh Rao"
-      },
-      "reviewBody": "I was in deep debt due to a business loss in Vijayawada. AMA Legal Solutions helped me settle my OD account with the bank. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Lakshmi Priya"
-      },
-      "reviewBody": "They helped me stop the auction of my property in Visakhapatnam by approaching the DRT. Very knowledgeable team."
-    }
-  ]
+  }
 };
 
 export default function AndhraPradeshLoanSettlementPage() {
@@ -546,37 +521,7 @@ export default function AndhraPradeshLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Andhra Pradesh</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was trapped in a cycle of debt with private lenders in Vijayawada. AMA Legal Solutions helped me file a police complaint and settled my bank loans legally. I can finally breathe freely."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900">K. Srinivas Rao</p>
-                          <p className="text-sm text-gray-500">Vijayawada</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My home in Vizag was about to be auctioned. The team at AMA Legal Solutions got a stay order from DRT Visakhapatnam within 48 hours and negotiated a fair settlement with the bank."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">P. Lakshmi Narayana</p>
-                          <p className="text-sm text-gray-500">Visakhapatnam</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-andhra-pradesh" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

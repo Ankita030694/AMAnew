@@ -167,33 +167,7 @@ export default function LoanSettlementAftermath() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Loan Settlement Resolution Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions helped me navigate the aftermath of my settlement. Their advice on rebuilding credit was invaluable."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Verma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was worried about my future loans after settlement. The team at AMA explained the process clearly and helped me get my NOC."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rahul Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-        "reviewBody": "Professional service. They handled the bank negotiations and ensured my credit report was updated correctly."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sanjay Mehta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The most comprehensive guide on loan settlement I have found. Their legal team is top notch."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

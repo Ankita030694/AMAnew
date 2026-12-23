@@ -121,33 +121,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Khanna"
-      },
-      "reviewBody": "Excellent legal support! AMA Legal Solutions handled my DDA property dispute in Delhi with great professionalism. Their team helped me get my allotment restored."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sonia Verma"
-      },
-      "reviewBody": "I highly recommend AMA Legal Solutions for family matters. They handled our mutual divorce in Saket Court very efficiently. Best law firm in Delhi."
-    }
-  ]
+  }
 };
 
 export const metadata = {

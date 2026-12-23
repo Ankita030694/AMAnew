@@ -5,6 +5,7 @@ import FaqSection from "./FaqSection";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaPhoneSlash } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Breadcrumb Schema
 const breadcrumbSchema = {
@@ -77,33 +78,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Verma"
-      },
-      "reviewBody": "I was stuck with a high-interest Cred Cash loan. AMA Legal Solutions helped me negotiate a settlement with the lending partner and closed the loan."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Singh"
-      },
-      "reviewBody": "Professional and effective. They handled the legal notices and stopped the harassment from recovery agents. Highly recommended."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -585,41 +560,7 @@ export default function CredLoanSettlementPage() {
         </div>
 
         {/* Testimonials Section */}
-        <div id="testimonials" className="container mx-auto px-4 py-20 max-w-6xl scroll-mt-32">
-          <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Success Stories</h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-              <div className="text-6xl text-gray-200 absolute top-4 left-4">"</div>
-              <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                "I was stuck with a high-interest Cred Cash loan. AMA Legal Solutions helped me negotiate a settlement with the lending partner and closed the loan."
-              </p>
-              <div className="flex items-center">
-                <div className="w-12 h-12 bg-black rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                  R
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900">Rahul Verma</p>
-                  <p className="text-sm text-gray-500">Software Engineer, Bangalore</p>
-                </div>
-              </div>
-            </div>
-            <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-              <div className="text-6xl text-gray-200 absolute top-4 left-4">"</div>
-              <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                "Professional and effective. They handled the legal notices and stopped the harassment from recovery agents. Highly recommended."
-              </p>
-              <div className="flex items-center">
-                <div className="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                  P
-                </div>
-                <div>
-                  <p className="font-bold text-gray-900">Priya Singh</p>
-                  <p className="text-sm text-gray-500">Marketing Manager, Delhi</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <GoogleReviews topic="debt" seed="services-loan-settlement-cred" id="testimonials" />
 
         {/* FAQ Section */}
         <div id="faqs" className="container mx-auto px-4 py-20 max-w-4xl scroll-mt-32">

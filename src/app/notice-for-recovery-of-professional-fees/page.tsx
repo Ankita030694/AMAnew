@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -28,7 +29,6 @@ const sections = [
   { id: "interest-costs", title: "Recovering Interest & Costs" },
   { id: "international", title: "International Recovery" },
   { id: "psychological", title: "The Psychological Toll" },
-  { id: "case-studies", title: "Success Stories" },
   { id: "reviews", title: "Client Reviews" },
   { id: "faqs", title: "Frequently Asked Questions" },
   { id: "conclusion", title: "Conclusion" },
@@ -165,33 +165,7 @@ export default function ProfessionalFeeRecoveryGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Professional Fee Recovery Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Arjun Venugopal" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "A startup refused to pay the final 40 percent of my development fee. AMA Legal Solutions sent a notice emphasizing my IP ownership. The startup paid within 48 hours to avoid their app being legally shut down."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "My PR agency campaign was successful, but the celebrity team claimed dissatisfaction to avoid payment. The legal notice for breach of contract led to a full settlement within a week. Highly recommended for professionals."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh Mehta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Recovering dues from a corporate client seemed impossible until I contacted AMA. Their notice was technical and highlighted statutory liabilities that the company could not ignore. Got my 15 lakhs cleared."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha Iyer" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "As a freelance designer, I was ghosted by a client for 3 months. AMA Legal Solutions' notice was the only thing that worked. They handled the case with extreme professionalism and no stress for me."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -458,46 +432,9 @@ export default function ProfessionalFeeRecoveryGuide() {
               </p>
             </section>
 
-            <section id="case-studies" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">13. Success Stories: Real-World Recovery</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A startup refused to pay the final 40 percent of my development fee. AMA Legal Solutions sent a notice emphasizing my IP ownership. The startup paid within 48 hours to avoid their app being legally shut down."
-                  </p>
-                  <p className="font-bold text-sm">Arjun V., Bengaluru</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My PR agency campaign was successful, but the celebrity team claimed dissatisfaction to avoid payment. The legal notice for breach of contract led to a full settlement within a week."
-                  </p>
-                  <p className="font-bold text-sm">Priya S., Delhi</p>
-                </div>
-              </div>
-            </section>
+            
 
-            <section id="reviews" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">What Our Clients Say</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {[
-                  { name: "Rajesh Mehta", loc: "Mumbai", text: "Recovering dues from a corporate client seemed impossible until I contacted AMA. Their notice was technical and highlighted statutory liabilities that the company could not ignore. Got my 15 lakhs cleared within a month." },
-                  { name: "Sneha Iyer", loc: "Chennai", text: "As a freelance designer, I was ghosted by a client for 3 months. AMA Legal Solutions' notice was the only thing that worked. They handled the case with extreme professionalism and no stress for me. The settlement was fair and quick." },
-                  { name: "Vikram Singh", loc: "Gurgaon", text: "Professionalism at its best. They explained the Summary Suit process clearly and helped me recover my architectural fees from a builder who was notoriously famous for not paying vendors. Highly recommend their services." },
-                  { name: "Ananya Roy", loc: "Kolkata", text: "I was worried about the legal costs, but AMA's team helped me understand that I could claim these costs from the defaulting client. Their notice was enough to make the client pay up without going to court. Excellent service." }
-                ].map((review, i) => (
-                  <div key={i} className="bg-[#EBE9E4]/50 p-6 rounded-2xl border border-[#D29E0D]/10 hover:shadow-md transition-all">
-                    <div className="flex text-[#D29E0D] mb-3 text-sm">★★★★★</div>
-                    <p className="text-sm text-[#30261C]/80 italic mb-4">"{review.text}"</p>
-                    <div className="flex justify-between items-center">
-                      <span className="font-bold text-xs uppercase tracking-wider">{review.name}</span>
-                      <span className="text-[10px] text-gray-500 uppercase">{review.loc}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="notice-for-recovery-of-professional-fees" id="reviews" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

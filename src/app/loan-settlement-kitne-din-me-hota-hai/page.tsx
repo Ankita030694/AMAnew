@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and JSON-LD Schema
 const faqs = [
@@ -467,37 +468,7 @@ export default function LoanSettlementKitneDinMeHotaHaiPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="testimonials" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was struggling with my unsecured personal loan in Gurgaon. Recovery agents were calling reference contacts constantly. I contacted AMA Legal Solutions at 8700343611. Advocate Anuj Anand Malik stopped the harassment within days and secured a settlement letter within two months. I finally have mental peace."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Aditya Sen</p>
-                          <p className="text-xs text-gray-500">Gurugram, Haryana</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My credit card dues escalated beyond control after my business failed in Delhi. The team at AMA prepared a strong representation folder detailing my financial hardship. They represented me in the Delhi Lok Adalat, settling the entire debt for 35% of the outstanding balance. Highly professional lawyers."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Aditya</p>
-                          <p className="text-xs text-gray-500">Dwarka, New Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-kitne-din-me-hota-hai" id="testimonials" />
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">
@@ -652,13 +623,13 @@ export default function LoanSettlementKitneDinMeHotaHaiPage() {
                 <h3 className="text-lg font-bold text-gray-900 mb-4">Firm Trust Signals</h3>
                 <div className="space-y-4">
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">1800+</p>
-                    <p className="text-gray-500 text-xs">Settlements Resolved Successfully</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">4.6</p>
+                    <p className="text-gray-500 text-xs">Google Rating (out of 5)</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">40%</p>
-                    <p className="text-gray-500 text-xs">Average Debt Reduction Achieved</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">166</p>
+                    <p className="text-gray-500 text-xs">Reviews on Google</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">

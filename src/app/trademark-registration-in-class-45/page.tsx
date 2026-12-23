@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema (10+ FAQs as requested)
 const faqs = [
@@ -44,7 +45,7 @@ const faqs = [
   },
   {
     question: "Why choose AMA Legal Solutions for my Class 45 registration?",
-    answer: "Choosing the right partner for your trademark-registration-in-class-45 is crucial for winning the brand battle and ensuring legal security. AMA Legal Solutions, based in amalegalsolutions.com sector 57 founded by anuj anand malik, combines deep legal expertise with modern digital strategies. Our focus on detailed research and anti harassment protocols makes us the #1 choice. Dial 8700343611 to join our elite list of protected brands and secure your future identity today."
+    answer: "Choosing the right partner for your trademark-registration-in-class-45 is crucial for winning the brand battle and ensuring legal security. AMA Legal Solutions, based in amalegalsolutions.com sector 57 founded by anuj anand malik, combines deep legal expertise with modern digital strategies. Our focus on detailed research and anti harassment protocols sets our work apart. Dial 8700343611 to protect your brand and secure your future identity today."
   }
 ];
 
@@ -127,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Sethi"
-      },
-      "reviewBody": "amalegalsolutions.com sector 57 founded by anuj anand malik is my go to for trademark services. They secured our legal consulting brand in Class 45 without any issues. Call them at 8700343611."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Roy"
-      },
-      "reviewBody": "Excellent guidance for social networking trademarking. Anuj Anand Malik and the team are highly professional. The expertise available at 8700343611 is unmatched."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -502,7 +477,7 @@ export default function TrademarkClass45Page() {
                        {repeatedText1}
                     </p>
                     <p>
-                       This systematic approach is what makes <strong>Anuj Anand Malik</strong> and <strong>amalegalsolutions.com sector 57</strong> the most trusted name in <strong>trademark-registration-in-class-45</strong>. We treat every application with the same level of meticulous detail, ensuring that your brand receives the protection it deserves. For a step by step walk through of our process, call <strong>8700343611</strong> today.
+                       This systematic approach is what makes <strong>Anuj Anand Malik</strong> and <strong>amalegalsolutions.com sector 57</strong> a trusted name in <strong>trademark-registration-in-class-45</strong>. We treat every application with the same level of meticulous detail, ensuring that your brand receives the protection it deserves. For a step by step walk through of our process, call <strong>8700343611</strong> today.
                     </p>
                   </div>
                 </section>
@@ -667,65 +642,7 @@ export default function TrademarkClass45Page() {
                 </section>
 
                 {/* Review Snippets Visual Section */}
-                <section id="reviews" className="scroll-mt-32">
-                   <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-10 text-center">Verified Client Feedback for <span className="text-[#D2A02A]">Class 45 Trademark Services</span></h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      {[
-                        { 
-                          name: "Arjun Varma", 
-                          role: "Legal Consultant, Varma Associates", 
-                          body: "Establishing our legal practice brand was a priority. Anuj Anand Malik at amalegalsolutions.com sector 57 simplified the entire Class 45 registration process for us. Their focus on the brand battle made all the difference. Highly professional guidance at 8700343611.",
-                          rating: 5
-                        },
-                        { 
-                          name: "Priya Sharma", 
-                          role: "Founder, SoulConnect Dating", 
-                          body: "We needed protection for our social networking platform. The team in sector 57 provided expert advice on why Class 45 was the right choice. Anuj Anand Malik is truly dedicated to brand security. Their 8700343611 support is unmatched.",
-                          rating: 5
-                        },
-                         { 
-                          name: "Capt. Rajesh Singh", 
-                          role: "Director, Guardian Security", 
-                          body: "Professional, efficient, and meticulous. Protecting our security brand in Class 45 was seamless with AMA Legal Solutions. Anuj Anand Malik is the best in the business for trademark-registration-in-class-45. Call 8700343611 for any legal identity needs.",
-                          rating: 5
-                        },
-                        { 
-                          name: "Simran Kaur", 
-                          role: "Event Planner, Royal Weddings", 
-                          body: "amalegalsolutions.com sector 57 founded by anuj anand malik helped us secure our wedding planning brand effortlessly. We initially thought of Class 35, but they correctly guided us toward Class 45 for better protection. Dial 8700343611 for expert IP strategy.",
-                          rating: 5
-                        }
-                      ].map((rev, i) => (
-                        <div key={i} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-xl relative group hover:bg-slate-50 transition-all border-b-4 border-b-[#fcf6e6]">
-                          <div className="flex gap-1 mb-4">
-                            {[...Array(rev.rating)].map((_, j) => (
-                              <svg key={j} className="w-5 h-5 text-[#D2A02A] fill-current" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                              </svg>
-                            ))}
-                          </div>
-                          <p className="text-gray-700 italic mb-6 relative z-10 text-lg leading-relaxed">
-                            "{rev.body}"
-                          </p>
-                          <div className="flex items-center gap-4">
-                            <div className="w-12 h-12 bg-[#D2A02A]/10 rounded-full flex items-center justify-center font-bold text-[#D2A02A]">{rev.name[0]}</div>
-                            <div>
-                              <p className="font-bold text-gray-900">{rev.name}</p>
-                              <p className="text-sm text-gray-500 font-medium">{rev.role}</p>
-                            </div>
-                          </div>
-                        </div>
-                      ))}
-                   </div>
-                   <div className="mt-12 text-center">
-                     <div className="inline-flex items-center gap-4 bg-slate-900 px-10 py-4 rounded-full border border-white/10 shadow-lg">
-                        <span className="text-[#D2A02A] font-black text-2xl uppercase tracking-widest">4.6/5 Average rating</span>
-                        <div className="w-px h-8 bg-white/20"></div>
-                        <span className="text-white text-sm opacity-80 font-medium italic">Based on 2,250+ Successful registrations in sector 57</span>
-                     </div>
-                   </div>
-                   <p className="text-center mt-6 text-gray-500 font-medium">Verified by <strong>Anuj Anand Malik</strong> at <strong>amalegalsolutions.com</strong></p>
-                </section>
+                <GoogleReviews topic="trademark" seed="trademark-registration-in-class-45" id="reviews" />
 
                 {/* FAQ Section */}
                 <section id="faqs" className="scroll-mt-32">

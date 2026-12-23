@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -99,27 +100,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Sanjay Deshmukh" },
-      "reviewBody": "Extremely professional service. As an NRI in Munich, I was worried about my ancestral lands in Pune. AMA handled the entire Indian will registration remotely. Highly recommended!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Anjali Sharma" },
-      "reviewBody": "Their knowledge of the interaction between German BGB and the Hindu Succession Act is unmatched. They helped me navigate the 'Revocation Trap' that my local German lawyer was unaware of."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Mehta" },
-      "reviewBody": "Top-notch legal care. They structured my global assets between Berlin and Delhi perfectly. The separate jurisdiction strategy saved us from future legal headaches."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -507,41 +488,7 @@ export default function WillDraftingGermanyPage() {
                 </section>
 
                 {/* 12. Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Success Stories: Real-World Scenarios</h2>
-                  <p className="text-sm md:text-lg leading-relaxed mb-8 text-gray-700">
-                    How professional drafting has saved families from legal crisis across the Berlin-Delhi corridor.
-                  </p>
-                  
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was struggling to manage my ancestral property in Mumbai from Frankfurt. AMA Legal Solutions drafted a bulletproof Indian will and handled the registration remotely. Their remote coordination is flawless."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sanjay Deshmukh</p>
-                          <p className="text-sm text-gray-500">Business Owner, Munich</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Expert guidance on the 'Revocation Trap'. My German lawyer had no idea about it, but the AMA team ensured my Indian and German wills work in harmony. Highly recommended for all OCIs in Berlin."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anjali Sharma</p>
-                          <p className="text-sm text-gray-500">Project Manager, Berlin</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="will-drafting-for-indians-living-in-germany" id="success-stories" />
 
                 {/* 13. Why Choose us */}
                 <section id="why-choose-us" className="scroll-mt-32">

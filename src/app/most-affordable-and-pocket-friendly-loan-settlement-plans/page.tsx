@@ -111,19 +111,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": selectedReviews.map(r => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": "5"
-    },
-    "author": {
-      "@type": "Person",
-      "name": r.author
-    },
-    "reviewBody": r.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -427,7 +415,7 @@ export default function AffordableSettlementPlansPage() {
                           </div>
                           <div>
                             <p className="font-bold text-gray-900 text-sm">{testimonial.author}</p>
-                            <p className="text-xs text-gray-500">Verified Client Review</p>
+                            <p className="text-xs text-gray-500">Google review, {testimonial.stars} of 5 stars</p>
                           </div>
                         </div>
                       </div>

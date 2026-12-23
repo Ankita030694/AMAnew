@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // This page is highly SEO optimized for "how-to-know-if-the-settlement-letter-is-valid"
 // Design synced EXACTLY with src/app/services/loan-settlement/page.tsx
@@ -119,33 +120,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Kumar"
-      },
-      "reviewBody": "Almost paid 2 Lakhs on a fake letter. Thanks to Anuj Anand Malik at AMA Legal Solutions Sector 57, I was saved from a major scam. Highly professional and honest."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Megha Gupta"
-      },
-      "reviewBody": "Verified my SBI OTS letter through amalegalsolutions.com. Their team is very thorough and know the banking laws very well. Don't pay without checking with them first!"
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -226,7 +201,7 @@ export default function SettlementLetterValidityPage() {
                   </svg>
                 ))}
               </div>
-              <span className="text-sm font-medium tracking-wide">Rated 4.6/5 by 850+ Clients</span>
+              <span className="text-sm font-medium tracking-wide">Rated 4.6/5 on Google (166 reviews)</span>
             </div>
 
             <h1 className="text-2xl md:text-6xl font-bold mb-4 md:mb-6 leading-tight mt-0">
@@ -526,37 +501,7 @@ export default function SettlementLetterValidityPage() {
                 </section>
 
                 {/* Testimonials - SYNCED DESIGN */}
-                <section id="testimonials" className="scroll-mt-32 pt-10 border-t border-gray-100">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 font-light">
-                        "Anuj Anand Malik personally reviewed my HDFC settlement letter and found it was forged. He then took my case and got me a real settlement at an even better rate. Saved my life!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rakesh Singh</p>
-                          <p className="text-sm text-gray-500 font-light">Business Owner</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 font-light">
-                         "Verified my ICICI OTS letter through amalegalsolutions.com. The peace of mind they provide is worth everything. They are the best lawyers for debt in Gurgaon."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Amrita Vyas</p>
-                          <p className="text-sm text-gray-500 font-light">Software Engineer</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-to-know-if-the-settlement-letter-is-valid" id="testimonials" />
 
                 {/* Final CTA - SYNCED DESIGN */}
                 <section className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] rounded-2xl md:rounded-3xl p-6 md:p-16 text-center text-white relative overflow-hidden">
@@ -603,21 +548,7 @@ export default function SettlementLetterValidityPage() {
                 </div>
 
                 {/* Review Snippet Card */}
-                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                  <div className="flex items-center gap-2 mb-3">
-                    <div className="flex text-[#D2A02A]">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                    <span className="font-bold text-gray-900">4.6/5</span>
-                  </div>
-                  <h4 className="text-sm font-bold text-gray-900 mb-2">Google Verified Reviews</h4>
-                  <p className="text-xs text-gray-600 mb-4 font-light italic">"The most transparent legal team in Gurgaon. Verified my settlement within hours."</p>
-                  <p className="text-xs text-gray-500">- Verified Client</p>
-                </div>
+                
 
                 {/* Related Pages */}
                 <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">

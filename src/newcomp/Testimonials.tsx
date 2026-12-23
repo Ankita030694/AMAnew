@@ -60,7 +60,7 @@ const TestimonialCard = ({
             </h3>
             <div className="flex items-center gap-1">
               {[...Array(5)].map((_, i) => (
-                <FaStar key={i} className="text-[#FFC107] text-[14px]" />
+                <FaStar key={i} className={`${i < testimonial.stars ? "text-[#FFC107]" : "text-gray-300"} text-[14px]`} />
               ))}
             </div>
           </div>
@@ -204,7 +204,7 @@ const Testimonials = () => {
                 </h3>
                 <div className="flex items-center gap-1">
                   {[...Array(5)].map((_, i) => (
-                    <FaStar key={i} className="text-[#FFC107] text-[14px]" />
+                    <FaStar key={i} className={`${i < hoveredData.data.stars ? "text-[#FFC107]" : "text-gray-300"} text-[14px]`} />
                   ))}
                 </div>
               </div>

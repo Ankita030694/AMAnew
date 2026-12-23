@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaHome, FaFileAlt, FaBalanceScaleRight } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -402,25 +403,7 @@ export default function PropertyEvictionGuide() {
               </div>
             </section>
 
-            <section id="case-studies" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Real-World Property Victories</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My tenant stopped paying rent and refused to leave. AMA Legal Solutions sent a formal notice and handled the court case in Delhi. We got an eviction order in less than a year. Their professionalism was outstanding."
-                  </p>
-                  <p className="font-bold text-sm">Vikas R., Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I needed my house for my own residence, but the tenant contested it. AMA helped me prove my bona fide requirement. The court passed the decree, and I finally moved back into my home. Highly recommend their property lawyers."
-                  </p>
-                  <p className="font-bold text-sm">Sunita M., Mumbai</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="property-eviction-notice" id="case-studies" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

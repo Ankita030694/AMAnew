@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUniversity, FaFileInvoiceDollar, FaUserShield, FaBalanceScale, FaChartLine, FaHandsHelping } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -162,33 +163,7 @@ export default function NPAGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "NPA Legal Resolution Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram Singh" },
-        "reviewBody": "AMA Legal Solutions helped me navigate a very difficult NPA situation with a private bank. Their knowledge of the SARFAESI Act is exceptional.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Anjali Mehta" },
-        "reviewBody": "I was terrified of losing my shop. The team at AMA stopped the auction and helped me get a fair settlement. Highly professional.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sandeep Kumar" },
-        "reviewBody": "Excellent guidance on NPA classification. They helped me understand the 90-day rule and negotiated a great deal with the bank.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewBody": "The best legal team for debt issues. They stopped the recovery agent harassment immediately and gave me peace of mind.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -212,7 +187,7 @@ export default function NPAGuide() {
             </h1>
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="flex text-[#D29E0D]">★★★★★</div>
-              <span className="text-sm font-semibold text-[#30261C]/80">4.6/5 Rating by 2,450+ Borrowers</span>
+              <span className="text-sm font-semibold text-[#30261C]/80">4.6/5 Rating from 166 Google Reviews</span>
             </div>
             <p className="text-lg md:text-xl text-[#30261C]/70 max-w-4xl mx-auto font-light leading-relaxed mb-10">
               When a loan becomes an NPA, the relationship with your bank changes forever. From legal notices to asset seizure, understand the lifecycle of bad debt and how to protect your financial future.
@@ -269,53 +244,7 @@ export default function NPAGuide() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Victories Against the Giants</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My business was almost auctioned off due to a sudden cash flow crisis. AMA Legal Solutions stepped in, stayed the auction in the DRT, and negotiated an OTS that I could afford. They gave me a second chance at life."
-                  </p>
-                  <p className="font-bold text-sm">Vikram S., Mumbai</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was terrified of losing my family home. AMA helped me understand the SARFAESI notice and found a legal loophole that forced the bank to the table. We settled for 40% less than the demand."
-                  </p>
-                  <p className="font-bold text-sm">Anjali M., Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Recovery agents were making my life miserable. One call to AMA and they stopped. They handled the bank perfectly and got me a long-term repayment plan that actually works for me."
-                  </p>
-                  <p className="font-bold text-sm">Sandeep K., Bengaluru</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Excellent legal advice. They explained the 90-day NPA rule clearly and helped me restructure my business loan before it was too late. Their proactive approach saved me lakhs in penalties."
-                  </p>
-                  <p className="font-bold text-sm">Priya S., Jaipur</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "When my factory assets were tagged as loss assets, I thought it was over. AMA Legal challenged the valuation and secured a fresh repayment term that saved my operations."
-                  </p>
-                  <p className="font-bold text-sm">Rajesh V., Pune</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "The team provided clear, professional, and empathetic guidance. They navigated the complex tribunal process and helped us resolve a decade-old debt with dignity."
-                  </p>
-                  <p className="font-bold text-sm">Sunita R., Hyderabad</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="understanding-non-performing-assets-npa-what-happens-next-your-complete-guide" id="success-stories" />
 
             <section id="defining-npa" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-6">What Exactly is an NPA? (The RBI Guidelines)</h2>

@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -106,35 +107,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amit Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I panicked when I received an arbitration notice from my bank. AMA Legal Solutions guided me step by step, verified the notice, and helped me secure a very favorable loan settlement."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Their legal team is exceptional. They helped me challenge the biased arbitrator appointed by the bank and successfully negotiated my credit card debt down by 60% before the final hearing."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -484,29 +457,7 @@ export default function BankArbitrationNoticePage() {
                   </div>
                 </section>
 
-                <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Testimonials</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((rev, index) => (
-                      <article key={index} className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm transition-shadow hover:shadow-md flex flex-col justify-between">
-                        <div>
-                          <div className="flex items-center mb-4">
-                            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-lg mr-3 shrink-0">
-                              {rev.author.name.charAt(0)}
-                            </div>
-                            <div>
-                              <h4 className="font-bold text-gray-900 leading-tight">{rev.author.name}</h4>
-                              <div className="flex text-yellow-400 text-sm mt-1">
-                                {"★".repeat(parseInt(rev.reviewRating.ratingValue))}{"☆".repeat(5 - parseInt(rev.reviewRating.ratingValue))}
-                              </div>
-                            </div>
-                          </div>
-                          <p className="text-gray-600 italic leading-relaxed text-sm md:text-base">"{rev.reviewBody}"</p>
-                        </div>
-                      </article>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="what-to-do-after-receiving-arbitration-notice-from-bank" id="reviews" />
 
               </div>
             </article>

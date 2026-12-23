@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaFileInvoice, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaSearchDollar, FaLock, FaUserShield, FaBalanceScale, FaPhone, FaWhatsapp, FaUniversity } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -457,25 +458,7 @@ export default function GstSclGuide() {
               </p>
             </section>
 
-            <section id="case-studies" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Real World Scenarios: Victories in GST Litigation</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "We received a notice for 40 lakh rupees due to a vendor not filing their GSTR-1. AMA Legal Solutions helped us prove the physical movement of goods and the payment of tax to the vendor. The demand was dropped in the first hearing."
-                  </p>
-                  <p className="font-bold text-sm">Vikram S., Manufacturing Unit Owner</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "The department alleged we were providing a taxable service when it was actually an exempt one. The team at AMA drafted a reply citing Supreme Court judgments on similar matters. The officer agreed with our interpretation and closed the SCN."
-                  </p>
-                  <p className="font-bold text-sm">Priyanka R., Fintech Startup Founder</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="gst-show-cause-notice-scn" id="case-studies" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

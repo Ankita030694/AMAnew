@@ -122,48 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I had five defaulted credit cards and the calls were unbearable. AMA Legal structured a priority plan and negotiated with every single bank. Saved me from total bankruptcy."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Managing multiple recovery agencies was a nightmare. The legal team stopped the harassment within days and got me a 60 percent waiver across three major banks."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Deshmukh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Highly professional. They explained the tax implications clearly and helped me draft the hardship letters. The process took a few months, but it was worth every penny."
-    }
-  ]
+  }
 };
 
 export const metadata = {

@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -123,33 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Deshmukh"
-      },
-      "reviewBody": "Searching for reputable debt relief agencies specializing in unsecured loans in Bangalore led me to AMA Legal Solutions. They handled my five credit card accounts with immense care and stopped the recovery calls within 48 hours. I saved over 60 percent of the total outstanding."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya K."
-      },
-      "reviewBody": "As a tech professional in Bangalore, I was drowning in personal loan EMIs after a layoff. The team at AMA explained the legal aspects of settlement clearly. They are definitely the most reputable law firm in this space."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -629,37 +604,7 @@ export default function BangaloreDebtReliefPage() {
                 {/* Final part of the content will be added by updating this file */}
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Searching for reputable debt relief agencies specializing in unsecured loans in Bangalore led me to AMA Legal Solutions. They handled my five credit card accounts with immense care and stopped the recovery calls within 48 hours. I saved over 60 percent of the total outstanding."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rohan Deshmukh</p>
-                          <p className="text-sm text-gray-500">Tech Professional, Whitefield</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "As a tech professional in Bangalore, I was drowning in personal loan EMIs after a layoff. The team at AMA explained the legal aspects of settlement clearly. They are definitely the most reputable law firm in this space."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ananya K.</p>
-                          <p className="text-sm text-gray-500">Software Engineer, Manyata Tech Park</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="reputable-debt-relief-agencies-specializing-in-unsecured-loans-in-banglore" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -735,7 +680,7 @@ export default function BangaloreDebtReliefPage() {
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
                 <h3 className="text-xl font-bold text-gray-900 mb-4 tracking-tight">Debt Support Bangalore</h3>
                 <p className="text-gray-600 mb-6 text-sm leading-relaxed">
-                  Join 15,000+ residents of Bangalore who have settled unsecured loans with us.
+                  Speak to our team about settling unsecured loans in Bangalore.
                 </p>
                 <div className="space-y-4">
                   <a 

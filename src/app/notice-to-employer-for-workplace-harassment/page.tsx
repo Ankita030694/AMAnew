@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -467,39 +468,7 @@ export default function WorkplaceHarassmentGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Real Case Victories: Hope for the Harassed</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My manager was making inappropriate remarks for months. HR did nothing. AMA sent a legal notice, and suddenly an IC was formed. The manager was terminated, and I received a written apology and a promotion. They are true professionals."
-                  </p>
-                  <p className="font-bold text-sm">Anjali S., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was being bullied by my entire team after I reported a breach of ethics. AMA helped me file for constructive dismissal. The settlement I got allowed me to take a career break and find a much better job. They saved my sanity."
-                  </p>
-                  <p className="font-bold text-sm">Priya V., Gurgaon</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "They threatened to fire me if I spoke up. AMA sent a notice highlighting the anti-retaliation laws. Not only did they stop the threats, but they also ensured my record was kept clean. I am forever grateful."
-                  </p>
-                  <p className="font-bold text-sm">Meera K., Hyderabad</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "AMA Legal Solutions stood by me when everyone else at work looked away. They handled the legal complexity while I focused on my health. We won the case, and I feel like I've regained my dignity."
-                  </p>
-                  <p className="font-bold text-sm">Sangeeta D., Pune</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="notice-to-employer-for-workplace-harassment" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

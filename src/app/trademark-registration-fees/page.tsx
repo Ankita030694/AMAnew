@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -147,37 +148,11 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ankit Verma"
-      },
-      "reviewBody": "AMA Legal Solutions made the trademark process so easy. Their fee structure was transparent, and they helped us save 50% as a startup. Highly professional!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Megha Gupta"
-      },
-      "reviewBody": "Excellent service for our company's trademark expansion. They managed multiple classes and handled objections with ease. Value for money."
-    }
-  ]
+  }
 };
 
 export const metadata = {
-  title: "Trademark Registration Fees India 2026 | #1 Cost Guide",
+  title: "Trademark Registration Fees India 2026 | Cost Guide",
   description:
     "Official guide to trademark and logo registration fees in India. Complete breakdown of government fees, attorney costs, and startup/MSME concessions.",
   keywords: [
@@ -197,7 +172,7 @@ export const metadata = {
     canonical: 'https://www.amalegalsolutions.com/trademark-registration-fees',
   },
   openGraph: {
-    title: "Trademark Registration Fees India 2026 | #1 Cost Guide",
+    title: "Trademark Registration Fees India 2026 | Cost Guide",
     description: "Official guide to trademark registration fees in India. Complete breakdown of government costs and professional fees.",
     url: "https://www.amalegalsolutions.com/trademark-registration-fees",
     type: "website",
@@ -631,33 +606,7 @@ export default function TrademarkFeesPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-10">What Our Clients Say</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="border border-gray-100 p-8 rounded-3xl bg-white shadow-sm hover:shadow-md transition-shadow">
-                      <div className="flex text-yellow-400 mb-4">★★★★★</div>
-                      <p className="text-gray-700 italic mb-6">"As a startup owner, I was worried about the costs, but AMA Legal Solutions helped us navigate the concessions perfectly. We registered our logo for half the price we expected!"</p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-4">AV</div>
-                        <div>
-                          <p className="font-bold">Ankit Verma</p>
-                          <p className="text-sm text-gray-500">Founder, Techtrip Solutions</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="border border-gray-100 p-8 rounded-3xl bg-white shadow-sm hover:shadow-md transition-shadow">
-                      <div className="flex text-yellow-400 mb-4">★★★★★</div>
-                      <p className="text-gray-700 italic mb-6">"Highly professional team. They handled two classes for my new brand and managed the entire process remotely. Worth every rupee for the expertise they bring to the table."</p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-white font-bold mr-4">MG</div>
-                        <div>
-                          <p className="font-bold">Megha Gupta</p>
-                          <p className="text-sm text-gray-500">Director, Gupta Fashions</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="trademark-registration-fees" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -741,7 +690,7 @@ export default function TrademarkFeesPage() {
                 </div>
                 <div className="space-y-4">
                    <p className="text-sm text-gray-600 leading-relaxed italic border-l-4 border-[#D2A02A] pl-4">
-                    "We have helped over 1800 brands secure their identity with zero hidden costs."
+                    "We help brands secure their identity with no hidden costs."
                    </p>
                 </div>
               </div>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaRegCheckCircle, FaRegFileAlt, FaHistory, FaBullseye } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -168,33 +169,7 @@ export default function CibilCorrectionGuide() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Ramesh Kumar" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-        "reviewBody": "AMA Legal Solutions helped me convert my settled status to closed in just 3 months. My home loan was finally approved!",
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-        "reviewBody": "Professional and transparent. They handled the bank negotiations perfectly. Highly recommended for credit issues.",
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Anil Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5" },
-        "reviewBody": "Great legal support for removing the settled tag. The documentation was thorough and effective.",
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Meera Iyer" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-        "reviewBody": "They know the RBI guidelines inside out. The bank had no choice but to update my status. Thank you AMA!",
-      }
-    ]
+    }
   };
 
   return (
@@ -508,39 +483,7 @@ export default function CibilCorrectionGuide() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Success Stories: From 'Settled' to 'Closed'</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm transition-all hover:shadow-md">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6 font-light leading-relaxed">
-                    "I had settled a credit card debt three years ago and it was haunting my CIBIL report. AMA Legal Solutions sent a formal notice and helped me pay the balance. My status changed to 'Closed' in 90 days, and I finally got my home loan approved."
-                  </p>
-                  <p className="font-bold text-sm text-[#30261C]">Ramesh Kumar, New Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm transition-all hover:shadow-md">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6 font-light leading-relaxed">
-                    "Very professional team. They handled the complex negotiations with my bank for an old personal loan settlement. The legal notice was very effective. My credit score has improved significantly since the correction."
-                  </p>
-                  <p className="font-bold text-sm text-[#30261C]">Priya Sharma, Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm transition-all hover:shadow-md">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6 font-light leading-relaxed">
-                    "I was skeptical at first, but AMA Legal Solutions knows the RBI guidelines inside out. They forced the bank to update my status which they had been ignoring for months. Truly the best lawyers for credit issues in India."
-                  </p>
-                  <p className="font-bold text-sm text-[#30261C]">Anil Gupta, Mumbai</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm transition-all hover:shadow-md">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6 font-light leading-relaxed">
-                    "They helped me remove the 'Settled' tag from two different banks. Their documentation is thorough and they follow up relentlessly. If you want to clean your credit history, look no further."
-                  </p>
-                  <p className="font-bold text-sm text-[#30261C]">Meera Iyer, Chennai</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="notice-for-cibil-correction-after-settlement" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

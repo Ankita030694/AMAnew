@@ -7,6 +7,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
 import Script from "next/script";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbItems = [
   { label: "Services", href: "/services" },
@@ -331,37 +332,7 @@ export default function ClientPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We are a food processing unit in Guntur. AMA Legal Solutions helped us register our trademark and navigate the complex classification issues. Their service was professional and prompt."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Ramesh Babu</p>
-                          <p className="text-sm text-gray-500">Guntur</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "As a tech startup in Visakhapatnam, protecting our software code was a priority. The team at AMA guided us through the copyright process and explained everything clearly. Highly recommended."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Kiran Kumar</p>
-                          <p className="text-sm text-gray-500">Visakhapatnam</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights-andaman-nicobar" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

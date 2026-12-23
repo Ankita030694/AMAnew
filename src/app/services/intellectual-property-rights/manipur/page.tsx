@@ -96,33 +96,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ibomcha Singh"
-      },
-      "reviewBody": "AMA Legal Solutions helped our cooperative society understand the GI tag process for our handloom products. Their guidance was invaluable."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Linda Devi"
-      },
-      "reviewBody": "I run a food processing startup in Imphal. They registered my trademark quickly and explained the benefits of the startup policy clearly."
-    }
-  ]
+  }
 };
 
 export default function ManipurIPRPage() {
@@ -553,11 +527,7 @@ export default function ManipurIPRPage() {
               </div>
 
                {/* Client Review Snippet */}
-               <div className="bg-gray-50 p-6 rounded-xl border border-gray-200">
-                 <div className="flex text-[#D2A02A] mb-2">★★★★★</div>
-                 <p className="text-gray-700 text-sm italic mb-3">"Expert guidance on GI authorization. They made sure our community rights were protected."</p>
-                 <p className="text-xs font-bold text-gray-900">- Ibomcha Singh, Bishnupur</p>
-               </div>
+               
             </div>
 
           </div>

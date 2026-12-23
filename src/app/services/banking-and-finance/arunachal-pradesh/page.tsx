@@ -98,60 +98,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Tashi Dorjee",
-      },
-      reviewBody:
-        "Starting a finance company in Itanagar was tough because of the Trading License issue. AMA Legal Solutions helped us structure a Joint Venture with a local partner that satisfied all legal norms.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Kago Yubbey",
-      },
-      reviewBody:
-        "We needed a loan under DDUSY for our Kiwi wine plant in Ziro. The legal team helped us get a Non-Encumbrance Certificate and CGTMSE cover, and the loan was sanctioned.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Subhash Agarwal",
-      },
-      reviewBody:
-        "Recovering dues in Pasighat was impossible until we engaged them. They guided us on how to file a case in DRT Guwahati and use the local administration for pressure.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Lobsang Wangchu",
-      },
-      reviewBody:
-        "They handled our Section 8 Microfinance registration smoothly. Their knowledge of NEDFi schemes and local tribal laws is exceptional.",
-    },
-  ],
 };
 
 export default function ArunachalPradeshBankingPage() {

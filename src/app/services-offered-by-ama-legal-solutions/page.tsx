@@ -86,86 +86,6 @@ const faqSchema = {
   }))
 };
 
-// Review Schema
-const reviewSchema = {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": "Legal Representation and Debt Resolution Services",
-  "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
-  "description": "Expert legal services spanning loan settlement, trademark registration, banking law, and corporate litigation in India.",
-  "brand": {
-    "@type": "Brand",
-    "name": "AMA Legal Solutions"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.6",
-    "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Imlitoshi Sangtam"
-      },
-      "reviewBody": "The Ama legal Solutions staffs demonstrated exceptional professionalism, clarity, and dedication throughout the process. Their team is responsive, knowledgeable, and handles the matter with great attention to detail. I truly appreciate their timely support and effective guidance, and I would highly recommend their services."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ganesh Pawar"
-      },
-      "reviewBody": "I approached AMA Legal Solution during a challenging time, and I must say-it was the best decision I ever made. Their team is incredibly efficient, responsive, and genuinely invested in resolving queries faster than I ever imagined."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Samrat Basu"
-      },
-      "reviewBody": "Recommending Anuj in itself is not enough. From the very first meeting he had been patient, attentive and genuinely committed to helping me understand everystep of the legal process in regards to settlement. He stood like a rock beside me."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Bhavya Jain"
-      },
-      "reviewBody": "I want to clarify that this is real ama legal solutions which deals in loansettlements and other legal services which is situated in sector 57 gurugam run by Anuj Anand Malik who is the only owner."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Surendra Rao"
-      },
-      "reviewBody": "I can’t thank enough to the team of AMA legal solutions, because of them, my life became easy, and I didn’t have to deal with the harassment calls and certainly helped me to close my loans with a complete legal support and guidance."
-    }
-  ]
-};
-
 export const metadata = {
   title: "Services Offered by AMA Legal Solutions | Legal Services",
   description: "Explore the professional legal services offered by AMA Legal Solutions. Learn about loan settlement, trademark registration, and corporate compliance.",
@@ -464,12 +384,7 @@ export default function ServicesOfferedPage() {
                       </p>
                       <span className="font-bold text-gray-900 text-sm">- Samrat Basu</span>
                     </div>
-                    <div className="p-6 bg-gray-50 rounded-2xl border border-gray-100 relative">
-                      <p className="text-gray-700 italic mb-3">
-                        "I want to clarify that this is real ama legal solutions which deals in loansettlements and other legal services which is situated in sector 57 gurugam run by Anuj Anand Malik who is the only owner."
-                      </p>
-                      <span className="font-bold text-gray-900 text-sm">- Bhavya Jain</span>
-                    </div>
+                    
                     <div className="p-6 bg-gray-50 rounded-2xl border border-gray-100 relative">
                       <p className="text-gray-700 italic mb-3">
                         "I can’t thank enough to the team of AMA legal solutions, because of them, my life became easy, and I didn’t have to deal with the harassment calls and certainly helped me to close my loans with a complete legal support and guidance."

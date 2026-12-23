@@ -138,7 +138,7 @@ const guidesData = [
   {
     icon: faFileLines,
     title: "Trademark Registration Services",
-    description: "Expert trademark registration, objection reply, and hearing services. Secure your brand name with India's top IP lawyers.",
+    description: "Expert trademark registration, objection reply, and hearing services. Secure your brand name with our IP lawyers.",
     link: "/services/trademark-registration"
   },
   {

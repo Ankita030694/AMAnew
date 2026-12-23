@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amit Deshmukh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Understanding the pros and cons was crucial for me. AMA Legal Solutions guided me perfectly, helping me save over 60 percent on my outstanding credit card bills while protecting my rights."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ravi Shankar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The fear of CIBIL damage kept me from settling, but the financial relief I got from stopping the compounding interest was completely worth it. Highly recommend their transparent approach."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Reddy"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent legal support. They broke down the entire cost and reality of the situation without giving false hopes. I settled my personal loan for 40 percent of the value."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -484,32 +444,7 @@ export default function ProsAndConsOfLoanSettlementPage() {
                   </div>
                 </section>
 
-                <section id="client-reviews" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Client Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100 flex flex-col justify-between">
-                      <div>
-                        <div className="flex items-center mb-4 text-[#D2A02A]">★★★★★</div>
-                        <p className="text-gray-700 italic mb-4">"Understanding the pros and cons was crucial for me. AMA Legal Solutions guided me perfectly, helping me save over 60 percent on my outstanding credit card bills while protecting my rights."</p>
-                      </div>
-                      <p className="font-bold text-gray-900">- Amit Deshmukh</p>
-                    </div>
-                    <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100 flex flex-col justify-between">
-                      <div>
-                        <div className="flex items-center mb-4 text-[#D2A02A]">★★★★★</div>
-                        <p className="text-gray-700 italic mb-4">"The fear of CIBIL damage kept me from settling, but the financial relief I got from stopping the compounding interest was completely worth it. Highly recommend their transparent approach."</p>
-                      </div>
-                      <p className="font-bold text-gray-900">- Ravi Shankar</p>
-                    </div>
-                    <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100 flex flex-col justify-between">
-                      <div>
-                        <div className="flex items-center mb-4 text-[#D2A02A]">★★★★☆</div>
-                        <p className="text-gray-700 italic mb-4">"Excellent legal support. They broke down the entire cost and reality of the situation without giving false hopes. I settled my personal loan for 40 percent of the value."</p>
-                      </div>
-                      <p className="font-bold text-gray-900">- Sneha Reddy</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-karwane-ke-kya-nuksaan-or-fayde-hai" id="client-reviews" />
 
               </div>
             </div>

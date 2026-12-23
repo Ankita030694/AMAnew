@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -45,35 +46,6 @@ const faqs = [
   {
     question: "Are there tax implications on the waived loan amount in India?",
     answer: "Under the Income Tax Act, the amount waived by a lender in a settlement can sometimes be treated as 'perquisite' or 'income' in the hands of the borrower, especially for business loans. However, for personal loans, the rules can be complex and often depend on whether the loan was used for personal or business purposes. It is advisable to consult a tax professional or your legal counsel to understand your specific tax liability after a settlement."
-  }
-];
-
-// Review Schema
-const reviews = [
-  {
-    name: "Amit Varma",
-    body: "AMA Legal Solutions helped me navigate the complex rules of loan settlement when I was lost. They handled everything with the bank professionally.",
-    rating: "5"
-  },
-  {
-    name: "Sneha Kapoor",
-    body: "Professional team. They secured a 60% waiver on my credit card dues. I am finally debt-free thanks to their expertise.",
-    rating: "5"
-  },
-  {
-    name: "Rajesh Iyer",
-    body: "I was worried about my CIBIL, but the team explained the rules clearly and helped me settle my personal loan without any hassle.",
-    rating: "5"
-  },
-  {
-    name: "Megha Singh",
-    body: "Best decision to hire AMA for my bank loan settlement. No more harassment from recovery agents. Truly a lifesaver.",
-    rating: "5"
-  },
-  {
-    name: "Vikram Rathore",
-    body: "The legal expertise they bring to the table is unmatched. They know the RBI guidelines inside out and got me a great deal.",
-    rating: "5"
   }
 ];
 
@@ -141,39 +113,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Amit Varma" },
-      "reviewBody": "AMA Legal Solutions helped me navigate the complex rules of loan settlement when I was lost. They handled everything with the bank professionally.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Sneha Kapoor" },
-      "reviewBody": "Professional team. They secured a 60% waiver on my credit card dues. I am finally debt-free thanks to their expertise.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Rajesh Iyer" },
-      "reviewBody": "I was worried about my CIBIL, but the team explained the rules clearly and helped me settle my personal loan without any hassle.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Megha Singh" },
-      "reviewBody": "Best decision to hire AMA for my bank loan settlement. No more harassment from recovery agents. Truly a lifesaver.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Vikram Rathore" },
-      "reviewBody": "The legal expertise they bring to the table is unmatched. They know the RBI guidelines inside out and got me a great deal.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -566,22 +506,7 @@ export default function BankLoanSettlementRulesPage() {
                   </div>
                 </section>
 
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">What Our Clients Say</h2>
-                  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {reviews.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-6 rounded-xl border border-gray-100 shadow-sm">
-                        <div className="flex text-yellow-400 mb-3">
-                          {[...Array(5)].map((_, i) => (
-                            <span key={i}>★</span>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic mb-4 text-sm">"{review.body}"</p>
-                        <p className="font-bold text-gray-900 text-sm">- {review.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="bank-loan-settlement-rules" id="testimonials" />
 
                 {/* Additional Help Section */}
                 <section className="bg-blue-50 p-8 rounded-2xl">

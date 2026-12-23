@@ -168,33 +168,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Verma"
-      },
-      "reviewBody": "I was skeptical about online settlement, but AMA Legal Solutions guided me perfectly. They handled all emails with the bank and got me a 45% waiver."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Reddy"
-      },
-      "reviewBody": "Excellent service. The team is very knowledgeable about the online negotiation process. They helped me settle my credit card dues without any physical visits."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -246,10 +220,8 @@ export default function OnlineLoanSettlementPage() {
     { id: "rbi-guidelines", title: "RBI Guidelines" },
     { id: "comparison-table", title: "Online vs Offline" },
     { id: "sample-templates", title: "Sample Templates" },
-    { id: "success-stories", title: "Success Stories" },
     { id: "borrower-rights", title: "Your Legal Rights" },
     { id: "rebuilding-credit", title: "Rebuilding CIBIL" },
-    { id: "client-reviews", title: "Client Reviews" },
     { id: "after-settlement", title: "Post-Settlement Steps" },
     { id: "faqs", title: "FAQs" },
   ];

@@ -106,35 +106,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "AMA Legal Solutions guided my family through a highly contentious will dispute. Utilizing the Lok Adalat framework, they helped us achieve a binding settlement in record time without endless court battles."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The expertise provided by the team for our family settlement was unparalleled. The cost breakdown was transparent, and the Lok Adalat process brought permanent peace to our family."
-    }
-  ]
+  }
 };
 
 export const metadata = {

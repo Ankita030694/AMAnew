@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaRegHandshake, FaChartLine, FaQuoteLeft } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -38,7 +39,6 @@ const sections = [
   { id: "psychology", title: "Psychology of Recovery" },
   { id: "state-dynamics", title: "State-wise Dynamics" },
   { id: "future", title: "The Future & DPDP Act" },
-  { id: "case-studies", title: "Case Studies" },
   { id: "reviews", title: "Reviews" },
   { id: "faqs", title: "Frequently Asked Questions" },
 ];
@@ -176,33 +176,7 @@ export default function DebtSettlementCompanies() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Debt Settlement Professional Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Ananya S." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was drowning in personal loan debt. The professional service took over the calls, and we settled for forty percent of what I owed."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram R." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Checked the legal credentials and decided to go ahead. Very professional and the end result was an NOC."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya K." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The best part was the legal notice. Aggressive calls stopped once the bank received the notice from my lawyer."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh M." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Systematic savings helped settle three different credit cards and a personal loan. Very transparent process."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -579,37 +553,9 @@ export default function DebtSettlementCompanies() {
               </p>
             </section>
 
-            <section id="case-studies" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-6">Case Studies: Real-Life Victories</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <h4 className="font-bold text-[#D29E0D] mb-4">Case 1: The IT Pro</h4>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Rohan lost his job and had 25 lakhs in debt. AMA Legal Solutions stopped the harassment in 3 days and secured a 60% waiver. He settled for 10 lakhs and is now debt-free."
-                  </p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <h4 className="font-bold text-[#D29E0D] mb-4">Case 2: The Boutique Owner</h4>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Suman's business struggled. She used a professional platform to save systematically. Within 6 months, she settled her loan by paying only the principal amount."
-                  </p>
-                </div>
-              </div>
-            </section>
+            
 
-            <section id="reviews" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Reviews: What Borrowers Are Saying</h2>
-              <div className="space-y-8">
-                {reviewSchema.review.map((rev, idx) => (
-                  <div key={idx} className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm relative">
-                    <FaQuoteLeft className="text-[#D29E0D]/10 text-6xl absolute top-4 left-4" />
-                    <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                    <p className="text-sm italic text-gray-600 mb-6 relative z-10">{rev.reviewBody}</p>
-                    <p className="font-bold text-sm">- {rev.author.name}</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="which-companies-offer-professional-debt-settlement-services-for-personal-loans" id="reviews" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

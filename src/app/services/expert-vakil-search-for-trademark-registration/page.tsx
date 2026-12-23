@@ -24,6 +24,7 @@ import {
   FaStar,
   FaQuoteLeft
 } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   title: "Expert Vakil for Trademark Registration | AMA Legal",
@@ -123,69 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewBody": "I almost hired an automated service, but this guide's 10 interview questions helped me realize they were clueless. Found a real expert through AMA."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Menon"
-      },
-      "reviewBody": "The section on 'The All Goods Trap' was an eye-opener. My previous application was rejected for this exact reason. AMA's Vakil fixed it."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "David Fernandes"
-      },
-      "reviewBody": "Transparent fees and no hidden costs. The lawyer I spoke to was knowledgeable and handled my hearing personally."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ankit Gupta"
-      },
-      "reviewBody": "Don't trust bots with your brand. I learned this the hard way. AMA Legal Solutions provided the strategic counsel I needed."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Reddy"
-      },
-      "reviewBody": "Best resource for finding a trademark attorney in India. The checklist for verifying credentials is a must-read."
-    }
-  ]
+  }
 };
 
 export default function VakilSearchPage() {
@@ -721,30 +660,7 @@ export default function VakilSearchPage() {
                 </section>
 
                 {/* Client Reviews */}
-                <section id="client-reviews" className="scroll-mt-24 md:scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                        <FaQuoteLeft className="text-4xl text-[#bf9848] opacity-20 absolute top-4 left-4" />
-                        <div className="flex items-center mb-4 relative z-10">
-                          <div className="flex text-[#bf9848] text-sm">
-                            {[...Array(5)].map((_, i) => (
-                              <FaStar key={i} />
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">"{review.reviewBody}"</p>
-                        <div className="font-bold text-gray-900 flex items-center">
-                          <div className="w-8 h-8 bg-[#0d1b2a] rounded-full flex items-center justify-center text-white text-xs mr-3">
-                            {review.author.name.charAt(0)}
-                          </div>
-                          {review.author.name}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-expert-vakil-search-for-trademark-registration" id="client-reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-24 md:scroll-mt-32">
@@ -769,7 +685,7 @@ export default function VakilSearchPage() {
                   <div className="relative z-10">
                     <h2 className="text-xl md:text-5xl font-bold mb-4 md:mb-6">Stop Searching. Start Protecting.</h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto">
-                      Your brand is your business's soul. Don't leave it to chance. Secure it with India's most trusted IP legal experts.
+                      Your brand is your business's soul. Don't leave it to chance. Secure it with our IP legal experts.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
                       <Link href="/contact">

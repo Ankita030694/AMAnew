@@ -98,60 +98,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Mathew Joseph",
-      },
-      reviewBody:
-        "We faced huge hurdles registering our Nidhi company in Palakkad due to the new NDH-4 rules. AMA Legal Solutions audited our files and handled the compliance perfectly.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Anand Nair",
-      },
-      reviewBody:
-        "Starting a private Chitty business in Kottayam seemed impossible. Their team guided us through the Treasury deposit and Registrar sanction process step-by-step.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Fathima Beevi",
-      },
-      reviewBody:
-        "We needed a large term loan from KFC for our resort project. They handled the legal scrutiny of our land documents and project report, ensuring smooth disbursement.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Krishnan Unni",
-      },
-      reviewBody:
-        "Their expertise in DRT Ernakulam is unmatched. They helped our bank recover a bad loan of ₹80 Lakhs through SARFAESI action within 8 months.",
-    },
-  ],
 };
 
 export default function KeralaBankingPage() {

@@ -253,33 +253,7 @@ export default function TradersWholesalersLoanSettlement() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Harish Chandra Shah"
-        },
-        "reviewBody": "Our textile wholesale business in Surat was facing heavy defaults on a CC account of Rs. 85 Lakhs. AMA Legal Solutions stepped in, protected our warehouse from illegal seizure, and settled the account at 45% of the dues. Truly life-saving!"
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Devendra Singhal"
-        },
-        "reviewBody": "Superb legal representation. They structured our MSME hardship application perfectly, allowing us to settle our overdue overdraft with a nationalized bank efficiently."
-      }
-    ]
+    }
   };
 
   return (
@@ -652,23 +626,7 @@ export default function TradersWholesalersLoanSettlement() {
             </div>
 
             {/* Verified Reviews Box */}
-            <div className="bg-white border border-gray-200 p-6 rounded-2xl shadow-sm space-y-4">
-              <h4 className="text-lg font-bold text-[#30261C]" style={{ fontFamily: "var(--font-polysans)" }}>Client Reviews</h4>
-              <div className="flex items-center gap-2">
-                <span className="text-[#D29E0D] text-xl font-bold">★ 4.9</span>
-                <span className="text-xs text-gray-500">(Based on 210+ verified merchant reviews)</span>
-              </div>
-              <div className="space-y-4 pt-2">
-                <div className="border-t border-gray-100 pt-3 space-y-1">
-                  <p className="text-xs text-gray-600 italic">"Our textile wholesale business in Surat was facing heavy defaults on a CC account of Rs. 85 Lakhs. AMA Legal Solutions stepped in, protected our warehouse from illegal seizure, and settled the account at 45% of the dues. Truly life-saving!"</p>
-                  <p className="text-[10px] text-gray-400 font-semibold text-right">- Harish Chandra Shah</p>
-                </div>
-                <div className="border-t border-gray-100 pt-3 space-y-1">
-                  <p className="text-xs text-gray-600 italic">"Superb legal representation. They structured our MSME hardship application perfectly, allowing us to settle our overdue overdraft with a nationalized bank efficiently."</p>
-                  <p className="text-[10px] text-gray-400 font-semibold text-right">- Devendra Singhal</p>
-                </div>
-              </div>
-            </div>
+            
 
             {/* Author Card (Person Schema Verified) */}
             <div className="bg-[#FFFDF6] border border-[#D29E0D]/20 p-6 rounded-2xl shadow-sm space-y-4 text-center">

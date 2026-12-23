@@ -98,60 +98,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Patel Brothers",
-      },
-      reviewBody:
-        "Registering an NBFC in Ahmedabad is tough, but AMA Legal Solutions made it smooth. They handled the RBI queries regarding our capital source professionally. Highly recommended.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Ankit Shah",
-      },
-      reviewBody:
-        "We wanted to set up a unit in GIFT City. Their team guided us through the IFSCA regulations and tax benefits. They are true experts in corporate finance law.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Vijay Desai",
-      },
-      reviewBody:
-        "The Money Lenders License process was confusing until we met them. They sorted our paperwork and got the license from the Mamlatdar office in Surat quickly.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Mehul Jhaveri",
-      },
-      reviewBody:
-        "They handled our SARFAESI case in DRT Ahmedabad efficiently. We recovered possession of a factory in Sanand GIDC within 6 months.",
-    },
-  ],
 };
 
 export default function GujaratBankingPage() {

@@ -535,7 +535,7 @@ export default function CorporateLawContent() {
                  <FontAwesomeIcon icon={faStar} />
                </div>
                <p className="text-xs font-bold text-gray-500 uppercase tracking-widest">
-                 Rated #1 Corporate Legal Advisor
+                 Corporate Legal Advisor
                </p>
                <p className="text-[10px] text-gray-400 mt-2 leading-tight">
                  Updated for 2024-2025 based on peer reviews and deal volume.

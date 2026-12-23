@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I could not afford the bank's lump sum demand. AMA Legal Solutions negotiated a brilliant flexible payment plan over 8 months that saved my family from financial ruin."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The timeline and step by step guidance provided by the team was impeccable. They shielded me from harassment while we accumulated funds for the final resolution."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent legal protection and very transparent cost breakdown. Finding loan settlement companies in India with flexible payment plans was tough until I found them."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -462,24 +422,7 @@ export default function FlexibleLoanSettlementPage() {
                   </div>
                 </section>
 
-                <section className="mt-12 pt-8 border-t border-gray-200">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-white rounded-xl p-6 shadow-md border border-gray-100 flex flex-col h-full">
-                        <div className="flex items-center mb-4">
-                          <div className="flex text-[#D2A02A] text-lg">
-                            {"\u2605".repeat(parseInt(review.reviewRating.ratingValue))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 text-sm italic mb-4 flex-grow">&quot;{review.reviewBody}&quot;</p>
-                        <div className="font-bold text-gray-900 text-sm mt-auto">
-                          - {review.author.name}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="best-loan-settlement-companies-india-flexible-payment-plans" />
 
               </div>
             </article>

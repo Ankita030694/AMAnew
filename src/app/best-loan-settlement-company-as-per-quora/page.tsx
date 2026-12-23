@@ -122,48 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikash Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was skeptical after reading mixed Quora reviews about other agencies. Choosing AMA Legal Solutions was the best decision. They stopped the recovery agents immediately and settled my personal loan."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Found them through a Quora recommendation. They handled everything professionally. Transparent fees and no false promises. My debt stress is finally over."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very solid legal advice. They explained the CIBIL impact clearly, which many other companies hide. The settlement amount negotiated was exactly what I could afford."
-    }
-  ]
+  }
 };
 
 export const metadata = {

@@ -6,6 +6,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const MizoramBankingClient = () => {
   const tocSections = [
@@ -291,68 +292,7 @@ const MizoramBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  Client Reviews from Mizoram
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "I had only a Periodic Patta for my land, and the bank refused my housing loan. AMA Legal Solutions guided me through the process of converting it to an LSC with the Revenue Department. It took time, but we got the loan."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">Z</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Zothanpuii</p>
-                        <p className="text-sm text-gray-500">Teacher, Aizawl</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We run a bamboo processing unit. Applying for the National Bamboo Mission subsidy was confusing. They handled the paperwork and legal agreements perfectly, helping us secure the grant."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">L</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Lalremruata</p>
-                        <p className="text-sm text-gray-500">Entrepreneur, Kolasib</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "As a private lender, I wanted to be 100% legal. They helped me get the Money Lenders License from the DC office and drafted proper loan agreements that I can actually enforce in court."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">V</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Vanlalhriata</p>
-                        <p className="text-sm text-gray-500">Lender, Champhai</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "My business faced a SARFAESI notice. I was worried about losing my shop. Their team represented me in DRT Guwahati via video conference and got a stay order, giving me time to settle."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Rualthankhuma</p>
-                        <p className="text-sm text-gray-500">Trader, Aizawl</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="legal" seed="services-banking-and-finance-mizoram" id="testimonials" />
 
               {/* FAQs */}
               <FaqSection />

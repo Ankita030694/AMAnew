@@ -100,35 +100,9 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1840"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Sharma"
-      },
-      "reviewBody": "This guide helped me find Mr. Shanmugasundar's email and phone number. I negotiated my settled credit card directly with the bank, saved 50% on outstanding dues, and got my NDC letter."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Nair"
-      },
-      "reviewBody": "Crucial details on avoiding third-party recovery agent scams. Reached the collections department and got the written settlement agreement on official HDFC letterhead before paying."
-    }
-  ]
+    "ratingValue": "4.6",
+    "reviewCount": "166"
+  }
 };
 
 export const metadata = {

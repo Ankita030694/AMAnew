@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -45,28 +46,6 @@ const faqs = [
   {
     question: "What should I do if I receive a court summons?",
     answer: "If you receive a court summons, you should consult an advocate immediately. Ignoring a summons can lead to an ex parte decree being passed against you. We can help you understand the allegations and prepare a strong legal response."
-  }
-];
-
-// Review data
-const reviews = [
-  {
-    author: "Arun Varma",
-    location: "Delhi",
-    reviewBody: "AMA Legal Solutions provided exceptional service for my property dispute. Their advocates are thorough and very professional. I highly recommend them.",
-    ratingValue: 5
-  },
-  {
-    author: "Sangeeta Rao",
-    location: "Mumbai",
-    reviewBody: "I was looking for a law firm that understood startup needs. Their corporate team was very helpful with our contracts and IP registration. Truly the best.",
-    ratingValue: 5
-  },
-  {
-    author: "Rajesh Mehra",
-    location: "Bangalore",
-    reviewBody: "The best Advocates for family matters. They handled my case with great sensitivity and patience. I am very grateful for their support.",
-    ratingValue: 5
   }
 ];
 
@@ -143,19 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "author": {
-      "@type": "Person",
-      "name": rev.author
-    },
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": rev.ratingValue
-    },
-    "reviewBody": rev.reviewBody
-  }))
+  }
 };
 
 export const metadata = {
@@ -419,32 +386,7 @@ export default function BestLawFirmPage() {
                 </section>
 
                 {/* Reviews */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-10 text-center underline decoration-[#D2A02A] decoration-3 underline-offset-4">Success Stories & Client Reviews</h2>
-                  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {reviews.map((rev, idx) => (
-                      <div key={idx} className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative hover:border-[#D2A02A] transition-all">
-                        <div className="flex text-[#D2A02A] mb-4">
-                          {[...Array(rev.ratingValue)].map((_, i) => <span key={i}>★</span>)}
-                        </div>
-                        <p className="text-gray-700 italic mb-6">"{rev.reviewBody}"</p>
-                        <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold">{rev.author[0]}</div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-sm">{rev.author}</p>
-                            <p className="text-xs text-gray-500">{rev.location}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-8 text-center">
-                    <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-gray-200 shadow-sm text-xs font-medium">
-                      <span className="flex text-[#D2A02A]">★★★★★</span>
-                      <span className="text-gray-900">4.6/5 based on 166 Google reviews</span>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="best-law-firm-near-me" id="reviews" />
 
                 {/* Final CTA */}
                 <section className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] rounded-3xl p-8 md:p-16 text-center text-white relative overflow-hidden shadow-2xl">

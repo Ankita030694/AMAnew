@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaUserTie, FaRegMoneyBillAlt, FaBriefcase, FaUniversity, FaUserGraduate } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -532,39 +533,7 @@ export default function SalaryRecoveryGuide() {
               </div>
             </div>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10 mt-12">Client Success Stories</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I hadn't been paid for three months, and my HR kept giving me excuses. AMA Legal Solutions drafted a brilliant legal notice, and within ten days, my entire salary plus interest was credited to my account."
-                  </p>
-                  <p className="font-bold text-sm">Rajesh Kumar, Bengaluru</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "When I was laid off without my final settlement, I felt hopeless. The team at AMA guided me through the Labour Commissioner process. Their expertise is unmatched. I finally received my gratuity and pending salary."
-                  </p>
-                  <p className="font-bold text-sm">Priya Sharma, Noida</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Excellent legal support for employees. They made me realize that I have rights and that I shouldn't be afraid of my former boss. The legal notice was very powerful and effective."
-                  </p>
-                  <p className="font-bold text-sm">Amit Singh, Mumbai</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Highly recommended for anyone facing salary issues. They are empathetic, professional, and very thorough in their work. They handled my case with extreme care and got me a fair settlement."
-                  </p>
-                  <p className="font-bold text-sm">Sneha Patel, Hyderabad</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="notice-to-employer-for-non-payment-of-salary-or-benefits" id="success-stories" />
 
           </article>
         </main>

@@ -96,33 +96,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Mohammed K."
-      },
-      "reviewBody": "Our fishing boat loan was in trouble. The legal team helped us deal with the bank in Ernakulam without us having to travel."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Abdul Razzak"
-      },
-      "reviewBody": "Helped settle my personal loan from Syndicate Bank. Very professional service."
-    }
-  ]
+  }
 };
 
 export default function LakshadweepLoanSettlementPage() {

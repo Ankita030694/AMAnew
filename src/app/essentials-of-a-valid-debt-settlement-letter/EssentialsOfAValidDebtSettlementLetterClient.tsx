@@ -67,14 +67,10 @@ const faqs = [
 
 /* ──────────────────────── VERIFIED REVIEW DATA (VERBATIM) ──────────────────────── */
 const clientReviewData = {
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
   worstRating: "1",
-  reviewCount: "1",
-  authorName: "Vikram Malhotra",
-  authorRole: "Commercial Real Estate Consultant, Mumbai • Recovered from Fake Settlement Notice Scam",
-  reviewBody:
-    "After falling behind on unsecured credit lines, I received an official-looking settlement letter via WhatsApp from an alleged collection agency offering a substantial discount. Suspicious of the payment terms demanding immediate UPI transfers to a third-party account, I consulted Advocate Anuj Anand Malik at AMA Legal Solutions under their transparent fixed legal advisory. They conducted an immediate forensic ledger and Core Banking Solution audit, exposing the letter as a dangerous forgery issued by an unauthorized recovery agency. Advocate Malik then engaged directly with the bank's zonal stressed assets committee, secured a genuine RBI-compliant OTS sanction letter on official bank stationery, supervised the direct account payment, and obtained an unconditional bank No Dues Certificate.",
+  reviewCount: "166",
 };
 
 /* ────────────────────────── SCHEMA GRAPH ────────────────────────── */
@@ -161,19 +157,6 @@ const jsonLdGraph = {
         worstRating: clientReviewData.worstRating,
         reviewCount: clientReviewData.reviewCount,
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: clientReviewData.ratingValue,
-            bestRating: clientReviewData.bestRating,
-          },
-          author: { "@type": "Person", name: clientReviewData.authorName },
-          reviewBody: clientReviewData.reviewBody,
-          datePublished: PUBLISHED_DATE,
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -526,7 +509,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory and 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
                   Google Verified Reviews
@@ -1588,31 +1571,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory and 
               </div>
 
               {/* Client Reviews Card (Verbatim to Schema) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-3">
-                  <h3 className="font-bold text-[#1a202c] text-xs uppercase tracking-wider">
-                    Client Testimonial
-                  </h3>
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-xs font-bold text-[#1a202c]">5.0</span>
-                    <Stars count={5} />
-                  </div>
-                </div>
-
-                <div className="space-y-2">
-                  <p className="text-xs text-gray-600 italic leading-relaxed">
-                    &ldquo;{clientReviewData.reviewBody}&rdquo;
-                  </p>
-                  <div className="pt-2">
-                    <p className="font-bold text-xs text-gray-900">
-                      {clientReviewData.authorName}
-                    </p>
-                    <p className="text-[11px] text-gray-500">
-                      {clientReviewData.authorRole}
-                    </p>
-                  </div>
-                </div>
-              </div>
+              
 
               {/* Related Topic Guides */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">

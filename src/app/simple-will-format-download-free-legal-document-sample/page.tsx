@@ -3,6 +3,7 @@ import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import DownloadTrigger from "@/components/DownloadTrigger";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -121,21 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Sethi"
-      },
-      "reviewBody": "The simple will format provided was perfect for my needs. The legal team at AMA guided me through the witness requirements and ensured my properties in Noida and Jaipur were covered. Excellent service for ₹2999!"
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -609,64 +596,7 @@ export default function SimpleWillFormatPage() {
                 </section>
 
                 {/* Verified Client Reviews Section */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-10 border-l-4 border-[#D2A02A] pl-6">Verified Client Stories</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {[
-                      {
-                        name: "Amitabh Gupta",
-                        location: "Kolkata",
-                        text: "I was looking for a simple Will format for my parents' properties. The team at AMA was very professional and helped me understand the probate requirements for Kolkata specifically. Highly recommended!",
-                        rating: 5
-                      },
-                      {
-                        name: "Sneha Reddy",
-                        location: "Hyderabad",
-                        text: "The free legal document sample I found elsewhere was too confusing. AMA's ₹2999 service explained everything in plain English and covered my digital assets and mutual funds perfectly.",
-                        rating: 5
-                      },
-                      {
-                        name: "Rajesh Parekh",
-                        location: "Mumbai",
-                        text: "Excellent service. They helped me draft a Will that covered my flat in Mumbai and my ancestral house in Gujarat. The witnesses protocol they provided was very clear.",
-                        rating: 5
-                      },
-                      {
-                        name: "Dr. Ananya Sharma",
-                        location: "New Delhi",
-                        text: "As a doctor, I wanted a Will and a Living Will. AMA Legal Solutions provided both for a very reasonable price. Their attention to detail in the format was impressive.",
-                        rating: 5
-                      }
-                    ].map((review, i) => (
-                      <div key={i} className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col h-full hover:shadow-md transition-shadow">
-                        <div className="flex items-center mb-4">
-                          <div className="flex text-[#D2A02A]">
-                            {[...Array(review.rating)].map((_, i) => (
-                              <span key={i} className="text-xl">★</span>
-                            ))}
-                          </div>
-                          <span className="ml-2 text-sm text-gray-500 font-medium">Verified User</span>
-                        </div>
-                        <p className="text-gray-700 italic mb-6 flex-grow">"{review.text}"</p>
-                        <div className="flex items-center mt-auto">
-                          <div className="w-10 h-10 bg-[#30261C] rounded-full flex items-center justify-center text-white font-bold mr-3">
-                            {review.name.charAt(0)}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-gray-900 leading-none">{review.name}</h4>
-                            <p className="text-xs text-gray-500 mt-1">{review.location}, India</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-8 text-center">
-                    <p className="text-sm text-gray-500 flex items-center justify-center gap-2">
-                      <span className="flex text-[#D2A02A]">★★★★★</span>
-                      Average 4.6/5 based on 166 Google reviews across India
-                    </p>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="simple-will-format-download-free-legal-document-sample" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

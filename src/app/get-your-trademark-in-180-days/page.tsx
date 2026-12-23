@@ -5,6 +5,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaStar, FaQuoteLeft } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -104,45 +105,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": { "@type": "Person", "name": "Rohan Mehta" },
-      "reviewBody": "Remarkable speed. I received my trademark certificate in exactly 6 months. The team at AMA Legal Solutions knows the expedited process inside out."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": { "@type": "Person", "name": "Saira Khan" },
-      "reviewBody": "As an MSME, we needed our brand protected before our national launch. AMA Legal Solutions delivered on their promise of a fast track registration."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": { "@type": "Person", "name": "Aniket Deshmukh" },
-      "reviewBody": "The 180 day timeline seemed impossible but they made it happen. Expert legal work and very transparent about the Rule 34 fees."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": { "@type": "Person", "name": "Megha Sharma" },
-      "reviewBody": "Excellent service for startups. They handled the examination and hearing phase with so much professionalism. Highly recommended."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -466,37 +429,7 @@ export default function Trademark180DaysPage() {
 
 
                 {/* Client Reviews */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative shadow-sm">
-                        <FaQuoteLeft className="text-4xl text-[#D2A02A] opacity-20 absolute top-4 left-4" />
-                        <div className="flex items-center mb-4 relative z-10">
-                          <div className="flex text-[#D2A02A] text-sm">
-                            {[...Array(5)].map((_, i) => (
-                              <FaStar key={i} />
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4 relative z-10">"{review.reviewBody}"</p>
-                        <div className="font-bold text-gray-900 flex items-center">
-                          <div className="w-8 h-8 bg-[#1a202c] rounded-full flex items-center justify-center text-white text-xs mr-3">
-                            {review.author.name.charAt(0)}
-                          </div>
-                          {review.author.name}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-10 text-center">
-                    <Link href="https://maps.app.goo.gl/NWym1wPL2CTFS9qo8">
-                        <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white px-8 py-3 rounded-lg font-semibold transition-colors">
-                            Read All Reviews
-                        </button>
-                    </Link>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="get-your-trademark-in-180-days" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

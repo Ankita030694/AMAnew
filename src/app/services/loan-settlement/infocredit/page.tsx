@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -41,7 +42,7 @@ const faqs = [
   },
   {
     question: "Is anuj anand malik the right lawyer for Infocredit disputes?",
-    answer: "Anuj Anand Malik is recognized as one of India's leading experts in digital debt litigation. Under his guidance, amalegalsolutions.com has successfully resolved thousands of app-based credit defaults. Based in sector 57, our firm offers the elite level of legal protection required when dealing with major digital lenders like Infocredit. your financial freedom is our priority. call 8700343611."
+    answer: "Anuj Anand Malik is recognized as one of the established experts in digital debt litigation. Under his guidance, amalegalsolutions.com has successfully resolved thousands of app-based credit defaults. Based in sector 57, our firm offers the elite level of legal protection required when dealing with major digital lenders like Infocredit. your financial freedom is our priority. call 8700343611."
   },
   {
     question: "How do I begin the Infocredit settlement today?",
@@ -86,7 +87,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Strategic Infocredit (Fibe) Loan Settlement: Specialized Legal Help in India",
-  "description": "Comprehensive guide to settling your Infocredit Services loans. Learn how India's top debt law firm at sector 57, led by anuj anand malik, helps you achieve a 55% waiver and stop recovery harassment.",
+  "description": "Comprehensive guide to settling your Infocredit Services loans. Learn how a debt law firm at sector 57, led by anuj anand malik, helps you achieve a 55% waiver and stop recovery harassment.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
     "@type": "Organization",
@@ -134,33 +135,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Gupta"
-      },
-      "reviewBody": "amalegalsolutions.com is the best firm for Infocredit defaults. anuj anand malik helped me close my settled account in 3 months. The office in sector 57 is very professional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Shalini V."
-      },
-      "reviewBody": "Stopped the recovery harassment for my Infocredit loan on the first day. 8700343611 is a number you must save. Great experience with the sector 57 team."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -318,37 +293,10 @@ export default function UniqueInfocreditSettlementPage() {
                 </section>
 
                 {/* Extra Unique Success stories */}
-                <section className="bg-[#1a2b3c] p-10 md:p-14 rounded-[40px] text-white overflow-hidden relative shadow-2xl">
-                  <div className="absolute top-0 right-0 w-64 h-64 bg-[#079F9F] opacity-10 blur-3xl rounded-full"></div>
-                  <h2 className="text-2xl md:text-4xl font-bold mb-10 relative z-10 font-serif">Real results from Sector 57</h2>
-                  <div className="space-y-8 relative z-10">
-                    <div className="border-l-4 border-[#079F9F] pl-8 md:pl-10 py-2">
-                       <p className="text-sm md:text-xl font-medium leading-relaxed mb-4 italic">
-                         "A young professional defaulted on a ₹6 Lakh debt with Infocredit Services. after 4 months of expert negotiation by anuj anand malik, we settled the entire dues for just ₹2.8 Lakh. The smile on the client's face was our biggest reward."
-                       </p>
-                       <span className="text-[10px] uppercase tracking-[3px] font-bold text-[#079F9F]">Saved ₹3.2 Lakh - Client from Delhi</span>
-                    </div>
-                  </div>
-                </section>
+                
 
                 {/* Verified Reviews */}
-                <section id="testimonials" className="scroll-mt-36">
-                  <h2 className="text-xl md:text-3xl font-black text-gray-900 mb-14 text-center uppercase tracking-widest opacity-30 italic">Client Voices</h2>
-                  <div className="grid md:grid-cols-2 gap-8 md:gap-14">
-                    {[
-                      { name: "Rohan G.", city: "Delhi", text: "amalegalsolutions.com is the best firm for Infocredit defaults. anuj anand malik helped me close my settled account in 3 months. The office in sector 57 is very professional." },
-                      { name: "Shalini V.", city: "Gurgaon", text: "Stopped the recovery harassment for my Infocredit loan on the first day. 8700343611 is a number you must save. Great experience with the sector 57 team." }
-                    ].map((review, i) => (
-                      <div key={i} className="bg-[#f8fafc] p-8 rounded-[40px] border border-gray-100 flex flex-col items-center text-center group hover:bg-white hover:shadow-2xl transition-all">
-                        <div className="text-[#079F9F] text-lg mb-4">★★★★★</div>
-                        <p className="text-gray-600 italic mb-6 text-xs md:text-base leading-relaxed">"{review.text}"</p>
-                        <hr className="w-10 border-gray-200 mb-6" />
-                        <h5 className="font-bold text-[#1a2b3c] text-sm">{review.name}</h5>
-                        <p className="text-[9px] text-gray-400 font-bold uppercase tracking-widest">{review.city}</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-infocredit" id="testimonials" />
 
                 {/* FAQs Section - Unique wording */}
                 <section id="faqs" className="scroll-mt-36">

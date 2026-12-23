@@ -122,69 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "I was looking for a loan settlement advocate near me in Delhi and found AMA. They handled my ICICI credit card settlement perfectly. The recovery calls stopped within two days of hiring them."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meena Kumari"
-      },
-      "reviewBody": "Excellent legal support. They negotiated my personal loan from HDFC when I lost my job. I saved nearly 45 percent on my total outstanding amount. Very professional team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Reddy"
-      },
-      "reviewBody": "The lawyers here are very knowledgeable about RBI guidelines. They helped me with a complex business loan settlement in Bangalore. Highly recommended for anyone in a debt trap."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sanjay Gupta"
-      },
-      "reviewBody": "I had multiple loans and was under immense pressure. Finding a local advocate who actually cares was hard until I met the AMA team. They unified my legal defense and got me great terms."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Sharma"
-      },
-      "reviewBody": "Professional, transparent, and effective. They explained the CIBIL impact clearly and didn't make false promises. The actual settlement was even better than I expected."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -558,18 +496,18 @@ export default function LoanSettlementAdvocatePage() {
                 <section id="why-ama-legal" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Why AMA Legal Solutions is Your Best Choice?</h2>
                   <p className="text-sm md:text-lg leading-relaxed mb-3 md:mb-6 text-gray-700">
-                    At AMA Legal Solutions, we have built a reputation as the premier firm for <strong>loan settlement services in India</strong>. Our combination of high-stakes legal expertise and a client-first approach has helped thousands of individuals.
+                    At AMA Legal Solutions, we focus on <strong>loan settlement services in India</strong>. Our combination of high-stakes legal expertise and a client-first approach has helped thousands of individuals.
                   </p>
                   <div className="grid md:grid-cols-3 gap-6 text-center mb-8">
                     <div className="p-6 rounded-xl bg-gray-50 hover:bg-[#fff9e6] transition-colors">
                       <div className="text-4xl mb-4">★</div>
-                      <h3 className="font-bold mb-2">10,000+</h3>
-                      <p className="text-sm text-gray-600">Successful settlements closed across India.</p>
+                      <h3 className="font-bold mb-2">4.6 on Google</h3>
+                      <p className="text-sm text-gray-600">Rated by 166 reviewers on our Google profile.</p>
                     </div>
                     <div className="p-6 rounded-xl bg-gray-50 hover:bg-[#fff9e6] transition-colors">
                       <div className="text-4xl mb-4">⚖️</div>
-                      <h3 className="font-bold mb-2">50+</h3>
-                      <p className="text-sm text-gray-600">Specialized banking and debt lawyers.</p>
+                      <h3 className="font-bold mb-2">Advocate-Led</h3>
+                      <p className="text-sm text-gray-600">Banking and debt matters handled by advocates.</p>
                     </div>
                     <div className="p-6 rounded-xl bg-gray-50 hover:bg-[#fff9e6] transition-colors">
                       <div className="text-4xl mb-4">🛡️</div>

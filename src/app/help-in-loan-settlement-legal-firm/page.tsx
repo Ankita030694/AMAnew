@@ -354,19 +354,7 @@ export default function HelpInLoanSettlementLegalFirmPage() {
                         </div>
                       </div>
                     </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was terrified by an arbitration notice from a major private bank. The team here immediately filed objections and pushed the bank into a fair settlement discussion. Outstanding professionalism."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Priya Desai</p>
-                          <p className="text-xs text-gray-500">Gurugram, Haryana</p>
-                        </div>
-                      </div>
-                    </div>
+                    
                   </div>
                   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">These outcomes reflect our commitment to securing favorable legal resolutions. Furthermore, understanding these specific nuances ensures you remain compliant with all statutory obligations. Proper documentation acts as a vital safeguard in these scenarios, creating a permanent record of all transactions. When dealing with institutional lenders, precision and adherence to established protocols are paramount. This meticulous approach mitigates risks and fosters a transparent resolution environment.</p>
                 </section>

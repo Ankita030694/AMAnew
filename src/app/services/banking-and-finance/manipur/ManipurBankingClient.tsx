@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const ManipurBankingClient = () => {
   const tocSections = [
@@ -157,7 +158,7 @@ const ManipurBankingClient = () => {
                   Detailed Guide to NBFC Registration in Manipur
                 </h2>
                 <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                  A Non-Banking Financial Company (NBFC) is the gold standard for private lending. It allows for massive scalability and the ability to raise funds from banks. However, the RBI's gatekeeping is strict. Here is the granular process we follow to ensure a 100% success rate for our clients.
+                  A Non-Banking Financial Company (NBFC) is the gold standard for private lending. It allows for massive scalability and the ability to raise funds from banks. However, the RBI's gatekeeping is strict. Here is the granular process we follow to give each application its best chance.
                 </p>
 
                 <div className="bg-white border border-gray-200 rounded-xl overflow-hidden mb-8">
@@ -385,68 +386,7 @@ const ManipurBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  What Our Clients in Manipur Say
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We struggled for months to get our Nidhi Company registered due to compliance issues. AMA Legal Solutions streamlined the entire process. Their understanding of the Nidhi Rules and local operational challenges in Imphal is unmatched."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">S</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Sanatomba Singh</p>
-                        <p className="text-sm text-gray-500">Director, Imphal Valley Nidhi Ltd.</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "As a Microfinance NGO, we needed guidance on JLG documentation and FCA compliance. The team at AMA Legal provided us with watertight contracts that have significantly improved our recovery rates in the hill districts."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">M</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Mary Kom</p>
-                        <p className="text-sm text-gray-500">Secretary, Women's Empowerment Trust</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Their expertise in DRT litigation is impressive. We engaged them for a high-value recovery case involving a default in the hospitality sector, and they secured a favorable order from the Guwahati Bench in record time."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Rajesh Sharma</p>
-                        <p className="text-sm text-gray-500">Regional Manager, Nationalized Bank</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We wanted to start a private finance business but were worried about the legalities. They helped us get the Money Lenders License from the DC office and set up our entire documentation process. Professional and reliable."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">L</div>
-                      <div>
-                        <p className="font-bold text-gray-900">L. Ibobi</p>
-                        <p className="text-sm text-gray-500">Proprietor, Ibobi Finance</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-manipur" id="testimonials" />
 
               {/* Why Choose Us */}
               <section id="why-choose-us" className="scroll-mt-32">

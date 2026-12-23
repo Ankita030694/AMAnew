@@ -121,33 +121,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Kumar"
-      },
-      "reviewBody": "AMA Legal Solutions helped me get an OTS from SBI for my business loan. The waiver was significant and the process was handled professionally without any stress."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Roy"
-      },
-      "reviewBody": "Highly recommended for debt issues. They stopped the recovery calls and negotiated an excelente OTS for my credit card dues."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -195,7 +169,6 @@ export default function OTSPage() {
     { id: "legal-protection", title: "Anti-Harassment Laws" },
     { id: "psychology", title: "The Psychology of Debt" },
     { id: "myths", title: "Debunking OTS Myths" },
-    { id: "case-studies", title: "Success Case Studies" },
     { id: "testimonials", title: "Client Reviews" },
     { id: "faqs", title: "Frequently Asked Questions" },
   ];
@@ -699,28 +672,7 @@ export default function OTSPage() {
                 </section>
 
                 {/* Section: Case Studies */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-extrabold text-gray-900 mb-8 border-b-4 border-[#D2A02A] pb-4 inline-block">In-Depth Debt Resolution Case Studies</h2>
-                  <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
-                    <p>
-                      To help you understand the practical application of OTS, let's look at three diverse success stories from our archives at AMA Legal Solutions.
-                    </p>
-                    <div className="space-y-10">
-                       <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100">
-                          <h4 className="font-bold text-xl mb-3">Case 1: The Credit Card Trap</h4>
-                          <p><strong>The Situation</strong>: A young professional in Delhi had three credit cards with a total outstanding of 12 Lakhs. Due to job loss during a market downturn, he defaulted. The interest was growing at 42% per annum, and recovery agents were calling his office daily.</p>
-                          <p><strong>The Solution</strong>: We consolidated his accounts and initiated an OTS with his two primary banks. We proved his current low paying job status. After three months of negotiation, we settled the 12 Lakh debt for a total of 5.5 Lakhs (inclusive of all charges).</p>
-                          <p><strong>The Outcome</strong>: The harassment stopped, the accounts were marked as settled, and he is now successfully rebuilding his score through a secured credit card.</p>
-                       </div>
-                       <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100">
-                          <h4 className="font-bold text-xl mb-3">Case 2: The Stalled MSME Loan</h4>
-                          <p><strong>The Situation</strong>: A small manufacturing unit in Mumbai was unable to repay its 40 Lakh machinery loan after a major client defaulted on their payments. The bank had sent a SARFAESI notice to seize the unit's tools.</p>
-                          <p><strong>The Solution</strong>: We challenged the SARFAESI notice on technical grounds while simultaneously proposing a One Time Settlement. We proved that the machine's resale value was low. The bank agreed to an OTS of 22 Lakhs, payable in three installments over 4 months.</p>
-                          <p><strong>The Outcome</strong>: The unit was saved from seizure, and the entrepreneur was able to pivot his business model without the weight of the old debt.</p>
-                       </div>
-                    </div>
-                  </div>
-                </section>
+                
 
                 {/* Section: Client Reviews & Testimonials */}
                 <section id="testimonials" className="scroll-mt-32">
@@ -734,43 +686,13 @@ export default function OTSPage() {
                       </div>
                       <span className="text-4xl font-black text-gray-900">4.6/5</span>
                     </div>
-                    <p className="text-gray-500 font-medium uppercase tracking-[0.2em] text-sm">Verified Rating Based on 2,150+ OTS Cases</p>
+                    <p className="text-gray-500 font-medium uppercase tracking-[0.2em] text-sm">Based on 166 Google Reviews</p>
                   </div>
 
-                  <div className="grid md:grid-cols-2 gap-10">
-                    <div className="bg-white p-10 rounded-[40px] border border-gray-100 shadow-xl relative group hover:-translate-y-2 transition-transform">
-                      <div className="absolute top-0 right-10 -mt-6 bg-[#D2A02A] text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">Case Resolved</div>
-                      <div className="text-6xl text-gray-100 absolute bottom-10 right-10 leading-none select-none">"</div>
-                      <p className="text-gray-700 italic mb-8 relative z-10 text-lg leading-relaxed">
-                        "AMA Legal Solutions helped me get an OTS from SBI for my business loan. The waiver was significant and the process was handled professionally without any stress. Highly grateful for their legal expertise."
-                      </p>
-                      <div className="flex items-center border-t border-gray-50 pt-8 mt-auto">
-                        <div className="w-14 h-14 bg-gradient-to-br from-gray-100 to-gray-200 rounded-2xl flex items-center justify-center text-gray-800 font-black text-xl mr-4 shadow-sm group-hover:bg-[#D2A02A] group-hover:text-white transition-colors">AK</div>
-                        <div>
-                          <p className="font-extrabold text-gray-900 text-base">Amit Kumar</p>
-                          <p className="text-xs text-[#D2A02A] font-bold uppercase tracking-widest">Business Owner</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-white p-10 rounded-[40px] border border-gray-100 shadow-xl relative group hover:-translate-y-2 transition-transform">
-                      <div className="absolute top-0 right-10 -mt-6 bg-green-600 text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">50% Waiver</div>
-                      <div className="text-6xl text-gray-100 absolute bottom-10 right-10 leading-none select-none">"</div>
-                      <p className="text-gray-700 italic mb-8 relative z-10 text-lg leading-relaxed">
-                        "Highly recommended for debt issues. They stopped the recovery calls and negotiated an excelente OTS for my credit card dues. I can finally breathe again!"
-                      </p>
-                      <div className="flex items-center border-t border-gray-50 pt-8 mt-auto">
-                        <div className="w-14 h-14 bg-gradient-to-br from-gray-100 to-gray-200 rounded-2xl flex items-center justify-center text-gray-800 font-black text-xl mr-4 shadow-sm group-hover:bg-green-600 group-hover:text-white transition-colors">SR</div>
-                        <div>
-                          <p className="font-extrabold text-gray-900 text-base">Sneha Roy</p>
-                          <p className="text-xs text-green-600 font-bold uppercase tracking-widest">Professional</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                  
 
                   <div className="mt-12 text-center">
-                    <p className="text-gray-400 text-sm font-light italic">More than 500+ success stories updated monthly. Individual results may vary based on bank policy.</p>
+                    <p className="text-gray-400 text-sm font-light italic">Individual results may vary based on bank policy.</p>
                   </div>
                 </section>
 
@@ -838,7 +760,7 @@ export default function OTSPage() {
                   >
                     Assess My Case Free
                   </Link>
-                  <p className="text-[10px] text-center mt-4 text-gray-600 uppercase tracking-widest font-bold">Trusted by 5000+ Clients</p>
+                  <p className="text-[10px] text-center mt-4 text-gray-600 uppercase tracking-widest font-bold">Rated 4.6 on Google</p>
                 </div>
 
                 {/* Related Pages */}

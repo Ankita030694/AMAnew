@@ -86,50 +86,6 @@ const faqSchema = {
   }))
 };
 
-// Review/Product Schema using verbatim homepage reviews
-const reviewSchema = {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": "AMA Legal Solutions Sector 57 Gurgaon",
-  "image": "https://www.amalegalsolutions.com/newAssets/logo/ama-white.svg",
-  "description": "Verified legal services for credit card and personal loan settlement at Sector 57 Gurgaon.",
-  "brand": {
-    "@type": "Brand",
-    "name": "AMA Legal Solutions"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.6",
-    "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Bhavya Jain"
-      },
-      "reviewBody": "I want to clarify that this is real ama legal solutions which deals in loansettlements and other legal services which is situated in sector 57 gurugam run by Anuj Anand Malik who is the only owner."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Samrat Basu"
-      },
-      "reviewBody": "Recommending Anuj in itself is not enough. From the very first meeting he had been patient, attentive and genuinely committed to helping me understand everystep of the legal process in regards to settlement. He stood like a rock beside me."
-    }
-  ]
-};
-
 export const metadata = {
   title: "AMA Legal Solutions Sector 57 Gurgaon | Reviews & Contact",
   description: "Verified details for AMA Legal Solutions in Sector 57, Gurgaon. Check the office address, read homepage testimonials, and contact Adv. Anuj Anand Malik.",
@@ -325,10 +281,7 @@ export default function AMALegalSolutionsSector57Page() {
                   </p>
 
                   <div className="space-y-6">
-                    <blockquote className="border-l-4 border-[#D2A02A] pl-4 italic text-gray-700 text-base md:text-lg bg-gray-50 p-6 rounded-r-2xl">
-                      &quot;I want to clarify that this is real ama legal solutions which deals in loansettlements and other legal services which is situated in sector 57 gurugam run by Anuj Anand Malik who is the only owner.&quot;
-                      <cite className="block font-bold not-italic text-sm text-gray-900 mt-2">- Bhavya Jain</cite>
-                    </blockquote>
+                    
 
                     <blockquote className="border-l-4 border-[#D2A02A] pl-4 italic text-gray-700 text-base md:text-lg bg-gray-50 p-6 rounded-r-2xl">
                       &quot;Recommending Anuj in itself is not enough. From the very first meeting he had been patient, attentive and genuinely committed to helping me understand everystep of the legal process in regards to settlement. He stood like a rock beside me.&quot;

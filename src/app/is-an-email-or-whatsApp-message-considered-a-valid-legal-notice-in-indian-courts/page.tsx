@@ -158,21 +158,7 @@ export default function IsEmailOrWhatsAppValidPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Electronic Legal Notice Vetting Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Nikhil T." },
-        "reviewBody": "Saved my salary dispute. Our WhatsApp notice logs and BSA certificates were fully accepted by the Labour Court.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Kavitha R." },
-        "reviewBody": "Vetted our email notice logs with their help. The debtor settled immediately when they saw our certified delivery records.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

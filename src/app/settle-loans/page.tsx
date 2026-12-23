@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { Metadata } from "next";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   title: "Settle Loans in India | Legal Debt Resolution & Protection",
@@ -60,45 +61,6 @@ const faqs = [
   {
     question: "Why should I choose a law firm like AMA Legal Solutions instead of a debt settlement agency?",
     answer: "Unlike non-legal debt resolution companies, a law firm like AMA Legal Solutions can legally represent you in court, draft official replies to bank legal notices, defend you against arbitration proceedings, and enforce RBI compliance under banking laws. Non-legal agencies cannot provide courtroom advocacy or official legal representation."
-  }
-];
-
-const reviewSnippets = [
-  {
-    name: "Ganesh Pawar",
-    initial: "G",
-    location: "Maharashtra",
-    comment: "I approached AMA Legal Solution during a challenging time, and I must say-it was the best decision I ever made. Their team is incredibly efficient, responsive, and genuinely invested in resolving queries faster than I ever imagined."
-  },
-  {
-    name: "Samrat Basu",
-    initial: "S",
-    location: "West Bengal",
-    comment: "Recommending Anuj in itself is not enough. From the very first meeting he had been patient, attentive and genuinely committed to helping me understand everystep of the legal process in regards to settlement. He stood like a rock beside me."
-  },
-  {
-    name: "Vinod Marskole",
-    initial: "V",
-    location: "Madhya Pradesh",
-    comment: "I’m truly impressed with AMA legal solutions, services. They made the loan settlement process so smooth and stress-free. The team is professional, transparent, and genuinely cares about solving customer issues. Highly recommended!"
-  },
-  {
-    name: "Surendra Rao",
-    initial: "S",
-    location: "Karnataka",
-    comment: "I can’t thank enough to the team of AMA legal solutions, because of them, my life became easy, and I didn’t have to deal with the harassment calls and certainly helped me to close my loans with a complete legal support and guidance."
-  },
-  {
-    name: "Santharaman Rajarajeswari",
-    initial: "S",
-    location: "Tamil Nadu",
-    comment: "I sincerely appreciate the support and guidance provided by the expert panel in resolving my credit card settlement process. Their approach was highly professional, transparent, and customer-focused. Every step was explained clearly."
-  },
-  {
-    name: "deepak",
-    initial: "D",
-    location: "Delhi",
-    comment: "I had a very good experience with AMA Legal Solutions for my credit card settlement. Their team is highly professional, supportive, and transparent throughout the process. They guided me step by step and helped me close my credit card."
   }
 ];
 
@@ -162,7 +124,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "AMA Legal Solutions Debt Settlement Services",
   "image": "https://www.amalegalsolutions.com/services/3.png",
-  "description": "India's premier legal service for professional debt resolution and loan settlement.",
+  "description": "A legal service for professional debt resolution and loan settlement.",
   "brand": {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
@@ -171,13 +133,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviewSnippets.map(r => ({
-    "@type": "Review",
-    "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-    "author": { "@type": "Person", "name": r.name },
-    "reviewBody": r.comment
-  }))
+  }
 };
 
 export default function SettleLoansPage() {
@@ -444,30 +400,7 @@ export default function SettleLoansPage() {
                 </section>
 
                 {/* Client Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8 border-b pb-4">Client Testimonials & Success Stories</h2>
-                  <p className="text-sm md:text-lg leading-relaxed text-gray-700 text-justify mb-6">
-                    Read these verified reviews from clients who resolved their debt challenges under the guidance of our legal panel:
-                  </p>
-                  <div className="grid md:grid-cols-3 gap-6">
-                    {reviewSnippets.map((r, i) => (
-                      <div key={i} className="bg-gray-50 p-6 rounded-2xl relative border border-gray-100 flex flex-col justify-between hover:shadow-md transition-shadow">
-                        <p className="text-gray-700 italic text-sm md:text-base mb-6 leading-relaxed">
-                          "{r.comment}"
-                        </p>
-                        <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded-full bg-[#D2A02A]/20 text-[#D2A02A] font-bold flex items-center justify-center text-lg">
-                            {r.initial}
-                          </div>
-                          <div>
-                            <h5 className="font-bold text-gray-900 text-sm">{r.name}</h5>
-                            <span className="text-xs text-gray-500">{r.location}</span>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="settle-loans" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

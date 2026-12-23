@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const PuducherryBankingClient = () => {
   const tocSections = [
@@ -296,68 +297,7 @@ const PuducherryBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  Client Reviews from Puducherry
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We run a Chit Fund in Villianur. The registration process was complex, but AMA Legal Solutions handled the Registrar of Chits efficiently. Their ongoing compliance support is excellent."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">K</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Kumaravel P.</p>
-                        <p className="text-sm text-gray-500">Director, Auro Chits Pvt Ltd</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "As an NRI based in France, I had issues with my property loan and FEMA regulations. Their team guided me through the legalities and resolved the bank dispute."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">J</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Jean-Pierre M.</p>
-                        <p className="text-sm text-gray-500">Property Investor</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Getting a subsidy from PIPDIC required perfect documentation. They prepared our project report and legal due diligence, helping us secure the capital investment subsidy."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">L</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Lakshmi Narayanan</p>
-                        <p className="text-sm text-gray-500">MD, Coastal Processors</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Our hotel faced a SARFAESI notice from a bank. AMA Legal Solutions represented us in DRT Chennai and got a stay, giving us time to settle the loan."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Ramesh Gupta</p>
-                        <p className="text-sm text-gray-500">Owner, Heritage Residency</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-puducherry" id="testimonials" />
 
               {/* FAQs */}
               <FaqSection />

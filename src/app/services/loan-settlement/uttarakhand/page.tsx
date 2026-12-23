@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -157,33 +158,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Rawat"
-      },
-      "reviewBody": "I was facing severe harassment from recovery agents in Dehradun. AMA Legal Solutions not only stopped the calls but also settled my 5 Lakh loan for just 2 Lakhs. Highly recommended!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Negi"
-      },
-      "reviewBody": "Best legal team in Uttarakhand for debt issues. They helped me settle my credit card dues in Haridwar without any hassle. Very professional and transparent."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -517,37 +492,7 @@ export default function UttarakhandLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Uttarakhand</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I run a small homestay in Rishikesh. Post-COVID, I couldn't pay my business loan. The bank was threatening to auction my property. AMA Legal Solutions intervened, stopped the auction notice, and settled the loan for 40% of the amount. I am forever grateful."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rakesh Bhatt</p>
-                          <p className="text-sm text-gray-500">Homestay Owner, Rishikesh</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Recovery agents were harassing my elderly parents in Dehradun while I was working in Delhi. I contacted AMA Legal Solutions. They sent a legal notice immediately, and the harassment stopped within 24 hours. They settled my personal loan smoothly."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Simran Kaur</p>
-                          <p className="text-sm text-gray-500">Software Engineer, Dehradun</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-uttarakhand" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

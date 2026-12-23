@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -123,35 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was terrified when they threatened to send morphed photos to my family. Finding the official 7 days loan app harassment complaint number through AMA Legal Solutions saved me. Their legal team took over the communication, and the harassing calls stopped within two days."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent and professional legal help. I did not know what to do when fifty different numbers started calling my workplace. They helped me file the FIR properly, guided me on securing my phone, and gave me my life back."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -500,24 +473,7 @@ export default function HowToReportLoanAppHarassmentPage() {
                   </div>
                 </div>
 
-                <div className="mt-12 pt-8 border-t border-gray-200">
-                  <h3 className="text-2xl font-bold text-gray-900 mb-6">Client Success Stories</h3>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((rev, index) => (
-                      <div key={index} className="bg-white rounded-xl p-6 border border-gray-200 shadow-sm">
-                        <div className="flex items-center mb-4">
-                          <div className="flex text-[#D2A02A] mr-2">
-                            {[...Array(parseInt(rev.reviewRating.ratingValue))].map((_, i) => (
-                              <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                            ))}
-                          </div>
-                          <span className="font-bold text-gray-900">{rev.author.name}</span>
-                        </div>
-                        <p className="text-gray-700 italic">"{rev.reviewBody}"</p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
+                <GoogleReviews topic="debt" seed="how-to-report-harassment-from-instant-loan-apps-in-india" />
               </div>
             </article>
 

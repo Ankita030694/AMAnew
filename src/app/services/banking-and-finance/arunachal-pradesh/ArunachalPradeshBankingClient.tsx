@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const ArunachalPradeshBankingClient = () => {
   const tocSections = [
@@ -302,68 +303,7 @@ const ArunachalPradeshBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  Voices from the Mountains
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Starting a finance company in Itanagar was tough because of the Trading License issue. AMA Legal Solutions helped us structure a Joint Venture with a local partner that satisfied all legal norms."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">T</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Tashi Dorjee</p>
-                        <p className="text-sm text-gray-500">Director, Himalaya Finvest</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We needed a loan under DDUSY for our Kiwi wine plant in Ziro. The bank rejected our LPC initially. The legal team helped us get a Non-Encumbrance Certificate and CGTMSE cover, and the loan was sanctioned."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">K</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Kago Yubbey</p>
-                        <p className="text-sm text-gray-500">Entrepreneur, Ziro</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Recovering dues in Pasighat was impossible until we engaged them. They guided us on how to file a case in DRT Guwahati and use the local administration for pressure. Highly effective."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">S</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Subhash Agarwal</p>
-                        <p className="text-sm text-gray-500">Regional Head, Private Bank</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "They handled our Section 8 Microfinance registration smoothly. Their knowledge of NEDFi schemes and local tribal laws is exceptional."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">L</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Lobsang Wangchu</p>
-                        <p className="text-sm text-gray-500">Social Entrepreneur, Tawang</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-arunachal-pradesh" id="testimonials" />
 
               {/* FAQs */}
               <FaqSection />

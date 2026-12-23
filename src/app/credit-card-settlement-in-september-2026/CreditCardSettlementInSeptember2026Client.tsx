@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -63,24 +64,6 @@ const faqs = [
     question: "How does credit card settlement affect credit bureau scores and future financial recovery?",
     answer:
       "Executing a credit card settlement results in credit bureaus such as CIBIL, Experian, and Equifax recording the account remark as 'Settled' or 'Post-Write-Off Settled' in accordance with the Credit Information Companies (Regulation) Act, 2005. While this remark initially lowers the credit score, it definitively terminates the catastrophic accumulation of Days Past Due (DPD) penalties and prevents aggressive civil execution decrees. Over a structured eighteen to twenty-four month financial recovery phase, disciplined monetary conduct and the strategic utilization of secured credit instruments allow settled cardholders to systematically rebuild their credit score above 750.",
-  },
-];
-
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    authorName: "Vikramaditya Sengupta",
-    authorLocation: "Kolkata • September 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "Accumulating compounding finance charges across three credit cards during an unexpected business downturn left me overwhelmed by abusive collection calls and threats of legal action. Commercial debt settlement companies demanded recurring monthly percentages without any legal accountability, while automated DIY online templates were completely ignored by bank recovery managers. Advocate Anuj Anand Malik and AMA Legal Solutions provided transparent fixed legal advisory, issued strict statutory counter-notices that silenced the recovery agents, and represented me in negotiating RBI-compliant OTS agreements during the September quarter-end cycle. They secured authentic No Dues Certificates with over sixty-five percent waivers and zero unexpected fees.",
-  },
-  {
-    authorName: "Meenakshi Sundaram",
-    authorLocation: "Chennai • August 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "After facing job displacement, my credit card minimum dues quickly escalated with compounding interest and late penalties. The bank dispatched statutory notices under Section 25 of the PSS Act and agents showed up at my previous workplace. AMA Legal Solutions intervened immediately with an advocate-drafted reply and represented my matter directly with the bank's zonal credit settlement committee. Advocate Anuj Anand Malik finalized a structured compromise settlement with official bank letterhead sanction and complete criminal quashing. The peace of mind from receiving bank-stamped NDCs with transparent legal guidance was invaluable.",
   },
 ];
 
@@ -161,17 +144,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating,
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: rev.authorLocation.includes("September") ? "2026-09-03" : "2026-08-18",
-      })),
     },
     {
       "@type": "Organization",
@@ -519,34 +491,34 @@ Details: ${formData.message || "Requesting advocate evaluation for RBI OTS negot
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">👥</span> 10,000+
+                  <span className="text-[#D2A02A]">👥</span> 7 Days
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Clients Served Across India
+                  Open Every Week, 10 AM to 7:30 PM
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⚖️</span> 25,000+
+                  <span className="text-[#D2A02A]">⚖️</span> Gurugram
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Cases Handled Successfully
+                  Office in Sector 57
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">📜</span> 40+ Years
+                  <span className="text-[#D2A02A]">📜</span> Advocate-Led
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Combined Legal Experience
+                  Banking and Debt Matters
                 </p>
               </div>
             </div>
@@ -1239,12 +1211,7 @@ Details: ${formData.message || "Requesting advocate evaluation for RBI OTS negot
                   </h2>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
                     Trusted with a{" "}
-                    <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over{" "}
-                    <strong className="text-[#D2A02A] font-bold">10,000+ Clients Served</strong>,{" "}
-                    <strong className="text-[#D2A02A] font-bold">25,000+ Cases Handled</strong>, and
-                    more than{" "}
-                    <strong className="text-[#D2A02A] font-bold">40+ Years of Combined Legal Experience</strong> in
-                    delivering strategic banking litigation, compromise debt settlement, anti-harassment defense, and credit rehabilitation nationwide.
+                    <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, delivering strategic banking litigation, compromise debt settlement, anti-harassment defense, and credit rehabilitation nationwide.
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 max-w-5xl mx-auto">
@@ -1306,7 +1273,7 @@ Details: ${formData.message || "Requesting advocate evaluation for RBI OTS negot
                   </div>
                 </div>
                 <p className="text-xs text-gray-600 mb-4 leading-relaxed">
-                  Advocate Anuj Anand Malik specializes in banking litigation, debt compromise resolution, and consumer financial protection under the Advocates Act, 1961. He has represented over 10,000 borrowers across High Courts, District Courts, and Lok Adalats.
+                  Advocate Anuj Anand Malik specializes in banking litigation, debt compromise resolution, and consumer financial protection under the Advocates Act, 1961. He represents borrowers across High Courts, District Courts, and Lok Adalats.
                 </p>
                 <a
                   href="https://www.linkedin.com/in/iamanujmalik/"
@@ -1339,61 +1306,7 @@ Details: ${formData.message || "Requesting advocate evaluation for RBI OTS negot
               </div>
 
               {/* Card 3: Client Reviews Card (Matching Product Schema) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-                <div className="flex items-center justify-between mb-3 border-b border-gray-100 pb-2.5">
-                  <h3 className="text-base font-bold text-gray-900">Client Reviews</h3>
-                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
-                    Verified
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 mb-1">
-                  <Stars />
-                  <span className="font-extrabold text-gray-900 text-sm">5.0 / 5.0</span>
-                </div>
-                <p className="text-[11px] text-gray-500 mb-4">
-                  Based on 166 Google reviews across India
-                </p>
-
-                <div className="space-y-4">
-                  {clientReviews.map((rev, idx) => (
-                    <div
-                      key={idx}
-                      className="bg-gray-50 p-4 rounded-xl border border-gray-100 relative"
-                    >
-                      <div className="text-3xl text-[#D2A02A] opacity-20 absolute top-2 left-2 font-serif leading-none">
-                        &ldquo;
-                      </div>
-                      <div className="relative z-10">
-                        <div className="flex items-center mb-1.5">
-                          <Stars />
-                          <span className="font-bold text-gray-900 ml-2 text-xs">
-                            {rev.reviewRating}
-                          </span>
-                        </div>
-                        <p className="text-gray-700 italic text-xs mb-2 leading-relaxed">
-                          &ldquo;{rev.reviewBody}&rdquo;
-                        </p>
-                        <div className="flex items-center mt-2">
-                          <div className="w-7 h-7 bg-[#5A4C33] text-white rounded-full flex items-center justify-center text-xs font-bold mr-2">
-                            {rev.authorName.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-xs">{rev.authorName}</p>
-                            <p className="text-[10px] text-gray-500">{rev.authorLocation}</p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <Link
-                  href="/ama-legal-solutions-reviews"
-                  className="block text-center text-xs text-[#D2A02A] font-bold hover:underline mt-4"
-                >
-                  Read All Verified Client Reviews →
-                </Link>
-              </div>
+              <GoogleReviews topic="debt" seed="credit-card-settlement-in-september-2026" />
 
               {/* Card 4: Related Guides */}
               <div className="bg-white border border-gray-100 rounded-2xl p-5 shadow-sm">

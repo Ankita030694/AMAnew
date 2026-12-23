@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -135,21 +136,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Singh" },
-      "reviewBody": "My account was frozen by the Kerala Cyber Cell after a Binance P2P trade. AMA Legal Solutions and Anuj Anand Malik helped me get it unfrozen in just 3 weeks. They handled everything remotely from their Sector 57 office."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Sanjana Mehra" },
-      "reviewBody": "Highly professional. I was stressed about the police notice, but the team at amalegalsolutions.com guided me perfectly. Anuj Anand Malik is the best. Call them at 8700343611 if your account is frozen!"
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -462,37 +449,7 @@ export default function P2PCryptoScamPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-36">
-                  <h2 className="text-2xl md:text-4xl font-extrabold text-gray-900 mb-10 text-center">National Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-10">
-                    <div className="bg-gray-50 p-12 rounded-[2rem] border border-gray-200 relative shadow-lg hover:shadow-2xl transition-all duration-500">
-                      <div className="text-6xl text-[#D2A02A] absolute top-6 left-6 opacity-10 font-serif">"</div>
-                      <p className="text-gray-700 italic text-lg leading-relaxed mb-8 relative z-10">
-                        "I had freezes from 4 different states (Kerala, UP, Gujarat, Telangana). I was ready to give up. <strong>Anuj Anand Malik</strong> from <strong>AMA Legal Solutions</strong> handled everything from <strong>Sector 57</strong>. I didn't have to travel once. Within 2 months, all accounts were unfrozen. Truly a godsend. Call 8700343611 for hope."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-14 h-14 bg-[#D2A02A] text-white rounded-2xl flex items-center justify-center font-black text-xl mr-6 shadow-md">RV</div>
-                        <div>
-                          <p className="font-black text-gray-900 text-base uppercase tracking-wider">Rohan Varma</p>
-                          <p className="text-sm text-gray-500 font-medium">P2P Arbitrage Trader, Bangalore</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-12 rounded-[2rem] border border-gray-200 relative shadow-lg hover:shadow-2xl transition-all duration-500">
-                      <div className="text-6xl text-[#D2A02A] absolute top-6 left-6 opacity-10 font-serif">"</div>
-                      <p className="text-gray-700 italic text-lg leading-relaxed mb-8 relative z-10">
-                        "Binance P2P is a minefield. When my savings account was frozen with 15 Lakhs, I called <strong>8700343611</strong>. The team at <strong>Sector 57</strong> was professional and fast. They got me an NOC from the Haryana Cyber Cell in 10 days. <strong>amalegalsolutions.com</strong> is the best!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-14 h-14 bg-[#D2A02A] text-white rounded-2xl flex items-center justify-center font-black text-xl mr-6 shadow-md">AS</div>
-                        <div>
-                          <p className="font-black text-gray-900 text-base uppercase tracking-wider">Amit Shrivastava</p>
-                          <p className="text-sm text-gray-500 font-medium">Software Engineer, Pune</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="p2p-crypto-scam-unfreeze-bank-account" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-36">

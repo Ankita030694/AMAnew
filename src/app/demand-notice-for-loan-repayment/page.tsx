@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaFileAlt, FaBalanceScale, FaUserShield, FaHandshake, FaSearch, FaHistory, FaBullhorn, FaRegClipboard } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -164,33 +165,7 @@ export default function LoanRepaymentDemandNoticeGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Loan Repayment Legal Assistance",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rahul Verma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions helped me respond to a complex bank notice. Their intervention stopped the recovery pressure and led to a fair settlement."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was overwhelmed by multiple notices. AMA's legal team reviewed everything and drafted a perfect reply. Highly recommended."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Patel" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Professional and transparent. They explained my rights clearly and handled the communication with the bank legal department."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha Reddy" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The best legal service for loan related issues. They stopped the harassment and helped me get an OTS with 60% waiver."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -591,39 +566,7 @@ export default function LoanRepaymentDemandNoticeGuide() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Success Stories: Borrowers Who Fought Back</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I received a SARFAESI notice for my shop. I was terrified. AMA Legal Solutions found that the bank hadn't credited my last three payments. Their reply stalled the possession for six months, giving me enough time to arrange funds and settle for a much lower amount. They literally saved my livelihood."
-                  </p>
-                  <p className="font-bold text-sm">Vikram S., Ludhiana</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A law firm sent me a 138 notice for a loan I had already partially paid. AMA's lawyers drafted a strong counter-notice highlighting the bank's fraud. The bank withdrew the notice within a week and apologized. I never knew I had so much power as a borrower until I met this team."
-                  </p>
-                  <p className="font-bold text-sm">Meera J., Hyderabad</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was getting fifty calls a day even after receiving a notice. AMA Legal Solutions sent a cease and desist notice to the bank's head office. The calls stopped the next day. They then helped me settle my ten lakh rupee debt for just four lakhs. Truly amazing service."
-                  </p>
-                  <p className="font-bold text-sm">Anil K., Bengaluru</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My company was facing a Section 8 IBC notice. One mistake and we would have lost everything. AMA Legal Solutions identified a pre-existing dispute that the bank had ignored. The NCLT dismissed the bank's petition based on our defense. We are still in business thanks to them."
-                  </p>
-                  <p className="font-bold text-sm">Sanjay R., Pune</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="demand-notice-for-loan-repayment" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

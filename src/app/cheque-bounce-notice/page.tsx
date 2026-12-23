@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaBalanceScale, FaClock, FaClipboardList, FaFileInvoice, FaLandmark, FaUserCheck, FaSearchDollar } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -161,33 +162,7 @@ export default function ChequeBounceGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Cheque Bounce Legal Recovery Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions handled my cheque bounce case with extreme professionalism. The legal notice was served within 24 hours, and I got my payment in the 15-day grace period itself."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Excellent service. They explained the Section 138 process clearly and helped me file the complaint when the drawer refused to pay. Highly recommended for debt recovery."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Patel" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The team at AMA is very knowledgeable about the NI Act. Their strategic approach to the legal notice ensured that the other party came to the settlement table quickly."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sunita Devi" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was worried about the long court delays, but AMA's lawyers used the latest Supreme Court guidelines to expedite my case. I received 20% interim compensation within months."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -546,25 +521,7 @@ export default function ChequeBounceGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Client Success Stories: Turning Bounced Cheques into Payments</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A business associate's cheque for 5 lakhs bounced. He stopped taking my calls. AMA Legal Solutions sent a notice that same day. By the 10th day, the associate called me and settled the full amount along with interest. Their speed is their strength."
-                  </p>
-                  <p className="font-bold text-sm">Vikas S., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was struggling to recover rent from a commercial tenant. AMA filed a Section 138 case and got me 20% interim compensation in the very first month. The tenant soon realized the gravity of the criminal case and vacated the property after paying all dues."
-                  </p>
-                  <p className="font-bold text-sm">Meena P., Gurgaon</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="cheque-bounce-notice" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

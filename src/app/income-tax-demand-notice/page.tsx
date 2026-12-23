@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaSearch, FaFileAlt, FaBalanceScale, FaHistory, FaCalendarCheck, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -535,39 +536,7 @@ export default function IncomeTaxDemandGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Resolving Complex Tax Disputes</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I received a demand of 15 lakhs due to a TDS mismatch from a previous employer who went bankrupt. AMA Legal Solutions helped me gather alternative evidence of tax deduction and successfully filed a rectification. The demand was reduced to zero within two months."
-                  </p>
-                  <p className="font-bold text-sm">Amit S., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "The department raised a massive demand for capital gains on a property sale I never made. It was a case of identity theft and wrong PAN mapping. AMA took the matter to the CIT(A) and got the entire demand vacated. Their legal team is exceptional."
-                  </p>
-                  <p className="font-bold text-sm">Priya R., Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I had an old demand from 2008 that was blocking my current year refund. AMA helped me draft a response stating the demand was already paid and provided the old bank records. The demand was cleared and my refund was released."
-                  </p>
-                  <p className="font-bold text-sm">Vikram M., Mumbai</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My bank account was attached for a tax demand I never knew existed. AMA moved the court for an emergency stay and helped me file the necessary appeals. They stopped the recovery process and are now fighting the case on its merits."
-                  </p>
-                  <p className="font-bold text-sm">Suresh K., Hyderabad</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="income-tax-demand-notice" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

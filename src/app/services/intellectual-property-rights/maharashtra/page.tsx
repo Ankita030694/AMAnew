@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Intellectual Property Rights in Maharashtra | AMA Legal",
@@ -96,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Aditya Mehta"
-      },
-      "reviewBody": "AMA Legal Solutions helped us register our trademark in Mumbai seamlessly. Their team handled the objection hearing at the Antop Hill registry very professionally."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Kulkarni"
-      },
-      "reviewBody": "Best IP lawyers in Pune for patent filing. They guided our startup through the MSInS scheme and helped us save costs."
-    }
-  ]
+  }
 };
 
 export default function MaharashtraIPRPage() {
@@ -568,37 +543,7 @@ export default function MaharashtraIPRPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We faced a tough trademark opposition from a multinational. AMA Legal Solutions fought our case at the Mumbai Registry with incredible tenacity. Their knowledge of local case law won us the registration."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajesh Khanna</p>
-                          <p className="text-sm text-gray-500">Director, Khanna Spices, Nashik</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "As a tech startup in Pune, we were clueless about patents. The team at AMA not only filed our patent but also helped us get a ₹2 Lakh reimbursement from the MSInS scheme. Highly recommended!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sneha Patil</p>
-                          <p className="text-sm text-gray-500">Co-founder, GreenTech Innovations</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights-maharashtra" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

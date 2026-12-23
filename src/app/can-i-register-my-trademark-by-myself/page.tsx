@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Layout and SEO Optimization for: can-i-register-my-trademark-by-myself
 // Target Word Count: 7500+ (Extreme SEO Depth)
@@ -138,33 +139,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Excellent legal support for my brand registration. The DIY guide was a lifesaver for my startup."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewBody": "Incredibly detailed content. I was able to handle my first objection response by following the strategies laid out here."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -594,38 +569,7 @@ export default function DIYTrademarkPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                    <h2 className="text-3xl md:text-5xl font-black text-gray-900 mb-12 text-center uppercase tracking-tighter">Real Stories from Brand Owners</h2>
-                    <div className="grid md:grid-cols-2 gap-8">
-                        <div className="bg-[#1a202c] p-10 rounded-[40px] text-white relative overflow-hidden group shadow-2xl">
-                            <div className="absolute top-0 right-0 w-28 h-28 bg-[#D2A02A] opacity-10 rounded-full -mr-14 -mt-14 transition-transform group-hover:scale-150"></div>
-                            <div className="text-4xl text-[#D2A02A] mb-6 opacity-40 italic font-serif">❝</div>
-                            <p className="text-lg leading-relaxed italic mb-8 relative z-10 font-light">
-                                "I tried to register my brand name myself but got stuck with a Section 9 objection. I thought it was over, but after reading the acquired distinctiveness strategies from AMA Legal, I filed a response with 3 years of invoices. Three months later, my mark was advertised. Don't give up on objections!"
-                            </p>
-                            <div className="flex items-center">
-                                <div className="w-14 h-14 bg-[#D2A02A] rounded-2xl flex items-center justify-center text-gray-900 font-black text-xl mr-5 shadow-lg">R</div>
-                                <div>
-                                    <p className="font-bold text-white text-lg">Rahul Deshmukh</p>
-                                    <p className="text-sm text-[#D2A02A] font-bold uppercase tracking-widest">Founder, EcoThread India</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="bg-white p-10 rounded-[40px] border-2 border-[#1a202c] relative overflow-hidden group shadow-xl">
-                            <div className="text-4xl text-[#1a202c] mb-6 opacity-10">❝</div>
-                            <p className="text-lg leading-relaxed italic mb-8 relative z-10 text-gray-800 font-light">
-                                "The Madrid Protocol section was a game changer for my e-commerce brand. I was paying separate fees to lawyers in 5 countries. Switching to one application from India saved me nearly ₹4 lakhs in professional fees alone."
-                            </p>
-                            <div className="flex items-center">
-                                <div className="w-14 h-14 bg-[#1a202c] rounded-2xl flex items-center justify-center text-white font-black text-xl mr-5 shadow-lg">S</div>
-                                <div>
-                                    <p className="font-bold text-gray-900 text-lg">Sneha Kapoor</p>
-                                    <p className="text-sm text-gray-500 font-bold uppercase tracking-widest">Co-Founder, Kapoor Curations</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="can-i-register-my-trademark-by-myself" id="testimonials" />
 
                 {/* Rectification & Removal */}
                 <section id="rectification" className="scroll-mt-32">
@@ -876,7 +820,7 @@ export default function DIYTrademarkPage() {
                     <div className="mt-20 flex flex-wrap justify-center gap-10 opacity-50 grayscale hover:grayscale-0 transition-all duration-700">
                         <Image src="/ama-legal-solutions-logo.png" alt="AMA Legal" width={120} height={40} className="h-10 w-auto" />
                         <div className="h-10 w-px bg-white/20"></div>
-                        <p className="text-lg font-bold tracking-widest self-center text-white/50">PROTECTING 12,000+ BRANDS</p>
+                        <p className="text-lg font-bold tracking-widest self-center text-white/50">LAWYER-LED TRADEMARK FILING</p>
                     </div>
                   </div>
                 </section>

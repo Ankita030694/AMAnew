@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -105,35 +106,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Rao"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "AMA Legal Solutions guided me perfectly on how can I negotiate a loan settlement with my lender. They helped me draft the hardship letter and I settled my personal loan at 45% of the outstanding amount. Incredible service!"
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priyanka Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was overwhelmed by recovery agent calls. AMA Legal Solutions stepped in, handled the communication, and secured a fantastic settlement deal for me. Their expertise in banking law is unmatched."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -492,24 +465,7 @@ export default function NegotiateLoanSettlementPage() {
               </section>
 
               {/* Reviews */}
-              <section className="mt-12">
-                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6 text-center">Client Success Stories</h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  {reviewSchema.review.map((rev, index) => (
-                    <div key={index} className="bg-[#1a202c] p-6 rounded-xl text-white">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(parseInt(rev.reviewRating.ratingValue))].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                          ))}
-                        </div>
-                      </div>
-                      <p className="text-gray-300 italic mb-4">"{rev.reviewBody}"</p>
-                      <p className="font-bold text-[#D2A02A]">- {rev.author.name}</p>
-                    </div>
-                  ))}
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="how-can-i-negotiate-a-loan-settlement-with-my-lender" />
 
             </article>
 

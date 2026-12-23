@@ -129,27 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Rajesh Kumar" },
-      "reviewBody": "AMA Legal Solutions guided me perfectly. I wasn't sure if settling my personal loan was legal, but they handled the entire process legally and stopped all recovery agent harassment.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Meera S." },
-      "reviewBody": "Their expert legal advice saved me from a massive debt trap. They negotiated with my bank directly and secured a fair settlement for my personal loan.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Amit Desai" },
-      "reviewBody": "Professional and empathetic. The step-by-step guidance on borrower rights and RBI guidelines was exactly what I needed when dealing with aggressive recovery agents.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-    }
-  ]
+  }
 };
 
 export const metadata = {

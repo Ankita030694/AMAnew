@@ -124,33 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Khanna"
-      },
-      "reviewBody": "AMA's Virtual Counsel has been a game-changer for my startup. Having experts available 24/7 gives me immense peace of mind."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewBody": "Professional, efficient, and cost-effective. Their contract review process is thorough and incredibly fast."
-    }
-  ]
+  }
 };
 
 export const metadata: Metadata = {
@@ -242,7 +216,7 @@ export default function VirtualInhouseCouncelPage() {
                                     <div className="text-[#D2A02A] font-bold text-xs md:text-sm">{t.author}</div>
                                     <div className="flex items-center gap-0.5 mt-1">
                                       {[...Array(5)].map((_, i) => (
-                                        <FaStar key={i} className="text-[#FFC107] text-[12px] md:text-[14px]" />
+                                        <FaStar key={i} className={`${i < t.stars ? "text-[#FFC107]" : "text-gray-300"} text-[12px] md:text-[14px]`} />
                                       ))}
                                     </div>
                                  </div>

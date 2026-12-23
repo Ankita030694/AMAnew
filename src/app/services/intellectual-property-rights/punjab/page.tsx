@@ -125,45 +125,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Harpreet Singh Bedi"
-      },
-      "reviewBody": "Our sports manufacturing unit in Jalandhar faced severe issues with counterfeit products in local markets. AMA Legal Solutions not only helped us register our trademark but also coordinated with the local police for enforcement. Their knowledge of Punjab's industry is unmatched."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Manish Gupta"
-      },
-      "reviewBody": "We are a hosiery exporter in Ludhiana. AMA guided us through the Design Registration process for our winter collection. It gave us the confidence to showcase our products at international expos without fear of copying."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Dr. Simran Kaur"
-      },
-      "reviewBody": "For our biotech startup in Mohali, filing a patent seemed daunting initially. The team at AMA explained the SIPP scheme benefits and handled the entire drafting and filing process. We received our patent grant much faster than expected."
-    }
-  ]
+  }
 };
 
 export default function PunjabIPRPage() {
@@ -625,24 +587,7 @@ export default function PunjabIPRPage() {
               </div>
 
               {/* Review Snippet */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-                <div className="flex items-center mb-4">
-                  <div className="flex text-[#D2A02A]">
-                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                  </div>
-                  <span className="ml-2 text-sm text-gray-400">5.0/5.0</span>
-                </div>
-                <p className="text-gray-700 italic text-sm mb-4">
-                  "They handled our trademark objection case with great expertise. Highly recommended for businesses in Jalandhar."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center text-xs font-bold text-gray-600 mr-3">KS</div>
-                  <div>
-                    <p className="text-sm font-bold text-gray-900">Karan S.</p>
-                    <p className="text-xs text-gray-500">Sports Goods Mfr.</p>
-                  </div>
-                </div>
-              </div>
+              
 
               {/* Quick Links */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">

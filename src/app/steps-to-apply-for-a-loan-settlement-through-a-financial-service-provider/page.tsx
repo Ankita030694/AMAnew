@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaHandshake, FaFileAlt, FaCalculator, FaRegClock, FaChartLine, FaQuoteLeft } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -520,27 +521,7 @@ export default function LoanSettlementGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Real Success Stories: From Debt to Dignity</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm relative">
-                  <FaQuoteLeft className="absolute top-4 right-4 text-[#D29E0D]/10 text-4xl" />
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I had three credit cards with a total debt of twelve lakh rupees. After losing my job in the tech layoffs, I was suicidal due to harassment. AMA Legal Solutions took over my case, stopped the calls, and settled all three cards for a total of four lakh rupees. They gave me my life back."
-                  </p>
-                  <p className="font-bold text-sm">Rahul V., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm relative">
-                  <FaQuoteLeft className="absolute top-4 right-4 text-[#D29E0D]/10 text-4xl" />
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "The bank was threatening to auction my shop for a business loan default. AMA's legal team identified illegal charges in my statement and used that to negotiate a settlement that allowed me to keep my business. Their step-by-step guidance was flawless."
-                  </p>
-                  <p className="font-bold text-sm">Sunita M., Hyderabad</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="steps-to-apply-for-a-loan-settlement-through-a-financial-service-provider" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

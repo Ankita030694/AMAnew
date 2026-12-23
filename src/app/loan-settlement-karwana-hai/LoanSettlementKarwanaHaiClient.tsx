@@ -66,24 +66,6 @@ const faqs = [
   },
 ];
 
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    authorName: "Vikramaditya Chauhan",
-    authorLocation: "Small Business Owner, Delhi NCR • September 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "Jab mera business cash flow collapse hua aur multiple unsecured business loans aur credit card dues accumulate ho gaye, recovery agents mujhe aur mere parivar ko din bhar harass kar rahe the. Maine socha tha ki 'loan settlement karwana hai' par corporate law firms ke open-ended retainers mere reach se bahar the, aur online free templates bank ne sidhe reject kar diye. AMA Legal Solutions aur Advocate Anuj Anand Malik ki team ne transparent fixed legal advisory ke sath mera case liya. Unhone turant bank ko legal notice bhejkar illegal recovery calls band karwayi, credit committee ke sath strategic OTS negotiate kiya, aur mujhe bank-sealed No Dues Certificate dila kar debt-free banaya. Highly recommended for genuine borrowers.",
-  },
-  {
-    authorName: "Pooja Deshmukh",
-    authorLocation: "IT Project Lead, Pune • August 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "Medical emergency ki wajah se maine tin personal loans aur do credit cards liye the. Job change ke dauran salary delay hone par jab NACH mandate bounce hua toh Section 25 PSSA aur arbitration notices aane lage. Main bohot panic mein thi aur decide kiya ki loan settlement karwana hai bina kisi hidden costs ke. Advocate Anuj Anand Malik ne sabhi notices ka solid legal reply file kiya, excessive penal charges ko dispute karwaya, aur bank ke samne meri genuine financial hardship prove karke ek formal compromise sanction karwaya. Poora process completely transparent tha bina kisi hourly markup ke, aur mujhe proper NOC mil gayi.",
-  },
-];
-
 /* ────────────────────────── SCHEMA DATA ────────────────────────── */
 const jsonLdGraph = {
   "@context": "https://schema.org",
@@ -161,17 +143,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating,
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: rev.authorLocation.includes("September") ? "2026-09-05" : "2026-08-20",
-      })),
     },
     {
       "@type": "Organization",
@@ -1172,8 +1143,8 @@ Details: ${formData.message || "Requesting advocate evaluation for bank/NBFC loa
                   </div>
                   <div className="flex items-center gap-2 bg-[#FAF7F0] px-4 py-2 rounded-xl border border-[#D2A02A]/30">
                     <Stars count={5} />
-                    <span className="font-bold text-gray-900 text-sm">4.7</span>
-                    <span className="text-xs text-gray-500">(Google Verified Reviews)</span>
+                    <span className="font-bold text-gray-900 text-sm">4.6</span>
+                    <span className="text-xs text-gray-500">(166 Google Reviews)</span>
                   </div>
                 </div>
 
@@ -1274,32 +1245,7 @@ Details: ${formData.message || "Requesting advocate evaluation for bank/NBFC loa
               </div>
 
               {/* Client Reviews Card */}
-              <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm space-y-4">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-3">
-                  <span className="text-xs font-bold text-gray-400 uppercase tracking-wider">
-                    Client Reviews
-                  </span>
-                  <div className="flex items-center gap-1">
-                    <Stars count={5} />
-                    <span className="text-xs font-bold text-gray-900 ml-1">5.0</span>
-                  </div>
-                </div>
-
-                <div className="space-y-4">
-                  {clientReviews.map((rev, idx) => (
-                    <div key={idx} className="space-y-2 text-xs">
-                      <div className="flex items-center justify-between">
-                        <span className="font-bold text-gray-900">{rev.authorName}</span>
-                        <Stars count={5} />
-                      </div>
-                      <p className="text-[11px] text-gray-400">{rev.authorLocation}</p>
-                      <p className="text-gray-600 leading-relaxed italic bg-gray-50 p-3 rounded-lg border border-gray-100">
-                        &ldquo;{rev.reviewBody}&rdquo;
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </div>
+              
 
               {/* Related Guides Card */}
               <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm space-y-3">

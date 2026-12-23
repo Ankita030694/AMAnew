@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaBuilding, FaMapMarkerAlt, FaHandshake, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -161,33 +162,7 @@ export default function BangaloreDebtReliefGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Debt Relief and Settlement Service Bangalore",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh K." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Found amazing support for my personal loan settlement in Bangalore. The legal team stopped the calls immediately and settled for a 65% waiver."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha M." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Reputable and professional. They handled my credit card debt across 4 different banks. Highly recommend for anyone in Bangalore struggling with debt."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram S." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-        "reviewBody": "Transparent fees and great legal advice. They really know the RBI guidelines inside out. Helped me get my life back on track."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya R." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The best debt relief agency in Bangalore. They are not just negotiators but excellent lawyers who protect your dignity."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -478,39 +453,7 @@ export default function BangaloreDebtReliefGuide() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Bangalore Success Stories</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was struggling with 3 credit cards and a personal loan after a job loss in Bangalore. The recovery calls were constant. AMA Legal Solutions stepped in, stopped the calls, and settled all my debts for a 60% waiver. Truly professional."
-                  </p>
-                  <p className="font-bold text-sm">Rajesh V., Whitefield</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Reputable and trustworthy. As a startup founder in Koramangala, I had significant business related personal debt. They understood the complexity and negotiated a settlement that allowed me to keep my business running."
-                  </p>
-                  <p className="font-bold text-sm">Ananya S., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was being harassed by a predatory loan app. AMA's legal team filed a cyber complaint and issued a warning. The harassment stopped immediately. They are the best at what they do in Bangalore."
-                  </p>
-                  <p className="font-bold text-sm">Karthik M., Indiranagar</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "The guidance on RBI rules was eye opening. I realized I had rights I didn't know about. They handled everything with the banks and I received my NOC within 3 months. Highly recommend their Bangalore office."
-                  </p>
-                  <p className="font-bold text-sm">Sunita P., Jayanagar</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="find-reputable-debt-relief-agencies-specializing-in-unsecured-loans-in-bangalore" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

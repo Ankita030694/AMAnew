@@ -40,7 +40,6 @@ export default function BankCityHarassmentTemplate({ bank, city }: { bank: Haras
     { id: "defense-protocol", title: `Step-by-Step Defense Protocol` },
     { id: "workplace-defamation", title: `Stopping Workplace Defamation` },
     { id: "sarfaesi-myth", title: `SARFAESI & Unsecured Debt Myths` },
-    { id: "case-study", title: `Case Study: ${city.name} Resolution` },
     { id: "ots-negotiation", title: `Negotiating a ${bank.name} OTS` },
     { id: "advocate-role", title: `Why You Need Legal Counsel` },
     { id: "faqs", title: `Frequently Asked Questions` },
@@ -295,35 +294,7 @@ export default function BankCityHarassmentTemplate({ bank, city }: { bank: Haras
               </section>
 
               {/* SECTION 8: Case Study */}
-              <section id="case-study" className="scroll-mt-24 space-y-4">
-                <h2 className="text-2xl md:text-3xl font-bold text-[#30261C] border-b pb-3" style={{ fontFamily: "var(--font-polysans)" }}>
-                  Case Study: {dynamicContent.caseStudy.title}
-                </h2>
-                <div className="bg-white border border-[#D29E0D]/30 rounded-2xl p-6 md:p-8 shadow-md space-y-4 my-6">
-                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 pb-3">
-                    <div>
-                      <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Client Profile</span>
-                      <p className="font-bold text-[#30261C] m-0">{dynamicContent.caseStudy.borrowerProfile}</p>
-                    </div>
-                    <div>
-                      <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Disputed Facility</span>
-                      <p className="font-bold text-[#D29E0D] m-0">{dynamicContent.caseStudy.loanAmount}</p>
-                    </div>
-                  </div>
-                  <div>
-                    <h5 className="font-bold text-[#30261C] text-sm uppercase tracking-wide text-red-600 mb-1">The Challenge</h5>
-                    <p className="text-sm text-gray-600 m-0">{dynamicContent.caseStudy.challenge}</p>
-                  </div>
-                  <div>
-                    <h5 className="font-bold text-[#30261C] text-sm uppercase tracking-wide text-blue-700 mb-1">Legal Counter-Strategy</h5>
-                    <p className="text-sm text-gray-600 m-0">{dynamicContent.caseStudy.legalAction}</p>
-                  </div>
-                  <div className="bg-[#FAF8F5] p-4 rounded-xl border border-[#D29E0D]/20">
-                    <h5 className="font-bold text-[#30261C] text-sm uppercase tracking-wide text-green-700 mb-1">Outcome & Settlement</h5>
-                    <p className="text-sm font-medium text-gray-800 m-0">{dynamicContent.caseStudy.resolution}</p>
-                  </div>
-                </div>
-              </section>
+              
 
               {/* SECTION 9: OTS Negotiation */}
               <section id="ots-negotiation" className="scroll-mt-24 space-y-4">

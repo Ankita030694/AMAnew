@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -63,24 +64,6 @@ const faqs = [
     question: "What formal closure documents must a borrower obtain after remitting a payday loan settlement in September 2026?",
     answer:
       "Following complete remittance of the agreed compromise sum, the borrower must obtain a formal, board-authorized No Dues Certificate (NDC) or No Objection Certificate (NOC) printed on the regulated NBFC or bank letterhead, executed by an authorized officer with digital or physical corporate seal. The lending institution must formally cancel all active e-NACH mandates on the National Payments Corporation of India (NPCI) portal, deactivate electronic recurring debit tokens, and destroy any physical payment instruments. Additionally, under the Credit Information Companies (Regulation) Act, 2005 (CICRA), the lender is statutorily mandated to transmit updated credit records to CIBIL, Equifax, Experian, and CRIF High Mark within thirty days, reflecting the account as settled with zero balance.",
-  },
-];
-
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    authorName: "Shalini Kashyap",
-    authorLocation: "Corporate Content Strategist, Gurugram • September 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "After facing sudden medical expenses, I ended up taking short-term salary advance and payday loans across five different instant mobile apps. Within two months, hidden daily rollover penalties and compounding fees made repayment impossible. Rogue recovery agents began sending threatening WhatsApp messages and accessing my contact book. I looked at corporate firms, but their retainer quotes were completely unrealistic for my situation, while online DIY draft letters were totally ignored by the fintechs. Advocate Anuj Anand Malik and AMA Legal Solutions stepped in with a transparent fixed legal advisory model. They issued immediate cease-and-desist notices citing RBI Digital Lending Guidelines and the IT Act, which stopped all harassment instantly. During the September quarter-end balance sheet window, they negotiated directly with the parent NBFCs, secured an extensive waiver on accumulated penal interest, and delivered authentic No Dues Certificates for every account. Their legal team gave me back my peace of mind without hidden hourly costs.",
-  },
-  {
-    authorName: "Amitava Roy",
-    authorLocation: "Senior Logistics Coordinator, Kolkata • August 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "I was caught in a severe debt spiral with three digital payday lending apps that lured me with instant credit but hit me with exorbitant processing charges and recurring NACH mandate bounces. The lenders sent legal notices threatening Section 25 PSSA criminal prosecution and magistrate court summons. AMA Legal Solutions provided an advocate-led legal defense that changed everything. Advocate Anuj Anand Malik scrutinized my Key Fact Statements, pinpointed blatant regulatory non-compliance under RBI Fair Practices norms, and represented me before the fintech credit committees. Their transparent fixed fee structure meant no hourly surprises or open-ended legal retainers. They finalized an airtight One-Time Settlement, quashed the NACH legal notices, and ensured my credit bureaus updated all accounts with authentic zero-balance clearance letters.",
   },
 ];
 
@@ -161,17 +144,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating,
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: rev.authorLocation.includes("September") ? "2026-09-04" : "2026-08-22",
-      })),
     },
     {
       "@type": "Organization",
@@ -520,34 +492,34 @@ Details: ${formData.message || "Requesting advocate evaluation for payday loan O
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">👥</span> 10,000+
+                  <span className="text-[#D2A02A]">👥</span> 7 Days
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Clients Served Across India
+                  Open Every Week, 10 AM to 7:30 PM
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⚖️</span> 25,000+
+                  <span className="text-[#D2A02A]">⚖️</span> Gurugram
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Cases Handled Successfully
+                  Office in Sector 57
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">📜</span> 40+ Years
+                  <span className="text-[#D2A02A]">📜</span> Advocate-Led
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Combined Legal Experience
+                  Banking and Debt Matters
                 </p>
               </div>
             </div>
@@ -1445,14 +1417,14 @@ Details: ${formData.message || "Requesting advocate evaluation for payday loan O
                     <div className="flex items-center gap-3 bg-white px-4 py-2 rounded-xl border border-gray-200 shadow-sm">
                       <div className="text-xl">⭐</div>
                       <div>
-                        <div className="text-sm font-extrabold text-[#1a202c]">4.7 Google Rating</div>
-                        <div className="text-[11px] text-gray-500">Over 1,800+ Verified Client Reviews</div>
+                        <div className="text-sm font-extrabold text-[#1a202c]">4.6 Google Rating</div>
+                        <div className="text-[11px] text-gray-500">166 Google reviews</div>
                       </div>
                     </div>
                   </div>
 
                   <p className="text-sm md:text-base text-gray-700 mt-6 leading-relaxed">
-                    AMA Legal Solutions is India&apos;s leading legal practice dedicated to loan settlement, banking dispute resolution, and borrower protection.
+                    AMA Legal Solutions is a legal practice dedicated to loan settlement, banking dispute resolution, and borrower protection.
                     Headed by Senior Advocate Anuj Anand Malik, our panel of High Court advocates represents clients across all major metropolitan jurisdictions,
                     safeguarding families and businesses from unlawful recovery tactics, structuring board-approved One-Time Settlements, and restoring commercial credit health.
                   </p>
@@ -1583,32 +1555,7 @@ Details: ${formData.message || "Requesting advocate evaluation for payday loan O
               </div>
 
               {/* Client Reviews Card */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-4">
-                <div className="flex items-center justify-between">
-                  <h3 className="font-bold text-[#1a202c] text-sm uppercase tracking-wider">
-                    Client Reviews
-                  </h3>
-                  <div className="flex items-center gap-1">
-                    <span className="text-xs font-bold text-[#1a202c]">5.0</span>
-                    <Stars count={5} />
-                  </div>
-                </div>
-
-                <div className="space-y-4 text-xs">
-                  {clientReviews.map((rev, idx) => (
-                    <div key={idx} className="p-3 bg-gray-50 rounded-xl space-y-2 border border-gray-100">
-                      <div className="flex items-center justify-between">
-                        <span className="font-bold text-gray-900">{rev.authorName}</span>
-                        <span className="text-[10px] text-gray-400">Verified</span>
-                      </div>
-                      <p className="text-[11px] text-gray-500 italic">{rev.authorLocation}</p>
-                      <p className="text-gray-600 leading-relaxed text-[11px] line-clamp-4">
-                        &ldquo;{rev.reviewBody}&rdquo;
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </div>
+              <GoogleReviews topic="debt" seed="pay-day-loan-settlement-in-september-2026" />
 
               {/* Related Guides Card */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-4">

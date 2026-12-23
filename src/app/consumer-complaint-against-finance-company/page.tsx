@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -156,33 +157,7 @@ export default function ConsumerComplaintGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Consumer Legal Assistance Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Arjun P." },
-        "reviewBody": "AMA Legal Solutions helped me win my case against a major NBFC that was charging hidden fees. Their expertise in consumer law is unmatched.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Meera T." },
-        "reviewBody": "The team at AMA guided me through the E-Daakhil process seamlessly. I received full compensation for the harassment I faced.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rahul G." },
-        "reviewBody": "Professional and transparent. They handled my RBI Ombudsman escalation and got a favorable decision within a month.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Ananya S." },
-        "reviewBody": "Highly recommended for anyone struggling with finance company misconduct. They know the legal system inside out.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -485,25 +460,7 @@ export default function ConsumerComplaintGuide() {
               </div>
             </section>
 
-            <section id="case-studies" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Victories in Consumer Justice</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was charged 40,000 rupees in hidden insurance fees by a finance company. AMA Legal Solutions filed an E-Daakhil complaint. The District Commission ordered a full refund plus 20,000 rupees for mental agony. Truly grateful!"
-                  </p>
-                  <p className="font-bold text-sm">Sandeep K., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Agents were harassing my wife for a loan that was already settled. AMA sent a legal notice to the bank's MD. The bank apologized, updated my CIBIL, and paid a settlement of 50,000 rupees to avoid a court case."
-                  </p>
-                  <p className="font-bold text-sm">Priya M., Pune</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="consumer-complaint-against-finance-company" id="case-studies" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

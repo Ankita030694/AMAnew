@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -135,33 +136,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Rathore"
-      },
-      "reviewBody": "I thought my trademark was a one-time thing until AMA Legal alerted me about my renewal. They handled the entire process smoothly. Saved my brand from being abandoned!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Gupta"
-      },
-      "reviewBody": "Excellent service. They explained the 10-year cycle clearly and helped me understand the asset value of my mark. Very professional team."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -641,39 +616,7 @@ export default function TrademarkOneTimePage() {
                 </section>
 
                 {/* Section 11: Success Stories */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-lg md:text-2xl font-extrabold text-gray-900 mb-6 text-center uppercase tracking-widest">Brand Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-2xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#fbbf24] absolute top-3 left-3 opacity-10">"</div>
-                      <p className="text-gray-700 italic mb-5 relative z-10 text-sm md:text-base leading-relaxed font-light">
-                        "I thought my trademark was a one-time thing until AMA Legal alerted me about my renewal. They handled the entire process smoothly. Saved my brand from being abandoned!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 font-black text-lg mr-3 shadow-inner">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-xs">Vikram Rathore</p>
-                          <p className="text-[10px] text-[#fbbf24] font-black uppercase tracking-widest">Entrepreneur</p>
-                          <div className="flex text-yellow-400 text-[9px] mt-1">★★★★★</div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-2xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#fbbf24] absolute top-3 left-3 opacity-10">"</div>
-                      <p className="text-gray-700 italic mb-5 relative z-10 text-sm md:text-base leading-relaxed font-light">
-                        "Excellent service. They explained the 10-year cycle clearly and helped me understand the asset value of my mark. Very professional team."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 font-black text-lg mr-3 shadow-inner">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-xs">Ananya Gupta</p>
-                          <p className="text-[10px] text-[#fbbf24] font-black uppercase tracking-widest">Startup Founder</p>
-                          <div className="flex text-yellow-400 text-[9px] mt-1">★★★★★</div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="is-trademark-registration-one-time" id="testimonials" />
 
                 {/* Section 12: FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -717,7 +660,7 @@ export default function TrademarkOneTimePage() {
                       </a>
                     </div>
                     <p className="mt-10 text-xs opacity-60 tracking-widest uppercase">
-                      Trusted by 5000+ Brands Worldwide • Legal • Transparent • Secure
+                      Rated 4.6 on Google • Legal • Transparent • Secure
                     </p>
                   </div>
                 </section>

@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PersonalLoanStateGrid from "@/components/PersonalLoanStateGrid";
 import { statesData } from "@/data/statesData";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export default function Tier1Template({ bankName, slug, uniqueBankStrategy }: { bankName: string, slug: string, uniqueBankStrategy?: string }) {
   
@@ -156,35 +157,7 @@ export default function Tier1Template({ bankName, slug, uniqueBankStrategy }: { 
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amit Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": `I was completely drowning in ${bankName} personal loan debt after a sudden medical emergency in the family. AMA Legal Solutions stepped in, completely halted the highly abusive calls from agents within 48 hours, and successfully negotiated a settlement that saved me over 65%. I finally have peace of mind and my life back.`
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Patel"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": `The ${bankName} recovery agents were aggressively threatening to visit my office and humiliate me in front of my boss. The legal team at AMA immediately sent a cease and desist notice, permanently stopping the harassment the very next day. They then secured an incredible One Time Settlement for a fraction of the cost. Highly professional service.`
     }
-    ]
   };
 
   const tocSections = [
@@ -456,24 +429,7 @@ export default function Tier1Template({ bankName, slug, uniqueBankStrategy }: { 
             </main>
 
             <aside className="hidden lg:block space-y-8 sticky top-24">
-                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                  <h3 className="text-xl font-bold text-gray-900 mb-6">Client Success Stories</h3>
-                  <div className="space-y-6">
-                    {reviewSchema.review.map((rev: any, index: number) => (
-                      <div key={index} className="bg-gray-50 p-4 rounded-lg border border-gray-100 relative">
-                        <div className="flex text-[#D2A02A] mb-2">
-                          {Array.from({ length: Number(rev.reviewRating.ratingValue) }).map((_, i) => (
-                            <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20">
-                              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic text-sm mb-3">"{rev.reviewBody}"</p>
-                        <p className="font-bold text-gray-900 text-sm">- {rev.author.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
+                <GoogleReviews topic="debt" seed="personal-loan-settlement-[slug]" />
 
                 <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
                   <Image src="/anujbhiya.png" alt="Anuj Anand Malik" width={120} height={120} className="rounded-full mb-4 shadow-md object-cover" />

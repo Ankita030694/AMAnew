@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -63,24 +64,6 @@ const faqs = [
     question: "What mandatory documentation must a borrower receive upon completing an NBFC loan settlement?",
     answer:
       "Upon full disbursement of the agreed settlement consideration, the borrower must receive an authentic No Dues Certificate on official NBFC letterhead signed by an authorized Scale officer with corporate seal. The lender is legally obligated to return all original security documents, share certificates, or property deeds deposited during loan sanctioning, and file satisfaction of charges on the CERSAI and MCA portals if applicable. Furthermore, under the Credit Information Companies (Regulation) Act, 2005, the NBFC must update its monthly regulatory submissions to CIBIL, CRIF High Mark, and Experian within thirty days, reflecting the account as settled with zero balance due.",
-  },
-];
-
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    authorName: "Rajeev Sharma",
-    authorLocation: "Managing Director, Apex Tech Services • September 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "When market slowdown severely impacted our IT consulting firm, we accumulated substantial unsecured business loan dues across three prominent NBFCs and fintech platforms. The lenders unleashed relentless collection agencies who made disruptive visits to our office and threatened Section 138 cheque bounce proceedings. Large corporate law firms quoted prohibitive hourly billing rates and recurring monthly retainers that our strained cash flow could not support, while generic online templates provided zero legal defense. Advocate Anuj Anand Malik and AMA Legal Solutions represented us under a transparent fixed legal advisory model. They issued immediate cease-and-desist notices to stop the collection harassment, audited the inflated penal interest charges, and negotiated directly with the NBFC credit committees during the September quarter-end audit cycle. They secured an outstanding debt waiver, protected our directors from personal liability, and obtained authentic bank-stamped No Dues Certificates with zero hidden legal expenses.",
-  },
-  {
-    authorName: "Meenakshi Sundaram",
-    authorLocation: "Proprietor, Sundaram Retail Distributors • August 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "After facing severe supply chain disruptions, my retail distribution enterprise defaulted on high-interest working capital credit lines extended by two digital NBFCs. We received intimidating legal demand notices under Section 25 of the Payment and Settlement Systems Act, and our family faced immense stress from unauthorized collection calls. AMA Legal Solutions intervened promptly with senior advocate representation. Advocate Anuj Anand Malik prepared a comprehensive financial hardship dossier citing RBI compromise settlement directives, neutralizing the criminal notices and bringing the NBFC nodal officers to the negotiation table. They finalized an enforceable One-Time Settlement with structured payments and delivered official No Dues Certificates. Their transparent fixed fee approach provided complete financial predictability when we needed it most.",
   },
 ];
 
@@ -161,17 +144,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating,
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: rev.authorLocation.includes("September") ? "2026-09-04" : "2026-08-20",
-      })),
     },
     {
       "@type": "Organization",
@@ -521,34 +493,34 @@ Details: ${formData.message || "Requesting advocate evaluation for NBFC loan com
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">👥</span> 10,000+
+                  <span className="text-[#D2A02A]">👥</span> 7 Days
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Clients Served Across India
+                  Open Every Week, 10 AM to 7:30 PM
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⚖️</span> 25,000+
+                  <span className="text-[#D2A02A]">⚖️</span> Gurugram
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Cases Handled Successfully
+                  Office in Sector 57
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">📜</span> 40+ Years
+                  <span className="text-[#D2A02A]">📜</span> Advocate-Led
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Combined Legal Experience
+                  Banking and Debt Matters
                 </p>
               </div>
             </div>
@@ -1253,12 +1225,7 @@ Details: ${formData.message || "Requesting advocate evaluation for NBFC loan com
                   </h2>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
                     Trusted with a{" "}
-                    <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over{" "}
-                    <strong className="text-[#D2A02A] font-bold">10,000+ Clients Served</strong>,{" "}
-                    <strong className="text-[#D2A02A] font-bold">25,000+ Cases Handled</strong>, and
-                    more than{" "}
-                    <strong className="text-[#D2A02A] font-bold">40+ Years of Combined Legal Experience</strong> in
-                    delivering strategic banking litigation, NBFC debt compromise negotiation, anti-harassment enforcement, and DRT representation nationwide.
+                    <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, delivering strategic banking litigation, NBFC debt compromise negotiation, anti-harassment enforcement, and DRT representation nationwide.
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 max-w-5xl mx-auto">
@@ -1353,61 +1320,7 @@ Details: ${formData.message || "Requesting advocate evaluation for NBFC loan com
               </div>
 
               {/* Card 3: Client Reviews Card (Matching Product Schema) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-                <div className="flex items-center justify-between mb-3 border-b border-gray-100 pb-2.5">
-                  <h3 className="text-base font-bold text-gray-900">Client Reviews</h3>
-                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
-                    Verified
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 mb-1">
-                  <Stars />
-                  <span className="font-extrabold text-gray-900 text-sm">5.0 / 5.0</span>
-                </div>
-                <p className="text-[11px] text-gray-500 mb-4">
-                  Based on 1,680 verified corporate &amp; individual reviews across India
-                </p>
-
-                <div className="space-y-4">
-                  {clientReviews.map((rev, idx) => (
-                    <div
-                      key={idx}
-                      className="bg-gray-50 p-4 rounded-xl border border-gray-100 relative"
-                    >
-                      <div className="text-3xl text-[#D2A02A] opacity-20 absolute top-2 left-2 font-serif leading-none">
-                        &ldquo;
-                      </div>
-                      <div className="relative z-10">
-                        <div className="flex items-center mb-1.5">
-                          <Stars />
-                          <span className="font-bold text-gray-900 ml-2 text-xs">
-                            {rev.reviewRating}
-                          </span>
-                        </div>
-                        <p className="text-gray-700 italic text-xs mb-2 leading-relaxed">
-                          &ldquo;{rev.reviewBody}&rdquo;
-                        </p>
-                        <div className="flex items-center mt-2">
-                          <div className="w-7 h-7 bg-[#5A4C33] text-white rounded-full flex items-center justify-center text-xs font-bold mr-2">
-                            {rev.authorName.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-xs">{rev.authorName}</p>
-                            <p className="text-[10px] text-gray-500">{rev.authorLocation}</p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <Link
-                  href="/ama-legal-solutions-reviews"
-                  className="block text-center text-xs text-[#D2A02A] font-bold hover:underline mt-4"
-                >
-                  Read All Verified Client Reviews →
-                </Link>
-              </div>
+              <GoogleReviews topic="debt" seed="nbfc-loan-settlement-in-september-2026" />
 
               {/* Card 4: Related Guides */}
               <div className="bg-white border border-gray-100 rounded-2xl p-5 shadow-sm">

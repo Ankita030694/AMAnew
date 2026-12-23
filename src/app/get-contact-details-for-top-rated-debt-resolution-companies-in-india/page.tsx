@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -155,15 +156,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Amitab Singh" },
-      "reviewBody": "Exceptional directory. AMA Legal Solutions really stands out with their professional legal approach."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -545,63 +538,7 @@ export default function DebtResolutionPage() {
                 </section>
 
                 {/* Success Stories / Review Snippets */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl md:text-4xl font-extrabold text-[#1a202c] mb-12 text-center">Success Stories: What Our Clients Say</h2>
-                  <div className="grid md:grid-cols-2 gap-10">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "The CFP team at AMA Legal Solutions saved my business. We restructured 5 Crores of debt into manageable payments. Their expertise in RBI guidelines is unmatched."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anil Kumar</p>
-                          <p className="text-sm text-gray-500">Business Owner, Bangalore</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was overwhelmed by credit card debt. The specialized financial planners helped me settle for a fraction of what I owed. Highly recommend their professional approach."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meera Iyer</p>
-                          <p className="text-sm text-gray-500">Professional, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I had a 15 Lac business loan default. The bank was threatening my family. AMA Legal Solutions not only stopped the calls but settled the loan for 6.8 Lacs. I am now debt-free and stress-free."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Shah</p>
-                          <p className="text-sm text-gray-500">Entrepreneur, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Finding verified contact details was hard before this guide. I matched with AMA and they handled my credit card settlement professionally. Highly recommended!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">N</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Neha Kapoor</p>
-                          <p className="text-sm text-gray-500">Salaried Professional, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="get-contact-details-for-top-rated-debt-resolution-companies-in-india" id="testimonials" />
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-36">
@@ -662,8 +599,8 @@ export default function DebtResolutionPage() {
                       ))}
                    </div>
                    <p className="text-3xl font-extrabold text-gray-900 mb-2">4.6 / 5.0</p>
-                   <p className="text-sm font-bold text-gray-500 uppercase tracking-widest mb-4">Market Leading Rating</p>
-                   <p className="text-gray-600 text-sm leading-relaxed italic mb-6">"Ranked #1 for legal debt settlement expertise in India based on client satisfaction surveys 2024."</p>
+                   <p className="text-sm font-bold text-gray-500 uppercase tracking-widest mb-4">Google Rating</p>
+                   <p className="text-gray-600 text-sm leading-relaxed italic mb-6">Rated 4.6 on Google from 166 reviews.</p>
                    <div className="h-1 w-12 bg-[#D2A02A] mx-auto rounded-full"></div>
                 </div>
 

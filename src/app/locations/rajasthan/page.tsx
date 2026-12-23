@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -151,57 +152,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Rathore"
-      },
-      "reviewBody": "Excellent handling of our heritage hotel's licensing matters in Jaipur. The team knows the local tourism laws inside out."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Agarwal"
-      },
-      "reviewBody": "We had a mining lease dispute in Kishangarh. AMA Legal represented us in the High Court and got the stay vacated. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewBody": "My flat in Bhiwadi was delayed by the builder. They filed a case in RERA Rajasthan and helped me recover my money."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Sharma"
-      },
-      "reviewBody": "Best lawyers for divorce cases in Jaipur. They were very supportive and handled the mediation process professionally."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -425,7 +376,7 @@ export default function RajasthanLocationPage() {
                      The real estate market in Jaipur, Bhiwadi, and Neemrana is booming, leading to a surge in disputes.
                    </p>
                    <ul className="list-disc pl-6 space-y-2 text-gray-700">
-                     <li><strong>RERA Complaints:</strong> Filing complaints before the Rajasthan RERA (RajRERA) for delayed possession, refund, and interest. We have a high success rate in recovering money from defaulting builders in Bhiwadi.</li>
+                     <li><strong>RERA Complaints:</strong> Filing complaints before the Rajasthan RERA (RajRERA) for delayed possession, refund, and interest. We have experience in recovering money from defaulting builders in Bhiwadi.</li>
                      <li><strong>JDA/UIT Matters:</strong> Handling regularization of colonies, patta disputes, and lease deed executions with Jaipur Development Authority and Urban Improvement Trusts.</li>
                      <li><strong>Civil Litigation:</strong> Suits for partition, specific performance of agreements, and cancellation of fraudulent sale deeds.</li>
                    </ul>
@@ -576,66 +527,7 @@ export default function RajasthanLocationPage() {
                 </section>
                 
                  {/* client stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "We had a major issue with obtaining the heritage license for our property in Udaipur. AMA Legal guided us through the tourism department regulations, and we got our license in record time."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Vikram Rathore</p>
-                          <p className="text-xs text-gray-500">Hotelier, Udaipur</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "My mining lease in Kishangarh was cancelled arbitrarily. The team at AMA Legal filed a Writ Petition in Jaipur High Court and got a stay order immediately. Can't thank them enough."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Rajesh Agarwal</p>
-                          <p className="text-xs text-gray-500">Mine Owner, Kishangarh</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I invested in a flat in Bhiwadi, but the builder vanished. AMA Legal filed a complaint in RERA Rajasthan and helped me get a recovery certificate."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Sneha Gupta</p>
-                          <p className="text-xs text-gray-500">Investor, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Handling my divorce was tough, but the lawyers at AMA Legal in Jaipur were very empathetic. They handled the mediation well and ensured a smooth process."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Amit Sharma</p>
-                          <p className="text-xs text-gray-500">IT Professional, Jaipur</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-rajasthan" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -745,16 +637,7 @@ export default function RajasthanLocationPage() {
                 </div>
                 
                  {/* Testimonial Snippet */}
-                <div className="bg-[#1a202c] p-6 rounded-2xl text-white shadow-lg relative overflow-hidden">
-                   <div className="text-6xl text-[#D2A02A] absolute -top-4 -left-2 opacity-20">"</div>
-                   <p className="relative z-10 italic text-sm text-gray-300 mb-4">
-                     "The team at AMA Legal filed a Writ Petition in Jaipur High Court and got a stay order immediately. Can't thank them enough."
-                   </p>
-                   <div className="flex items-center">
-                     <div className="w-8 h-8 rounded-full bg-[#D2A02A] flex items-center justify-center font-bold text-xs">R</div>
-                     <span className="ml-3 font-bold text-sm">Rajesh Agarwal, Owner</span>
-                   </div>
-                </div>
+                
             </div>
           </div>
         </div>

@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -32,21 +33,6 @@ const faqs = [
   {
     question: "Can I sue the payment gateway used by the fraudster?",
     answer: "You can hold payment gateways accountable if they failed to enforce Know Your Customer guidelines on the fraudulent merchant. Filing a civil suit or approaching the consumer court can compel gateways to refund transactions processed through unverified merchant accounts."
-  }
-];
-
-const reviews = [
-  {
-    author: "Siddharth Verma",
-    date: "2026-02-14",
-    rating: 5,
-    text: "I lost my savings in a sophisticated investment scam. Advocate Anuj Anand Malik helped me file the correct petitions under Section 457 CrPC. We managed to unfreeze the culprit's account and recover 80 percent of my funds within six months."
-  },
-  {
-    author: "Priya Chandran",
-    date: "2026-04-22",
-    rating: 5,
-    text: "The bank refused to refund my money after an unauthorized credit card transaction. AMA Legal Solutions guided me to the Banking Ombudsman and drafted the legal notice. The bank reversed the charges within three weeks."
   }
 ];
 
@@ -120,20 +106,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "datePublished": review.date,
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -450,25 +423,7 @@ export default function FraudRecoveryPage() {
                   </div>
                 </section>
 
-                <section className="bg-gray-50 border-t pt-8 mt-12 pb-8 rounded-xl px-6">
-                  <h2 className="text-2xl font-bold text-gray-900 mb-6">Client Reviews</h2>
-                  <div className="space-y-6">
-                    {reviews.map((review, index) => (
-                      <div key={index} className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
-                        <div className="flex justify-between items-center mb-4">
-                          <div className="font-bold text-gray-900">{review.author}</div>
-                          <div className="flex text-yellow-400">
-                            {[...Array(review.rating)].map((_, i) => (
-                              <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                            ))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic">"{review.text}"</p>
-                        <time className="text-sm text-gray-500 mt-2 block">{new Date(review.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="recovery-of-money-from-fraud" />
 
               </div>
             </article>

@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -181,45 +182,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Mehta"
-      },
-      "reviewBody": "AMA Legal Solutions handled our trademark renewal seamlessly. They tracked all deadlines and ensured our brand remained protected without any interruptions."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Neha Gupta"
-      },
-      "reviewBody": "Professional approach to IPR management. Their team helped us restore a lapsed trademark that we had missed renewing. Highly recommended lawyers."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Sharma"
-      },
-      "reviewBody": "AMA Legal's expertise in Madrid Protocol filings is unmatched. They handled our international trademark validity issues during the critical 5-year dependency period with absolute precision."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -474,33 +437,7 @@ export default function TrademarkValidityPage() {
                 </section>
 
                 {/* Visual Review Snippets */}
-                <section id="reviews" className="scroll-mt-32">
-                    <h2 className="text-2xl md:text-3xl font-black text-gray-900 mb-8 border-b-4 border-[#D2A02A] inline-block uppercase tracking-wide">Success Stories & Reviews</h2>
-                    <div className="grid md:grid-cols-2 gap-6">
-                        <div className="bg-gray-50 p-6 rounded-2xl shadow-sm border border-gray-100 transition-hover hover:bg-white hover:shadow-md">
-                            <div className="flex text-[#D2A02A] mb-3 text-xl">★★★★★</div>
-                            <p className="text-gray-600 italic mb-4 text-sm md:text-base">"AMA Legal Solutions saved our global brand. We missed our Indian renewal deadline, but their team managed the restoration process so professionally that our international registrations remained active. Highly recommended IP experts!"</p>
-                            <div className="flex items-center gap-3">
-                                <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center font-bold text-[#0F172A]">VM</div>
-                                <div>
-                                    <p className="font-bold text-gray-900 text-sm">Vikram Mehta</p>
-                                    <p className="text-xs text-gray-500">Tech Entrepreneur</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="bg-gray-50 p-6 rounded-2xl shadow-sm border border-gray-100 transition-hover hover:bg-white hover:shadow-md">
-                            <div className="flex text-[#D2A02A] mb-3 text-xl">★★★★★</div>
-                            <p className="text-gray-600 italic mb-4 text-sm md:text-base">"The expertise they showed during our trademark rectification case was unparalleled. They compiled years of usage evidence that successfully defended our mark's validity against a malicious cancellation attempt."</p>
-                            <div className="flex items-center gap-3">
-                                <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center font-bold text-[#0F172A]">NG</div>
-                                <div>
-                                    <p className="font-bold text-gray-900 text-sm">Neha Gupta</p>
-                                    <p className="text-xs text-gray-500">Retail Brand Owner</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="validity-of-trademark-registration" id="reviews" />
 
                 {/* Invalidation & Cancellation */}
                 <section id="invalidation" className="scroll-mt-32">

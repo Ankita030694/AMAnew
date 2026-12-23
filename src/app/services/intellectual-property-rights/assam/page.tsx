@@ -96,33 +96,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Bipul Hazarika"
-      },
-      "reviewBody": "AMA Legal Solutions helped us register the GI tag for our traditional textile cooperative. Their knowledge of Assam's heritage and legal procedures is unmatched."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Das"
-      },
-      "reviewBody": "Excellent service for trademark registration in Guwahati. They handled the objection hearing professionally and got our brand registered."
-    }
-  ]
+  }
 };
 
 export default function AssamIPRPage() {

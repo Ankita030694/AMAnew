@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Layout and SEO Optimization for: what-documents-are-required-for-trademark-registration
 // Target Word Count: 7500+ (Extreme SEO Depth)
@@ -128,33 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Sharma"
-      },
-      "reviewBody": "The documentation checklist provided by AMA was so thorough. We saved 50% on our fees using the MSME documents they suggested."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Mehta"
-      },
-      "reviewBody": "Filing as a startup was confusing until I found this guide. The section on DPIIT certificates was exactly what I needed."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -681,35 +656,7 @@ export default function TrademarkDocumentsPage() {
               </div>
 
               {/* Testimonials (Synchronized Style) */}
-              <section id="testimonials" className="scroll-mt-32 mt-12 pt-12 border-t border-gray-100">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center uppercase tracking-tighter">Client Success Stories</h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm relative">
-                    <p className="text-gray-700 italic mb-6 relative z-10 text-sm leading-relaxed">
-                      "The documentation checklist provided by AMA was so thorough. We saved 50% on our fees using the MSME documents they suggested."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-[#1a202c] rounded-2xl flex items-center justify-center text-white font-black text-lg mr-4">A</div>
-                      <div>
-                        <p className="font-bold text-gray-900 text-sm">Ananya Sharma</p>
-                        <p className="text-xs text-gray-500 font-bold uppercase">Business Owner, Bangalore</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm relative">
-                    <p className="text-gray-700 italic mb-6 relative z-10 text-sm leading-relaxed">
-                      "The User Affidavit was my biggest hurdle. AMA helped me gather alternative proof like news clippings and domain records. My mark is now registered!"
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-[#1a202c] rounded-2xl flex items-center justify-center text-white font-black text-lg mr-4">K</div>
-                      <div>
-                        <p className="font-bold text-gray-900 text-sm">Kavita Reddy</p>
-                        <p className="text-xs text-gray-500 font-bold uppercase">Founder, Reddy Organic Foods</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="trademark" seed="what-documents-are-required-for-trademark-registration" id="testimonials" />
             </div>
 
             {/* Right Sidebar (Synchronized Style) */}
@@ -739,8 +686,8 @@ export default function TrademarkDocumentsPage() {
                <div className="bg-white p-8 rounded-[32px] border border-gray-100 shadow-sm">
                   <div className="space-y-6">
                     <div>
-                      <div className="text-[#D2A02A] text-3xl font-black mb-1">3500+</div>
-                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-400">Success Stories</div>
+                      <div className="text-[#D2A02A] text-3xl font-black mb-1">4.6</div>
+                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-400">Google Rating (out of 5)</div>
                     </div>
                     <div className="pt-6 border-t border-gray-50">
                       <div className="text-[#D2A02A] text-3xl font-black mb-1">100%</div>
@@ -797,7 +744,7 @@ export default function TrademarkDocumentsPage() {
             <div className="max-w-4xl mx-auto text-center relative z-10">
                 <h2 className="text-3xl md:text-6xl font-black text-white mb-8 leading-tight tracking-tighter uppercase">Secure Your Brand Heritage <span className="text-[#D2A02A]">Today</span></h2>
                 <p className="text-xl text-gray-400 mb-16 font-light max-w-2xl mx-auto leading-relaxed">
-                    Join the 3000+ businesses that have successfully filed their trademarks with AMA Legal Solutions. Our documentation audit ensures 0% rejection rates.
+                    File your trademark with AMA Legal Solutions. We audit your documents before filing to reduce the risk of objections.
                 </p>
                 <div className="flex flex-col md:flex-row gap-8 justify-center items-center">
                     <Link href="/contact" className="w-full md:w-auto bg-[#D2A02A] text-white px-16 py-6 rounded-3xl font-black text-2xl hover:bg-white hover:text-gray-900 transition-all shadow-[0_20px_50px_rgba(210,160,42,0.2)]">

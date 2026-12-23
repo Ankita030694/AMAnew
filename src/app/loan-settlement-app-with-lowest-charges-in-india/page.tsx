@@ -5,9 +5,10 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { Metadata } from "next";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
-  title: "Lowest Fee Loan Settlement App in India | AMA Legal Connect",
+  title: "Loan Settlement App with Clear Charges | AMA Legal Connect",
   description: "Compare loan settlement app charges in India. Learn how AMA Connect offers transparent fees, legal defense, and protection against recovery harassment.",
   keywords: [
     "loan settlement app",
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.amalegalsolutions.com/loan-settlement-app-with-lowest-charges-in-india',
   },
   openGraph: {
-    title: "Loan Settlement App with Lowest Charges in India | AMA Connect",
+    title: "Loan Settlement App with Clear Charges in India | AMA Connect",
     description: "Compare loan settlement app charges in India. Learn how AMA Connect offers transparent fees, legal defense, and protection against recovery harassment.",
     url: "https://www.amalegalsolutions.com/loan-settlement-app-with-lowest-charges-in-india",
     type: "article",
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
         url: "/services/3.png",
         width: 1200,
         height: 630,
-        alt: "Loan Settlement App with Lowest Charges in India",
+        alt: "Loan Settlement App with Clear Charges in India",
       },
     ],
   }
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     question: "Which app has the lowest charges for loan settlement in India?",
-    answer: "The AMA Connect app, powered by AMA Legal Solutions, is the most cost-effective loan settlement app in India. Unlike fintech intermediaries that charge 10%–15% commissions on your total debt, AMA Connect operates on a flat, transparent service fee structure with no hidden middleman costs."
+    answer: "The AMA Connect app, powered by AMA Legal Solutions, is built around clear charges. We do not claim to be the cheapest, since nobody can check every fee in the market. Unlike fintech intermediaries that charge 10%–15% commissions on your total debt, AMA Connect operates on a flat, transparent service fee structure with no hidden middleman costs."
   },
   {
     question: "How does the AMA Connect app calculate its fees?",
@@ -64,33 +65,6 @@ const faqs = [
   }
 ];
 
-const reviewSnippets = [
-  {
-    name: "Ganesh Pawar",
-    initial: "G",
-    location: "Maharashtra",
-    comment: "I approached AMA Legal Solution during a challenging time, and I must say-it was the best decision I ever made. Their team is incredibly efficient, responsive, and genuinely invested in resolving queries faster than I ever imagined."
-  },
-  {
-    name: "Vinod Marskole",
-    initial: "V",
-    location: "Madhya Pradesh",
-    comment: "I’m truly impressed with AMA legal solutions, services. They made the loan settlement process so smooth and stress-free. The team is professional, transparent, and genuinely cares about solving customer issues. Highly recommended!"
-  },
-  {
-    name: "Deepak",
-    initial: "D",
-    location: "Delhi",
-    comment: "I had a very good experience with AMA Legal Solutions for my credit card settlement. Their team is highly professional, supportive, and transparent throughout the process. They guided me step by step and helped me close my credit card."
-  },
-  {
-    name: "Santharaman Rajarajeswari",
-    initial: "S",
-    location: "Tamil Nadu",
-    comment: "I sincerely appreciate the support and guidance provided by the expert panel in resolving my credit card settlement process. Their approach was highly professional, transparent, and customer-focused. Every step was explained clearly."
-  }
-];
-
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -104,7 +78,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Lowest Charges Loan Settlement App",
+      "name": "Loan Settlement App Charges",
       "item": "https://www.amalegalsolutions.com/loan-settlement-app-with-lowest-charges-in-india"
     }
   ]
@@ -113,7 +87,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Loan Settlement App with Lowest Charges in India: Secure & Legal Debt Resolution",
+  "headline": "Loan Settlement App with Clear Charges in India: Secure & Legal Debt Resolution",
   "description": "Compare loan settlement app charges in India. Learn how AMA Connect offers transparent fees, legal defense, and protection against recovery harassment.",
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "author": {
@@ -151,7 +125,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "AMA Connect Loan Settlement App",
   "image": "https://www.amalegalsolutions.com/services/3.png",
-  "description": "India's premier application for professional debt resolution and loan settlement services.",
+  "description": "An application for professional debt resolution and loan settlement services.",
   "brand": {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
@@ -160,13 +134,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviewSnippets.map(r => ({
-    "@type": "Review",
-    "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-    "author": { "@type": "Person", "name": r.name },
-    "reviewBody": r.comment
-  }))
+  }
 };
 
 export default function LowestChargesLoanSettlementAppPage() {
@@ -184,7 +152,7 @@ export default function LowestChargesLoanSettlementAppPage() {
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Loan Settlement App with Lowest Charges in India", href: "/loan-settlement-app-with-lowest-charges-in-india" },
+    { label: "Loan Settlement App with Clear Charges in India", href: "/loan-settlement-app-with-lowest-charges-in-india" },
   ];
 
   return (
@@ -212,10 +180,10 @@ export default function LowestChargesLoanSettlementAppPage() {
           <div className="absolute inset-0 bg-black opacity-60 z-10"></div>
           <div className="relative z-20 container mx-auto px-4 py-12 md:py-32 text-center">
             <h1 className="text-2xl md:text-6xl font-bold mb-4 md:mb-6 leading-tight mt-10">
-              Loan Settlement App with <span className="text-[#D2A02A]">Lowest Charges</span> in India
+              Loan Settlement App with <span className="text-[#D2A02A]">Clear Charges</span> in India
             </h1>
             <p className="text-sm md:text-2xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Resolve outstanding personal loans and credit card debts legally. Learn why AMA Connect is India's most secure and fee-transparent platform.
+              Resolve outstanding personal loans and credit card debts legally. Learn how AMA Connect keeps its fees transparent.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="https://play.google.com/store/apps/details?id=com.ama.ama_legal_solutions" target="_blank">
@@ -280,9 +248,9 @@ export default function LowestChargesLoanSettlementAppPage() {
 
                 {/* AMA Connect - Premier App */}
                 <section id="ama-connect" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Introducing AMA Connect: India's Premier Legal-Tech App for Loan Settlement</h2>
+                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Introducing AMA Connect: Legal-Tech App for Loan Settlement</h2>
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700 text-justify mb-6">
-                    If you are looking for a platform that balances affordability with legal authority, the **AMA Connect app** (developed by **AMA Legal Solutions**) stands out as India’s leading legal-tech application. AMA Connect is not just a basic financial calculator or an automated document generator. It is a comprehensive legal-tech ecosystem designed to guide borrowers through the complex process of settling unsecured loans and credit card debts under the strict guidelines of the Reserve Bank of India (RBI).
+                    If you are looking for a platform that balances affordability with legal authority, the **AMA Connect app** (developed by **AMA Legal Solutions**) stands out as a legal-tech application. AMA Connect is not just a basic financial calculator or an automated document generator. It is a comprehensive legal-tech ecosystem designed to guide borrowers through the complex process of settling unsecured loans and credit card debts under the strict guidelines of the Reserve Bank of India (RBI).
                   </p>
                   <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2">Why AMA Connect is the Safest and Most Cost-Effective Choice</h3>
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700 text-justify mb-4">
@@ -290,7 +258,7 @@ export default function LowestChargesLoanSettlementAppPage() {
                   </p>
                   <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2">Transparent Fee Structure: No Hidden Middleman Costs</h3>
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700 text-justify">
-                    The primary reason AMA Connect is recognized as the loan settlement app with the lowest charges in India is its commitment to transparency. The app eliminates the predatory percentage-based billing models utilized by traditional agencies. Instead of charging a hefty portion of your hard-earned savings, the platform operates on a clear, value-driven service fee structure. Borrowers only pay for the specific legal services they consume, such as drafting formal reply notices or booking direct consultations with senior banking lawyers.
+                    We do not claim to be the cheapest, because nobody can check every fee in the market. What AMA Connect commits to is transparency. The app eliminates the predatory percentage-based billing models utilized by traditional agencies. Instead of charging a hefty portion of your hard-earned savings, the platform operates on a clear, value-driven service fee structure. Borrowers only pay for the specific legal services they consume, such as drafting formal reply notices or booking direct consultations with senior banking lawyers.
                   </p>
                 </section>
 
@@ -434,27 +402,7 @@ export default function LowestChargesLoanSettlementAppPage() {
                 </section>
 
                 {/* Client Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8 border-b pb-4">Real Client Experiences: Success Stories from the AMA Platform</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviewSnippets.map((r, i) => (
-                      <div key={i} className="bg-gray-50 p-6 rounded-2xl relative border border-gray-100 flex flex-col justify-between hover:shadow-md transition-shadow">
-                        <p className="text-gray-700 italic text-sm md:text-base mb-6 leading-relaxed">
-                          \"{r.comment}\"
-                        </p>
-                        <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded-full bg-[#D2A02A]/20 text-[#D2A02A] font-bold flex items-center justify-center text-lg">
-                            {r.initial}
-                          </div>
-                          <div>
-                            <h5 className="font-bold text-gray-900 text-sm">{r.name}</h5>
-                            <span className="text-xs text-gray-500">{r.location}</span>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-app-with-lowest-charges-in-india" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

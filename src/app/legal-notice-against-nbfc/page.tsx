@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -165,33 +166,7 @@ export default function LegalNoticeNBFCPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "NBFC Harassment Protection Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rahul Verma" },
-        "reviewBody": "AMA Legal Solutions handled my case against a top NBFC perfectly. The illegal calls stopped the same day the notice was delivered.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewBody": "Excellent service. They understood the RBI guidelines better than the bank's own staff. Highly recommended for anyone facing loan harassment.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Goel" },
-        "reviewBody": "I was being threatened at my office. AMA's legal intervention not only stopped the harassment but also helped me get a 65% waiver on my settlement.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Suresh Nair" },
-        "reviewBody": "Very professional approach. They drafted a strong notice that cited all the right IPC sections. The recovery agents haven't called since.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -557,25 +532,7 @@ export default function LegalNoticeNBFCPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Client Success Stories: Victories Against NBFCs</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "An NBFC agent called my sister and used foul language. I was shattered. AMA Legal Solutions sent a notice to the company and the calls stopped in 24 hours. They even helped me get a settlement with 70% interest waiver. Highly recommend."
-                  </p>
-                  <p className="font-bold text-sm">Vikram S., Pune</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "They were visiting my office every day. It was embarrassing. AMA filed a complaint with the RBI Ombudsman and sent a strong legal notice. The bank's legal head called me to apologize, and the agents haven't returned."
-                  </p>
-                  <p className="font-bold text-sm">Meena R., Bangalore</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="legal-notice-against-nbfc" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

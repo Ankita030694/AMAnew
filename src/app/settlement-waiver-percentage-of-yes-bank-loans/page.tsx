@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -382,37 +383,7 @@ export default function YesBankSettlementWaiverPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="success-stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories: Real YES Bank Waiver Outcomes</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I had a massive YES Bank credit card debt that had ballooned to nearly six lakhs due to their insane interest rates. The recovery agents were calling my office every day. AMA Legal Solutions took over, sent a strong legal notice stopping the harassment, and negotiated directly with the regional head. They settled the entire six-lakh debt for just one point eight lakhs. They saved my sanity."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rahul M.</p>
-                          <p className="text-xs text-gray-500">Mumbai, Maharashtra</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "After losing my job, my twelve-lakh personal loan with YES Bank became impossible to pay. I provided my termination letters and bank statements to the legal team. They systematically rejected the bank's initial low offers and fought for months until YES Bank finally agreed to a 55% waiver. The process was tough, but having expert lawyers handle it made all the difference."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sneha P.</p>
-                          <p className="text-xs text-gray-500">Bangalore, Karnataka</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="settlement-waiver-percentage-of-yes-bank-loans" id="success-stories" />
 
                 {/* FAQs Section */}
                 <section className="scroll-mt-32 border-t pt-8">

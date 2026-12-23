@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -32,27 +33,6 @@ const faqs = [
   {
     question: "Does an executor have to be a family member?",
     answer: "No, an executor does not have to be a family member. It is often advisable to appoint a neutral, trusted third party or a legal professional as the executor to ensure unbiased distribution of assets and prevent family conflicts."
-  }
-];
-
-const reviews = [
-  {
-    author: "Rakesh Gupta",
-    location: "South Delhi",
-    text: "I initially downloaded a free will contract from the internet, but after consulting AMA Legal Solutions, I realized my ancestral property clause was completely flawed. They restructured my will and handled the registration smoothly.",
-    rating: 5
-  },
-  {
-    author: "Sunita Verma",
-    location: "Gurugram, NCR",
-    text: "The legal team explained the cost breakdown of will registration in Delhi perfectly. Their clear guidance on obtaining the medical certificate saved us from future probate challenges.",
-    rating: 5
-  },
-  {
-    author: "Vikram Singh",
-    location: "Noida",
-    text: "Advocate Anuj Anand Malik reviewed my self-drafted will and pointed out critical attestation errors. His 'Before vs After' analysis showed exactly why professional legal oversight is indispensable for property owners.",
-    rating: 5
   }
 ];
 
@@ -126,20 +106,7 @@ const aggregateRatingSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating.toString(),
-      "bestRating": "5"
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -565,25 +532,7 @@ export default function FreeWillContractPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {reviews.map((review, index) => (
-                      <div key={index} className="bg-white p-6 rounded-xl shadow-md border border-gray-100 flex flex-col h-full">
-                        <div className="flex items-center mb-4">
-                          <div className="text-[#D2A02A] flex text-lg">
-                            {'★'.repeat(review.rating)}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-6 flex-grow">"{review.text}"</p>
-                        <div className="mt-auto">
-                          <p className="font-bold text-gray-900">{review.author}</p>
-                          <p className="text-xs text-gray-500">{review.location}</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="free-will-contract-consultation-in-delhi-ncr" />
 
                 {/* Author Bio Box */}
                 <aside className="bg-[#f9f5e8] p-6 md:p-8 rounded-2xl border border-amber-200 mt-12 flex flex-col md:flex-row gap-6 items-center">

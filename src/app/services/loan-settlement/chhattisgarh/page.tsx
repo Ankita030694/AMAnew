@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in Chhattisgarh | AMA Legal",
@@ -96,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh S."
-      },
-      "reviewBody": "I am a farmer in Durg. My crop failed and I couldn't pay my KCC loan. The bank was pressuring me. AMA Legal Solutions helped me settle the loan with a huge waiver. They saved my land."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anil K."
-      },
-      "reviewBody": "I worked in a mine in Korba but lost my job due to health issues. I had a personal loan. AMA lawyers explained my situation to the bank and got me a settlement I could afford."
-    }
-  ]
+  }
 };
 
 export default function ChhattisgarhLoanSettlementPage() {
@@ -485,37 +460,7 @@ export default function ChhattisgarhLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Chhattisgarh</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I am a farmer in Durg. My crop failed and I couldn't pay my KCC loan. The bank was pressuring me. AMA Legal Solutions helped me settle the loan with a huge waiver. They saved my land."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajesh S.</p>
-                          <p className="text-sm text-gray-500">Durg</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I worked in a mine in Korba but lost my job due to health issues. I had a personal loan. AMA lawyers explained my situation to the bank and got me a settlement I could afford."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anil K.</p>
-                          <p className="text-sm text-gray-500">Korba</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-chhattisgarh" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

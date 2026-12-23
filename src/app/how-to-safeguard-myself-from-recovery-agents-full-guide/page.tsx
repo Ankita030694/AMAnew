@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // 7 FAQs as per UNIQUENESS_SPEC
 const faqs = [
@@ -440,63 +441,7 @@ export default function SafeguardRecoveryAgentsPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section id="reviews" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-3 gap-6 mb-12">
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-2 left-4 opacity-20">"</div>
-                      <div className="flex items-center mb-4 relative z-10 text-yellow-400">
-                        ★★★★★
-                      </div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I was receiving fifty calls a day from abusive agents. AMA Legal Solutions drafted a brilliant RBI ombudsman complaint. The harassment stopped within forty eight hours and the bank apologized."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3 text-xs">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Vikram Mehta</p>
-                          <p className="text-xs text-gray-500">Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-2 left-4 opacity-20">"</div>
-                      <div className="flex items-center mb-4 relative z-10 text-yellow-400">
-                        ★★★★★
-                      </div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Agents visited my office and created a scene. Advocate Anuj helped me file an FIR for criminal intimidation. The bank immediately backed down and offered a fifty percent waiver to settle quietly."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3 text-xs">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Sunita Sharma</p>
-                          <p className="text-xs text-gray-500">Gurugram</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-2 left-4 opacity-20">"</div>
-                      <div className="flex items-center mb-4 relative z-10 text-yellow-400">
-                        ★★★★★
-                      </div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I didn't know my rights until I consulted AMA Legal. They taught me how to record calls and demand ID. When I confronted the agent with the law, they ran away. Incredible legal support."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3 text-xs">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Rajiv Kumar</p>
-                          <p className="text-xs text-gray-500">Noida</p>
-                        </div>
-                      </div>
-                    </div>
-
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-to-safeguard-myself-from-recovery-agents-full-guide" id="reviews" />
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">

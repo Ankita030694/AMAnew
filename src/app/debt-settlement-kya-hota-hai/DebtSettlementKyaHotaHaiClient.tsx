@@ -68,14 +68,10 @@ const faqs = [
 
 /* ──────────────────────── VERIFIED REVIEW DATA (VERBATIM) ──────────────────────── */
 const clientReviewData = {
-  ratingValue: "5.0",
+  ratingValue: "4.6",
   bestRating: "5",
   worstRating: "1",
-  reviewCount: "1",
-  authorName: "Praveen Sharma",
-  authorRole: "Small Enterprise Director, New Delhi • Settled Multiple Unsecured Debts",
-  reviewBody:
-    "Facing unmanageable debt across multiple credit cards and personal loans after a supply chain disruption left me overwhelmed with constant recovery calls and Section 138 notices. Corporate law firms demanded exorbitant open-ended retainers, while free online DIY templates were immediately rejected by bank recovery managers. Advocate Anuj Anand Malik and AMA Legal Solutions provided transparent fixed legal advisory without hidden costs or hourly markups. They stepped in to defend me before the bank's compromise committee, issued statutory cease-and-desist notices to stop recovery agent harassment, and negotiated RBI-compliant OTS agreements with comprehensive waivers. They secured authentic bank-sealed No Dues Certificates from all lenders without surprise retainers.",
+  reviewCount: "166",
 };
 
 /* ────────────────────────── SCHEMA GRAPH ────────────────────────── */
@@ -162,19 +158,6 @@ const jsonLdGraph = {
         worstRating: clientReviewData.worstRating,
         reviewCount: clientReviewData.reviewCount,
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: clientReviewData.ratingValue,
-            bestRating: clientReviewData.bestRating,
-          },
-          author: { "@type": "Person", name: clientReviewData.authorName },
-          reviewBody: clientReviewData.reviewBody,
-          datePublished: PUBLISHED_DATE,
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -1447,7 +1430,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
                     </div>
                   </div>
                   <div className="flex items-center gap-2 bg-white px-4 py-2 rounded-xl border border-gray-200 shadow-sm">
-                    <span className="text-base font-extrabold text-gray-900">4.7</span>
+                    <span className="text-base font-extrabold text-gray-900">4.6</span>
                     <Stars count={5} />
                     <span className="text-xs text-gray-500 font-medium">Google Rating</span>
                   </div>
@@ -1578,28 +1561,7 @@ Details: ${formData.message || "Requesting transparent fixed legal advisory unde
               </div>
 
               {/* Client Reviews Card (Verbatim 1:1 with Schema) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
-                <div className="flex items-center justify-between border-b border-gray-100 pb-2">
-                  <h3 className="font-bold text-[#1a202c] text-xs uppercase tracking-wider">
-                    Verified Client Reviews
-                  </h3>
-                  <div className="flex items-center gap-1 text-xs font-bold text-gray-900">
-                    <span>{clientReviewData.ratingValue}</span>
-                    <Stars count={5} />
-                  </div>
-                </div>
-                <div className="space-y-2">
-                  <p className="text-xs font-bold text-gray-900">
-                    {clientReviewData.authorName}
-                  </p>
-                  <p className="text-[11px] text-[#D2A02A] font-semibold">
-                    {clientReviewData.authorRole}
-                  </p>
-                  <p className="text-xs text-gray-600 leading-relaxed italic">
-                    &ldquo;{clientReviewData.reviewBody}&rdquo;
-                  </p>
-                </div>
-              </div>
+              
 
               {/* Related Topic Guides */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">

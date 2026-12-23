@@ -100,14 +100,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Ananya Sharma" },
-      "reviewBody": "Managed to get my possession in a Noida Expressway project after sending a rigorous legal notice through AMA. Highly recommended for builder issues."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -460,19 +453,19 @@ export default function LegalNoticeNoidaPage() {
                 </div>
 
                 <div className="p-8 bg-white rounded-[40px] shadow-sm border border-gray-100">
-                  <h4 className="text-lg font-bold mb-4 text-gray-900">Noida Statistics</h4>
+                  <h4 className="text-lg font-bold mb-4 text-gray-900">Quick Facts</h4>
                   <div className="space-y-4">
                      <div className="flex justify-between items-center text-sm border-b pb-2">
-                        <span className="text-gray-500 text-xs uppercase font-bold opacity-50">Settlement Rate</span>
-                        <span className="font-bold text-[#D2A02A]">68%</span>
+                        <span className="text-gray-500 text-xs uppercase font-bold opacity-50">Google Rating</span>
+                        <span className="font-bold text-[#D2A02A]">4.6 / 5</span>
                      </div>
                      <div className="flex justify-between items-center text-sm border-b pb-2">
                         <span className="text-gray-500 text-xs uppercase font-bold opacity-50">Avg. Response Time</span>
                         <span className="font-bold text-blue-600">7-10 Days</span>
                      </div>
                      <div className="flex justify-between items-center text-sm pb-2">
-                        <span className="text-gray-500 text-xs uppercase font-bold opacity-50">Notices Sent (2025)</span>
-                        <span className="font-bold italic">2,400+</span>
+                        <span className="text-gray-500 text-xs uppercase font-bold opacity-50">Google Reviews</span>
+                        <span className="font-bold italic">166</span>
                      </div>
                   </div>
                 </div>

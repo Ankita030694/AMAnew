@@ -125,69 +125,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Sharma"
-      },
-      "reviewBody": "AMA Legal Solutions helped me navigate a highly complex divorce and custody battle. Their sensitivity to my children's needs and thorough understanding of family court procedures was exceptional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Malhotra"
-      },
-      "reviewBody": "Extremely professional family law services. They resolved our ancestral property partition dispute through mediation without stretching it in court for years. Highly recommended!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priyanka Sen"
-      },
-      "reviewBody": "Outstanding legal support during a very stressful time. The family lawyer assigned to my case was empathetic, highly skilled, and ensured I received fair maintenance for myself and my daughter."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Adiga"
-      },
-      "reviewBody": "They drafted our mutual consent divorce agreement perfectly, ensuring all financial settlements were ironclad. They made a painful process swift and respectable."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meenakshi Iyer"
-      },
-      "reviewBody": "If you need an expert family lawyer in India, AMA Legal Solutions is the firm to trust. Their deep knowledge of personal laws and persistent courtroom representation gave us a positive outcome."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -648,7 +586,7 @@ export default function FamilyLawyerPage() {
                       </a>
                     </div>
                     <p className="mt-10 text-xs md:text-base opacity-60">
-                      Confidential Advisory • 1940+ Successful Case Resolutions Across India
+                      Confidential Advisory • Rated 4.6 on Google
                     </p>
                   </div>
                 </section>

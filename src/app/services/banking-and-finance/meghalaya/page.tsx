@@ -116,60 +116,6 @@ const page = () => {
       "ratingValue": "4.6",
       "reviewCount": "166",
     },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Banrishisha L.",
-        },
-        "reviewBody":
-          "I run a homestay in Cherrapunji. Getting a bank loan was tough because of land papers. AMA Legal Solutions helped me get the Headman's NOC and the PMEGP subsidy.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Rahul Jain",
-        },
-        "reviewBody":
-          "We needed working capital for our cement plant in Byrnihat. They handled the leasehold mortgage documentation with MIDC and the bank consortium professionally.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Wansuk M.",
-        },
-        "reviewBody":
-          "Our Cooperative Society needed guidance on the FOCUS scheme. They helped us draft our bylaws and open the group account.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "James K.",
-        },
-        "reviewBody":
-          "We faced a SARFAESI notice on our commercial complex. Their legal team in Guwahati DRT fought for us and got a settlement approved.",
-      },
-    ],
   };
 
   return (

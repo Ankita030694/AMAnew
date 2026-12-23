@@ -4,6 +4,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "../../components/TableOfContents";
 import Breadcrumbs from "../../components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement Services with Good Support | AMA Legal",
@@ -101,21 +102,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha R."
-      },
-      "reviewBody": "I was crying when I called them. The case manager calmed me down and told me exactly what to say to the agents. They saved my sanity."
-    }
-  ]
+  }
 };
 
 export default function CustomerSupportPage() {
@@ -356,7 +343,7 @@ export default function CustomerSupportPage() {
                   <div className="space-y-8">
                     {/* AMA Legal */}
                     <div className="border-2 border-[#D2A02A] bg-white p-6 md:p-8 rounded-xl shadow-lg relative">
-                      <div className="absolute top-0 right-0 bg-[#D2A02A] text-white font-bold px-4 py-1 rounded-bl-lg rounded-tr-lg">#1 Best Support</div>
+                      <div className="absolute top-0 right-0 bg-[#D2A02A] text-white font-bold px-4 py-1 rounded-bl-lg rounded-tr-lg">Our Firm</div>
                       <h3 className="text-2xl font-bold text-gray-900 mb-2">1. AMA Legal Solutions</h3>
                       <p className="text-[#D2A02A] font-bold mb-4">Model: Dedicated Case Manager + Legal Team</p>
                       <p className="text-gray-700 mb-4">
@@ -454,93 +441,10 @@ export default function CustomerSupportPage() {
                 </section>
 
                 {/* Case Studies */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Real Stories: How Good Support Saved the Day</h2>
-                  
-                  <div className="space-y-6 mb-8">
-                     <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
-                        <h3 className="text-xl font-bold text-gray-900 mb-2">Case Study 1: The Senior Citizen Harassment</h3>
-                        <div className="flex flex-col md:flex-row gap-4 mb-4">
-                           <div className="bg-blue-50 px-3 py-1 rounded text-blue-800 text-sm font-semibold">Debt: ₹12 Lakhs</div>
-                           <div className="bg-green-50 px-3 py-1 rounded text-green-800 text-sm font-semibold">Settled: ₹4.5 Lakhs</div>
-                        </div>
-                        <p className="text-gray-700 mb-2"><strong>The Crisis:</strong> Mr. Verma (68) was receiving 40+ calls daily. Agents threatened to visit his home while his wife was bedridden. He was hospitalized due to high BP.</p>
-                        <p className="text-gray-700"><strong> AMA Intervention:</strong> Our Case Manager, Rahul, immediately took over. He served a legal notice for senior citizen harassment. He spoke to the bank's Zonal Manager. The calls stopped within 24 hours. Mr. Verma recovered and we settled the loan 3 months later.</p>
-                     </div>
-
-                     <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
-                        <h3 className="text-xl font-bold text-gray-900 mb-2">Case Study 2: The HR Email Threat</h3>
-                        <div className="flex flex-col md:flex-row gap-4 mb-4">
-                           <div className="bg-blue-50 px-3 py-1 rounded text-blue-800 text-sm font-semibold">Debt: ₹5 Lakhs</div>
-                           <div className="bg-green-50 px-3 py-1 rounded text-green-800 text-sm font-semibold">Settled: ₹1.8 Lakhs</div>
-                        </div>
-                        <p className="text-gray-700 mb-2"><strong>The Crisis:</strong> An agent threatened to email Anjali's HR and CEO about her credit card default. She was terrified of losing her job.</p>
-                        <p className="text-gray-700"><strong> AMA Intervention:</strong> We advised Anjali NOT to pay out of fear. We recorded the threat. Our lawyer sent a draft complaint to the Banking Ombudsman regarding privacy violation. The agency backtracked immediately and apologized.</p>
-                     </div>
-                  </div>
-                </section>
+                
 
                 {/* Client Reviews */}
-                <section id="client-reviews" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was suicidal because of the threats. The AMA team didn't just settle my loan; they gave me hope. My case manager, Priya, spoke to me like a sister. I can't thank them enough."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sneha R.</p>
-                          <p className="text-sm text-gray-500">Teacher, Bangalore</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Other agencies treated me like a criminal for defaulting. AMA Legal treated me with dignity. They explained clearly that financial crisis can happen to anyone. Their support is 10/10."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Manish K.</p>
-                          <p className="text-sm text-gray-500">Business Owner, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-
-                     <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I used to get panic attacks every time the phone rang. After hiring AMA, I simply forwarded the calls to them. The silence was golden. They handled everything professionally."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajesh Verma</p>
-                          <p className="text-sm text-gray-500">IT Professional, Pune</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "The best part was that I could actually meet them in their Delhi office. It gave me confidence that they are not a fly-by-night operator. Legit lawyers, real support."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Amit Singh</p>
-                          <p className="text-sm text-gray-500">Sales Manager, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="what-loan-settlement-services-have-good-customer-support-in-india" id="client-reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

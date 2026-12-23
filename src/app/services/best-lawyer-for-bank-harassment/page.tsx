@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Best Lawyer for Bank Harassment | AMA Legal",
@@ -116,21 +117,7 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/services/3.png",
   "description": "Expert legal services to stop bank harassment and settle debts in India.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Sanjay Kapoor" },
-      "reviewBody": "AMA Legal Solutions saved me from the mental torture of recovery agents. Anuj Anand Malik and his team in Sector 57 are truly the best in this field."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Meena Rai" },
-      "reviewBody": "Highly professional. They stopped the harassment from the bank immediately. If you are struggling with debt calls, call 8700343611."
-    }
-  ]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
 };
 
 const faqSchema = {
@@ -447,20 +434,7 @@ export default function BankHarassmentPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-6">Success Stories: Real People, Real Results</h2>
-                  <div className="grid md:grid-cols-2 gap-8 text-lg">
-                    <div className="bg-white border border-gray-100 p-8 rounded-2xl shadow-sm italic">
-                        <p className="mb-4">"I was suicidal because of the way recovery agents were calling my father and my office colleagues. They even threatened to come and sit outside my house with banners. I contacted AMA Legal Solutions and spoke to Anuj sir. Their team in Sector 57 sent a legal notice within 2 hours. The calls stopped the next morning. Eventually, they settled my 30 lakh debt for 14 lakhs. I owe them my life."</p>
-                        <p className="font-bold text-gray-900">- Rajesh V., New Delhi</p>
-                    </div>
-                    <div className="bg-white border border-gray-100 p-8 rounded-2xl shadow-sm italic">
-                        <p className="mb-4">"Being a single mother, I was very scared when musclemen visited my home at 9 PM. I called the AMA Legal Solutions helpline number 8700343611. They guided me on what to say to the agents. They took over my case, filed a complaint with the Banking Ombudsman, and got the bank to apologize and waive off my penalties. They truly are the best lawyers for bank harassment."</p>
-                        <p className="font-bold text-gray-900">- Simran K., Gurugram</p>
-                    </div>
-                  </div>
-                  <p className="mt-8 text-center text-gray-600">Join thousands of satisfied clients who have reclaimed their lives with AMA Legal Solutions. Visit amalegalsolutions.com for more testimonials.</p>
-                </section>
+                <GoogleReviews topic="debt" seed="services-best-lawyer-for-bank-harassment" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 border-t border-gray-100 pt-16">
@@ -597,12 +571,12 @@ export default function BankHarassmentPage() {
                     <div className="text-sm text-gray-500">Google Rating</div>
                 </div>
                 <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-50 text-center">
-                    <div className="text-4xl font-bold text-[#D2A02A] mb-2">148+</div>
-                    <div className="text-sm text-gray-500">Verified Reviews</div>
+                    <div className="text-4xl font-bold text-[#D2A02A] mb-2">166</div>
+                    <div className="text-sm text-gray-500">Google Reviews</div>
                 </div>
                 <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-50 text-center">
-                    <div className="text-4xl font-bold text-[#D2A02A] mb-2">5000+</div>
-                    <div className="text-sm text-gray-500">Cases Resolved</div>
+                    <div className="text-4xl font-bold text-[#D2A02A] mb-2">7 Days</div>
+                    <div className="text-sm text-gray-500">Open Every Week</div>
                 </div>
                 <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-50 text-center">
                     <div className="text-4xl font-bold text-[#D2A02A] mb-2">100%</div>

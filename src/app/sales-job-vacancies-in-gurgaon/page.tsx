@@ -26,7 +26,7 @@ const faqs = [
 
   {
     question: "Which are the best areas in Gurgaon to find sales vacancies?",
-    answer: "Cyber City, Golf Course Road, and Sector 44 are choice locations. AMA Legal Solutions is strategically located to serve these primary business hubs, providing our sales team with access to the city's top corporate clients."
+    answer: "Cyber City, Golf Course Road, and Sector 44 are choice locations. AMA Legal Solutions is strategically located to serve these primary business hubs, providing our sales team with access to our corporate clients."
   },
   {
     question: "How can I apply for the Business Development role at AMA Legal Solutions?",
@@ -67,7 +67,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "AMA Legal Solutions is Hiring: Sales & Business Development Executives in Gurgaon 2026",
-  "description": "Join India's leading law firm. AMA Legal Solutions is hiring ambitious Sales and Business Development professionals in Gurgaon. Explore high-paying roles and land your dream career today.",
+  "description": "Join our law firm. AMA Legal Solutions is hiring ambitious Sales and Business Development professionals in Gurgaon. Explore high-paying roles and land your dream career today.",
   "image": "https://www.amalegalsolutions.com/services/sales-hub.png",
   "author": {
     "@type": "Organization",
@@ -106,7 +106,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Careers at AMA Legal Solutions",
   "image": "https://www.amalegalsolutions.com/services/sales-hub.png",
-  "description": "Professional growth opportunities for sales experts at one of India's top law firms.",
+  "description": "Professional growth opportunities for sales experts at one of the established law firms.",
   "brand": {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
@@ -115,21 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Working at AMA Legal has been a game-changer for my sales career. The mentorship and growth opportunities are world-class."
-    }
-  ]
+  }
 };
 
 export const metadata = {

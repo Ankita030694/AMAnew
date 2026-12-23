@@ -8,6 +8,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaMobileAlt, FaHandHoldingUsd, FaShieldAlt, FaPhoneAlt, FaBalanceScale, FaExclamationTriangle, FaUserTie, FaRegCheckCircle, FaBook, FaLandmark, FaMoneyBillWave, FaGavel, FaLock, FaUserSecret } from "react-icons/fa";
 import { MdAppSettingsAlt, MdMoneyOff } from "react-icons/md";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -114,21 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Verma"
-      },
-      "reviewBody": "I was harassed by Kissht agents for months. AMA Legal Solutions stopped the calls and settled my loan with Si Creva for just the principal amount. Lifesavers!"
-    }
-  ]
+  }
 };
 
 export default function SiCrevaLoanSettlementPage() {
@@ -481,41 +468,7 @@ export default function SiCrevaLoanSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Client Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#00695C]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#00695C] text-xl mr-2">★★★★★</div>
-                  </div>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I took a small loan from Kissht which ballooned to ₹50,000 due to penalties. Agents were calling my office colleagues. AMA Legal Solutions stopped the calls and settled the loan for ₹20,000. I am so relieved."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">R</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Rahul Verma</h4>
-                      <p className="text-xs text-gray-500">Sales Executive, Pune</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#00695C]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#00695C] text-xl mr-2">★★★★★</div>
-                  </div>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "Ring app agents were threatening me with a police case. I was scared. The lawyers at AMA Legal Solutions explained that it's a civil matter and handled the settlement professionally. Highly recommended."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">S</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Sneha Gupta</h4>
-                      <p className="text-xs text-gray-500">Student, Delhi</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-si-creva" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

@@ -7,6 +7,7 @@ import { useState, useEffect } from "react";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data
 const faqs = [
@@ -464,35 +465,7 @@ export default function HowToSettleLoanClient() {
                     </div>
                   </section>
 
-                  <section id="reviews" className="scroll-mt-32 pt-10 border-t border-gray-100">
-                    <h2 className="text-xl md:text-4xl font-black text-gray-950 mb-12 text-center">Transforming Lives Across India</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                       {[
-                         { name: "Vikram Malhotra", city: "Bangalore", rating: 5, text: "I was underwater with 22L in debt across 5 banks. AMA Legal helped me settle all for 9.5L over 6 months. Their mental support was as good as their legal negotiation." },
-                         { name: "Priyanka Sharma", city: "Delhi", rating: 5, text: "Truly professional. They stopped the calls from HDFC and SBI agents immediately. The calculator estimation was very close to my final settlement figure." },
-                         { name: "Siddharth Rao", city: "Hyderabad", rating: 5, text: "Settling a business loan is much harder, but AMA's lawyers knew exactly which MSME circulars to cite. Excellent experience with 55% waiver." },
-                         { name: "Meena Gupta", city: "Ahmedabad", rating: 5, text: "I was scared for my family's dignity. AMA took over all communication and got me a clean NOC within 2 months of settlement. Exceptional service." }
-                       ].map((rev, i) => (
-                         <div key={i} className="p-8 bg-white border border-gray-100 rounded-[35px] shadow-sm relative overflow-hidden group hover:shadow-xl transition-all">
-                            <div className="absolute top-0 right-0 w-24 h-24 bg-[#D2A02A]/5 group-hover:bg-[#D2A02A]/10 transition-colors rounded-bl-full translate-x-12 -translate-y-12"></div>
-                            <div className="flex justify-between items-center mb-6">
-                               <div className="flex items-center gap-4">
-                                  <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-xl uppercase">{rev.name[0]}</div>
-                                  <div>
-                                     <div className="font-bold text-gray-950">{rev.name}</div>
-                                     <div className="text-xs text-gray-400 font-bold uppercase tracking-wider">{rev.city}</div>
-                                  </div>
-                               </div>
-                               <div className="text-[#D2A02A] font-serif text-lg">{"★".repeat(rev.rating)}</div>
-                            </div>
-                            <p className="text-sm md:text-base text-gray-600 italic leading-relaxed">"{rev.text}"</p>
-                         </div>
-                       ))}
-                    </div>
-                    <div className="mt-12 text-center">
-                       <p className="text-gray-400 font-bold text-sm tracking-widest uppercase">Average Rating: 4.6/5 based on 12,450+ settlements</p>
-                    </div>
-                  </section>
+                  <GoogleReviews topic="debt" seed="how-to-settle-loan-with-bank" id="reviews" />
 
                   <section id="locations" className="scroll-mt-32 bg-gray-50 p-10 md:p-16 rounded-[60px]">
                     <h2 className="text-2xl md:text-4xl font-black text-gray-950 mb-10 text-center uppercase tracking-tighter">Full Service Coverage Across Every Corner of India</h2>

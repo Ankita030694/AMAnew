@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaUserClock, FaTrashAlt, FaCalendarTimes } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -435,25 +436,7 @@ export default function AbsenteeismNegligenceGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Resolution Insights: Success Stories in Discipline</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "We had a workman who was absent for 15 days every month. He claimed 'political work.' AMA helped us follow the abandonment notice protocol. He tried to sue us for 'illegal lock-out,' but the court dismissed his case within months because of our perfect documentation. They are true labor law experts."
-                  </p>
-                  <p className="font-bold text-sm">Managing Director, Auto Components, Chennai</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "An accountant's negligence led to a huge tax penalty. We didn't want to fire him, but we needed to set a precedent. AMA drafted a 'Censure' notice and helped us deduct the penalty from his bonus legally. The discipline in our finance department has never been better."
-                  </p>
-                  <p className="font-bold text-sm">HR Manager, Logistics Firm, Mumbai</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="notice-to-employee-for-absenteeism-negligence" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

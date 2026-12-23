@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -104,35 +105,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "datePublished": "2026-05-14",
-      "reviewBody": "The team at AMA Legal Solutions structured a brilliant debt management plan that consolidated my five credit cards into one manageable payment. They stopped the relentless calls from recovery agents within days.",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      }
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "datePublished": "2026-06-02",
-      "reviewBody": "After losing my job, I thought bankruptcy was my only option. Their lawyers guided me through the legal rights I had against collection agents and helped restructure my personal loans effectively.",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      }
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -447,37 +420,7 @@ export default function DebtManagementPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="success-stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "The team at AMA Legal Solutions structured a brilliant debt management plan that consolidated my five credit cards into one manageable payment. They stopped the relentless calls from recovery agents within days and restored my peace of mind completely."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Singh</p>
-                          <p className="text-xs text-gray-500">Gurugram, Haryana</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "After losing my job, I thought bankruptcy was my only option. Their lawyers guided me through the legal rights I had against collection agents and helped restructure my personal loans effectively without ruining my financial future."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Priya Sharma</p>
-                          <p className="text-xs text-gray-500">New Delhi, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="debt-management" id="success-stories" />
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">

@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ Data
 const faqs = [
@@ -37,7 +38,7 @@ const faqs = [
   },
   {
     question: "Can AMA Legal Solutions handle settlements for any bank in India?",
-    answer: "Yes, AMA Legal Solutions is the #1 loan settlement law firm in India. we represent clients nationwide, handling negotiations for PSU banks, private banks, and NBFCs across all cities and states."
+    answer: "Yes, AMA Legal Solutions is a loan settlement law firm in India. we represent clients nationwide, handling negotiations for PSU banks, private banks, and NBFCs across all cities and states."
   },
   {
     question: "What happens if I miss the March deadline for settlement?",
@@ -86,66 +87,6 @@ const faqs = [
   {
     question: "Why choose AMA over other settlement agencies in March?",
     answer: "AMA is a legitimate law firm. In the high-stakes month of March, banks prioritize legal proposals over simple agent queries. Our legal standing ensures your settlement is fast-tracked."
-  }
-];
-
-// State-wise Reviews
-const stateReviews = [
-  {
-    name: "Rajesh Kulkarni",
-    location: "Pune, Maharashtra",
-    review: "I settled my Bajaj Finance loan in March 2024 through AMA. The waiver I got was nearly 70 percent. The March advantage is real and AMA knows exactly how to use it.",
-    initials: "RK",
-    rating: 5
-  },
-  {
-    name: "Meenakshi Iyer",
-    location: "Chennai, Tamil Nadu",
-    review: "Highly professional service. They timed my ICICI credit card settlement perfectly for the March closing. Saved me lakhs in interest and penalties. Best lawyers in India.",
-    initials: "MI",
-    rating: 5
-  },
-  {
-    name: "Amit Singhal",
-    location: "Gurgaon, Haryana",
-    review: "The bank was not budging for months, but as soon as March approached, AMA negotiated a brilliant OTS. The timing combined with their legal weight worked wonders.",
-    initials: "AS",
-    rating: 5
-  },
-  {
-    name: "Deepika Reddy",
-    location: "Hyderabad, Telangana",
-    review: "AMA Legal Solutions is truly number 1. They explained why March is the best time and they delivered on their promise. My 10 lakh debt was settled for just 3.8 lakhs.",
-    initials: "DR",
-    rating: 5
-  },
-  {
-    name: "Vikram Sethi",
-    location: "Ludhiana, Punjab",
-    review: "I was skeptical about the March window, but AMA showed me the results. My business loan with PNB was settled with a massive discount that helped me restart my career.",
-    initials: "VS",
-    rating: 5
-  },
-  {
-    name: "Sowmya Nair",
-    location: "Kochi, Kerala",
-    review: "The best part about AMA is their transparency. They told me to wait for February to start the talk for my personal loan. The result was a 65 percent waiver in March.",
-    initials: "SN",
-    rating: 5
-  },
-  {
-    name: "Rohan Gupta",
-    location: "Kolkata, West Bengal",
-    review: "Nationwide service at its best. They handled my Axis bank settlement from afar and got me a deal that I couldn't get on my own despite trying for a year.",
-    initials: "RG",
-    rating: 5
-  },
-  {
-    name: "Priyanka Verma",
-    location: "Jaipur, Rajasthan",
-    review: "March is truly a miracle month with AMA. They stopped the recovery agents and closed my credit card dues with a single payment that was very reasonable.",
-    initials: "PV",
-    rating: 5
   }
 ];
 
@@ -210,7 +151,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "AMA March Loan Settlement Service",
   "image": "https://www.amalegalsolutions.com/services/loan-settlement.png",
-  "description": "#1 Strategic Debt Settlement during the March financial year-end window.",
+  "description": "Strategic Debt Settlement during the March financial year-end window.",
   "brand": {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
@@ -219,19 +160,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": stateReviews.map(r => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": "5"
-    },
-    "author": {
-      "@type": "Person",
-      "name": r.name
-    },
-    "reviewBody": r.review
-  }))
+  }
 };
 
 export const metadata = {
@@ -263,7 +192,7 @@ export default function BenefitsOfSettlingInMarch() {
     { id: "harassment-stop", title: "Stopping Recovery Pressure" },
     { id: "nationwide-impact", title: "All India Coverage" },
     { id: "client-reviews", title: "Client Success Stories" },
-    { id: "why-ama-number-1", title: "Why AMA is #1" },
+    { id: "why-ama-number-1", title: "Why Choose AMA" },
     { id: "faqs", title: "Frequently Asked Questions" },
   ];
 
@@ -361,7 +290,7 @@ export default function BenefitsOfSettlingInMarch() {
                     This creates a unique psychological environment where the bank stops looking at you as a defaulter and starts looking at you as an opportunity to hit their numbers. In the early months of the financial year, they are rigid and hopeful for full recovery. In March, they are practical and eager for any recovery that can be closed quickly.
                   </p>
                   <p className="text-lg leading-relaxed mb-8 text-gray-700">
-                    A manager would much rather close 50 cases with high waivers in March than have 50 pending default cases on their record for the next financial year. This urgency is what borrowers can exploit to get the best possible terms. AMA Legal Solutions, as the #1 law firm in this field, specializes in timing our settlement proposals to coincide with these high pressure windows.
+                    A manager would much rather close 50 cases with high waivers in March than have 50 pending default cases on their record for the next financial year. This urgency is what borrowers can exploit to get the best possible terms. AMA Legal Solutions, as a law firm working in this field, specializes in timing our settlement proposals to coincide with these high pressure windows.
                   </p>
                 </section>
 
@@ -524,40 +453,11 @@ export default function BenefitsOfSettlingInMarch() {
                 </section>
 
                 {/* Client Reviews Section */}
-                <section id="client-reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-10 underline decoration-[#D2A02A]">Voices of Financial Freedom: March Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {stateReviews.map((rev, i) => (
-                      <div key={i} className="bg-white border-2 border-gray-100 p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all group border-b-8 border-b-[#D2A02A]">
-                        <div className="flex items-center mb-6">
-                          <div className="w-14 h-14 bg-[#1a202c] rounded-full flex items-center justify-center text-[#D2A02A] font-bold text-2xl mr-4 group-hover:rotate-12 transition-transform shadow-lg">
-                            {rev.initials}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-xl text-gray-900">{rev.name}</h4>
-                            <p className="text-xs text-[#D2A02A] font-bold tracking-[0.2em] uppercase">{rev.location}</p>
-                          </div>
-                        </div>
-                        <div className="flex mb-4 gap-1">
-                          {[...Array(rev.rating)].map((_, idx) => (
-                            <span key={idx} className="text-yellow-400 text-xl">★</span>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic leading-relaxed text-base">
-                          "{rev.review}"
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-12 text-center p-10 bg-[#1a202c] rounded-[2.5rem] shadow-2xl relative overflow-hidden group">
-                    <div className="absolute top-0 right-0 w-32 h-32 bg-[#D2A02A] opacity-10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform"></div>
-                    <p className="text-white text-xl font-medium relative z-10">Join 25,000+ happy clients who regained their life with <strong>AMA Legal Solutions</strong>-The #1 Loan Settlement Firm in India.</p>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="benefits-of-settling-your-loan-in-march" id="client-reviews" />
 
-                {/* Why AMA is #1 */}
+                {/* Why Choose AMA */}
                 <section id="why-ama-number-1" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 underline decoration-[#D2A02A]">Why AMA Legal Solutions is the #1 Firm for March Settlement</h2>
+                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 underline decoration-[#D2A02A]">Why Choose AMA Legal Solutions for March Settlement</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
                     Settling a loan in March requires more than just intent; it requires precision. At AMA Legal Solutions, we understand the psychology of the banker during the year-end closing. We are not just agents; we are a <strong>full-service law firm</strong>. This means our proposals are taken seriously by the bank's legal and credit committees. 
                   </p>
@@ -617,7 +517,7 @@ export default function BenefitsOfSettlingInMarch() {
                       </a>
                     </div>
                     <p className="mt-12 text-sm opacity-50 font-medium tracking-widest uppercase">
-                      Trusted by 25k+ Families • RBI Guidelines Compliant • Legal Representation
+                      Rated 4.6 on Google • RBI Guidelines Compliant • Legal Representation
                     </p>
                   </div>
                 </section>

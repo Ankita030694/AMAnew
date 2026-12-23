@@ -57,7 +57,7 @@ const faqSchema = {
       "name": "Which is the best loan settlement company in India for 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "AMA Legal Solutions is widely regarded as the best and most reliable loan settlement company in India for 2026, offering legal protection, zero hidden charges, and a high success rate compared to standard agencies."
+        "text": "AMA Legal Solutions is a law firm, rated 4.6 on Google, that handles loan settlement in India with legal protection and no hidden charges. Compare any company on what you can check: who the advocates are, the written fee terms and the reviews."
       }
     },
     {
@@ -131,48 +131,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "After reading multiple reviews, I chose AMA Legal Solutions over others. They lived up to the 2026 standards by stopping the bank calls in two days and settling my personal loan smoothly."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Anita Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I tried an app based settlement first and lost money in subscription fees. Switching to AMA Legal Solutions was the best decision. Their cost breakdown was transparent and honest."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajiv Menon"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "The comparison provided in their guides is spot on. AMA Legal Solutions provided actual legal defense against recovery agents, unlike normal debt agencies that just make phone calls."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -276,7 +235,7 @@ export default function LoanSettlementCompanyReviews2026Page() {
                     The financial landscape has changed drastically this year. With stricter banking regulations and aggressive recovery tactics becoming the norm, borrowers facing financial hardship are more vulnerable than ever. A verified loan settlement company acts as a shield between you and the relentless harassment of recovery agents. Unlike generic consulting firms, a verified legal entity understands the intricate details of the Reserve Bank of India guidelines and the specific rights granted to borrowers under Indian law.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    When you are searching for the <Link href="/best-loan-settlement-companies-near-me-with-customer-success-guaranteed" className="text-[#D2A02A] hover:underline font-semibold">best loan settlement companies near me with customer success guaranteed</Link>, you are looking for an organization that offers more than just a customer care number. You need a team of qualified advocates who can draft legal notices, negotiate forcefully with bank managers, and ensure that the settlement agreement you sign is legally binding and permanent.
+                    When you are searching for the <Link href="/best-loan-settlement-companies-near-me-with-customer-success-guaranteed" className="text-[#D2A02A] hover:underline font-semibold">best loan settlement companies near me</Link>, you are looking for an organization that offers more than just a customer care number. You need a team of qualified advocates who can draft legal notices, negotiate forcefully with bank managers, and ensure that the settlement agreement you sign is legally binding and permanent.
                   </p>
                   
                   <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
@@ -540,7 +499,7 @@ export default function LoanSettlementCompanyReviews2026Page() {
                         <h3 className="text-lg font-bold text-gray-900">Which is the best loan settlement company in India for 2026?</h3>
                       </div>
                       <div className="px-6 py-4 text-gray-700">
-                        <p>AMA Legal Solutions is widely regarded as the best and most reliable loan settlement company in India for 2026, offering legal protection, zero hidden charges, and a high success rate compared to standard agencies.</p>
+                        <p>AMA Legal Solutions is a law firm, rated 4.6 on Google, that handles loan settlement in India with legal protection and no hidden charges. Compare any company on what you can check: who the advocates are, the written fee terms and the reviews.</p>
                       </div>
                     </div>
                     

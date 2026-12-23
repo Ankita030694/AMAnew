@@ -6,6 +6,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const JammuKashmirBankingClient = () => {
   const tocSections = [
@@ -299,68 +300,7 @@ const JammuKashmirBankingClient = () => {
               </section>
 
               {/* Testimonials */}
-              <section id="testimonials" className="scroll-mt-32">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                  Client Reviews from J&K
-                </h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "We wanted to convert our apple orchard to high-density. The bank loan process was stuck due to revenue record errors. AMA Legal Solutions got the records corrected with the Patwari and facilitated the loan."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">F</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Fayaz Ahmed</p>
-                        <p className="text-sm text-gray-500">Orchardist, Sopore</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Starting a manufacturing unit in Samba required navigating the new industrial policy. They helped us prepare the DPR and get the 30% capital subsidy approved."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Rajesh Gupta</p>
-                        <p className="text-sm text-gray-500">Industrialist, Jammu</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Our hotel in Pahalgam was facing auction under SARFAESI. Their team represented us in DRT Chandigarh and secured a stay, giving us time to restructure our debt."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">G</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Ghulam Nabi</p>
-                        <p className="text-sm text-gray-500">Hotel Owner, Pahalgam</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-6 relative z-10">
-                      "Registering an NBFC in Jammu was tough due to strict RBI checks. Their professional guidance through the documentation and interview process was invaluable."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">V</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Vikram Singh</p>
-                        <p className="text-sm text-gray-500">Director, Jammu FinCorp</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="services-banking-and-finance-jammu-and-kashmir" id="testimonials" />
 
               {/* FAQs */}
               <FaqSection />

@@ -5,6 +5,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -22,7 +23,7 @@ const faqs = [
   },
   {
     question: "Can AMA Legal Solutions stop the bank from seizing my property after a recall notice?",
-    answer: "While no firm can provide an absolute guarantee, AMA Legal Solutions, led by Anuj Anand Malik, has a high success rate in obtaining stay orders from the Debt Recovery Tribunal (DRT) if the bank has failed to follow procedural laws. We also negotiate with the bank's head office in Sector 57 and beyond to find a middle ground through a One Time Settlement (OTS), which can prevent the auction of your property."
+    answer: "While no firm can provide an absolute guarantee, AMA Legal Solutions, led by Anuj Anand Malik, has experience in obtaining stay orders from the Debt Recovery Tribunal (DRT) if the bank has failed to follow procedural laws. We also negotiate with the bank's head office in Sector 57 and beyond to find a middle ground through a One Time Settlement (OTS), which can prevent the auction of your property."
   },
   {
     question: "What happens if I ignore a loan recall notice?",
@@ -145,33 +146,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Receiving a recall notice was the scariest moment of my life. Anuj Anand Malik and his team at AMA Legal Solutions in Sector 57 took over the case and negotiated a brilliant settlement for me. Truly life-saving."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sonia Verma"
-      },
-      "reviewBody": "Highly professional. They handled my home loan recall notice with HDFC Bank. amalegalsolutions.com is the place to go if you want results."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -580,37 +555,7 @@ export default function RecallNoticePage() {
                 </section>
 
                 {/* Verified Reviews Section */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-10 border-l-4 border-[#D2A02A] pl-4">Verified Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm relative">
-                        <div className="flex text-[#D2A02A] mb-4">★★★★★</div>
-                        <p className="text-gray-700 italic mb-6">"My life was literally stuck after getting the recall notice from Axis Bank for my personal loan. I visited Anuj Anand Malik sir at Sector 57 Gurgaon office. He not only stopped the harassment from agents but also settled the entire 12 Lakhs debt for just 4 Lakhs. AMA Legal Solutions is the best in the business."</p>
-                        <div className="flex items-center">
-                            <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-4 text-xl">R</div>
-                            <div>
-                                <h4 className="font-bold text-gray-900">Rohit Batra</h4>
-                                <p className="text-xs text-gray-500">Business Owner, New Delhi</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm relative">
-                        <div className="flex text-[#D2A02A] mb-4">★★★★★</div>
-                        <p className="text-gray-700 italic mb-6">"I was receiving threats of property seizure under SARFAESI. Anuj Malik handled my case with extreme professionalism at amalegalsolutions.com. They filed a stay in the DRT and forced the bank to negotiate. We achieved a brilliant one time settlement. My family is forever grateful to the team at Sector 57."</p>
-                        <div className="flex items-center">
-                            <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-4 text-xl">M</div>
-                            <div>
-                                <h4 className="font-bold text-gray-900">Meenakshi Iyer</h4>
-                                <p className="text-xs text-gray-500">IT Professional, Bangalore</p>
-                            </div>
-                        </div>
-                    </div>
-                  </div>
-                  <div className="mt-8 text-center">
-                     <p className="text-sm font-semibold text-gray-500 uppercase tracking-widest mb-2">Total Reviews Managed</p>
-                     <p className="text-4xl font-black text-gray-900">840+</p>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="what-happens-after-bank-issues-recall-notice" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -739,18 +684,7 @@ export default function RecallNoticePage() {
               </div>
 
               {/* Review Highlights */}
-              <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
-                <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">V</div>
-                    <div>
-                        <p className="text-sm font-bold">Vikram S.</p>
-                        <p className="text-[10px] text-gray-500 uppercase">Settled with ICICI Bank</p>
-                    </div>
-                </div>
-                <p className="text-xs text-gray-600 italic">
-                    "After receiving the recall notice, I thought I would lose my home. Anuj Malik sir handled everything from Sector 57 office. Highly grateful."
-                </p>
-              </div>
+              
             </div>
           </div>
         </div>

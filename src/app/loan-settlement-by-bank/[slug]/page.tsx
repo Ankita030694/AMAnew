@@ -10,6 +10,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { getBankSettlementSEO } from "@/lib/seo";
 import { getBankSettlementProfile } from "@/lib/bankContentEngine";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const slugify = (text: any) => {
   return text
@@ -153,19 +154,7 @@ export default async function BankSlugPage({ params }: { params: any }) {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": bankProfile.reviews.map(r => ({
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": r.rating
-      },
-      "author": {
-        "@type": "Person",
-        "name": r.author
-      },
-      "reviewBody": r.quote
-    }))
+    }
   };
 
   const tocSections = [
@@ -440,26 +429,7 @@ export default async function BankSlugPage({ params }: { params: any }) {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Experiences with {bankName}</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {bankProfile.reviews.map((r, idx) => (
-                      <div key={idx} className="bg-gray-50 p-6 md:p-8 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">&quot;</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10 text-sm md:text-base leading-relaxed">
-                          &quot;{r.quote}&quot;
-                        </p>
-                        <div className="flex items-center justify-between">
-                          <div>
-                            <p className="font-bold text-gray-900 text-sm">{r.author}</p>
-                            <p className="text-xs text-gray-500">{r.profile}</p>
-                          </div>
-                          <span className="text-xs font-semibold text-[#D2A02A] bg-[#D2A02A]/10 px-3 py-1 rounded-full">★★★★★ 5.0</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed={resolvedParams.slug} id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

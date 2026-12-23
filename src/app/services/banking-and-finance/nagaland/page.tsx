@@ -116,60 +116,6 @@ const page = () => {
       "ratingValue": "4.6",
       "reviewCount": "166",
     },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Akum Jamir",
-        },
-        "reviewBody":
-          "I applied for a CMMFI loan for my food processing unit in Dimapur. The paperwork was overwhelming. AMA Legal Solutions helped me organize my documents and get the subsidy approved.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Temjen Ao",
-        },
-        "reviewBody":
-          "We are a private finance firm. We needed the Money Lenders License to operate legally. They guided us through the DC office procedures smoothly.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Kevi Rengma",
-        },
-        "reviewBody":
-          "My hotel project in Kohima was stalled due to land collateral issues with the bank. Their legal opinion on Article 371A helped convince the bank manager.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Limasunep",
-        },
-        "reviewBody":
-          "We had a complex recovery case in DRT Guwahati. Since we are based in Mokokchung, travelling was hard. They represented us effectively in Guwahati.",
-      },
-    ],
   };
 
   return (

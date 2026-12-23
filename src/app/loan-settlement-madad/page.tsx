@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -79,27 +80,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Vikas Sharma"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-      "reviewBody": "The madad provided by the legal team was phenomenal. They stopped the daily harassment calls from recovery agents within 48 hours and settled my 10 Lakh personal loan for just 3.5 Lakhs."
-    },
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Priya Ranjan"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-      "reviewBody": "I was falling for a fake settlement agency until I read about the red flags here. AMA Legal Solutions provided genuine madad, drafted a strong hardship letter, and guided me through Lok Adalat."
-    },
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Suresh Gupta"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "4.9", "bestRating": "5"},
-      "reviewBody": "Excellent professional madad. No hidden fees. The lawyer represented me directly with the bank's recovery head. I finally have peace of mind and zero debt."
-    }
-  ]
+  }
 };
 
 const articleSchema = {
@@ -184,7 +165,6 @@ export default function LoanSettlementMadadPage() {
     { id: "how-our-experts-provide", title: "How Our Legal Experts Provide 'Madad'" },
     { id: "red-flags", title: "Red Flags: Identifying Fake Agencies" },
     { id: "legal-process-map", title: "Step-by-Step Process" },
-    { id: "success-stories", title: "Success Stories" },
     { id: "faqs", title: "FAQs" },
     { id: "reviews", title: "Client Reviews" }
   ];
@@ -361,35 +341,7 @@ export default function LoanSettlementMadadPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="success-stories" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Success Stories of Borrowers We Have Assisted</h2>
-                  <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        Success stories of borrowers we have assisted serve as powerful testaments to the efficacy of genuine legal madad. Consider the case of a mid level IT executive in Bengaluru who lost his job during corporate downsizing. Burdened with forty lakhs in unsecured personal loans and credit card debt, he was subjected to relentless harassment that drove him to the brink of despair. Our legal team intervened, halted the abusive calls within forty eight hours, and successfully negotiated a consolidated settlement of fourteen lakhs, saving him twenty six lakhs and preserving his sanity.
-                      </p>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        In another compelling instance, a small business owner in Delhi faced financial ruin when her primary client defaulted on massive payments. Her business loan became an NPA, and the bank threatened to attach her commercial property. By seeking timely legal madad, we were able to route her case through the Delhi State Legal Services Authority Lok Adalat. We presented an airtight hardship file, and the presiding judge facilitated a compromise that waived all penal interest and reduced the principal by thirty percent, allowing her to save her business premises and gradually clear her dues.
-                      </p>
-                    </div>
-                  </div>
-                  <p className="mb-4 text-gray-700">
-                    These success stories underscore a fundamental truth: you do not have to face the banking Goliath alone. The system is undeniably stacked in favor of the lenders, but the law provides specific mechanisms to protect the distressed borrower. By securing professional legal representation, you level the playing field. You transition from being a helpless victim of aggressive recovery tactics to an empowered citizen exercising your constitutional and contractual rights. Genuine madad transforms an insurmountable crisis into a structured, resolvable problem.
-                  </p>
-                  <p className="mb-4 text-gray-700">
-                    It is imperative to understand the long term implications of a loan settlement. While it provides immediate relief from crippling debt and severe harassment, it does leave a permanent mark on your financial history. The 'Settled' tag on your CIBIL report will temporarily restrict your ability to secure new unsecured credit. However, when faced with the alternative of endless litigation, public humiliation, and perpetual anxiety, a temporary drop in credit score is a highly acceptable trade off. Rebuilding your credit profile takes time, but it is entirely possible once the stress of active default is removed.
-                  </p>
-                  <p className="mb-4 text-gray-700">
-                    If you are currently trapped in a cycle of debt and facing relentless pressure from collection agencies, do not wait for the situation to deteriorate further. Delaying action only gives the bank more time to add exorbitant late fees and initiate aggressive legal proceedings. Reach out to a verified, registered law firm today to secure the legal madad you desperately need. A consultation with a qualified banking lawyer will provide you with a clear, objective assessment of your case and a concrete roadmap to financial freedom.
-                  </p>
-                  <p className="mb-4 text-gray-700">
-                    Remember, the journey out of debt begins with a single, decisive action. By choosing to seek professional legal assistance, you are taking control of your financial destiny. Do not let fraudulent agencies exploit your vulnerability, and do not let aggressive banks intimidate you into submission. With the right legal madad, you can navigate the complexities of loan settlement, protect your fundamental rights, and emerge from this crisis ready to rebuild your financial future on a solid, debt free foundation.
-                  </p>
-                </section>
+                
 
                 {/* FAQs Section */}
                 <section id="faqs" className="scroll-mt-32 border-t pt-8">
@@ -461,32 +413,7 @@ export default function LoanSettlementMadadPage() {
                   </div>
                 </section>
 
-                <section id="reviews" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div className="bg-gray-50 p-4 rounded-lg border border-gray-200">
-                      <div className="flex items-center mb-2">
-                        <div className="text-yellow-400">★★★★★</div>
-                      </div>
-                      <p className="text-gray-700 text-sm mb-4">"The madad provided by the legal team was phenomenal. They stopped the daily harassment calls from recovery agents within 48 hours and settled my 10 Lakh personal loan for just 3.5 Lakhs."</p>
-                      <p className="text-gray-900 font-bold text-sm">- Vikas Sharma</p>
-                    </div>
-                    <div className="bg-gray-50 p-4 rounded-lg border border-gray-200">
-                      <div className="flex items-center mb-2">
-                        <div className="text-yellow-400">★★★★★</div>
-                      </div>
-                      <p className="text-gray-700 text-sm mb-4">"I was falling for a fake settlement agency until I read about the red flags here. AMA Legal Solutions provided genuine madad, drafted a strong hardship letter, and guided me through Lok Adalat."</p>
-                      <p className="text-gray-900 font-bold text-sm">- Priya Ranjan</p>
-                    </div>
-                    <div className="bg-gray-50 p-4 rounded-lg border border-gray-200">
-                      <div className="flex items-center mb-2">
-                        <div className="text-yellow-400">★★★★★</div>
-                      </div>
-                      <p className="text-gray-700 text-sm mb-4">"Excellent professional madad. No hidden fees. The lawyer represented me directly with the bank's recovery head. I finally have peace of mind and zero debt."</p>
-                      <p className="text-gray-900 font-bold text-sm">- Suresh Gupta</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-madad" id="reviews" />
 
                 {/* Author Bio Box */}
                 <section className="bg-[#f9f5e8] p-6 md:p-8 rounded-2xl border border-amber-200 mt-12 flex flex-col md:flex-row gap-6 items-center">
@@ -581,7 +508,7 @@ export default function LoanSettlementMadadPage() {
               <div className="bg-gradient-to-br from-[#D2A02A] to-[#b88a22] p-6 rounded-xl shadow-sm text-white">
                 <h3 className="text-lg font-bold mb-4">Why Choose AMA Legal?</h3>
                 <ul className="space-y-3 text-sm">
-                  <li className="flex items-center">✓ 15,000+ Cases Handled</li>
+                  <li className="flex items-center">✓ 166 Google Reviews</li>
                   <li className="flex items-center">✓ 4.6/5 Average Rating</li>
                   <li className="flex items-center">✓ Stop Harassment Instantly</li>
                   <li className="flex items-center">✓ Legally Binding Settlements</li>

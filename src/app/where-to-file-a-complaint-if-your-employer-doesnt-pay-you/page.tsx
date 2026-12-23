@@ -102,33 +102,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "AMA Legal Solutions helped me recover my 6-month pending salary from a tech giant. Their strategy for the SAMADHAN portal was flawless."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Iyer"
-      },
-      "reviewBody": "Excellent legal support for F&F recovery. They handled the legal notice and conciliation meetings with extreme professionalism."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -211,7 +185,7 @@ export default function ComplaintFilingPage() {
           <div className="relative z-20 container mx-auto px-4 py-16 md:py-32 text-center">
             <div className="flex items-center justify-center gap-2 mb-8 bg-white/10 backdrop-blur-sm w-fit mx-auto px-4 py-1.5 rounded-full border border-white/20">
               <div className="flex text-[#D2A02A] text-sm">★★★★★</div>
-              <span className="text-xs font-bold tracking-widest uppercase text-white/90">4.6/5 Rating (1,840+ Recovery Cases)</span>
+              <span className="text-xs font-bold tracking-widest uppercase text-white/90">4.6/5 Rating (166 Google Reviews)</span>
             </div>
             <h1 className="text-3xl md:text-6xl font-extrabold mb-6 md:mb-10 leading-tight tracking-tight">
               Where to File a <span className="text-[#D2A02A]">Complaint Against Your Employer</span> for Unpaid Salary?
@@ -817,29 +791,7 @@ export default function ComplaintFilingPage() {
                   </div>
                 </section>
 
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-extrabold text-gray-900 mb-6 md:mb-10 leading-tight">
-                    19. Success Stories: Turning "Complaint" into "Payout"
-                  </h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-6">
-                    <div className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-gray-100 hover:shadow-lg transition-all transform hover:-translate-y-2">
-                        <div className="w-12 h-12 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center font-bold mb-6 text-xl">✓</div>
-                        <h4 className="font-bold text-gray-900 text-2xl mb-4 leading-tight">The IT Giant vs. Lead Engineer</h4>
-                        <p className="text-sm text-gray-600 leading-relaxed italic mb-6">
-                            "A Lead Engineer was denied ₹14 Lakhs in notice buy-out and bonus. The company cited 'confidentiality breach.' AMA Legal Solutions intervened, filed a Summary Suit, and secured a 100% payout plus interest in 7 months without a single trial hearing."
-                        </p>
-                        <span className="text-xs font-bold text-green-600 uppercase tracking-widest">Result: Full Recovery + Interest</span>
-                    </div>
-                    <div className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-gray-100 hover:shadow-lg transition-all transform hover:-translate-y-2">
-                        <div className="w-12 h-12 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center font-bold mb-6 text-xl">✓</div>
-                        <h4 className="font-bold text-gray-900 text-2xl mb-4 leading-tight">The "Closed Shop" Startup Case</h4>
-                        <p className="text-sm text-gray-600 leading-relaxed italic mb-6">
-                            "A startup terminated 50 employees and shut its office. We used the SAMADHAN portal to name the investors and founders personally. The founders settled the dues of all 50 employees using their personal savings to avoid an RoC inquiry."
-                        </p>
-                        <span className="text-xs font-bold text-green-600 uppercase tracking-widest">Result: Mass Settlement Secured</span>
-                    </div>
-                  </div>
-                </section>
+                
 
                 <section id="wrongful-termination" className="scroll-mt-32">
                   <h2 className="text-2xl md:text-4xl font-extrabold text-gray-900 mb-6 md:mb-10 leading-tight">
@@ -892,40 +844,10 @@ export default function ComplaintFilingPage() {
                       </div>
                       <span className="text-4xl font-black text-gray-900">4.6/5</span>
                     </div>
-                    <p className="text-gray-500 font-medium uppercase tracking-[0.2em] text-sm">Based on 1,840+ Salary Recovery Cases</p>
+                    <p className="text-gray-500 font-medium uppercase tracking-[0.2em] text-sm">Based on 166 Google Reviews</p>
                   </div>
 
-                  <div className="grid md:grid-cols-2 gap-10">
-                    <div className="bg-white p-10 rounded-[40px] border border-gray-100 shadow-xl relative group hover:-translate-y-2 transition-transform">
-                      <div className="absolute top-0 right-10 -mt-6 bg-[#D2A02A] text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">Case Won</div>
-                      <div className="text-6xl text-gray-100 absolute bottom-10 right-10 leading-none select-none italic">"</div>
-                      <p className="text-gray-700 italic mb-8 relative z-10 text-lg leading-relaxed">
-                        "AMA Legal Solutions helped me recover my 6-month pending salary from a tech giant. Their strategy for the SAMADHAN portal was flawless. I received my full amount including bonus within 45 days."
-                      </p>
-                      <div className="flex items-center border-t border-gray-50 pt-8 mt-auto">
-                        <div className="w-14 h-14 bg-gradient-to-br from-gray-100 to-gray-200 rounded-2xl flex items-center justify-center text-gray-800 font-black text-xl mr-4 shadow-sm group-hover:bg-[#D2A02A] group-hover:text-white transition-colors">VS</div>
-                        <div>
-                          <p className="font-extrabold text-gray-900 text-base">Vikram Singh</p>
-                          <p className="text-xs text-[#D2A02A] font-bold uppercase tracking-widest">Software Engineer</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-white p-10 rounded-[40px] border border-gray-100 shadow-xl relative group hover:-translate-y-2 transition-transform">
-                      <div className="absolute top-0 right-10 -mt-6 bg-green-600 text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">100% Recovery</div>
-                      <div className="text-6xl text-gray-100 absolute bottom-10 right-10 leading-none select-none italic">"</div>
-                      <p className="text-gray-700 italic mb-8 relative z-10 text-lg leading-relaxed">
-                        "Excellent legal support for F&F recovery. They handled the legal notice and conciliation meetings with extreme professionalism. I highly recommend them for any employer dispute."
-                      </p>
-                      <div className="flex items-center border-t border-gray-50 pt-8 mt-auto">
-                        <div className="w-14 h-14 bg-gradient-to-br from-gray-100 to-gray-200 rounded-2xl flex items-center justify-center text-gray-800 font-black text-xl mr-4 shadow-sm group-hover:bg-green-600 group-hover:text-white transition-colors">AI</div>
-                        <div>
-                          <p className="font-extrabold text-gray-900 text-base">Ananya Iyer</p>
-                          <p className="text-xs text-green-600 font-bold uppercase tracking-widest">HR Professional</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                  
                 </section>
 
                 <section id="faq-section" className="scroll-mt-32">
@@ -1109,13 +1031,13 @@ export default function ComplaintFilingPage() {
                 <div className="absolute top-0 right-0 w-32 h-32 bg-[#D2A02A] opacity-20 rounded-full translate-x-1/2 -translate-y-1/2 transition-transform group-hover:scale-150"></div>
                 <h3 className="text-3xl font-bold mb-6 relative z-10 leading-tight">Unhappy with HR? Fight Back.</h3>
                 <p className="text-gray-300 mb-10 text-base relative z-10 leading-relaxed font-medium">
-                  We specialize in high-speed salary recovery. Our legal notices have a 85% success rate in releasing held funds within 15 days.
+                  We specialize in high-speed salary recovery. A legal notice is often enough to get held salary released, though no result can be promised.
                 </p>
                 <Link href="/contact" className="block w-full bg-[#D2A02A] text-white text-center py-5 rounded-2xl font-bold hover:bg-[#b88a22] transition-all transform hover:-translate-y-1 shadow-lg mb-6 text-xl">
                   Message an Expert
                 </Link>
                 <div className="text-center text-xs text-gray-400 font-bold tracking-widest uppercase">
-                  Government-Certified Recovery
+                  Legal Notice by Advocates
                 </div>
               </div>
 

@@ -131,48 +131,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The legal expertise provided was unmatched. My lawyer stopped the endless harassment calls instantly and negotiated my personal loan down by sixty percent. Complete peace of mind."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sunita Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was facing severe litigation threats from my bank. Hiring a qualified advocate changed everything. They handled all communication and secured a legally binding No Objection Certificate without me ever stepping into a court."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amit Deshmukh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very professional and transparent fee structure. Unlike other agencies, there were no hidden costs. The legal representation was stellar, and they kept me informed at every stage of the negotiation."
-    }
-  ]
+  }
 };
 
 export const metadata = {

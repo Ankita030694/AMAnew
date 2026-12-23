@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -101,27 +102,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Rajiv Menon" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "Understanding the exact numerical thresholds for unsecured loans helped me secure a business loan at a much lower interest rate than I was initially offered."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Sneha Patel" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "The breakdown of how lenders categorize risk profiles was eye opening. I finally understand why my application was stalled despite having a decent income."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Amit Kumar" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5" },
-      "reviewBody": "Very detailed mathematical approach to credit utilization. Applying these exact percentages improved my CIBIL rating by 40 points in just three months."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -389,22 +370,7 @@ export default function HowMuchScoreIsGoodCreditPage() {
                     </div>
                   </section>
 
-                  <section className="mt-16 bg-gray-50 rounded-2xl p-8 border border-gray-100">
-                    <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8 text-center">Client Success Stories</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                      {reviewSchema.review.map((review, index) => (
-                        <div key={index} className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                          <div className="flex items-center mb-4">
-                            <div className="text-yellow-400 flex">
-                              {'★★★★★'.split('').map((star, i) => <span key={i}>{star}</span>)}
-                            </div>
-                          </div>
-                          <p className="text-gray-700 italic mb-4">"{review.reviewBody}"</p>
-                          <p className="font-bold text-gray-900">- {review.author.name}</p>
-                        </div>
-                      ))}
-                    </div>
-                  </section>
+                  <GoogleReviews topic="debt" seed="how-much-score-is-good-credit" />
 
                 </div>
               </article>

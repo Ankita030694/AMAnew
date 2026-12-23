@@ -115,35 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "After settling a loan, my CIBIL still showed a 'Written-Off' tag. AMA Legal Solutions helped me send a legal notice, and the false tag was removed in 40 days. My score jumped back to 780!"
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ritu Kapoor"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The team guided me through disputing unauthorized hard inquiries from fake apps. The comprehensive approach cleared my Experian and CIBIL reports completely. Excellent legal support."
-    }
-  ]
+  }
 };
 
 export const metadata = {

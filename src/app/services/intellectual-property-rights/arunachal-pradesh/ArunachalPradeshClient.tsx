@@ -7,6 +7,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
 import Script from "next/script";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbItems = [
   { label: "Services", href: "/services" },
@@ -323,37 +324,7 @@ export default function ArunachalPradeshClient() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I run a small organic tea business in Pasighat. AMA Legal Solutions helped me register my brand name. The process was so smooth, and I didn't have to leave my town even once."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">T</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Tashi Dorjee</p>
-                          <p className="text-sm text-gray-500">Pasighat</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We needed help with patenting a new agricultural tool. The team at AMA was very knowledgeable and guided us through the technical drafting process perfectly."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Pema Khandu</p>
-                          <p className="text-sm text-gray-500">Itanagar</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights-arunachal-pradesh" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />
@@ -363,7 +334,7 @@ export default function ArunachalPradeshClient() {
                   <div className="relative z-10">
                     <h2 className="text-3xl md:text-5xl font-bold mb-6">Ready to Protect Your Ideas?</h2>
                     <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto">
-                      Secure your brand and innovations with Arunachal Pradesh's most trusted IPR legal partners.
+                      Secure your brand and innovations with our IPR legal partners.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                       <Link href="/contact">

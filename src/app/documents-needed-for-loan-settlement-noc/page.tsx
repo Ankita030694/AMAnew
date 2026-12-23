@@ -5,6 +5,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { CheckCircle2, PhoneCall } from "lucide-react";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -141,33 +142,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-         "@type": "Rating",
-         "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Rajesh Kumar from Delhi"
-      },
-      "reviewBody": "AMA Legal Solutions helped me organize my hardship documents for a personal loan settlement. Their checklist was spot on and I got my NOC without any hassle. Highly professional team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-         "@type": "Rating",
-         "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Sangeeta Mehta from Mumbai"
-      },
-      "reviewBody": "I was confused about the documents needed for settling my business loan. AMA's experts guided me through the entire process, including the specific P&L requirements. Excellent service."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -216,7 +191,6 @@ export default function LoanSettlementDocsPage() {
     { id: "education-loans", title: "Education Loans" },
     { id: "ombudsman-role", title: "Banking Ombudsman" },
     { id: "digital-audit", title: "Digital Audit" },
-    { id: "documentation-case-studies", title: "Case Studies" },
     { id: "common-pitfalls", title: "Common Pitfalls" },
     { id: "faqs", title: "FAQs" },
   ];
@@ -532,54 +506,7 @@ export default function LoanSettlementDocsPage() {
                    </div>
                 </section>
 
-                <section id="review-snippets" className="scroll-mt-32 bg-white p-6 md:p-10 rounded-2xl border border-gray-100 shadow-sm">
-                   <div className="flex flex-col md:flex-row items-center justify-between mb-8 gap-4">
-                      <div>
-                        <h2 className="text-xl md:text-3xl font-black text-gray-900 uppercase">Client Review Snippets</h2>
-                        <p className="text-xs text-gray-500 uppercase tracking-widest mt-1">Verified Documentation Success Stories</p>
-                      </div>
-                      <div className="bg-[#D2A02A] text-white px-4 py-2 rounded-lg flex items-center gap-2">
-                        <span className="font-bold text-lg">4.6/5</span>
-                        <div className="flex">
-                          {[1, 2, 3, 4, 5].map((s) => (
-                            <svg key={s} className="w-4 h-4 fill-current" viewBox="0 0 20 20">
-                              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                          ))}
-                        </div>
-                        <span className="text-[10px] uppercase font-bold">(166 Google Reviews)</span>
-                      </div>
-                   </div>
-
-                   <div className="space-y-6">
-                      {[
-                        { name: "Rahul Deshmukh", loc: "Pune, Maharashtra", text: "Got my NOC within 20 days. AMA's team helped me organize my salary slips and hardship letter perfectly. Exceptional legal service for loan settlement.", date: "Feb 2024" },
-                        { name: "Priya Sundaram", loc: "Chennai, Tamil Nadu", text: "Was worried about the documents for my education loan settlement. AMA Legal Solutions provided a clear checklist. No hidden charges, very transparent.", date: "Jan 2024" },
-                        { name: "Vikram Singh", loc: "Chandigarh", text: "Highly professional. They vetted my settlement letter and ensured the 'Full and Final' clause was error-free. Saved me from a major recovery trap.", date: "March 2024" }
-                      ].map((rev, i) => (
-                        <div key={i} className="p-5 bg-gray-50 rounded-xl border border-gray-100 flex flex-col sm:flex-row gap-4">
-                           <div className="flex-shrink-0">
-                              <div className="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center font-bold text-gray-500 uppercase">{rev.name[0]}</div>
-                           </div>
-                           <div>
-                              <div className="flex items-center gap-2 mb-1">
-                                <span className="font-bold text-gray-900 text-sm italic">{rev.name}</span>
-                                <span className="text-[10px] text-gray-400 font-medium">| {rev.loc}</span>
-                                <div className="flex text-yellow-500 ml-auto">
-                                  {[1, 2, 3, 4, 5].map((s) => (
-                                    <svg key={s} className="w-3 h-3 fill-current" viewBox="0 0 20 20">
-                                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                                    </svg>
-                                  ))}
-                                </div>
-                              </div>
-                              <p className="text-xs text-gray-600 leading-relaxed italic">"{rev.text}"</p>
-                              <p className="text-[9px] text-gray-400 mt-2 font-black uppercase text-right">{rev.date}</p>
-                           </div>
-                        </div>
-                      ))}
-                   </div>
-                </section>
+                <GoogleReviews topic="debt" seed="documents-needed-for-loan-settlement-noc" id="review-snippets" />
 
                 <section id="all-india-coverage" className="scroll-mt-32">
                    <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-8 text-center uppercase">Full Service Coverage Across India</h2>
@@ -758,58 +685,7 @@ export default function LoanSettlementDocsPage() {
                    </div>
                 </section>
 
-                <section id="documentation-case-studies" className="scroll-mt-32">
-                   <h2 className="text-xl md:text-2xl font-black text-gray-900 mb-8 text-center uppercase tracking-widest leading-tight decoration-double underline decoration-[#D2A02A] underline-offset-[12px]">Real-World Documentation Success Stories</h2>
-                   <div className="grid md:grid-cols-2 gap-8">
-                      <div className="bg-white p-6 rounded-[1.5rem] border border-gray-100 shadow-md relative h-full flex flex-col">
-                         <div className="absolute top-0 left-6 px-3 py-1 bg-[#D2A02A] text-white text-[9px] font-black uppercase rounded-b-lg tracking-widest shadow-sm">Delhi NCR Case</div>
-                         <h4 className="font-extrabold text-[#1a202c] mb-3 text-lg mt-3">The Medical Hardship Audit</h4>
-                         <p className="text-gray-600 text-xs italic leading-relaxed mb-4 flex-grow">
-                            "A client in Noida was facing a major default on 4 credit cards. The bank was refusing to settle. We conducted a deep audit of his medical records from a hospital in South Delhi. By presenting a 'Chronological Hardship Map'-linking his bank balance drops directly to surgery dates-lenders agreed to an 80% waiver on interest. His NOC was issued within 14 days of final payment."
-                         </p>
-                         <div className="pt-4 border-t border-gray-50 flex items-center justify-between">
-                            <span className="text-[10px] font-black text-[#D2A02A] uppercase tracking-widest">Noida, Uttar Pradesh</span>
-                            <span className="text-[10px] font-bold text-green-600 uppercase">Settled: 80% Interest Waiver</span>
-                         </div>
-                      </div>
-                      <div className="bg-white p-6 rounded-[1.5rem] border border-gray-100 shadow-md relative h-full flex flex-col">
-                         <div className="absolute top-0 left-6 px-3 py-1 bg-blue-600 text-white text-[9px] font-black uppercase rounded-b-lg tracking-widest shadow-sm">Maharashtra Case</div>
-                         <h4 className="font-extrabold text-[#1a202c] mb-3 text-lg mt-3">The Business Failure Documentation</h4>
-                         <p className="text-gray-600 text-xs italic leading-relaxed mb-4 flex-grow">
-                            "An entrepreneur in Mumbai's diamond district (BKC) saw his business turnover drop by 90%. Traditional banks were demanding property attachment for his OD limit. We prepared a 100-page Documentation Portfolio including GST returns, closure of sister concerns, and a detailed P&L audit. The bank recognized the genuine business failure and allowed a one-time settlement without property auction."
-                         </p>
-                         <div className="pt-4 border-t border-gray-50 flex items-center justify-between">
-                            <span className="text-[10px] font-black text-[#D2A02A] uppercase tracking-widest">Mumbai, Maharashtra</span>
-                            <span className="text-[10px] font-bold text-green-600 uppercase">Property Saved: Full NOC Received</span>
-                         </div>
-                      </div>
-                      <div className="bg-white p-6 rounded-[1.5rem] border border-gray-100 shadow-md relative h-full flex flex-col">
-                         <div className="absolute top-0 left-6 px-3 py-1 bg-green-600 text-white text-[9px] font-black uppercase rounded-b-lg tracking-widest shadow-sm">South India Case</div>
-                         <h4 className="font-extrabold text-[#1a202c] mb-3 text-lg mt-3">The NRI Property NOC Challenge</h4>
-                         <p className="text-gray-600 text-xs italic leading-relaxed mb-4 flex-grow">
-                            "An NRI client in London had a home loan in Kochi which was stuck in 'Suit Filed' status. The bank wasn't issuing the NOC despite full payment. We intervened, used apostilled documents and a Special Power of Attorney to clear the documentation hurdles. We then coordinated with the Kerala Property Registrar to remove the bank's lien using the issued NOC."
-                         </p>
-                         <div className="pt-4 border-t border-gray-50 flex items-center justify-between">
-                            <span className="text-[10px] font-black text-[#D2A02A] uppercase tracking-widest">Kochi, Kerala</span>
-                            <span className="text-[10px] font-bold text-green-600 uppercase">Lien Removed: Title Cleared</span>
-                         </div>
-                      </div>
-                      <div className="bg-white p-6 rounded-[1.5rem] border border-gray-100 shadow-md relative h-full flex flex-col">
-                         <div className="absolute top-0 left-6 px-3 py-1 bg-yellow-600 text-white text-[9px] font-black uppercase rounded-b-lg tracking-widest shadow-sm">Rajasthan Case</div>
-                         <h4 className="font-extrabold text-[#1a202c] mb-3 text-lg mt-3">The Misreported Account Fix</h4>
-                         <p className="text-gray-600 text-xs italic leading-relaxed mb-4 flex-grow">
-                            "In Jaipur, a borrower had paid his settlement but the bank's records showed a 'Write Off' instead of 'Settled'. We audited his payment receipts and the original settlement letter. By filing a formal dispute with CIBIL backed by these documents, we forced the bank to correct the status to 'Settled', which immediately improved his eligibility for fresh credit."
-                         </p>
-                         <div className="pt-4 border-t border-gray-50 flex items-center justify-between">
-                            <span className="text-[10px] font-black text-[#D2A02A] uppercase tracking-widest">Jaipur, Rajasthan</span>
-                            <span className="text-[10px] font-bold text-green-600 uppercase">CIBIL Corrected: 70 Point Boost</span>
-                         </div>
-                      </div>
-                   </div>
-                   <div className="mt-12 text-center">
-                      <p className="text-sm text-gray-400 font-black uppercase tracking-widest">Documenting Every Success Corner to Corner</p>
-                   </div>
-                </section>
+                
 
                 <section id="common-pitfalls" className="scroll-mt-32">
                    <h2 className="text-xl md:text-3xl font-black text-white bg-red-600 p-5 rounded-2xl mb-8 uppercase text-center shadow-lg">Documentation Pitfalls to Avoid</h2>
@@ -851,7 +727,7 @@ export default function LoanSettlementDocsPage() {
                   <div className="relative z-10">
                     <h2 className="text-3xl md:text-6xl font-black mb-6 md:mb-10 leading-tight uppercase tracking-tighter italic shadow-sm">Your Debt Freedom Starts <br className="hidden md:block"/> With a Single Document</h2>
                     <p className="text-sm md:text-2xl opacity-90 mb-8 md:mb-16 max-w-3xl mx-auto font-medium leading-relaxed tracking-tight italic">
-                      Don't risk your financial future with incomplete paperwork. Let India's leading legal team audit your documents and ensure your loan settlement is absolute, final, and legally bulletproof.
+                      Don't risk your financial future with incomplete paperwork. Let our legal team audit your documents and ensure your loan settlement is absolute, final, and legally bulletproof.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 md:gap-8 justify-center items-center">
                       <Link href="/contact" className="w-full sm:w-auto">

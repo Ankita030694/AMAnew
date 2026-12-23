@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -119,33 +120,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Verma"
-      },
-      "reviewBody": "AMA Legal Solutions helped me settle my 12 lakh personal loan for just 4.5 lakhs. Their negotiation skills are top-notch."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Deepika Singh"
-      },
-      "reviewBody": "Professional approach to credit card settlement. They handled the bank calls and got me a fair deal. No more harassment."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -588,37 +563,7 @@ export default function ReasonableSettlementOfferPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was struggling with 15 lakhs of debt from a failed business. The recovery agents were calling my aged parents. AMA Legal Solutions took over my case, stopped the harassment within 48 hours, and settled the entire debt for 6.2 lakhs. They saved my dignity."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Rathore</p>
-                          <p className="text-sm text-gray-500">Ahmedabad, Gujarat</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Credit card debt is a bottomless pit. I was paying the minimum interest for 3 years without the principal moving. AMA helped me close the account permanently with a 70% waiver. The process was transparent and fast."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Kavita Reddy</p>
-                          <p className="text-sm text-gray-500">Chennai, Tamil Nadu</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="what-is-a-reasonable-settlement-offer" id="case-studies" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

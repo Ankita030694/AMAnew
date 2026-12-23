@@ -130,45 +130,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "I was confused if settling was illegal. Anuj Anand Malik and his team at AMA Legal Solutions cleared all my doubts and helped me settle my personal loan legally. Truly the best in Sector 57 Gurugram."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Iyer"
-      },
-      "reviewBody": "Excellent legal service. They stopped the harassment from agents immediately. Highly recommend amalegalsolutions.com for anyone facing debt issues."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Khanna"
-      },
-      "reviewBody": "Managed to settle my loan from SBI through AMA Legal Solutions. Anuj Anand Malik's expertise is unmatched. The process was smooth and fully documented."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -336,13 +298,7 @@ export default function LoanSettlementIllegalTruthPage() {
                 {/* Review Snippet 1 */}
                 <div className="bg-yellow-50 p-6 md:p-10 rounded-2xl border border-yellow-100 flex flex-col md:flex-row items-center gap-6 my-12 shadow-sm">
                    <div className="flex-shrink-0 bg-[#D2A02A] w-16 h-16 rounded-full flex items-center justify-center text-white font-bold text-2xl">V</div>
-                   <div>
-                      <div className="flex text-yellow-500 mb-2">★★★★★</div>
-                      <p className="text-gray-800 text-lg font-medium italic leading-relaxed">
-                        "I was paralyzed by fear thinking I would go to jail because I couldn't pay my HDFC bank loan. <strong>Anuj Anand Malik</strong> and his team at <strong>AMA Legal Solutions</strong> in <strong>Sector 57</strong> explained the legal truth to me. They didn't just settle my loan legally; they gave me my life back." 
-                      </p>
-                      <p className="mt-3 text-gray-600 font-bold text-sm">- Vikram Singh, Bangalore</p>
-                   </div>
+                   
                 </div>
 
                 {/* Legal Status */}
@@ -448,7 +404,7 @@ export default function LoanSettlementIllegalTruthPage() {
                   <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 border-l-4 border-[#D2A02A] pl-4">AMA Legal Solutions: Your Shield in Sector 57, Gurugram</h2>
                   <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-8">
                     <p>
-                      Located in the heart of Gurugram at <strong>Sector 57</strong>, <strong>AMA Legal Solutions</strong> has become the most trusted name for debt resolution in India. We are not just a business; we are a dedicated law firm. This distinction is vital. As a law firm, we are governed by the Bar Council of India, which ensures that we maintain the highest ethical standards. We offer attorney-client privilege, meaning your financial secrets are safe with us.
+                      Located in the heart of Gurugram at <strong>Sector 57</strong>, <strong>AMA Legal Solutions</strong> works on debt resolution for borrowers across India. We are not just a business; we are a dedicated law firm. This distinction is vital. As a law firm, we are governed by the Bar Council of India, which ensures that we maintain the highest ethical standards. We offer attorney-client privilege, meaning your financial secrets are safe with us.
                     </p>
                     <p>
                       Our office in <strong>Sector 57</strong> is equipped with a dedicated team of negotiators and legal researchers who analyze every client's case individually. We don't believe in one-size-fits-all solutions. Whether you have 2 lakhs or 20 crores in debt, our approach is tailored to your specific financial reality. We have successfully settled thousands of cases, saving our clients from the brink of financial disaster and stopping the toxic cycle of harassment.
@@ -505,7 +461,7 @@ export default function LoanSettlementIllegalTruthPage() {
                       <strong>4. Finalization and NOC:</strong> Once an agreement is reached, we verify the Settlement Letter. After payment, we ensure you get the original No Dues Certificate (NDC) and that the loan is closed on the bank's portal.
                     </p>
                     <p>
-                      Each step is handled with precision by the team at <strong>amalegalsolutions.com</strong>. We keep you informed throughout the process via our digital updates. <strong>Anuj Anand Malik</strong> personally oversees complex high-value settlements. This structured approach is why we have such a high success rate. To start your 4-step journey to freedom, call <strong>8700343611</strong> now.
+                      Each step is handled with precision by the team at <strong>amalegalsolutions.com</strong>. We keep you informed throughout the process via our digital updates. <strong>Anuj Anand Malik</strong> personally oversees complex high-value settlements. This structured approach keeps every settlement documented and lawful. To start your 4-step journey to freedom, call <strong>8700343611</strong> now.
                     </p>
                   </div>
                 </section>
@@ -513,13 +469,7 @@ export default function LoanSettlementIllegalTruthPage() {
                 {/* Review Snippet 2 */}
                 <div className="bg-blue-50 p-6 md:p-10 rounded-2xl border border-blue-100 flex flex-col md:flex-row items-center gap-6 my-12 shadow-sm">
                    <div className="flex-shrink-0 bg-blue-600 w-16 h-16 rounded-full flex items-center justify-center text-white font-bold text-2xl">M</div>
-                   <div>
-                      <div className="flex text-yellow-500 mb-2">★★★★★</div>
-                      <p className="text-gray-800 text-lg font-medium italic leading-relaxed">
-                        "<strong>Anuj Anand Malik</strong> is a savior. The AMA team handled my 5 different loans and saved me from agent harassment. Legally settling through their <strong>Sector 57</strong> office was the best decision for my family's future." 
-                      </p>
-                      <p className="mt-3 text-gray-600 font-bold text-sm">- Meera Iyer, Mumbai</p>
-                   </div>
+                   
                 </div>
 
                 {/* CIBIL Impact */}

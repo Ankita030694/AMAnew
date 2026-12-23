@@ -5,12 +5,6 @@ export interface CityProfileData {
   economicFocus: string;
   debtLandscape: string;
   legalForum: string;
-  testimonials: {
-    quote: string;
-    author: string;
-    profile: string;
-    saving: string;
-  }[];
   faqs: {
     question: string;
     answer: string;
@@ -184,36 +178,6 @@ export function getCityProfile(slug: string, name: string): CityProfileData {
     legalForum = COMMERCIAL_LEGAL_FORUM[(hash >> 4) % COMMERCIAL_LEGAL_FORUM.length];
   }
 
-  // Rotated Testimonials
-  const testimonialPool = [
-    {
-      quote: "I was overwhelmed by aggressive calls from recovery agents demanding immediate payments for my credit card balances. AMA Legal Solutions stepped in, issued formal legal representation notices that halted the calls completely, and negotiated a 55% waiver on my total debt.",
-      author: "Vikram R.",
-      profile: `Client from ${name}`,
-      saving: "55% Debt Reduction"
-    },
-    {
-      quote: "After an unexpected medical crisis, my personal loan EMIs became unserviceable. The advocates at AMA took complete control of bank correspondence, defended my rights ethically, and secured a clean One-Time Settlement with a complete waiver of penal charges.",
-      author: "Sunita M.",
-      profile: `Resident of ${name}`,
-      saving: "60% Waiver & Full NOC"
-    },
-    {
-      quote: "My commercial supplier credit and business loans had spiraled into severe stress. AMA Legal Solutions audited my accounts, challenged inflated interest computations, and arranged a structured compromise that saved my venture from insolvency.",
-      author: "Rajesh K.",
-      profile: `Business Owner in ${name}`,
-      saving: "Saved ₹12.5 Lakhs"
-    },
-    {
-      quote: "The bank threatened to file cheque bounce cases and visit my family home. Hiring AMA was the best decision—they represented me professionally before the lender, prevented court proceedings, and finalized a reasonable OTS in under 60 days.",
-      author: "Amit P.",
-      profile: `Salaried Executive, ${name}`,
-      saving: "Harassment Stopped in 48 hrs"
-    }
-  ];
-
-  const t1 = testimonialPool[hash % testimonialPool.length];
-  const t2 = testimonialPool[(hash + 2) % testimonialPool.length];
 
   // Rotated FAQs (select 6 non-repeating FAQs)
   const selectedFaqs: { question: string; answer: string }[] = [];
@@ -236,7 +200,6 @@ export function getCityProfile(slug: string, name: string): CityProfileData {
     economicFocus,
     debtLandscape,
     legalForum,
-    testimonials: [t1, t2],
     faqs: selectedFaqs
   };
 }

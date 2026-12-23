@@ -5,6 +5,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -123,69 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Varma"
-      },
-      "reviewBody": "My bank was charging hidden fees for months. AMA Legal Solutions guided me on how to structure my bank complaint in RBI. The Ombudsman ruled in my favor within 45 days."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sonia Gandhi"
-      },
-      "reviewBody": "The recovery agents were harassing me despite my OTS request. Filing an RBI complaint through the CMS portal with AMA's advice stopped the calls immediately."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Khanna"
-      },
-      "reviewBody": "Excellent guidance on banking laws. The step-by-step help for the RBI Ombudsman process was invaluable for my credit card dispute."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Iyer"
-      },
-      "reviewBody": "I was lost after my bank rejected my fraud claim. AMA helped me escalate the bank complaint in RBI, and I got my full refund back."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Highly professional. They know the RBI guidelines inside out. If you are struggling with a bank, this is the place to go."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -603,37 +542,7 @@ export default function BankComplaintRBIPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8">Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-10 rounded-3xl border border-gray-100 relative">
-                      <div className="text-6xl text-[#D2A02A] absolute top-6 left-6 opacity-10">"</div>
-                      <p className="text-gray-700 italic text-lg mb-6 relative z-10">
-                        "I was struggling with an unauthorized credit card charge of 50,000 for months. The bank kept telling me it was my fault. AMA Legal Solutions helped me draft a perfect bank complaint in RBI. Within 30 days, the Ombudsman ordered the bank to refund the money with interest."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-4">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Amit Varma</p>
-                          <p className="text-sm text-gray-500">Business Owner, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-10 rounded-3xl border border-gray-100 relative">
-                      <div className="text-6xl text-[#D2A02A] absolute top-6 left-6 opacity-10">"</div>
-                      <p className="text-gray-700 italic text-lg mb-6 relative z-10">
-                        "After I settled my loan, the bank refused to release my house papers. I was stuck and couldn't sell the property. Following the advice on this page, I filed an RBI Ombudsman complaint. The bank released my papers within a week of the RBI notice."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-4">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meera Iyer</p>
-                          <p className="text-sm text-gray-500">Retired Teacher, Chennai</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="bank-complaint-in-rbi" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

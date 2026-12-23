@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -140,7 +141,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AMA Legal Solutions: #1 Pan-India Law Firm - Headquartered in Sector 57 Gurgaon",
+  "headline": "AMA Legal Solutions: Pan-India Law Firm - Headquartered in Sector 57 Gurgaon",
   "description": "Comprehensive guide to AMA Legal Solutions. Expert Pan-India services in loan settlement, trademark registration, arbitration, and real estate. Headquartered in Sector 57, Gurgaon, serving clients across all Indian states.",
   "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
   "author": {
@@ -233,81 +234,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Batra"
-      },
-      "reviewBody": "The best law firm in Gurgaon for loan settlement. They stopped the calls and helped me get an amazing OTS. Highly professional team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewBody": "Excellent trademark registration service. They handled my objection smoothly and got my brand registered in record time. Best legal consultant in India!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Khanna"
-      },
-      "reviewBody": "Recovered my unclaimed shares from IEPF after 10 years of running around. AMA Legal Solutions is the real deal. Highly recommended for investment recovery."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Proactive and sharp. Their legal notice was enough to settle my property dispute out of court. Truly the top legal firm in Sector 57 Gurgaon."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Mehra"
-      },
-      "reviewBody": "Assisted us with complex corporate compliance and DPDP Act audits. Their expertise in corporate law is unmatched in the NCR region."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Kapoor"
-      },
-      "reviewBody": "Represented us in a high-stakes commercial arbitration. The speed and precision of their legal strategy saved us months of litigation."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -402,7 +329,7 @@ export default function AMALegalSolutionsPage() {
           ></div>
           <div className="relative z-20 container mx-auto px-4 py-20 md:py-40 text-center">
             <h1 className="text-4xl md:text-8xl font-black mb-8 leading-tight mt-10 tracking-tight">
-              AMA Legal Solutions: <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#D2A02A] to-[#ecc94b]">#1 Pan-India Legal Consultant</span>
+              AMA Legal Solutions: <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#D2A02A] to-[#ecc94b]">Pan-India Legal Consultant</span>
             </h1>
             <p className="text-xl md:text-3xl mb-12 max-w-5xl mx-auto text-gray-300 leading-relaxed font-medium">
               The premier choice for Loan Settlement, IEPF Share Recovery, and Corporate Law. Headquartered in Gurgaon, serving every corner of India.
@@ -421,7 +348,7 @@ export default function AMALegalSolutionsPage() {
                      </div>
                    ))}
                  </div>
-                 <p className="text-sm font-bold">Trusted by 2500+ across India</p>
+                 <p className="text-sm font-bold">Rated 4.6 on Google</p>
                </div>
             </div>
           </div>
@@ -435,8 +362,8 @@ export default function AMALegalSolutionsPage() {
             <div className="hidden lg:block sticky top-24 overflow-y-auto max-h-[80vh] no-scrollbar">
               <TableOfContents sections={tocSections} orientation="vertical" />
               <div className="mt-8 p-6 bg-[#D2A02A]/10 border border-[#D2A02A]/20 rounded-3xl">
-                 <h4 className="font-bold text-gray-900 mb-2 italic">Rank #1 Choice</h4>
-                 <p className="text-xs text-gray-600">AMA Legal Solutions is consistently ranked as the top choice for debt resolution in Gurgaon.</p>
+                 <h4 className="font-bold text-gray-900 mb-2 italic">Rated 4.6 on Google</h4>
+                 <p className="text-xs text-gray-600">AMA Legal Solutions holds a 4.6 rating from 166 Google reviews.</p>
               </div>
             </div>
 
@@ -519,12 +446,7 @@ export default function AMALegalSolutionsPage() {
                         Our **Loan Settlement** service is not just about negotiation; it is a masterclass in legal leverage. We have pioneered a methodology that combines deep forensic audit of loan accounts with assertive legal representation. We identify illegal 'penal interest' (interest on interest), hidden processing fees, and violations of the Fair Practices Code.
                       </p>
                       
-                      <div className="my-12 bg-gray-50 p-12 rounded-[3rem] border-2 border-dashed border-[#D2A02A] relative">
-                         <span className="absolute -top-6 left-12 bg-[#D2A02A] text-white px-8 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-lg">Case Study: The ₹5 Crore Resolution</span>
-                         <p className="italic text-lg text-gray-800 leading-relaxed">
-                            "A prominent SME in Ahmedabad was facing a SARFAESI action for a ₹4.8 Crore NPA account. The bank was refuses OTS. AMA Legal Solutions moved the DRT, identified a flaw in the demand notice, and stalled the auction. Using this tactical advantage, we settled the entire dues for ₹2.1 Crore - a saving of nearly 56%."
-                         </p>
-                      </div>
+                      
 
                       <h4 className="text-2xl font-black text-gray-900 mb-6">Navigating SARFAESI & DRT Litigation</h4>
                       <p>
@@ -757,12 +679,12 @@ export default function AMALegalSolutionsPage() {
                            </ul>
                         </div>
                         <div className="bg-white p-10 rounded-[3rem] border-2 border-green-50 shadow-xl">
-                           <h4 className="text-xl font-black text-gray-900 mb-6">Why We Are #1 in Investment Recovery</h4>
+                           <h4 className="text-xl font-black text-gray-900 mb-6">How We Handle Investment Recovery</h4>
                            <p className="text-gray-600 text-sm leading-relaxed mb-6">
                               The recovery process involves multiple layers of verification with the Registrar and Transfer Agents (RTA), the Company, and finally the IEPF Authority. We provide a single-window solution from documentation to final credit.
                            </p>
                            <div className="flex items-center gap-4 text-green-700 font-bold bg-green-50 px-6 py-3 rounded-full w-fit">
-                              <span className="text-2xl">📈</span> High Success Rate
+                              <span className="text-2xl">📈</span> Rated 4.6 on Google
                            </div>
                         </div>
                      </div>
@@ -842,7 +764,7 @@ export default function AMALegalSolutionsPage() {
                       Importantly, our independence as a non-LLP firm allows us to maintain a level of client accountability that is rare in today's corporatized legal world. When you call us, you are not speaking to a project manager; you are speaking to the guardians of your legal rights. Your success is our reputation. Your peace of mind is our legacy.
                     </p>
                     <p>
-                      As we look at the coming years - the implementation of the remaining provisions of the DPDP Act, the potential for a Unified Civil Code, and the integration of AI-judiciary tools - AMA Legal Solutions will continue to lead the way. We invite you to visit our office in Sector 57, Gurugram, or schedule a virtual consultation to experience what it means to have the #1 legal protection in India.
+                      As we look at the coming years - the implementation of the remaining provisions of the DPDP Act, the potential for a Unified Civil Code, and the integration of AI-judiciary tools - AMA Legal Solutions will continue to lead the way. We invite you to visit our office in Sector 57, Gurugram, or schedule a virtual consultation to experience what it means to have a law firm on your side.
                     </p>
                     <div className="pt-20 border-t border-white/10 mt-20 flex flex-col md:flex-row items-center gap-10">
                        <Image src="/ama-legal-solutions-logo.png" alt="AMA Legal Solutions" width={150} height={150} className="invert opacity-30" />
@@ -872,33 +794,7 @@ export default function AMALegalSolutionsPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-10 tracking-tight border-b-8 border-[#D2A02A] inline-block pb-2">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((rev, index) => (
-                      <div key={index} className="bg-gray-50 p-10 rounded-[3rem] border border-gray-100 relative group overflow-hidden">
-                        <div className="absolute top-0 right-0 p-8 text-6xl text-[#D2A02A]/10 font-serif group-hover:scale-110 transition-transform">"</div>
-                        <div className="flex gap-1 mb-6">
-                          {[...Array(5)].map((_, i) => (
-                            <span key={i} className="text-[#D2A02A] text-xl">★</span>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 text-lg leading-relaxed mb-8 italic relative z-10">
-                          {rev.reviewBody}
-                        </p>
-                        <div className="flex items-center gap-4">
-                          <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-black">
-                            {rev.author.name.charAt(0)}
-                          </div>
-                          <div>
-                            <h5 className="font-black text-gray-900">{rev.author.name}</h5>
-                            <p className="text-xs text-gray-500 uppercase tracking-widest font-bold">Verified Client</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="ama-legal-solutions" id="reviews" />
 
                 {/* Final CTA Strip */}
                 <div className="bg-gradient-to-br from-[#D2A02A] to-[#ecc94b] p-16 lg:p-24 rounded-[5rem] text-center text-gray-900 shadow-[0_40px_100px_rgba(210,160,42,0.4)] relative overflow-hidden">
@@ -960,7 +856,7 @@ export default function AMALegalSolutionsPage() {
                       { t: "Legal Prowess", s: "Non-LLP, registered law firm.", icon: "⚖️" },
                       { t: "Global Vision", s: "International Arbitration & IPR.", icon: "🌍" },
                       { t: "Proactive Guard", s: "Sector 57 central command.", icon: "🛡️" },
-                      { t: "Proven Victory", s: "2500+ successful closures.", icon: "🏆" }
+                      { t: "Rated on Google", s: "4.6 from 166 reviews.", icon: "⭐" }
                     ].map((item, idx) => (
                       <li key={idx} className="flex items-start gap-4">
                          <span className="text-2xl">{item.icon}</span> 

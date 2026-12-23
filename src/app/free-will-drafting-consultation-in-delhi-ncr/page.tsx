@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // JSON-LD Schemas
 const breadcrumbSchema = {
@@ -127,48 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Arun Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The legal team at AMA Legal Solutions made the entire will drafting process incredibly smooth. They identified assets I hadn't even considered and drafted a foolproof document that protects my business and my family. Their expertise in Delhi jurisdiction is unmatched."
-    },
-{
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was anxious about setting up a trust for my minor children. Advocate Anuj Anand Malik patiently explained the legal mechanisms and created a comprehensive will that gave me absolute peace of mind. Highly professional and empathetic service."
-    },
-{
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajiv Mehra"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I had a complex family structure and needed specific exclusion clauses to avoid future litigation over my properties. The firm drafted a flawless registered will and handled the entire sub-registrar process without any delays. Exceptional legal counsel."
-    }
-  ]
+  }
 };
 
 const legalServiceSchema = {
@@ -438,54 +398,7 @@ export default function FreeWillDraftingPage() {
   <p className="mb-4 text-gray-700">Furthermore, we offer ongoing support and review services. As your life circumstances change - such as the acquisition of new properties, the birth of grandchildren, or changes in tax laws - your estate plan must adapt. We recommend reviewing your will every three to five years. Our firm maintains a secure database of our clients' estate plans, making updates and codicils a swift and efficient process. Partner with us to ensure your family's financial security is never left to chance.</p>
 </section>
 
-<section id="success-stories" className="scroll-mt-32 border-t pt-8">
-  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-  <div className="grid md:grid-cols-2 gap-8 mb-12">
-
-    <div key="0" className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-      <p className="text-gray-700 italic mb-4 relative z-10">
-        "The legal team at AMA Legal Solutions made the entire will drafting process incredibly smooth. They identified assets I hadn't even considered and drafted a foolproof document that protects my business and my family. Their expertise in Delhi jurisdiction is unmatched."
-      </p>
-      <div className="flex items-center">
-        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">A</div>
-        <div>
-          <p className="font-bold text-gray-900">Arun Kumar</p>
-          <p className="text-xs text-gray-500">Vasant Vihar, New Delhi</p>
-        </div>
-      </div>
-    </div>
-
-    <div key="1" className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-      <p className="text-gray-700 italic mb-4 relative z-10">
-        "I was anxious about setting up a trust for my minor children. Advocate Anuj Anand Malik patiently explained the legal mechanisms and created a comprehensive will that gave me absolute peace of mind. Highly professional and empathetic service."
-      </p>
-      <div className="flex items-center">
-        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">P</div>
-        <div>
-          <p className="font-bold text-gray-900">Priya Sharma</p>
-          <p className="text-xs text-gray-500">DLF Phase 3, Gurugram</p>
-        </div>
-      </div>
-    </div>
-
-    <div key="2" className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-      <p className="text-gray-700 italic mb-4 relative z-10">
-        "I had a complex family structure and needed specific exclusion clauses to avoid future litigation over my properties. The firm drafted a flawless registered will and handled the entire sub-registrar process without any delays. Exceptional legal counsel."
-      </p>
-      <div className="flex items-center">
-        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">R</div>
-        <div>
-          <p className="font-bold text-gray-900">Rajiv Mehra</p>
-          <p className="text-xs text-gray-500">Sector 15, Noida</p>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
+<GoogleReviews topic="legal" seed="free-will-drafting-consultation-in-delhi-ncr" id="success-stories" />
 
 <section id="faqs" className="scroll-mt-32 border-t pt-8">
   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions (FAQs)</h2>

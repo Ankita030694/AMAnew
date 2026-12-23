@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // JSON-LD Schemas generated for SEO
 const breadcrumbSchema = {
@@ -150,35 +151,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ravi Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "After losing my IT job, the bank started harassing me. AMA Legal Solutions helped me negotiate a 6-month moratorium and stopped the recovery agents immediately. Highly recommended!"
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Their legal team guided me through a structured loan settlement when I was completely out of funds. The process was transparent and saved my mental peace during a tough unemployment phase."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -619,29 +592,7 @@ export default function HowToManageLoanWithNoJobPage() {
                 </section>
 
                 {/* Review Section */}
-                <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6">Client Testimonials</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((rev: any, index: number) => (
-                      <div key={index} className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm transition-shadow hover:shadow-md flex flex-col justify-between">
-                        <div>
-                          <div className="flex items-center gap-3 mb-4">
-                            <div className="w-10 h-10 rounded-full bg-[#D2A02A]/10 text-[#D2A02A] flex items-center justify-center font-bold text-lg">
-                              {rev.author.name.charAt(0)}
-                            </div>
-                            <div>
-                              <p className="text-sm font-bold text-gray-900">{rev.author.name}</p>
-                              <div className="flex text-[#D2A02A] text-sm">
-                                {"★".repeat(parseInt(rev.reviewRating.ratingValue))}
-                              </div>
-                            </div>
-                          </div>
-                          <p className="text-gray-600 italic">"{rev.reviewBody}"</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="how-to-manage-loan-with-no-job" id="reviews" />
 
               </div>
             </article>

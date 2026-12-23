@@ -127,33 +127,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Malhotra"
-      },
-      "reviewBody": "AMA Legal Solutions handled our company incorporation and trademark registration seamlessly. Their corporate lawyers are extremely knowledgeable and proactive. Highly recommended for startups."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewBody": "We engaged them for our Series A funding legal due diligence and documentation. The attention to detail and turnaround time were impressive. Best corporate legal team in Delhi NCR."
-    }
-  ]
+  }
 };
 
 export const metadata = {

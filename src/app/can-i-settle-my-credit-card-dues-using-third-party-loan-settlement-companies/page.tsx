@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -47,33 +48,6 @@ const faqs = [
     question: "Does AMA Legal Solutions help with credit card settlement?",
     answer: "Absolutely. AMA Legal Solutions specializes in credit card and loan settlement. We provide a two-pronged approach: legal protection from harassment and expert negotiation to reduce your total debt burden ethically and legally. We ensure that you get a valid No Dues Certificate and that the bank updates the status correctly."
   }
-];
-
-const reviews = [
-    {
-      author: "Vikram Rathore",
-      position: "Business Owner, Mumbai",
-      body: "I was skeptical about third-party companies, but AMA Legal Solutions changed my mind. They settled my 6 Lakh credit card debt for 2.2 Lakhs and stopped the recovery agents from visiting my house. Their legal approach is unmatched.",
-      rating: 5
-    },
-    {
-      author: "Ananya Sharma",
-      position: "Software Engineer, Bengaluru",
-      body: "Excellent service. The legal approach is much better than typical agents. They explained the RBI guidelines clearly and got my NOC within 4 months. I am finally debt-free!",
-      rating: 5
-    },
-    {
-      author: "Rajesh Khanna",
-      position: "Retailer, Delhi",
-      body: "I was drowning in credit card interest. AMA negotiated a one-time settlement that saved me nearly 4 lakhs. Most importantly, the constant threatening calls stopped the moment they took over.",
-      rating: 5
-    },
-    {
-      author: "Sneha Patel",
-      position: "Freelancer, Ahmedabad",
-      body: "Highly professional. They handled 3 different credit cards from different banks simultaneously. The consolidated approach was logical and very effective. Five stars for the legal team.",
-      rating: 5
-    }
 ];
 
 // Breadcrumb Schema
@@ -155,19 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(r => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": r.rating.toString()
-    },
-    "author": {
-      "@type": "Person",
-      "name": r.author
-    },
-    "reviewBody": r.body
-  }))
+  }
 };
 
 export const metadata = {
@@ -203,7 +165,6 @@ export default function CreditCardSettlementPage() {
     { id: "rbi-guidelines", title: "RBI Guidelines" },
     { id: "avoiding-scams", title: "Avoid Scams" },
     { id: "legal-vs-agency", title: "Legal vs. Agency" },
-    { id: "success-stories", title: "Case Studies" },
     { id: "faqs", title: "FAQs" },
   ];
 
@@ -443,33 +404,7 @@ export default function CreditCardSettlementPage() {
                 </section>
 
                 {/* Review Snippets Section */}
-                <section id="review-snippets" className="scroll-mt-32">
-                    <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-10 text-center tracking-tight">What Our Clients Say</h2>
-                    <div className="grid md:grid-cols-2 gap-8">
-                        {reviews.map((review, i) => (
-                            <div key={i} className="bg-gray-50 p-8 rounded-[30px] border border-gray-100 relative group hover:shadow-xl transition-all shadow-sm">
-                                <div className="text-5xl text-[#D2A02A] absolute top-6 right-8 opacity-20 font-serif leading-none italic group-hover:scale-110 transition-transform">"</div>
-                                <div className="flex gap-1 mb-6">
-                                    {[...Array(review.rating)].map((_, index) => (
-                                        <span key={index} className="text-[#D2A02A] text-xl">★</span>
-                                    ))}
-                                </div>
-                                <p className="text-gray-700 italic mb-8 relative z-10 text-lg leading-relaxed">
-                                    {review.body}
-                                </p>
-                                <div className="flex items-center gap-4">
-                                    <div className="w-12 h-12 bg-[#1a202c] rounded-full flex items-center justify-center text-white font-bold text-lg shadow-md border-2 border-[#D2A02A]">
-                                        {review.author[0]}
-                                    </div>
-                                    <div>
-                                        <p className="font-bold text-gray-900">{review.author}</p>
-                                        <p className="text-xs text-gray-400 font-bold uppercase tracking-widest">{review.position}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </section>
+                <GoogleReviews topic="debt" seed="can-i-settle-my-credit-card-dues-using-third-party-loan-settlement-companies" id="review-snippets" />
 
                 {/* CIBIL Impact */}
                 <section id="cibil-impact" className="scroll-mt-32">
@@ -632,29 +567,7 @@ export default function CreditCardSettlementPage() {
                 </section>
 
                 {/* Case Studies Expanded */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-10 leading-tight">Deep Dive: Real-Life Case Scenarios</h2>
-                  <div className="space-y-10">
-                    <div className="p-10 rounded-[40px] border-2 border-dashed border-gray-200 bg-gray-50 hover:bg-white hover:border-[#D2A02A]/30 transition-all duration-500">
-                      <h4 className="text-2xl font-bold mb-4 text-[#D2A02A] flex items-center gap-3">
-                          <span className="w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center text-sm">A</span>
-                          The 4-Card Consolidation Strategy
-                      </h4>
-                      <p className="text-gray-700 mb-6 leading-relaxed italic">
-                        "A tech professional in Pune had accumulated 15 Lakhs in credit card debt across four banks (SBI, HDFC, ICICI, Amex). After a job loss, the interest alone was growing by 50,000 every month. Banks were sending multiple legal notices. AMA Legal Solutions took over all four accounts. By consolidating the hardship evidence and leveraging a 'lump sum availability' against a collective waiver, we settled the entire 15 Lakhs for just 5.2 Lakhs. We ensured that all four banks provided separate NOCs and updated their records simultaneously."
-                      </p>
-                    </div>
-                    <div className="p-10 rounded-[40px] border-2 border-dashed border-gray-200 bg-gray-50 hover:bg-white hover:border-[#D2A02A]/30 transition-all duration-500">
-                      <h4 className="text-2xl font-bold mb-4 text-[#D2A02A] flex items-center gap-3">
-                          <span className="w-8 h-8 rounded-full bg-[#D2A02A] text-white flex items-center justify-center text-sm">B</span>
-                          The 'Illegal Harassment' Counter-Defense
-                      </h4>
-                      <p className="text-gray-700 mb-6 leading-relaxed italic">
-                        "A teacher in Delhi was being harassed by a private bank's recovery agents. They visited her school and called her principal. This was a direct violation of RBI norms. Instead of just asking for a settlement, AMA filed a formal complaint with the Banking Ombudsman and sent a strong legal notice to the bank's MD office. The bank, fearing regulatory action, immediately stopped the harassment and offered to settle the 5 Lakh debt for only 1.5 Lakhs as a 'Goodwill Gesture' to close the controversy."
-                      </p>
-                    </div>
-                  </div>
-                </section>
+                
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 pt-12 border-t-2 border-gray-100">
@@ -679,7 +592,7 @@ export default function CreditCardSettlementPage() {
                   <div className="relative z-10">
                     <h2 className="text-xl md:text-5xl font-bold mb-4 md:mb-6">Don't Let Credit Card Debt Define Your Future</h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto">
-                        Every day you wait is a day the compound interest grows. Take control of your financial destiny today with the help of India's most trusted legal experts.
+                        Every day you wait is a day the compound interest grows. Take control of your financial destiny today with the help of our legal experts.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
                       <Link href="/contact">

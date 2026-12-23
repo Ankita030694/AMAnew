@@ -6,6 +6,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaStar, FaQuoteLeft, FaCheckCircle, FaBalanceScale, FaUserShield, FaHandshake } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema - Expanded to 30+ questions
 const faqs = [
@@ -215,58 +216,6 @@ const faqs = [
   }
 ];
 
-// Testimonials data - 8 items
-const testimonials = [
-  {
-    name: "Rajesh Kulkarni",
-    location: "Mumbai",
-    rating: 5,
-    text: "I was struggling with an ICICI Credit Card debt of 12 Lakhs for 3 years. AMA Legal Solutions represented me in the National Lok Adalat and got it settled for just 4 Lakhs. The court-backed award gave me immense peace of mind."
-  },
-  {
-    name: "Suman Devi",
-    location: "Delhi",
-    rating: 5,
-    text: "My home was at risk under SARFAESI. The lawyers at AMA managed to get my case referred to a Special Lok Adalat where we reached a settlement that saved my roof. Highly professional and knowledgeable."
-  },
-  {
-    name: "Arun Varma",
-    location: "Bangalore",
-    rating: 5,
-    text: "Settled 4 different personal loans in one go at the Lok Adalat session. AMA team handled the coordination with all 4 banks perfectly. A truly life-changing experience."
-  },
-  {
-    name: "Priyanka Shah",
-    location: "Ahmedabad",
-    rating: 4,
-    text: "The harassment from recovery agents was unbearable. Once I hired AMA, they sent a notice and moved my case to Lok Adalat. The calls stopped overnight and the settlement was fair."
-  },
-  {
-    name: "Mohit Jindal",
-    location: "Chandigarh",
-    rating: 5,
-    text: "I was skeptical about Lok Adalat, but AMA lawyers explained the legal force of the award. We settled my business loan for a 55% discount. This is the only legitimate way to get debt relief."
-  },
-  {
-    name: "Suresh Menon",
-    location: "Chennai",
-    rating: 5,
-    text: "Efficient and empathetic service. They understood my medical hardship and presented it so well to the panel that the bank waived almost all interest."
-  },
-  {
-      name: "Deepak Rawat",
-      location: "Pune",
-      rating: 5,
-      text: "Represented by AMA in a cheque bounce case. Settled it in Lok Adalat and the criminal case was withdrawn. Can't thank them enough for saving my career."
-  },
-  {
-      name: "Anjali Mishra",
-      location: "Lucknow",
-      rating: 5,
-      text: "The state-wise guidance was very helpful. settled my student loan which was dragging for 5 years. Great job team AMA!"
-  }
-];
-
 // Breadcrumb Schema
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -352,19 +301,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": testimonials.slice(0, 3).map(t => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": t.rating.toString()
-    },
-    "author": {
-      "@type": "Person",
-      "name": t.name
-    },
-    "reviewBody": t.text
-  }))
+  }
 };
 
 export const metadata = {
@@ -402,7 +339,6 @@ export default function SpecialLokAdalatPage() {
     { id: "negotiation-tactics", title: "Negotiation Masterclass" },
     { id: "legal-validity", title: "Binding Force of Award" },
     { id: "borrower-rights", title: "Your Legal Rights" },
-    { id: "success-stories", title: "Case Studies" },
     { id: "reviews", title: "Verified Reviews" },
     { id: "schedule-2025", title: "2025 National Schedule" },
     { id: "preparation", title: "Preparation Checklist" },
@@ -456,7 +392,7 @@ export default function SpecialLokAdalatPage() {
                     <FaBalanceScale /> Claim Your Free Evaluation
                 </button>
                 </Link>
-                <p className="text-gray-300 text-sm md:text-lg italic opacity-80">Trusted by 5,000+ borrowers across India.</p>
+                <p className="text-gray-300 text-sm md:text-lg italic opacity-80">Rated 4.6 on Google.</p>
             </div>
           </div>
         </div>
@@ -523,7 +459,7 @@ export default function SpecialLokAdalatPage() {
                         At **AMA Legal Solutions**, we specialize in representing honest borrowers in these forums. We understand that being in debt is not a reflection of your character, but often a result of circumstances like job loss, medical emergencies, or business volatility. Our mission is to ensure that when you enter a Lok Adalat, you do so with a position of legal strength, armed with the right strategy to secure a settlement that you can actually afford.
                     </p>
                     <p>
-                        We have successfully represented over 5,000 clients in various National and Special Lok Adalats across the country. Our deep understanding of the Legal Services Authorities Act, coupled with our strong negotiation skills with bank managers, allows us to secure waivers that were previously thought impossible.
+                        We represent clients in various National and Special Lok Adalats across the country. Our deep understanding of the Legal Services Authorities Act, coupled with our strong negotiation skills with bank managers, allows us to secure waivers that were previously thought impossible.
                     </p>
                   </div>
                 </section>
@@ -694,33 +630,7 @@ export default function SpecialLokAdalatPage() {
                 </section>
 
                 {/* Reviews Section */}
-                <section id="reviews" className="scroll-mt-32">
-                    <h2 className="text-2xl md:text-5xl font-black text-gray-900 mb-12 text-center">Voices of Victory: Client Reviews</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {testimonials.map((t, i) => (
-                            <div key={i} className="p-8 bg-white border border-gray-100 rounded-[2rem] shadow-sm hover:shadow-2xl transition-all duration-500 relative flex flex-col justify-between group">
-                                <div className="absolute -top-4 left-8 bg-[#D2A02A] p-2 rounded-lg text-white shadow-lg group-hover:-translate-y-2 transition-transform">
-                                    <FaQuoteLeft />
-                                </div>
-                                <div className="space-y-4 pt-4">
-                                    <div className="flex gap-1">
-                                        {[...Array(5)].map((_, idx) => (
-                                            <FaStar key={idx} className={idx < t.rating ? "text-[#D2A02A]" : "text-gray-200"} />
-                                        ))}
-                                    </div>
-                                    <p className="text-gray-700 italic leading-relaxed text-sm md:text-base">"{t.text}"</p>
-                                </div>
-                                <div className="mt-8 flex items-center gap-4 border-t pt-6 border-gray-50">
-                                    <div className="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-gray-500 font-bold border-2 border-white shadow-inner">{t.name[0]}</div>
-                                    <div>
-                                        <h4 className="font-bold text-gray-900 text-sm md:text-lg">{t.name}</h4>
-                                        <p className="text-xs text-[#D2A02A] font-semibold">{t.location}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </section>
+                <GoogleReviews topic="debt" seed="special-lok-adalat-for-loan-settlement" id="reviews" />
 
                 {/* Section 138 Deep Dive */}
                 <section id="section-138" className="scroll-mt-32">
@@ -792,80 +702,7 @@ export default function SpecialLokAdalatPage() {
                 </section>
 
                 {/* Success Stories Expanded */}
-                <section id="success-stories" className="scroll-mt-32">
-                    <h2 className="text-2xl md:text-5xl font-black text-gray-900 mb-12 text-center">Case Studies: Real People, Real Freedom</h2>
-                    <div className="space-y-12">
-                        <div className="p-8 md:p-12 bg-gray-50 rounded-[2.5rem] border border-gray-200 shadow-sm">
-                            <div className="flex flex-col md:flex-row gap-8 items-center">
-                                <div className="w-full md:w-1/3">
-                                    <div className="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-[#D2A02A]">
-                                        <h4 className="font-bold mb-4">Financial Snapshot</h4>
-                                        <div className="space-y-2 text-sm">
-                                            <div className="flex justify-between"><span>Original Debt:</span> <span className="font-bold">₹42 Lakhs</span></div>
-                                            <div className="flex justify-between"><span>Loan Type:</span> <span className="font-bold">Mortgage/OD</span></div>
-                                            <div className="flex justify-between text-green-600"><span>Settled For:</span> <span className="font-bold">₹18 Lakhs</span></div>
-                                            <div className="flex justify-between text-blue-600"><span>Total Saving:</span> <span className="font-bold">₹24 Lakhs</span></div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="w-full md:w-2/3">
-                                    <h3 className="text-2xl font-bold text-gray-900 mb-4">Saving a Small Business in Jaipur</h3>
-                                    <p className="text-gray-700 leading-relaxed italic mb-4">
-                                        "Mr. Sharma ran a textile business that collapsed during 2021. The bank issued a Possession Notice for his factory under SARFAESI. We intervened two weeks before the scheduled auction date."
-                                    </p>
-                                    <p className="text-gray-600 leading-relaxed">
-                                        By presenting the business's GST filings showing zero turnover for 18 months and a primary medical certificate for Mr. Sharma's bypass surgery, we moved the case to the Special Lok Adalat session. The bank manager initially refused anything below ₹35 Lakhs. Our team highlighted the legal flaws in their Section 13(4) notice and the bank's failure to serve the symbolic possession notice correctly. The final award was passed for ₹18 Lakhs, payable in 3 months. The factory was saved from auction.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div className="p-8 md:p-12 bg-white rounded-[3rem] border-2 border-[#D2A02A]/10 shadow-lg">
-                            <div className="flex flex-col md:flex-row-reverse gap-8 items-center">
-                                <div className="w-full md:w-1/3">
-                                    <div className="bg-gray-50 p-6 rounded-2xl shadow-inner">
-                                        <h4 className="font-bold mb-4">Financial Snapshot</h4>
-                                        <div className="space-y-2 text-sm text-gray-700">
-                                            <div className="flex justify-between"><span>Credit Card Debt:</span> <span className="font-bold">₹8.5 Lakhs</span></div>
-                                            <div className="flex justify-between"><span>Duration:</span> <span className="font-bold">4 Years NPA</span></div>
-                                            <div className="flex justify-between text-green-600"><span>Settled For:</span> <span className="font-bold">₹1.2 Lakhs</span></div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="w-full md:w-2/3">
-                                    <h3 className="text-2xl font-bold text-gray-900 mb-4">Ending the Credit Card Trap for a Teacher</h3>
-                                    <p className="text-gray-600 leading-relaxed">
-                                        Ms. Anjali, a primary school teacher, had an original credit card principal of ₹2 Lakhs in 2018. Due to massive interest rates and late fees, the amount ballooned to ₹8.5 Lakhs. She was suicidal due to continuous recovery agent calls even at her school.
-                                    </p>
-                                    <p className="text-gray-600 leading-relaxed mt-4">
-                                        We represented her in the National Lok Adalat and argued that the compound interest was 'Usurious' and directly violated the RBI's fair practices code. The judge on the panel agreed with our stance. The bank was legally nudged to accept ₹1.2 Lakhs as a final settlement. All harassment stopped immediately, and Anjali regained her mental peace.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div className="p-8 md:p-12 bg-blue-50/50 rounded-[2.5rem] border border-blue-100">
-                             <div className="flex flex-col md:flex-row gap-8 items-center">
-                                <div className="w-full md:w-1/3">
-                                    <div className="bg-white p-6 rounded-2xl shadow-lg">
-                                        <h4 className="font-bold mb-4">Financial Snapshot</h4>
-                                        <div className="space-y-2 text-sm">
-                                            <div className="flex justify-between"><span>Car Loan Balance:</span> <span className="font-bold">₹5.5 Lakhs</span></div>
-                                            <div className="flex justify-between"><span>Status:</span> <span className="font-bold">Vehicle Repossessed</span></div>
-                                            <div className="flex justify-between text-green-600"><span>Settled For:</span> <span className="font-bold">₹90,000</span></div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="w-full md:w-2/3">
-                                    <h3 className="text-2xl font-bold text-gray-900 mb-4">The Deficiency Settlement Success</h3>
-                                    <p className="text-gray-600 leading-relaxed">
-                                        Mr. Kulkarni's SUV was repossessed and sold by the bank, but the sale proceeds were not enough to cover the loan. The bank sued him for the remaining ₹5.5 Lakhs deficiency. We leveraged the fact that the bank hadn't given proper notice before the vehicle auction. In the Lok Adalat, the bank agreed to close the entire matter for a one-time payment of ₹90,000.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+                
 
                 {/* Why AMA */}
                 <section id="why-ama" className="scroll-mt-32">
@@ -966,19 +803,19 @@ export default function SpecialLokAdalatPage() {
 
                 {/* Stats */}
                 <div className="p-8 bg-[#1a202c] rounded-[2rem] shadow-xl text-white">
-                    <h4 className="text-[#D2A02A] font-black text-lg mb-6 uppercase tracking-widest">Our Impact</h4>
+                    <h4 className="text-[#D2A02A] font-black text-lg mb-6 uppercase tracking-widest">Facts You Can Check</h4>
                     <div className="space-y-6">
                         <div className="border-b border-white/5 pb-4">
-                            <p className="text-3xl font-black">₹500Cr+</p>
-                            <p className="text-xs text-gray-400">Total Debt Resolved</p>
+                            <p className="text-3xl font-black">4.6</p>
+                            <p className="text-xs text-gray-400">Google Rating (out of 5)</p>
                         </div>
                         <div className="border-b border-white/5 pb-4">
-                            <p className="text-3xl font-black">5800+</p>
-                            <p className="text-xs text-gray-400">Satisfied Families</p>
+                            <p className="text-3xl font-black">166</p>
+                            <p className="text-xs text-gray-400">Reviews on Google</p>
                         </div>
                         <div>
-                            <p className="text-3xl font-black">20+</p>
-                            <p className="text-xs text-gray-400">Years of Legal Excellence</p>
+                            <p className="text-3xl font-black">7 Days</p>
+                            <p className="text-xs text-gray-400">Open Every Week</p>
                         </div>
                     </div>
                 </div>

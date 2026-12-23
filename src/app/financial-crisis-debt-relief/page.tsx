@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -101,27 +102,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Siddharth Verma" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "Handling three personal loans and a credit card was impossible after my business failed. The team structured a brilliant multiple loan settlement that saved me from bankruptcy."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Meenakshi Iyer" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "The RBI guidelines were explained so clearly. The harassment stopped the very next day, and we secured a massive haircut on the principal amount."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Karan Malhotra" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "I did not know a One Time Settlement was possible for multiple accounts. They handled all the banks simultaneously. Truly life saving legal service."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -423,38 +404,7 @@ export default function FinancialCrisisDebtReliefPage() {
                     </div>
                   </section>
                   
-                  <section className="mt-16 bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-inner">
-                    <h2 className="text-2xl font-bold text-center mb-8 text-gray-900">Client Success Stories</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                      <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                        <div className="flex items-center mb-4">
-                          <div className="text-yellow-400 flex">
-                            {'★★★★★'.split('').map((star, i) => <span key={i}>{star}</span>)}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4">"Handling three personal loans and a credit card was impossible after my business failed. The team structured a brilliant multiple loan settlement that saved me from bankruptcy."</p>
-                        <p className="font-bold text-gray-900">- Siddharth Verma</p>
-                      </div>
-                      <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                        <div className="flex items-center mb-4">
-                          <div className="text-yellow-400 flex">
-                            {'★★★★★'.split('').map((star, i) => <span key={i}>{star}</span>)}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4">"The RBI guidelines were explained so clearly. The harassment stopped the very next day, and we secured a massive haircut on the principal amount."</p>
-                        <p className="font-bold text-gray-900">- Meenakshi Iyer</p>
-                      </div>
-                      <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                        <div className="flex items-center mb-4">
-                          <div className="text-yellow-400 flex">
-                            {'★★★★★'.split('').map((star, i) => <span key={i}>{star}</span>)}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4">"I did not know a One Time Settlement was possible for multiple accounts. They handled all the banks simultaneously. Truly life saving legal service."</p>
-                        <p className="font-bold text-gray-900">- Karan Malhotra</p>
-                      </div>
-                    </div>
-                  </section>
+                  <GoogleReviews topic="debt" seed="financial-crisis-debt-relief" />
                 </div>
               </article>
             </main>

@@ -167,33 +167,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Malhotra"
-      },
-      "reviewBody": "I was struggling with hijackers on my Amazon listing. AMA Legal Solutions helped me get my trademark registered quickly. Once I enrolled in Brand Registry, my sales doubled. Highly verified service!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Pooja Verma"
-      },
-      "reviewBody": "Excellent guidance on brand protection. They explained exactly why I needed a trademark for my online business. Professional and affordable."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -247,39 +221,7 @@ export default function TrademarkForAmazonPage() {
     { id: "generic-vs-brand", title: "Generic vs Branded" },
     { id: "why-ama-legal", title: "Why Choose AMA Legal" },
     { id: "pro-tips", title: "IP Survival Guide" },
-    { id: "reviews", title: "Success Stories" },
     { id: "faqs", title: "FAQs" },
-  ];
-
-  const reviews = [
-    {
-      name: "Arjun Mehta",
-      business: "Electronics Accessories",
-      rating: 5,
-      date: "August 2024",
-      comment: "Absolutely essential for anyone serious about Amazon. AMA Legal handled my trademark while I focused on sourcing. The Brand Registry access changed my business trajectory."
-    },
-    {
-      name: "Sneha Kapoor",
-      business: "Fashion & Apparel",
-      rating: 5,
-      date: "October 2024",
-      comment: "I had a hijacker stealing 40% of my sales. Once I got my trademark through AMA and enrolled in Brand Registry, I removed them in 24 hours. Don't wait until it happens to you!"
-    },
-    {
-      name: "Rahul Sharma",
-      business: "Home Decor",
-      rating: 5,
-      date: "January 2025",
-      comment: "Professional and transparent. They explained the classes perfectly and suggested a Word Mark which Amazon prefers. High conversion rates ever since I added A+ content."
-    },
-    {
-      name: "Priyanka Gupta",
-      business: "Organic Cosmetics",
-      rating: 4,
-      date: "December 2024",
-      comment: "Great experience. The team is very knowledgeable about the Indian IP office intricacies. Highly recommended for e-commerce entrepreneurs."
-    }
   ];
 
   const breadcrumbItems = [
@@ -712,7 +654,7 @@ export default function TrademarkForAmazonPage() {
                         <div className="flex-shrink-0 w-12 h-12 bg-gray-900 text-white rounded-lg flex items-center justify-center text-2xl">⚖️</div>
                         <div>
                            <h4 className="font-bold text-xl text-gray-900 mb-2">Legal Experts</h4>
-                           <p className="text-gray-600">We are IP Lawyers, not automated bots. We analyze your brand's distinctiveness to ensure 99% success rate.</p>
+                           <p className="text-gray-600">We are IP Lawyers, not automated bots. We analyze your brand's distinctiveness before filing.</p>
                         </div>
                      </div>
                      <div className="flex gap-4">

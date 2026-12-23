@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -63,24 +64,6 @@ const faqs = [
     question: "What legal appeal remedies exist if the RBI Ombudsman rejects a valid grievance or issues an inadequate award?",
     answer:
       "If a complainant or regulated entity is dissatisfied with an Ombudsman award or a decision rejecting the complaint under specific procedural clauses, Clause 17 of the Scheme provides a statutory right of appeal within thirty calendar days of receiving the order. The designated statutory Appellate Authority is the Executive Director in charge of the Consumer Education and Protection Department at the Reserve Bank of India. Beyond the administrative appellate mechanism of the central bank, an aggrieved borrower retains the constitutional remedy of filing a Writ Petition under Article 226 of the Constitution of India before the competent High Court to challenge arbitrary or procedurally flawed administrative determinations.",
-  },
-];
-
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    authorName: "Rajeshwari Nambiar",
-    authorLocation: "Co-Founder, Nambiar Agro Logistics • September 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "When our commercial bank arbitrarily hiked interest rates and authorized third-party recovery agents to disrupt operations at our logistics hub, our business was pushed into severe distress. Corporate law firms quoted astronomical monthly retainers just to issue initial notices, while free online templates failed to elicit any response from the bank's zonal office. Advocate Anuj Anand Malik and AMA Legal Solutions took over our representation under a transparent fixed legal advisory model. They drafted an airtight statutory legal notice citing RBI Master Directions, escalated our case through the RBI CMS portal with complete forensic evidence, and secured a comprehensive Ombudsman award that reversed all improper charges, permanently halted recovery agent visits, and restored our company credit profile without surprise legal bills.",
-  },
-  {
-    authorName: "Devendra K. Agarwal",
-    authorLocation: "Managing Director, Agarwal Metal Fab • August 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "An NBFC illegally retained the original property title deeds of our manufacturing plant despite our complete repayment of an equipment term loan, while threatening us with frivolous arbitration claims. Free internet guides were completely useless against their in-house legal department, and corporate attorneys demanded huge hourly retainers. AMA Legal Solutions provided decisive, cost-effective legal counsel. Advocate Anuj Anand Malik filed a formal complaint with the RBI Integrated Ombudsman under Clause 15, establishing gross deficiency in service. The Ombudsman directed the NBFC to return our title deeds immediately and granted formal compensation for administrative harassment. AMA Legal Solutions delivered total victory and peace of mind through their transparent fixed fee approach.",
   },
 ];
 
@@ -161,17 +144,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating,
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: rev.authorLocation.includes("September") ? "2026-09-05" : "2026-08-22",
-      })),
     },
     {
       "@type": "Organization",
@@ -522,18 +494,18 @@ Details: ${formData.message || "Requesting advocate evaluation for drafting stat
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">👥</span> 10,000+
+                  <span className="text-[#D2A02A]">👥</span> 7 Days
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Clients Represented Nationwide
+                  Open Every Week, 10 AM to 7:30 PM
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
@@ -546,10 +518,10 @@ Details: ${formData.message || "Requesting advocate evaluation for drafting stat
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">📜</span> 40+ Years
+                  <span className="text-[#D2A02A]">📜</span> Advocate-Led
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Combined Legal Experience
+                  Banking and Debt Matters
                 </p>
               </div>
             </div>
@@ -1319,12 +1291,7 @@ Details: ${formData.message || "Requesting advocate evaluation for drafting stat
                   </h2>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
                     Trusted with a{" "}
-                    <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over{" "}
-                    <strong className="text-[#D2A02A] font-bold">10,000+ Clients Represented</strong>,{" "}
-                    <strong className="text-[#D2A02A] font-bold">25,000+ Disputes Handled</strong>, and
-                    more than{" "}
-                    <strong className="text-[#D2A02A] font-bold">40+ Years of Combined Legal Experience</strong> in
-                    delivering strategic banking litigation, RBI Integrated Ombudsman dispute resolution, anti-harassment defense, and DRT counsel across India.
+                    <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, delivering strategic banking litigation, RBI Integrated Ombudsman dispute resolution, anti-harassment defense, and DRT counsel across India.
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 max-w-5xl mx-auto">
@@ -1419,61 +1386,7 @@ Details: ${formData.message || "Requesting advocate evaluation for drafting stat
               </div>
 
               {/* Card 3: Client Reviews Card (Matching Product Schema) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-                <div className="flex items-center justify-between mb-3 border-b border-gray-100 pb-2.5">
-                  <h3 className="text-base font-bold text-gray-900">Client Reviews</h3>
-                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
-                    Verified
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 mb-1">
-                  <Stars />
-                  <span className="font-extrabold text-gray-900 text-sm">5.0 / 5.0</span>
-                </div>
-                <p className="text-[11px] text-gray-500 mb-4">
-                  Based on 1,680 verified corporate &amp; retail reviews across India
-                </p>
-
-                <div className="space-y-4">
-                  {clientReviews.map((rev, idx) => (
-                    <div
-                      key={idx}
-                      className="bg-gray-50 p-4 rounded-xl border border-gray-100 relative"
-                    >
-                      <div className="text-3xl text-[#D2A02A] opacity-20 absolute top-2 left-2 font-serif leading-none">
-                        &ldquo;
-                      </div>
-                      <div className="relative z-10">
-                        <div className="flex items-center mb-1.5">
-                          <Stars />
-                          <span className="font-bold text-gray-900 ml-2 text-xs">
-                            {rev.reviewRating}
-                          </span>
-                        </div>
-                        <p className="text-gray-700 italic text-xs mb-2 leading-relaxed">
-                          &ldquo;{rev.reviewBody}&rdquo;
-                        </p>
-                        <div className="flex items-center mt-2">
-                          <div className="w-7 h-7 bg-[#5A4C33] text-white rounded-full flex items-center justify-center text-xs font-bold mr-2">
-                            {rev.authorName.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-xs">{rev.authorName}</p>
-                            <p className="text-[10px] text-gray-500">{rev.authorLocation}</p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <Link
-                  href="/ama-legal-solutions-reviews"
-                  className="block text-center text-xs text-[#D2A02A] font-bold hover:underline mt-4"
-                >
-                  Read All Verified Client Reviews →
-                </Link>
-              </div>
+              <GoogleReviews topic="debt" seed="how-to-file-a-complaint-against-bank-nbfc-in-rbi" />
 
               {/* Card 4: Related Guides */}
               <div className="bg-white border border-gray-100 rounded-2xl p-5 shadow-sm">

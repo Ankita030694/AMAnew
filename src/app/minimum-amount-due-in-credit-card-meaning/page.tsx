@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -144,73 +145,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Amit Varma",
-      },
-      reviewBody:
-        "I was paying the minimum amount for years and the balance never went down. AMA Legal Solutions explained the trap to me and helped me settle the debt once and for all. Their guidance was eye-opening.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Saritha Nair",
-      },
-      reviewBody:
-        "Excellent article that explained MAD so clearly. I realized I was losing thousands in interest every month. AMA team helped me with a legal strategy to exit my debt cycle safely.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Vikram Singh",
-      },
-      reviewBody:
-        "Very professional advice. I was confused about how banks calculate the minimum due. This page and their consultation helped me save my credit score from crashing.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Deepika Reddy",
-      },
-      reviewBody:
-        "The best resource for understanding credit card interest. I appreciate the human tone and the lack of complex jargon. Highly recommended for every credit card user in India.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Manish Gupta",
-      },
-      reviewBody:
-        "I wish I had read this 2 years ago. The minimum amount due is definitely a trap. Thank you AMA Legal Solutions for the support and for helping me understand my rights as a borrower.",
-    },
-  ],
 };
 
 export const metadata = {
@@ -1096,38 +1030,7 @@ export default function MinimumAmountDuePage() {
                 </section>
 
                 {/* Reviews */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">
-                    User Experiences
-                  </h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((review, i) => (
-                      <div
-                        key={i}
-                        className="bg-gray-50 p-6 rounded-xl border border-gray-100 shadow-sm"
-                      >
-                        <div className="flex text-[#D2A02A] mb-3">
-                          {[...Array(5)].map((_, i) => (
-                            <span key={i} className="text-lg">
-                              ★
-                            </span>
-                          ))}
-                        </div>
-                        <p className="text-sm italic mb-4 text-gray-700">
-                          "{review.reviewBody}"
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold mr-3 text-xs">
-                            {review.author.name.charAt(0)}
-                          </div>
-                          <p className="font-bold text-gray-900 text-xs">
-                            - {review.author.name}
-                          </p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="minimum-amount-due-in-credit-card-meaning" id="reviews" />
 
                 {/* Conclusion Summary */}
                 <section className="bg-gray-50 p-8 rounded-3xl border border-gray-200">
@@ -1261,13 +1164,13 @@ export default function MinimumAmountDuePage() {
 
               {/* Stats Card */}
               <div className="bg-gradient-to-br from-[#D2A02A] to-[#b88a22] p-6 rounded-xl text-white shadow-sm">
-                <div className="text-3xl font-bold mb-1">10k+</div>
+                <div className="text-3xl font-bold mb-1">4.6</div>
                 <p className="text-[10px] uppercase tracking-wider opacity-80 mb-4">
-                  Clients Helped Across India
+                  Google Rating (out of 5)
                 </p>
-                <div className="text-3xl font-bold mb-1">500Cr+</div>
+                <div className="text-3xl font-bold mb-1">166</div>
                 <p className="text-[10px] uppercase tracking-wider opacity-80">
-                  Debt Resolved Legally
+                  Reviews on Google
                 </p>
               </div>
 

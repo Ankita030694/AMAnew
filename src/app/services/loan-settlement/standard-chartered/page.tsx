@@ -7,6 +7,7 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaCreditCard, FaHandHoldingUsd, FaShieldAlt, FaPhoneAlt, FaBalanceScale, FaExclamationTriangle, FaUserTie, FaRegCheckCircle, FaBook, FaLandmark, FaMoneyBillWave, FaGavel, FaGlobe, FaBriefcase } from "react-icons/fa";
 import { MdCreditScore, MdMoneyOff } from "react-icons/md";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -113,21 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anil Mehta"
-      },
-      "reviewBody": "I had a huge credit card debt with Standard Chartered. The interest was killing me. AMA Legal Solutions helped me settle it for a reasonable amount and stopped the collection calls."
-    }
-  ]
+  }
 };
 
 export default function StandardCharteredSettlementPage() {
@@ -514,45 +501,7 @@ export default function StandardCharteredSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Real Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#009F3D]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#009F3D] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Settled Credit Card</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-3">Saved ₹2.5 Lakhs on Interest</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I had a Standard Chartered Ultimate card with a limit of ₹5 Lakhs. Due to a medical emergency, I maxed it out. The interest piled up, and the total due became ₹8.5 Lakhs! AMA Legal Solutions intervened and negotiated a settlement for ₹3.5 Lakhs. They saved me from a debt trap."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">A</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Anil Mehta</h4>
-                      <p className="text-xs text-gray-500">IT Professional, Bangalore</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#009F3D]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#009F3D] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Personal Loan OTS</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-3">Legal Notice Handled</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I received a Section 138 notice from SCB for a bounced cheque on my personal loan. I was terrified of going to court. AMA Legal Solutions replied to the notice and represented me. They convinced the bank to settle the matter out of court. I paid the settlement amount and the case was withdrawn."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">S</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Sneha Kapoor</h4>
-                      <p className="text-xs text-gray-500">Marketing Executive, Delhi</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-standard-chartered" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

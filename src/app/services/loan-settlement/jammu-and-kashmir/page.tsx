@@ -96,33 +96,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Bilal Ahmed"
-      },
-      "reviewBody": "I was facing issues with my business loan in Srinagar. AMA Legal Solutions helped me navigate the settlement process smoothly and stopped the bank auctions."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Sharma"
-      },
-      "reviewBody": "Great support for credit card settlement in Jammu. They handled the harassment calls effectively and closed my file."
-    }
-  ]
+  }
 };
 
 export default function JammuKashmirLoanSettlementPage() {

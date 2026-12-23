@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -130,48 +131,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Drafting the letter as suggested completely changed my negotiation with the bank. I finally received a formal NOC after months of harassment."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I used the medical emergency template. The bank's recovery department took my case seriously only after I submitted the written proposal."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Arun Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Outstanding legal advice. AMA Legal Solutions helped me understand my rights. The step by step guide is the best on the internet."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -448,22 +408,7 @@ export default function LoanSettlementRequestLetterPage() {
                   </div>
                 </div>
 
-                <div className="mt-12 pt-8 border-t border-gray-200">
-                  <h3 className="text-2xl font-bold text-gray-900 mb-6">Client Reviews</h3>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
-                        <div className="flex items-center mb-4">
-                          <div className="text-yellow-400 flex">
-                            {'★'.repeat(Number(review.reviewRating.ratingValue))}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-4">"{review.reviewBody}"</p>
-                        <p className="text-sm font-bold text-gray-900">- {review.author.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
+                <GoogleReviews topic="debt" seed="loan-settlement-request-letter" />
 
               </div>
             </article>

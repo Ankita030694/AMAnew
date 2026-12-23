@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -33,7 +34,7 @@ const faqs = [
   },
   {
     question: "What happens if the bank rejects my offer for a credit card settlement?",
-    answer: "If a credit card settlement is rejected, the bank may initiate recovery through agents or file a case in a civil court. However, since credit cards are unsecured, banks are usually more flexible if you show persistent hardship. AMA Legal Solutions has a high success rate in resolving rejected credit card settlements through strategic legal intervention from our Sector 57 office."
+    answer: "If a credit card settlement is rejected, the bank may initiate recovery through agents or file a case in a civil court. However, since credit cards are unsecured, banks are usually more flexible if you show persistent hardship. AMA Legal Solutions has experience in resolving rejected credit card settlements through strategic legal intervention from our Sector 57 office."
   },
   {
     question: "Can a bank reject a settlement if I have a home loan?",
@@ -126,33 +127,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Kumar"
-      },
-      "reviewBody": "My SBI settlement request was rejected twice. AMA Legal Solutions analyzed my profile and found that I hadn't submitted proper medical proof. Once they stepped in, the bank approved the settlement within a month. Highly recommend calling 8700343611."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anita Verma"
-      },
-      "reviewBody": "Credit card companies were harassing me even after my settlement offer. Anuj Anand Malik's team at AMA Legal Solutions in Sector 57 helped me stop the calls and get my settlement approved at 40 percent of the outstanding. Amazing service!"
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -556,42 +531,12 @@ export default function RejectionPage() {
                     "Founded by Anuj Anand Malik, our firm was built on the principle that the law should serve the broken, not just the powerful. We are here to balance the scales of justice between you and the multi-billion dollar banking system."
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed text-gray-700">
-                    We have helped over 15,000 families resolve debts exceeding 500 Crores with a success rate of 98%. Our approach is legal, confidential, and highly effective.
+                    We help borrowers resolve unsecured debts through lawful negotiation with their lenders. Our approach is legal, confidential, and highly effective.
                   </p>
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "My SBI settlement request was rejected twice. AMA Legal Solutions analyzed my profile and found that I hadn't submitted proper medical proof. Once they stepped in, the bank approved the settlement within a month. Highly recommend calling 8700343611."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sandeep Kumar</p>
-                          <p className="text-sm text-gray-500">Business Owner, Bengaluru</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Credit card companies were harassing me even after my settlement offer. Anuj Anand Malik's team at AMA Legal Solutions in Sector 57 helped me stop the calls and get my settlement approved at 40 percent of the outstanding. Amazing service!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anita Verma</p>
-                          <p className="text-sm text-gray-500">Software Engineer, Pune</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="can-bank-reject-settlement-request" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

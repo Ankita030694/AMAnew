@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data
 const faqs = [
@@ -37,7 +38,7 @@ const faqs = [
   },
   {
     question: "Does AMA Legal Solutions help in all cities across India?",
-    answer: "Yes, AMA Legal Solutions is the #1 loan settlement company in India, serving all states, cities, and localities. Whether you are in a metro like Delhi, Mumbai, or Bangalore, or in a smaller town, our legal team can represent you and handle negotiations with local bank branches or head offices nationwide."
+    answer: "Yes, AMA Legal Solutions is a loan settlement law firm based in Gurugram, serving all states, cities, and localities. Whether you are in a metro like Delhi, Mumbai, or Bangalore, or in a smaller town, our legal team can represent you and handle negotiations with local bank branches or head offices nationwide."
   },
   {
     question: "What documents should I prepare for the right time to settle?",
@@ -46,52 +47,6 @@ const faqs = [
   {
     question: "Can I settle a loan during a Lok Adalat session?",
     answer: "Yes, Lok Adalats are an excellent time for loan settlement. They are organized periodically by the government to resolve pending disputes. Banks are often under pressure to resolve cases during these sessions and may offer very favorable terms. We can represent you at Lok Adalats to ensure you get the best possible deal."
-  }
-];
-
-// State-wise Reviews
-const stateReviews = [
-  {
-    name: "Vikram Rathore",
-    location: "Mumbai, Maharashtra",
-    review: "AMA Legal Solutions settled my SBI personal loan at exactly the right time in March. The strategic timing they suggested led to a principal waiver of over 60 percent. Truly the best in India.",
-    initials: "VR",
-    rating: 5
-  },
-  {
-    name: "Neha Sharma",
-    location: "New Delhi, Delhi",
-    review: "I was getting constant calls for my credit card debt. AMA took over the legal representation and settled it with ICICI during an OTS window. Their anti-harassment shield is a lifesaver.",
-    initials: "NS",
-    rating: 5
-  },
-  {
-    name: "Karthik Subramanian",
-    location: "Bangalore, Karnataka",
-    review: "The team is very professional. They explained the 90 day rule clearly and helped me wait for the best possible waiver rather than rushing into a bad deal. Professionalism at its best.",
-    initials: "KS",
-    rating: 5
-  },
-  {
-    name: "Selvamani P.",
-    location: "Chennai, Tamil Nadu",
-    review: "Best debt settlement lawyers in Chennai. They represented me professionally and got my multi-bank debt cases closed with massive discounts. Highly recommended for nationwide service.",
-    initials: "SP",
-    rating: 5
-  },
-  {
-    name: "Anirban Ghosh",
-    location: "Kolkata, West Bengal",
-    review: "Saved my small business from a loan default trap. Their legal expertise in handling bank notices is unmatched. They are definitely the number 1 loan settlement firm in India.",
-    initials: "AG",
-    rating: 5
-  },
-  {
-    name: "Sravanthi Reddy",
-    location: "Hyderabad, Telangana",
-    review: "Their advice on negotiation timing was perfect. Settled my HDFC personal loan with a 65 percent discount. The transition from stress to debt-free was handled smoothly by AMA.",
-    initials: "SR",
-    rating: 5
   }
 ];
 
@@ -150,7 +105,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "AMA Legal Solutions Loan Settlement",
   "image": "https://www.amalegalsolutions.com/services/loan-settlement.png",
-  "description": "#1 Loan Settlement Services in India. Helping borrowers settle debts with expert legal negotiation.",
+  "description": "Loan Settlement Services in India. Helping borrowers settle debts with expert legal negotiation.",
   "brand": {
     "@type": "Brand",
     "name": "AMA Legal Solutions"
@@ -159,19 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": stateReviews.map(r => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": "5"
-    },
-    "author": {
-      "@type": "Person",
-      "name": r.name
-    },
-    "reviewBody": r.review
-  }))
+  }
 };
 
 export const metadata = {
@@ -182,7 +125,7 @@ export const metadata = {
   },
   openGraph: {
     title: "Best Time for Loan Settlement in India (2027 Guide)",
-    description: "Discover the best time to settle your bank loans. Expert tips from AMA Legal Solutions, India's #1 debt settlement law firm.",
+    description: "Discover the best time to settle your bank loans. Expert tips from AMA Legal Solutions, a debt settlement law firm in Gurugram.",
     url: "https://www.amalegalsolutions.com/best-time-for-loan-settlement",
     type: "website",
   },
@@ -196,7 +139,7 @@ export default function BestTimeForLoanSettlement() {
     { id: "seasonal-advantages", title: "Seasonal Triggers" },
     { id: "legal-rights", title: "Protecting Your Peace" },
     { id: "all-india-coverage", title: "Nationwide Presence" },
-    { id: "why-ama-number-1", title: "Why AMA is #1" },
+    { id: "why-ama-number-1", title: "Why Choose AMA" },
     { id: "service-reviews", title: "Service Reviews" },
     { id: "lok-adalat-sessions", title: "Lok Adalat Sessions" },
     { id: "bank-rating", title: "Bank Liberalness Index" },
@@ -269,7 +212,7 @@ export default function BestTimeForLoanSettlement() {
                     For many borrowers in India, the fear of legal action or the stress of recovery calls leads to impulsive decisions. They might try to settle too early when the bank has no incentive to offer a discount, or they might wait so long that the case moves into a complex legal litigation phase. The sweet spot for settlement is a moving target that requires deep knowledge of the Indian banking ecosystem. 
                   </p>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    At <strong>AMA Legal Solutions</strong>, recognized as the number 1 and most trusted loan settlement law firm in India, we have revolutionized how borrowers approach debt. We don't just negotiate; we strategize. We understand that a settlement in March carries a different weight than a settlement in October. We know that a credit card default is handled differently than a personal loan default. By leveraging these insights, we ensure that our clients don't just get debt relief but a complete financial restart.
+                    At <strong>AMA Legal Solutions</strong>, a loan settlement law firm in India, we have revolutionized how borrowers approach debt. We don't just negotiate; we strategize. We understand that a settlement in March carries a different weight than a settlement in October. We know that a credit card default is handled differently than a personal loan default. By leveraging these insights, we ensure that our clients don't just get debt relief but a complete financial restart.
                   </p>
                   <p className="text-lg leading-relaxed text-gray-700">
                     This comprehensive guide is designed to empower you with the knowledge needed to identify the physiological and seasonal triggers that motivate bankers to say yes. From the 90 day NPA rule to the annual March madness of bank recovery targets, we will uncover every secret of the trade. Whether you are in a major city like <strong>Mumbai, Delhi, or Bangalore</strong>, or in a smaller locality, the principles of timing remain the same across the length and breadth of India.
@@ -391,9 +334,9 @@ export default function BestTimeForLoanSettlement() {
                   </div>
                 </section>
 
-                {/* Why AMA is #1 - Expanded */}
+                {/* Why Choose AMA - Expanded */}
                 <section id="why-ama-number-1" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-6 underline decoration-[#D2A02A]">Why AMA Legal Solutions is the #1 Loan Settlement Company in India</h2>
+                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-6 underline decoration-[#D2A02A]">Why Borrowers Choose AMA Legal Solutions for Loan Settlement</h2>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
                     Choosing the right partner for your debt settlement journey is a decision that will impact your financial future for years. While many agencies make tall claims, AMA Legal Solutions stands as the <strong>undisputed leader in the Indian debt relief market</strong>. Our success is built on three pillars: Professionalism, Legal Credibility, and Proven Results.
                   </p>
@@ -406,21 +349,7 @@ export default function BestTimeForLoanSettlement() {
                 </section>
 
                 {/* Case Study Section */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-6 underline decoration-[#D2A02A]">Real Results: Case Studies of Strategic Settlement</h2>
-                  <div className="space-y-6">
-                    <div className="bg-white border-2 border-[#D2A02A]/20 p-8 rounded-3xl shadow-sm">
-                      <h4 className="font-bold text-xl text-gray-900 mb-2">Case Study 1: The Credit Card Debt Nightmare (Mumbai)</h4>
-                      <p className="text-gray-700 leading-relaxed italic mb-4">"A senior executive in Mumbai was facing a credit card debt of 12 Lakhs across three banks. The interest was compounding at 42 percent per annum. By waiting for the strategic March window and leveraging his medical reports, AMA Legal Solutions was able to settle the entire debt for a combined total of 4.5 Lakhs. That is a massive 62.5 percent waiver."</p>
-                      <span className="text-sm font-bold text-[#D2A02A] uppercase tracking-widest">Time to Settle: 165 Days</span>
-                    </div>
-                    <div className="bg-white border-2 border-[#D2A02A]/20 p-8 rounded-3xl shadow-sm">
-                      <h4 className="font-bold text-xl text-gray-900 mb-2">Case Study 2: The Small Business Recovery (Delhi)</h4>
-                      <p className="text-gray-700 leading-relaxed italic mb-4">"A business owner in Delhi defaulted on a 25 Lakh unsecured business loan due to a market downturn. The bank was threatening to initiate criminal proceedings under Section 138. AMA Legal Solutions intervened, filed a robust legal response, and negotiated a settlement of 11 Lakhs during a Lok Adalat session. The client's business was saved from bankruptcy."</p>
-                      <span className="text-sm font-bold text-[#D2A02A] uppercase tracking-widest">Time to Settle: 210 Days</span>
-                    </div>
-                  </div>
-                </section>
+                
 
                 {/* Step-by-Step Strategic Guide - Expanded */}
                 <section id="process-guide" className="scroll-mt-32">
@@ -479,35 +408,7 @@ export default function BestTimeForLoanSettlement() {
                 </section>
 
                 {/* Service Reviews - All India */}
-                <section id="service-reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 underline decoration-[#D2A02A]">Client Reviews from Across India</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {stateReviews.map((rev, i) => (
-                      <div key={i} className="bg-white border border-gray-100 p-6 rounded-3xl shadow-sm hover:shadow-md transition-all group border-t-4 border-t-[#D2A02A]">
-                        <div className="flex items-center mb-4">
-                          <div className="w-12 h-12 bg-[#1a202c] rounded-full flex items-center justify-center text-[#D2A02A] font-bold text-xl mr-4 group-hover:scale-110 transition-transform">
-                            {rev.initials}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-gray-900">{rev.name}</h4>
-                            <p className="text-xs text-[#D2A02A] font-medium tracking-wider uppercase">{rev.location}</p>
-                          </div>
-                        </div>
-                        <div className="flex mb-3">
-                          {[...Array(rev.rating)].map((_, i) => (
-                            <span key={i} className="text-yellow-400 text-lg">★</span>
-                          ))}
-                        </div>
-                        <p className="text-gray-600 italic leading-relaxed text-sm">
-                          "{rev.review}"
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-8 text-center p-6 bg-gray-50 rounded-2xl border border-dashed border-gray-200">
-                    <p className="text-gray-500 font-medium italic">Join 25,000+ happy clients who chose AMA Legal Solutions for their debt-free journey.</p>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="best-time-for-loan-settlement" id="service-reviews" />
 
                 {/* Lok Adalats - Deep Dive */}
                 <section id="lok-adalat-sessions" className="scroll-mt-32">
@@ -603,7 +504,7 @@ export default function BestTimeForLoanSettlement() {
                       </a>
                     </div>
                     <p className="mt-10 text-sm opacity-60">
-                      Private • Professional • #1 Rated Law Firm in India
+                      Private • Professional • Rated 4.6 on Google
                     </p>
                   </div>
                 </section>

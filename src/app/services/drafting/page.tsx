@@ -127,33 +127,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Malhotra"
-      },
-      "reviewBody": "I needed a complex Shareholder Agreement for my startup. AMA Legal Solutions drafted it perfectly, covering scenarios I hadn't even thought of. Highly professional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewBody": "Their legal notice drafting service is excellent. Fast, precise, and it got me the result I wanted without going to court. Recommended!"
-    }
-  ]
+  }
 };
 
 export const metadata = {

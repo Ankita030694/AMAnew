@@ -114,48 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Their guidance on handling multiple unsecured credit lines saved me from a massive debt trap. I didn't realize how much hidden cost was involved until they audited my loan agreements."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very professional and knowledgeable. They helped me negotiate a structured settlement for my personal loans when I lost my job, stopping all the collection calls immediately."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was facing severe harassment from instant loan apps. AMA Legal Solutions stepped in, filed the right complaints, and ended the abuse overnight. Highly recommended for any unsecured debt issues."
-    }
-  ]
+  }
 };
 
 export const metadata = {

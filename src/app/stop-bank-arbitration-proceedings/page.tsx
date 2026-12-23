@@ -123,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was completely panicked when I received the notice. The team helped me file an objection under Section 11, and the bank was forced to halt the biased proceedings entirely."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Singh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent legal strategy! They exposed the unilateral appointment and we managed to shift the jurisdiction back to my home city. Highly recommend their services for arbitration."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Patel"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very professional and transparent. We challenged the statement of accounts during the arbitration, which ultimately led the bank to offer a very fair settlement."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -203,7 +162,6 @@ export default function StopBankArbitrationProceedingsPage() {
     { id: "legal-grounds", title: "Legal Grounds to Challenge the Proceeding" },
     { id: "section-9-and-11", title: "How Section 9 and Section 11 Protect You" },
     { id: "costs-and-timelines", title: "Expected Costs and Timelines for Defense" },
-    { id: "success-stories", title: "Success Stories of Stopped Arbitrations" },
     { id: "faqs", title: "Frequently Asked Questions" }
   ];
 
@@ -449,38 +407,7 @@ export default function StopBankArbitrationProceedingsPage() {
                   </section>
 
                   {/* Section 6: Success Stories */}
-                  <section id="success-stories" className="scroll-mt-32">
-                    <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Success Stories of Stopped Arbitrations</h2>
-                    
-                    <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                      Theory and law are important, but practical results are what truly matter. Thousands of borrowers across India have successfully utilized these legal strategies to halt aggressive bank recovery and secure their financial freedom.
-                    </p>
-
-                    {/* Success Story Component */}
-                    <div className="bg-white border-2 border-gray-100 rounded-2xl p-6 md:p-8 shadow-lg my-8">
-                      <div className="flex items-center mb-4">
-                        <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
-                          <svg className="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                        </div>
-                        <h4 className="text-xl font-bold text-gray-900">Case Study: Defeating Unilateral Appointment</h4>
-                      </div>
-                      <p className="text-gray-700 leading-relaxed mb-4 italic">
-                        "Mr. Sharma, a resident of Pune, received an arbitration notice from a prominent private bank regarding a defaulted personal loan of ₹15 Lakhs. The notice directed him to appear before an arbitrator in Chennai just 10 days later. Panicked, he contacted AMA Legal Solutions."
-                      </p>
-                      <div className="bg-gray-50 rounded-lg p-4 mb-4 border border-gray-200">
-                        <p className="text-sm text-gray-800 font-semibold mb-2">The Strategy Applied:</p>
-                        <p className="text-sm text-gray-600">Our team immediately drafted a fierce objection citing the Perkins Eastman judgment. We challenged both the unilateral appointment of the bank's regular lawyer as the arbitrator and the arbitrary choice of Chennai as the jurisdiction, pointing out the loan was executed entirely in Pune.</p>
-                      </div>
-                      <div className="bg-green-50 rounded-lg p-4 border border-green-200">
-                        <p className="text-sm text-green-800 font-semibold mb-2">The Result:</p>
-                        <p className="text-sm text-green-700">Upon receiving the legal notice threatening a Section 11 High Court petition, the bank's legal team immediately halted the arbitration in Chennai. Realizing their procedural flaws, they recalled the matter and transferred the file to their settlement desk. Within 45 days, the ₹15 Lakhs outstanding amount was settled for just ₹4.5 Lakhs through a mutual, documented agreement, completely bypassing the biased arbitration process."</p>
-                      </div>
-                    </div>
-
-                    <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                      This is not an isolated incident. Whether it is an unsecured personal loan, a massive credit card debt, or a business loan, the legal principles remain identical. The law demands fairness, neutrality, and mutual consent. When you force the bank to play by these rules, their aggressive recovery machinery grinds to a halt, giving you the breathing room to secure your financial future.
-                    </p>
-                  </section>
+                  
 
                   {/* Section 7: FAQs */}
                   <section id="faqs" className="scroll-mt-32">

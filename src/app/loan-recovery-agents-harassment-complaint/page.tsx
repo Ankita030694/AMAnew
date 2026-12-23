@@ -619,13 +619,13 @@ export default function AgentsHarassmentPage() {
               {/* Statistics Card */}
               <div className="p-8 border-2 border-gray-50 rounded-3xl space-y-4">
                   <div className="flex justify-between items-baseline">
-                    <span className="text-5xl font-black tracking-tighter">3k+</span>
-                    <span className="text-[8px] uppercase font-black text-gray-400 tracking-widest">Resolved Cases</span>
+                    <span className="text-5xl font-black tracking-tighter">4.6</span>
+                    <span className="text-[8px] uppercase font-black text-gray-400 tracking-widest">Google Rating</span>
                   </div>
                   <div className="h-1 bg-gray-50 w-full rounded-full overflow-hidden">
                     <div className="h-full bg-[#D2A02A] w-[98%]"></div>
                   </div>
-                  <p className="text-[10px] text-gray-400 font-light uppercase tracking-widest leading-loose">98% Satisfaction rate in stopping harassment within first 24 hours.</p>
+                  <p className="text-[10px] text-gray-400 font-light uppercase tracking-widest leading-loose">Rated by 166 reviewers on our Google profile.</p>
               </div>
             </div>
           </div>

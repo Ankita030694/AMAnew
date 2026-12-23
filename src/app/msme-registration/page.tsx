@@ -168,33 +168,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Verma"
-      },
-      "reviewBody": "AMA Legal Solutions helped my small manufacturing unit get Udyam registration in just 3 days. Their understanding of NIC codes saved us from a lot of confusion. Very professional team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meenakshi Iyer"
-      },
-      "reviewBody": "I was struggling with the delayed payment from a large client. AMA Legal Solutions not only got my MSME certificate but also guided me through the MSME Samadhaan process. Highly recommended."
-    }
-  ]
+  }
 };
 
 export const metadata = {

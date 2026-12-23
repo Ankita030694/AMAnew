@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -127,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "AMA Legal negotiated a 9-month EMI plan for my SBI personal loan settlement. It was a huge relief as I couldn't pay a lump sum."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali P."
-      },
-      "reviewBody": "Review for reliability: 10/10. They have actual lawyers who talk to the bank. No fake promises, just results."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -203,7 +178,6 @@ export default function ReliableServicesPage() {
     { id: "rbi-guidelines", title: "RBI Guidelines" },
     { id: "debt-psychology", title: "Psychology of Debt" },
     { id: "red-flags", title: "Red Flags to Avoid" },
-    { id: "case-studies", title: "Case Studies: EMI Wins" },
     { id: "state-nuances", title: "State-Wise Flexibility" },
     { id: "summary-checklist", title: "Quick Checklist" },
     { id: "future-trends", title: "Future Trends" },
@@ -447,26 +421,7 @@ export default function ReliableServicesPage() {
                 </section>
 
                 {/* Case Studies */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Case Studies: Success with Flexible Plans</h2>
-                  
-                  <div className="grid md:grid-cols-2 gap-8">
-                     <div className="bg-white border border-gray-200 p-6 rounded-xl shadow-sm">
-                        <h4 className="font-bold text-lg mb-2">The Medical Emergency Case</h4>
-                        <p className="text-sm text-gray-600 mb-3"><strong>Client:</strong> Suresh, 45, Shopkeeper</p>
-                        <p className="text-gray-700">
-                            Suresh had utilized his ₹8 Lakh business loan for his wife's surgery. He had zero savings. AMA Legal negotiated a 12-month settlement plan with the NBFC. Suresh paid small amounts from his daily shop earnings and closed the loan without selling his shop. This is the power of flexibility.
-                        </p>
-                     </div>
-                     <div className="bg-white border border-gray-200 p-6 rounded-xl shadow-sm">
-                        <h4 className="font-bold text-lg mb-2">The Job Loss Scenario</h4>
-                        <p className="text-sm text-gray-600 mb-3"><strong>Client:</strong> Priya, 28, Analyst</p>
-                        <p className="text-gray-700">
-                            Priya lost her job and had ₹3 Lakh credit card dues. A lump sum settlement was impossible. SettleMyLoan helped her structure a deal where she paid nothing for 2 months (moratorium) and then settled in 4 installments after finding a new job.
-                        </p>
-                     </div>
-                  </div>
-                </section>
+                
 
 
                 {/* Advanced Negotiation Strategies */}
@@ -764,94 +719,7 @@ export default function ReliableServicesPage() {
                 </section>
 
                 {/* Client Reviews */}
-                <section id="client-reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">What Borrowers Say About Flexible Settlements</h2>
-                  <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    Real feedback from clients who successfully negotiated EMI plans.
-                  </p>
-                  
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {/* Review 1 */}
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-yellow-400">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                        <span className="ml-2 text-gray-600 font-bold">5.0/5</span>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"I was terrified when I lost my job. AMA Legal helped me convert my ₹8 Lakh loan settlement into 12 EMIs. The bank stopped calling immediately after I hired them."</p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-xs">RJ</div>
-                        <div className="ml-3">
-                          <p className="text-sm font-bold text-gray-900">Rahul J.</p>
-                          <p className="text-xs text-gray-500">Settled SBI Loan</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Review 2 */}
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-yellow-400">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                        <span className="ml-2 text-gray-600 font-bold">5.0/5</span>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"Transparent process. They told me clearly that CIBIL score will drop, but gave me a plan to rebuild it. The 6-month payment option was a lifesaver."</p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xs">SK</div>
-                        <div className="ml-3">
-                          <p className="text-sm font-bold text-gray-900">Sneha K.</p>
-                          <p className="text-xs text-gray-500">Settled HDFC Loan</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Review 3 */}
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-yellow-400">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                        <span className="ml-2 text-gray-600 font-bold">4.6/5</span>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"Used SettleLoans for a small credit card debt. Very fast. Got a 3 month plan. Good for small amounts."</p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center text-white font-bold text-xs">AM</div>
-                        <div className="ml-3">
-                          <p className="text-sm font-bold text-gray-900">Amit M.</p>
-                          <p className="text-xs text-gray-500">Settled Credit Card</p>
-                        </div>
-                      </div>
-                    </div>
-
-                     {/* Review 4 */}
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-yellow-400">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                        <span className="ml-2 text-gray-600 font-bold">5.0/5</span>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"I negotiated myself first but failed. AMA Legal's team stepped in and got me a waiver plus 9 months time. Professional lawyers make a difference."</p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold text-xs">VP</div>
-                        <div className="ml-3">
-                          <p className="text-sm font-bold text-gray-900">Vikram P.</p>
-                          <p className="text-xs text-gray-500">Settled ICICI Loan</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="where-can-i-find-reliable-loan-settlement-services-with-flexible-payment-options" id="client-reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

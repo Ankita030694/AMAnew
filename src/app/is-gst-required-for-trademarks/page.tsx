@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Is GST Required for Trademark Registration in India?",
@@ -121,33 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Khurana"
-      },
-      "reviewBody": "AMA Legal Solutions explained the RCM nuances perfectly. Saved me from potential GST penalties during my trademark filing."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sarla Devi"
-      },
-      "reviewBody": "Very clear guidance on ITC for trademark fees. Their combined knowledge of tax and IP is exceptional."
-    }
-  ]
+  }
 };
 
 export default function GSTTrademarkPage() {
@@ -411,37 +386,7 @@ export default function GSTTrademarkPage() {
               </div>
 
               {/* Testimonials (Synchronized Style) */}
-              <section id="testimonials" className="scroll-mt-32 mt-12 pt-12 border-t border-gray-100">
-                <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">Client Success Stories</h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-4 relative z-10">
-                      "AMA Legal Solutions explained the RCM nuances perfectly. Saved me from potential GST penalties during my trademark filing."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Amit Khurana</p>
-                        <p className="text-sm text-gray-500">Business Owner, Delhi</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                    <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                    <p className="text-gray-700 italic mb-4 relative z-10">
-                      "Very clear guidance on ITC for trademark fees. Their combined knowledge of tax and IP is exceptional."
-                    </p>
-                    <div className="flex items-center">
-                      <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                      <div>
-                        <p className="font-bold text-gray-900">Sarla Devi</p>
-                        <p className="text-sm text-gray-500">Startup Founder, Mumbai</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <GoogleReviews topic="trademark" seed="is-gst-required-for-trademarks" id="testimonials" />
 
               {/* FAQs (Synchronized Style) */}
               <section id="faqs" className="scroll-mt-32 mt-12 pt-12 border-t border-gray-100">
@@ -466,7 +411,7 @@ export default function GSTTrademarkPage() {
                 <div className="relative z-10">
                   <h2 className="text-2xl md:text-5xl font-bold mb-4 md:mb-6 uppercase">Audit Your IP <span className="text-[#D2A02A]">Compliance</span></h2>
                   <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto">
-                     Don't let tax errors dilute your brand value. Join 2800+ businesses that rely on AMA Legal Solutions for tax-optimized trademark filing.
+                     Don't let tax errors dilute your brand value. Speak to AMA Legal Solutions about tax-optimized trademark filing.
                   </p>
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <Link href="/contact" className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-6 md:py-4 md:px-12 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm md:text-lg">
@@ -504,11 +449,11 @@ export default function GSTTrademarkPage() {
 
                {/* Stats Card */}
                <div className="bg-[#1a202c] p-6 rounded-xl text-white">
-                  <div className="text-[#D2A02A] text-3xl font-bold mb-1">2800+</div>
-                  <div className="text-xs uppercase tracking-widest opacity-60">Clients Served</div>
+                  <div className="text-[#D2A02A] text-3xl font-bold mb-1">4.6</div>
+                  <div className="text-xs uppercase tracking-widest opacity-60">Google Rating (out of 5)</div>
                   <div className="my-4 border-t border-white/10"></div>
-                  <div className="text-[#D2A02A] text-3xl font-bold mb-1">99%</div>
-                  <div className="text-xs uppercase tracking-widest opacity-60">Success Rate</div>
+                  <div className="text-[#D2A02A] text-3xl font-bold mb-1">166</div>
+                  <div className="text-xs uppercase tracking-widest opacity-60">Reviews on Google</div>
                </div>
 
                {/* Related Pages */}

@@ -162,33 +162,7 @@ export default function LoanSettlementGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Personal Loan Settlement Negotiation Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions helped me settle my 15 lakh personal loan for just 6 lakhs. The process was smooth and they stopped the harassment calls."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Verma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Very professional team. They negotiated with the bank on my behalf when I lost my job. Highly recommended."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-        "reviewBody": "The legal notice they sent stopped the recovery agents from coming home. Then they negotiated a fair settlement."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sunita Devi" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was under so much stress, but AMA handled everything. I finally settled my debt and can sleep at night."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

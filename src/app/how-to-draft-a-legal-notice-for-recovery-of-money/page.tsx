@@ -114,21 +114,7 @@ export default function HowToDraftALegalNoticePage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Legal Notice Recovery Consultation Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rohan J." },
-        "reviewBody": "Sending a notice through AMA Legal Solutions saved me months of litigation. Highly professional team.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Meera K." },
-        "reviewBody": "Very smooth drafting process. The debtor settled the outstanding dues within 10 days of receiving the legal notice.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

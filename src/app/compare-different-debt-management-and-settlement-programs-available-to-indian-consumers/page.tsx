@@ -27,7 +27,6 @@ const sections = [
   { id: "psychological-toll", title: "The Psychological Side of Debt" },
   { id: "professional-help", title: "The Role of AMA Legal Solutions" },
   { id: "choosing-path", title: "How to Choose Your Path" },
-  { id: "case-studies", title: "Real Life Case Studies" },
   { id: "faqs", title: "Frequently Asked Questions" },
 ];
 
@@ -163,13 +162,7 @@ export default function DebtComparisonGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Debt Relief Comparison Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      { "@type": "Review", "author": { "@type": "Person", "name": "Amit Sharma" }, "reviewBody": "The comparison between DMP and Settlement was eye-opening. I chose settlement and AMA helped me get a 65% waiver." },
-      { "@type": "Review", "author": { "@type": "Person", "name": "Priya Iyer" }, "reviewBody": "Clear and concise information. Helped me understand why a DMP was better for my specific situation to save my credit score." },
-      { "@type": "Review", "author": { "@type": "Person", "name": "Vikram Singh" }, "reviewBody": "I was confused about the legal side of things. This guide and the legal team at AMA gave me the confidence to fight back." },
-      { "@type": "Review", "author": { "@type": "Person", "name": "Sneha Reddy" }, "reviewBody": "Finally a guide that explains things for Indian consumers specifically. The RBI section is very useful." }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -541,25 +534,7 @@ export default function DebtComparisonGuide() {
               </ul>
             </section>
 
-            <section id="case-studies" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Real Life Victories</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <h4 className="font-bold mb-2">The DMP Success: Rajesh, Software Engineer</h4>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Rajesh had 15 lakhs in credit card debt across 5 banks. He had a good salary but 80% was going to interest. We negotiated a DMP that brought his interest from 40% down to 10%. He is now 2 years into his 4 year plan, his credit score is stable, and he will be debt free in 2028."
-                  </p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <h4 className="font-bold mb-2">The Settlement Success: Sunita, Small Business Owner</h4>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Sunita's boutique closed during the pandemic. She owed 8 lakhs to an NBFC. They were harassing her family. We stepped in, stopped the calls, and negotiated a One-Time Settlement of 2.2 lakhs. She paid it in one go and is now focusing on her new venture without any debt burden."
-                  </p>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

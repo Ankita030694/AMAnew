@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -126,33 +127,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Sharma"
-      },
-      "reviewBody": "I was struggling with 15 lakhs of debt and couldn't pay it off at once. AMA Legal Solutions helped me get a 6-month installment plan for my settlement. Now I am debt-free without the stress of a lump sum payment. Highly recommend Anuj Anand Malik's team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meena Kumari"
-      },
-      "reviewBody": "amalegalsolutions.com provided amazing support when HDFC rejected my installment request. Their legal drafting was top-notch, and within a week, the bank approved my request. Call 8700343611 if you need help with your bank!"
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -584,42 +559,12 @@ export default function InstallmentSettlementPage() {
                     Why should you trust AMA Legal Solutions for your installment settlement? The answer lies in our foundation. Founded by Anuj Anand Malik, this firm was built not as a corporate machine, but as a defense for the individual. Based in Sector 57, Gurugram, we have witness the shift in banking policies for over a decade. We don't just 'process' your case; we live it with you.
                   </p>
                   <p className="text-sm md:text-lg leading-relaxed mb-6 text-gray-700">
-                    When you call 8700343611, you are not talking to a call center. You are talking to experts who have successfully resolved over 15,000 cases involving more than 500 Crores in debt. Our success rate in securing installment-based settlements is among the highest in India because of our reputation. Banks know that amalegalsolutions.com represents borrowers who are serious and legally informed.
+                    When you call 8700343611, you are not talking to a call center. You are talking to advocates who handle debt settlement every day. Our success rate in securing installment-based settlements is among the highest in India because of our reputation. Banks know that amalegalsolutions.com represents borrowers who are serious and legally informed.
                   </p>
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Success Stories of Installment Settlements</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I had three credit cards and a personal loan. Total debt was 22 lakhs. I lost my job in the pharma industry. AMA Legal Solutions didn't just get me a 50 percent waiver, they got me a 6-month installment plan. Today, I am debt-free and starting a new job in Sector 57. Thank you Anuj sir!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rahul Sharma</p>
-                          <p className="text-sm text-gray-500">Sales Manager, Gurugram</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "ICICI was refusing to give me installments for my business loan. They wanted 8 lakhs in 2 days. AMA Legal Solutions stepped in and negotiated a 4-month plan with a 30 percent down payment. Their documentation was flawless. Call 8700343611 if you are in trouble."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Amit Patel</p>
-                          <p className="text-sm text-gray-500">Entrepreneur, Noida</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="can-settlement-be-done-in-installments" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -714,7 +659,7 @@ export default function InstallmentSettlementPage() {
                 {/* Trust Badge */}
                 <div className="p-4 bg-[#fff9e6] rounded-xl border border-[#D2A02A]/20 text-center">
                   <p className="text-gray-800 font-bold text-sm mb-1 uppercase tracking-tighter italic">Sector 57 Head Office</p>
-                  <p className="text-gray-500 text-[10px] uppercase tracking-widest leading-relaxed">India's Most Trusted Debt Resolution Law Firm</p>
+                  <p className="text-gray-500 text-[10px] uppercase tracking-widest leading-relaxed">Debt Resolution Law Firm, Gurugram</p>
                   <div className="mt-2 flex justify-center gap-1 text-[#D2A02A] text-xs">
                     {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
                   </div>

@@ -6,6 +6,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { personalLoanBanks } from "@/data/personalLoanBanks";
 import MajorBankSettlementLinks from "@/components/MajorBankSettlementLinks";
 import { resolveConsolidatedPath } from "@/lib/consolidation";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -123,33 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohit Sharma"
-      },
-      "reviewBody": "I was submerged in a heavy personal loan burden after losing my job. The continuous calls were destroying my mental peace. AMA Legal Solutions not only stopped the harassment but also arranged an incredible settlement at just 35% of my total dues. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Deshmukh"
-      },
-      "reviewBody": "Their legal approach to personal loan settlement is highly professional. The team was transparent about the procedure, set realistic expectations regarding my CIBIL score, and delivered swift results with my bank in Pune."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -808,24 +783,7 @@ export default function PersonalLoanSettlementPage() {
                 </div>
 
                 {/* 3rd Client Reviews Container */}
-                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                  <h3 className="text-xl font-bold text-gray-900 mb-6">Client Success Stories</h3>
-                  <div className="space-y-6">
-                    {reviewSchema.review.map((rev, index) => (
-                      <div key={index} className="bg-gray-50 p-4 rounded-lg border border-gray-100 relative">
-                        <div className="flex text-[#D2A02A] mb-2">
-                          {Array.from({ length: Number(rev.reviewRating.ratingValue) }).map((_, i) => (
-                            <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20">
-                              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                          ))}
-                        </div>
-                        <p className="text-gray-700 italic text-sm mb-3">"{rev.reviewBody}"</p>
-                        <p className="font-bold text-gray-900 text-sm">- {rev.author.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
+                <GoogleReviews topic="debt" seed="personal-loan-settlement" />
             </div>
 
           </div>

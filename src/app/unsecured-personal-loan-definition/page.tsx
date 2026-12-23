@@ -122,69 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ankit Verma"
-      },
-      "reviewBody": "The team at AMA Legal Solutions provided excellent clarity on my personal loan default situation. Their understanding of unsecured loan laws is top notch."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Kapoor"
-      },
-      "reviewBody": "I was confused about the legalities of my unsecured loan. AMA helped me navigate the bank notices and reach a fair settlement. Highly recommend their legal services."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "Professional and transparent. They explained the difference between secured and unsecured defaults very clearly. Saved me from a lot of stress."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Mehra"
-      },
-      "reviewBody": "Great legal support for loan issues. They stopped the recovery harassment and helped me understand my rights as a borrower of an unsecured loan."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Megha Das"
-      },
-      "reviewBody": "Excellent service. They are very knowledgeable about RBI guidelines regarding personal loans. Their advice was instrumental in resolving my bank dispute."
-    }
-  ]
+  }
 };
 
 export const metadata = {

@@ -5,6 +5,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqsList = [
   {
@@ -92,33 +93,7 @@ export default function RWALawyerPage() {
       "@type": "AggregateRating",
       "ratingValue": "4.6",
       "reviewCount": "166"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Sanjay Gupta"
-        },
-        "reviewBody": "Secured our IBMS funds from a defaulting builder in Noida within 2 months. Exceptional legal acumen."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Arun Verma"
-        },
-        "reviewBody": "Their legal notices drastically improved our maintenance collection in Gurgaon. Best RWA lawyers."
-      }
-    ]
+    }
   };
 
   const breadcrumbSchema = {
@@ -316,54 +291,12 @@ export default function RWALawyerPage() {
   <p className="mb-4 text-gray-700">The intersection of real estate law, cooperative society regulations, and civil litigation is highly specialized. A general practitioner might treat a maintenance dispute as a simple breach of contract, ignoring the specific statutory frameworks that govern apartment ownership in states like Haryana or Uttar Pradesh. A specialized RWA advocate understands the nuances of the Haryana Apartment Ownership Act or the UP Apartment Act, utilizing specific provisions that allow for faster recovery and stricter enforcement against builders.</p>
   <p className="mb-4 text-gray-700">Furthermore, managing a society is a highly political endeavor. Committees change every year, and legal strategies must survive electoral transitions. A specialized lawyer ensures that all legal actions are institutionally grounded, backed by proper resolutions and meticulous documentation, rather than the personal agendas of specific committee members. This institutional approach protects the society from the fallout of internal factionalism.</p>
   
-  <div className="bg-[#f0fff4] border-l-4 border-[#38a169] p-6 rounded-r-xl my-8">
-    <h3 className="text-lg md:text-2xl font-bold text-gray-800 mb-3">Case Studies of Successful RWA Interventions</h3>
-    <div className="mt-4 space-y-6">
-      <div>
-        <h5 className="font-bold text-gray-900 text-lg">Case Study 1: Reclaiming 3 Crores in IBMS Funds in Noida</h5>
-        <p className="text-gray-700 text-sm md:text-base mt-2">The RWA of a premium condominium in Noida Sector 150 had been struggling for three years to force the builder to hand over the Interest Bearing Maintenance Security corpus. The builder utilized delaying tactics, citing pending audits. Our legal team bypassed the civil courts and filed a targeted petition before UP RERA, citing specific violations of the RERA Act regarding fund diversion. We secured a freeze order on the builder's unsold inventory. Facing severe financial paralysis, the builder settled within 45 days, transferring the entire 3 crore corpus to the RWA's bank account.</p>
-      </div>
-      <div>
-        <h5 className="font-bold text-gray-900 text-lg">Case Study 2: Systematizing Maintenance Recovery in Gurgaon</h5>
-        <p className="text-gray-700 text-sm md:text-base mt-2">A massive society in Gurgaon faced a critical cash flow crisis due to over 150 residents defaulting on their maintenance payments, creating a deficit of over 40 lakhs. Previous attempts to disconnect power resulted in police complaints against the committee. We implemented a legal recovery protocol. We drafted specialized legal notices invoking the Haryana Apartment Ownership Act. For the chronic defaulters, we filed summary suits in the civil court and successfully placed a legal charge on their property records, preventing them from selling or transferring the apartments. Within three months, the RWA recovered 85% of the outstanding dues without resorting to illegal service disconnections.</p>
-      </div>
-    </div>
-  </div>
+  
 
   <p className="mb-4 text-gray-700">These case studies demonstrate that success relies on precise legal strikes rather than protracted, generic litigation. The ability to identify the correct legal forum, whether it is RERA, the NCDRC, the Registrar, or the civil court, is the hallmark of a specialized advocate. By executing these strategies flawlessly, we transform struggling RWAs into financially robust and legally secure entities.</p>
 </section>
 
-<section id="success-stories" className="scroll-mt-32 border-t pt-8">
-  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-  <div className="grid md:grid-cols-2 gap-8 mb-12">
-    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-      <p className="text-gray-700 italic mb-4 relative z-10">
-        "Secured our IBMS funds from a defaulting builder in Noida within 2 months. Exceptional legal acumen."
-      </p>
-      <div className="flex items-center">
-        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">S</div>
-        <div>
-          <p className="font-bold text-gray-900">Sanjay Gupta</p>
-          <p className="text-xs text-gray-500">Noida, Uttar Pradesh</p>
-        </div>
-      </div>
-    </div>
-    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-      <p className="text-gray-700 italic mb-4 relative z-10">
-        "Their legal notices drastically improved our maintenance collection in Gurgaon. Best RWA lawyers."
-      </p>
-      <div className="flex items-center">
-        <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-3">A</div>
-        <div>
-          <p className="font-bold text-gray-900">Arun Verma</p>
-          <p className="text-xs text-gray-500">Gurugram, Haryana</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<GoogleReviews topic="legal" seed="best-lawyer-advocate-for-rwa-in-faridabad-gurgaon-noida-delhi" id="success-stories" />
 
 <section id="faqs" className="scroll-mt-32 border-t pt-8">
   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions (FAQs)</h2>
@@ -495,13 +428,13 @@ export default function RWALawyerPage() {
     <h3 className="text-lg font-bold text-gray-900 mb-4">Firm Trust Signals</h3>
     <div className="space-y-4">
       <div className="text-center">
-        <p className="text-3xl font-bold text-[#D2A02A]">50+</p>
-        <p className="text-gray-500 text-xs">RWAs Represented</p>
+        <p className="text-3xl font-bold text-[#D2A02A]">4.6</p>
+        <p className="text-gray-500 text-xs">Google Rating (out of 5)</p>
       </div>
       <hr className="border-gray-100" />
       <div className="text-center">
-        <p className="text-3xl font-bold text-[#D2A02A]">100%</p>
-        <p className="text-gray-500 text-xs">Compliance Track Record</p>
+        <p className="text-3xl font-bold text-[#D2A02A]">166</p>
+        <p className="text-gray-500 text-xs">Reviews on Google</p>
       </div>
       <hr className="border-gray-100" />
       <div className="text-center">

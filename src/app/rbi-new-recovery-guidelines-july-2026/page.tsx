@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -129,33 +130,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Verma"
-      },
-      "reviewBody": "The team at AMA is extremely professional. They helped me file a complaint against a recovery agent who was hounding my neighbors. The calls stopped within 48 hours!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewBody": "I was under immense pressure from a loan app. AMA Legal Solutions tracked the NBFC behind it and got them to cease harassment. Truly life-saving service."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -240,7 +215,7 @@ export default function RBIRecoveryGuidelinesPage() {
                 <span className="text-white font-bold text-sm">4.6/5 Rated</span>
               </div>
               <div className="text-gray-400 text-sm font-medium">
-                (245 Verified Reviews)
+                (166 Google Reviews)
               </div>
             </div>
             <h1 className="text-3xl md:text-7xl font-extrabold mb-6 leading-tight">
@@ -713,24 +688,7 @@ export default function RBIRecoveryGuidelinesPage() {
                 </section>
 
                 {/* Success Stories Section - Matching Loan Settlement */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-black text-gray-900 mb-8 border-l-4 border-[#D2A02A] pl-6 uppercase">Legal Victories: Borrower Protection Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative group hover:bg-white hover:shadow-xl transition-all h-full">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20 group-hover:opacity-40">"</div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                        "A recovery agent was calling my father at 10 PM. I reached out to AMA Legal Solutions. They sent a strong legal notice within 4 hours. The calls stopped, and the bank eventually apologized for the improper conduct. They know the 2026 rules inside out."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-4 shadow-md">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Singh</p>
-                          <p className="text-xs text-gray-500 uppercase tracking-widest">Chennai, Tamil Nadu</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="rbi-new-recovery-guidelines-july-2026" id="success-stories" />
 
                 {/* Future Trends */}
                 <section id="future-trends" className="scroll-mt-32">
@@ -790,7 +748,7 @@ export default function RBIRecoveryGuidelinesPage() {
                         </button>
                       </Link>
                     </div>
-                    <p className="mt-12 text-sm text-gray-400 italic">Trusted by over 10,000+ borrowers across India for debt-related legal services.</p>
+                    <p className="mt-12 text-sm text-gray-400 italic">Rated 4.6 on Google for debt-related legal services.</p>
                   </div>
                 </section>
 

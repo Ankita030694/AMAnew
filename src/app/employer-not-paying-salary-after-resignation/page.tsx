@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -184,33 +185,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Verma"
-      },
-      "reviewBody": "My previous startup refused to pay my three months of pending salary. AMA Legal Solutions sent a strong legal notice and within 15 days, my FNF was cleared. Truly grateful!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Malhotra"
-      },
-      "reviewBody": "Professional approach. They handled my labor court case with extreme diligence. Highly recommend for any employment-related legal issues."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -255,7 +230,6 @@ export default function UnpaidSalaryPage() {
     { id: "cheque-bounce", title: "Cheque Bounce" },
     { id: "tax-implications", title: "Tax Relief" },
     { id: "state-procedures", title: "State Procedures" },
-    { id: "case-studies", title: "Success Stories" },
     { id: "testimonials", title: "Client Reviews" },
     { id: "why-choose-us", title: "Why Choose Us?" },
     { id: "faqs", title: "FAQs" },
@@ -1002,89 +976,10 @@ export default function UnpaidSalaryPage() {
                 </section>
 
                 {/* Case Studies */}
-                <section id="case-studies" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-5 md:mb-7">Litigation in Action: Success Stories from Our Desk</h2>
-                  <div className="space-y-6">
-                    <div className="p-6 bg-gradient-to-r from-[#1a202c] to-[#2d3748] text-white rounded-2xl shadow-lg">
-                      <h4 className="font-bold text-[#D2A02A] mb-3 flex items-center gap-2">
-                        <span className="text-lg">Case 1:</span> The "Vengeful Performance" Defense
-                      </h4>
-                      <p className="text-sm opacity-90 mb-4">
-                        A Senior VP at a FinTech firm resigned; the company withheld 15 Lakhs FNF, claiming "sudden discovery of performance lapses" from 2 years ago.
-                      </p>
-                      <div className="bg-white/10 p-4 rounded-xl text-xs">
-                        <strong>AMA Strategy:</strong> We proved the VP had received 3 performance bonuses in that same period. We filed a Summary Suit. The company settled for 100% principal + 12% interest within 3 hearings.
-                      </div>
-                    </div>
-
-                    <div className="p-6 bg-white border border-gray-100 rounded-2xl shadow-md">
-                      <h4 className="font-bold text-gray-900 mb-3 flex items-center gap-2">
-                        <span className="text-lg text-[#D2A02A]">Case 2:</span> The "Asset Handover" Ghosting
-                      </h4>
-                      <p className="text-sm text-gray-600 mb-4">
-                        A tech lead was denied his relieving letter and salary because he allegedly "didn't return a high-end laptop." He had the acknowledgment receipt from the admin.
-                      </p>
-                      <div className="bg-gray-50 p-4 rounded-xl text-xs italic">
-                        <strong>Outcome:</strong> A formal legal notice mentioning "unlawful enrichment" and "extortion" triggered a courier of the relieving letter and a bank transfer of the balance within 48 hours.
-                      </div>
-                    </div>
-
-                    <div className="p-6 bg-blue-50 border border-blue-100 rounded-2xl shadow-sm">
-                      <h4 className="font-bold text-gray-900 mb-3 flex items-center gap-2">
-                        <span className="text-lg text-[#D2A02A]">Case 3:</span> Startup Liquidation Panic
-                      </h4>
-                      <p className="text-sm text-gray-600 mb-4">
-                        A funded startup shut down overnight. 50 employees were left without FNF. Investors refused to talk.
-                      </p>
-                      <div className="bg-white p-4 rounded-xl text-xs">
-                        <strong>Solution:</strong> We filed a joint petition before the Labour Commissioner and sent personal notices to the individual directors (piercing the corporate veil). The dues were settled from the company's remaining escrow accounts.
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-5 md:mb-7 border-l-4 border-[#D2A02A] pl-4">Community Trust: What Our Clients Say</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {[
-                      { 
-                        name: "Ananya V.", 
-                        role: "Ex-Software Architect",
-                        text: "I was ghosted by my previous employer for 3 months. AMA Legal Solutions didn't just get my money back; they gave me my dignity back. Highly professional." 
-                      },
-                      { 
-                        name: "Sandeep M.", 
-                        role: "Sales Operations Head",
-                        text: "Their understanding of the 240-day gratuity rule helped me recover 4 Lakhs that I didn't even know I was eligible for. Best labor lawyers in India." 
-                      },
-                      { 
-                        name: "Priyanka S.", 
-                        role: "Retail Manager",
-                        text: "The SAMADHAN portal filing was seamless with their help. The conciliation meeting was handled so well that we didn't even need to go to court." 
-                      },
-                      { 
-                        name: "Rahul G.", 
-                        role: "Startup Employee",
-                        text: "Fast, transparent, and legally sound. Their legal notice worked like magic. My FNF was credited within 10 days of the notice delivery." 
-                      }
-                    ].map((rev, i) => (
-                      <div key={i} className="bg-white p-6 rounded-2xl border border-gray-100 shadow-xl transition-all hover:border-[#D2A02A]">
-                        <div className="text-[#D2A02A] text-sm mb-3">★★★★★</div>
-                        <p className="text-sm text-gray-700 italic mb-4 leading-relaxed">"{rev.text}"</p>
-                        <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-400">
-                            {rev.name[0]}
-                          </div>
-                          <div>
-                            <p className="text-sm font-bold text-gray-900">{rev.name}</p>
-                            <p className="text-[10px] text-gray-500 uppercase tracking-widest">{rev.role}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="employer-not-paying-salary-after-resignation" id="testimonials" />
 
                 {/* Why Choose Us */}
                 <section id="why-choose-us" className="scroll-mt-32">
@@ -1181,7 +1076,7 @@ export default function UnpaidSalaryPage() {
                     Discuss Case Now
                   </a>
                   <div className="text-center text-xs text-gray-400 font-medium tracking-wider uppercase">
-                    Trusted by 10,000+ Professionals
+                    Rated 4.6 on Google
                   </div>
                 </div>
 

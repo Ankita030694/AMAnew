@@ -131,61 +131,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Anil Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "After facing severe harassment from multiple bank agents, engaging AMA Legal Solutions was a lifesaver. Their legal intervention stopped the calls instantly and structured a completely transparent settlement."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sonia Kapoor"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I avoided several debt settlement scams thanks to the strict RBI compliance approach of AMA Legal Solutions. Their clear fee structure and no false promises gave me the confidence to rebuild my life."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Prakash Nair"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Their legal leverage and deep understanding of the banking ecosystem helped negotiate my high interest credit card debt down significantly. The peace of mind was worth every rupee."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Meera Joshi"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "A highly professional and transparent organization. They guided me through the complex process of handling NPA notices and completely leveled the playing field against aggressive bank tactics."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -506,31 +452,7 @@ export default function BestDebtReliefCompaniesIndiaPage() {
                       Don't just take our word for it. Here is what our successfully settled clients have to say about their experience with AMA Legal Solutions:
                     </p>
                     
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-                      <div className="bg-white p-6 rounded-lg shadow-md border-l-4 border-[#D2A02A]">
-                        <div className="flex items-center mb-4">
-                          <div className="text-[#D2A02A] text-xl mr-2">★★★★★</div>
-                        </div>
-                        <p className="italic text-gray-700 mb-4">"I avoided several debt settlement scams thanks to the strict RBI compliance approach of AMA Legal Solutions. Their clear fee structure and no false promises gave me the confidence to rebuild my life."</p>
-                        <p className="font-bold text-gray-900 text-sm">- Sonia Kapoor</p>
-                      </div>
-                      
-                      <div className="bg-white p-6 rounded-lg shadow-md border-l-4 border-[#D2A02A]">
-                        <div className="flex items-center mb-4">
-                          <div className="text-[#D2A02A] text-xl mr-2">★★★★★</div>
-                        </div>
-                        <p className="italic text-gray-700 mb-4">"Their legal leverage and deep understanding of the banking ecosystem helped negotiate my high interest credit card debt down significantly. The peace of mind was worth every rupee."</p>
-                        <p className="font-bold text-gray-900 text-sm">- Prakash Nair</p>
-                      </div>
-
-                      <div className="bg-white p-6 rounded-lg shadow-md border-l-4 border-[#D2A02A] md:col-span-2">
-                        <div className="flex items-center mb-4">
-                          <div className="text-[#D2A02A] text-xl mr-2">★★★★★</div>
-                        </div>
-                        <p className="italic text-gray-700 mb-4">"A highly professional and transparent organization. They guided me through the complex process of handling NPA notices and completely leveled the playing field against aggressive bank tactics."</p>
-                        <p className="font-bold text-gray-900 text-sm">- Meera Joshi</p>
-                      </div>
-                    </div>
+                    
                   </section>
 
                   <section id="frequently-asked-questions" className="scroll-mt-32 mt-12">

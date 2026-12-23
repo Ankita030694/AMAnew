@@ -122,48 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was terrified when I missed three EMIs on my home loan. The guidance provided here helped me draft a solid hardship letter, and I successfully secured a restructuring plan from my bank without losing my property."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Agarwal"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The detailed breakdown of RBI guidelines empowered me to stop the abusive calls from recovery agents. Knowing my rights changed everything. Highly recommend their legal advice."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Very accurate and legally sound information. The timeline section made it clear how much time I had before the NPA classification hit. Essential reading for anyone struggling with debt."
-    }
-  ]
+  }
 };
 
 export const metadata = {

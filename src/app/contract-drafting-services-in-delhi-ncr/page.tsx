@@ -123,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The team drafted an impeccable co-founders agreement for our startup. They covered exit scenarios and equity vesting schedules we hadn't even considered. Highly professional and deeply knowledgeable."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Meera Iyer"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "We were using internet templates for our vendor MSAs until a dispute arose. AMA Legal Solutions overhauled all our contracts. The new dispute resolution clauses have saved us immense time and money."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Aman Singh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent service for drafting our employment and non-disclosure agreements. They explained the enforceability of non-solicitation clauses in Delhi perfectly. Very transparent pricing as well."
-    }
-  ]
+  }
 };
 
 export const metadata = {

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaMoneyBillWave, FaHandshake, FaFileContract, FaUniversity } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -163,33 +164,7 @@ export default function SalaryRecoveryGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Salary Recovery Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions helped me recover 4 months of pending salary from my previous employer within 20 days. Their legal notice was very effective."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Singh" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "I was struggling with my FNF for months. One call from AMA's legal team and the company cleared all my dues. Highly recommended."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rahul Verma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-        "reviewBody": "Professional service. They explained the labour laws clearly and handled the communication with my ex-employer professionally."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The best legal advice for employee rights. They saved me from a lot of stress and helped me get my hard-earned money back."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -523,25 +498,7 @@ export default function SalaryRecoveryGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Success Stories: Victories for the Working Professional</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My startup employer stopped paying salary for 3 months and then vanished. AMA Legal Solutions tracked down the directors and sent a notice that included criminal liability. Within 10 days, my full dues were transferred to my account."
-                  </p>
-                  <p className="font-bold text-sm">Vikram R., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A large MNC withheld my 5 lakh FNF settlement citing a vague performance issue. AMA filed a summary suit and the company's legal team settled the matter in the first hearing itself. Truly the best lawyers for employees."
-                  </p>
-                  <p className="font-bold text-sm">Deepika M., Gurgaon</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="notice-for-recovery-of-unpaid-salary" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

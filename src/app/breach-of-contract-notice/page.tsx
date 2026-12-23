@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaFileContract, FaEnvelopeOpenText, FaHistory, FaBalanceScale, FaUserTie, FaRegHandshake } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -161,33 +162,7 @@ export default function BreachOfContractGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Contractual Dispute Legal Support",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Sharma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions drafted a precise breach notice that forced our supplier to settle the dues within 10 days. Exceptional professionalism."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Verma" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "The team helped me handle a complex real estate contract breach. Their legal notice was so detailed that the developer immediately agreed to the refund."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rajesh Gupta" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-        "reviewBody": "Very knowledgeable lawyers. They explained the Section 73 implications clearly and guided us through the entire notice process."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sunita Nair" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Fast response and great drafting. The breach of contract notice was sent within 24 hours of our consultation."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -531,25 +506,7 @@ export default function BreachOfContractGuide() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Success Stories: Victories in Contract Disputes</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was struggling to get my security deposit back from a landlord who had clearly breached the rental agreement. AMA Legal Solutions sent a notice that cited specific clauses and the Model Tenancy Act. I got my full refund within 48 hours."
-                  </p>
-                  <p className="font-bold text-sm">Vikram R., Bangalore</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Our vendor stopped supplying essential raw materials despite a three year contract. AMA's legal notice warned them of a high value suit for unliquidated damages. The vendor resumed supplies immediately and offered a discount to avoid court."
-                  </p>
-                  <p className="font-bold text-sm">Mehta Textiles, Ahmedabad</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="breach-of-contract-notice" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

@@ -24,17 +24,16 @@ const AboutInfo = () => {
           </div>
       <p className="text-lg leading-relaxed mb-6 text-gray-700 text-center">
         Welcome to AMA Legal Solutions, Your Trusted Law Firm in Gurugram,
-        India. We take pride in our 35 year legacy of providing expert legal
-        services in India, built on integrity, professionalism, and excellence.
+        India. We provide legal
+        services in India, built on integrity and professionalism.
         As a top rated law firm in Gurugram, we specialize in banking and
         finance law, corporate law, arbitration, real estate law, and
         entertainment law, offering strategic legal solutions tailored to the
         unique needs of individuals, businesses, and startups.
       </p>
       <p className="text-lg leading-relaxed mb-6 text-gray-700 text-center">
-        With a proven track record, we have successfully assisted over 1000
-        clients, concluding 650+ cases and delivering excellence in 300+ legal
-        closures. Our seasoned legal consultants and advocates bring extensive
+        Clients rate us 4.6 out of 5 on Google across 166 reviews.
+        Our seasoned legal consultants and advocates bring extensive
         experience in loan settlements, debt restructuring, business compliance,
         contract negotiations, financial litigation, and dispute resolution.
       </p>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -151,57 +152,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Col. RS Sandhu (Retd)"
-      },
-      "reviewBody": "They handled my pension dispute in AFT Chandigarh with military precision. Highly knowledgeable about service laws."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Mahajan"
-      },
-      "reviewBody": "I was facing issues with the Estate Office regarding transfer of my father's SCO. AMA Legal sorted out the unearned increase issue and got the mutation done."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Davinder Singh"
-      },
-      "reviewBody": "Top lawyers for High Court matters. They got my quashing petition allowed in a 498A case. Very relieved."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "TechPro Solutions Pvt Ltd"
-      },
-      "reviewBody": "We rely on them for all our NCLT and corporate matters in Chandigarh. Professional and effective."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -546,66 +497,7 @@ export default function ChandigarhLocationPage() {
                 </section>
                 
                  {/* client stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I was wrongfully denied my disability pension. AMA Legal filed my case in the AFT Chandimandir and fought brilliantly. I got my arrears with interest. Jai Hind."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Col. RS Sandhu (Retd)</p>
-                          <p className="text-xs text-gray-500">Army Veteran, Mohali</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "The Estate Office had issued a resumption notice for my SCO in Sector 26 due to alleged misuse. AMA Legal filed a Writ in High Court and got the notice quashed."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Priya Mahajan</p>
-                          <p className="text-xs text-gray-500">Businesswoman, Chandigarh</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "We hired them for our company's insolvency matter in NCLT Chandigarh. Their understanding of the IBC Code is impressive. Highly professional team."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">T</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">TechPro Solutions Pvt Ltd</p>
-                          <p className="text-xs text-gray-500">IT Park, Chandigarh</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "My daughter was facing harassment in a dowry case. The team handled the 498A quashing in High Court sensitively and effectively. We can finally breathe."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">D</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Davinder Singh</p>
-                          <p className="text-xs text-gray-500">Retired, Panchkula</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-chandigarh" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -715,16 +607,7 @@ export default function ChandigarhLocationPage() {
                 </div>
                 
                  {/* Testimonial Snippet */}
-                <div className="bg-[#1a202c] p-6 rounded-2xl text-white shadow-lg relative overflow-hidden">
-                   <div className="text-6xl text-[#D2A02A] absolute -top-4 -left-2 opacity-20">"</div>
-                   <p className="relative z-10 italic text-sm text-gray-300 mb-4">
-                     "AMA Legal sorted out the unearned increase issue with Chandigarh Estate Office and got the mutation done smoothy."
-                   </p>
-                   <div className="flex items-center">
-                     <div className="w-8 h-8 rounded-full bg-[#D2A02A] flex items-center justify-center font-bold text-xs">P</div>
-                     <span className="ml-3 font-bold text-sm">Priya Mahajan</span>
-                   </div>
-                </div>
+                
             </div>
           </div>
         </div>

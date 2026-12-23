@@ -1,5 +1,6 @@
 'use client'
 import { useEffect, useState, useMemo, memo } from 'react';
+import GoogleReviews from "@/components/GoogleReviews";
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import Breadcrumbs from '../../../components/Breadcrumbs';
@@ -295,39 +296,7 @@ const ArticleDetail = memo(function ArticleDetail({ article, faqs, reviews, rela
               </div>
 
               {/* Reviews Section */}
-              {reviews.length > 0 && (
-                <section id="reviews" className="scroll-mt-32 border-t border-gray-200 pt-12">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Reviews</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {reviews.map((review) => (
-                      <div key={review.id} className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                        <FontAwesomeIcon icon={faQuoteLeft} className="text-4xl text-[#D2A02A] opacity-20 absolute top-4 left-4" />
-                        <div className="relative z-10">
-                          <div className="flex items-center mb-4">
-                            <div className="flex text-yellow-400 mr-2">
-                              {[...Array(5)].map((_, i) => (
-                                <FontAwesomeIcon 
-                                  key={i} 
-                                  icon={faStar} 
-                                  className={i < review.rating ? "text-yellow-400" : "text-gray-300"} 
-                                />
-                              ))}
-                            </div>
-                            <span className="font-bold text-gray-900">{review.rating}.0</span>
-                          </div>
-                          <p className="text-gray-700 italic mb-4">"{review.review}"</p>
-                          <div className="flex items-center">
-                            <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 mr-3">
-                              <FontAwesomeIcon icon={faUser} />
-                            </div>
-                            <p className="font-bold text-gray-900">{review.name}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
-              )}
+              <GoogleReviews topic="debt" seed={article.slug} id="reviews" />
 
               {/* FAQs Section */}
               {faqs.length > 0 && (

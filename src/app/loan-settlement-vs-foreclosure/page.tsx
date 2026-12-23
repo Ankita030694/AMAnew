@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajiv Menon"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "AMA Legal Solutions helped me negotiate a settlement and avoid foreclosure on my property. Their legal expertise saved my home and my sanity."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was confused between loan settlement and letting the bank take my assets. The team provided a clear financial analysis that guided me to the right choice."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Karan Malhotra"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Professional and transparent. They explained the CIBIL impact clearly and handled the entire bank negotiation without any hidden surprises."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -455,26 +415,7 @@ export default function LoanSettlementVsForeclosurePage() {
                   </div>
                 </section>
 
-                <section>
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Client Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-                      <div className="bg-gray-50 p-6 rounded-xl border border-gray-200 shadow-sm">
-                          <div className="flex text-[#D2A02A] mb-2">★★★★★</div>
-                          <p className="text-gray-700 italic mb-4">"AMA Legal Solutions helped me negotiate a settlement and avoid foreclosure on my property. Their legal expertise saved my home and my sanity."</p>
-                          <p className="font-bold text-gray-900">Rajiv Menon</p>
-                      </div>
-                      <div className="bg-gray-50 p-6 rounded-xl border border-gray-200 shadow-sm">
-                          <div className="flex text-[#D2A02A] mb-2">★★★★★</div>
-                          <p className="text-gray-700 italic mb-4">"I was confused between loan settlement and letting the bank take my assets. The team provided a clear financial analysis that guided me to the right choice."</p>
-                          <p className="font-bold text-gray-900">Sneha Gupta</p>
-                      </div>
-                      <div className="bg-gray-50 p-6 rounded-xl border border-gray-200 shadow-sm">
-                          <div className="flex text-[#D2A02A] mb-2">★★★★☆</div>
-                          <p className="text-gray-700 italic mb-4">"Professional and transparent. They explained the CIBIL impact clearly and handled the entire bank negotiation without any hidden surprises."</p>
-                          <p className="font-bold text-gray-900">Karan Malhotra</p>
-                      </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-settlement-vs-foreclosure" />
 
               </div>
             </article>

@@ -130,61 +130,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Understanding the actual math behind the interest charges changed my entire perspective. The legal team helped me structure a negotiation strategy that successfully reduced my outstanding balance significantly."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Patel"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was trapped in the minimum due cycle for three years. The clear explanation of how the compounding worked gave me the confidence to stop paying blindly and demand a formal settlement based on RBI guidelines."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The analysis provided exposed the illegal capitalization of late fees by my bank. Using this data, we forced the bank to reverse those charges, saving me over a lakh in pure penalties."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent breakdown of complex financial terms into simple, actionable steps. Knowing my rights regarding unreasonable interest rates helped me sleep at night and face the bank's recovery agents."
-    }
-  ]
+  }
 };
 
 export const metadata = {

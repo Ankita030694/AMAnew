@@ -108,14 +108,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Rohan Mehra" },
-      "reviewBody": "Excellent service for my builder dispute in Sector 57. The notice was drafted professionally and I got my refund within a month."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -174,7 +167,7 @@ export default function LegalNoticeGurugramPage() {
               Expert <span className="text-[#D2A02A]">Legal Notice</span> Services in Gurugram
             </h1>
             <p className="text-base md:text-xl mb-6 md:mb-10 max-w-4xl mx-auto text-gray-200">
-              Gurugram's leading law firm for builder disputes, financial recovery, and corporate resolution. Secure your rights in the Millennium City today.
+              A law firm for builder disputes, financial recovery, and corporate resolution. Secure your rights in the Millennium City today.
             </p>
             <Link href="/contact">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-8 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-2xl text-base md:text-lg">
@@ -480,16 +473,16 @@ export default function LegalNoticeGurugramPage() {
                   <h4 className="text-lg font-bold mb-4 text-gray-900">Gurugram Highlights</h4>
                   <div className="space-y-4">
                      <div className="flex justify-between items-center text-sm border-b pb-2">
-                        <span className="text-gray-500">Builder Notice Success</span>
-                        <span className="font-bold text-[#D2A02A]">72%</span>
+                        <span className="text-gray-500">Google Rating</span>
+                        <span className="font-bold text-[#D2A02A]">4.6 / 5</span>
                      </div>
                      <div className="flex justify-between items-center text-sm border-b pb-2">
                         <span className="text-gray-500">Draft Turnaround</span>
                         <span className="font-bold">24-48h</span>
                      </div>
                      <div className="flex justify-between items-center text-sm pb-2">
-                        <span className="text-gray-500">Corporate Clients</span>
-                        <span className="font-bold">1500+</span>
+                        <span className="text-gray-500">Google Reviews</span>
+                        <span className="font-bold">166</span>
                      </div>
                   </div>
                 </div>

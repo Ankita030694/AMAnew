@@ -99,60 +99,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Vikram Singh",
-      },
-      reviewBody:
-        "We struggled for months to get our Nidhi Company registered due to compliance issues. AMA Legal Solutions streamlined the entire process. Their knowledge of local and central laws is impressive.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Priya Sharma",
-      },
-      reviewBody:
-        "As a Microfinance NGO, we needed guidance on JLG documentation. The team provided us with watertight contracts that have significantly improved our recovery rates in the hill districts.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Rahul Verma",
-      },
-      reviewBody:
-        "Their expertise in DRT litigation is impressive. We engaged them for a high-value recovery case involving a default in the hospitality sector, and they secured a favorable order.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Amit Kapoor",
-      },
-      reviewBody:
-        "We wanted to start a private finance business but were worried about the legalities. They helped us get the Money Lenders License from the DC office. Professional and reliable.",
-    },
-  ],
 };
 
 export default function HimachalPradeshBankingPage() {

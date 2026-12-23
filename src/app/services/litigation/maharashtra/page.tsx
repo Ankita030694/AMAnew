@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -153,33 +154,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Patil"
-      },
-      "reviewBody": "I hired AMA Legal Solutions for a complex property dispute in Pune involving the Rent Control Act. Their knowledge of Maharashtra land laws is impressive. They secured a stay order in record time and eventually won the case."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Mehta"
-      },
-      "reviewBody": "Best lawyers for Bombay High Court matters. They handled our commercial appeal regarding a merger dispute with great professionalism and strategic insight. Their team is very accessible and transparent."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -611,37 +586,7 @@ export default function MaharashtraLitigationPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="client-success" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Our housing society was stuck in a redevelopment limbo for 5 years with a dishonest builder. AMA Legal Solutions took over, terminated the builder's contract through the High Court, and helped us appoint a new developer. We are finally getting our new homes."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Secretary</p>
-                          <p className="text-sm text-gray-500">Gokuldham CHS, Goregaon</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was falsely implicated in a cheating case by a business rival. The police were threatening arrest. The team at AMA secured Anticipatory Bail for me from the Sessions Court within 48 hours and later got the FIR quashed in the High Court."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajesh K.</p>
-                          <p className="text-sm text-gray-500">Businessman, Pune</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-litigation-maharashtra" id="client-success" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

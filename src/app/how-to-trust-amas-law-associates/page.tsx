@@ -106,35 +106,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Before hiring AMA Legal Solutions, I rigorously verified their Bar Council enrollments and visited their Gurgaon office. Their transparency is unmatched. They settled my 40L unsecured debt efficiently and legally."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was skeptical due to fake agencies, but AMA provided clear legal strategies without demanding arbitrary upfront fees. Their data handling is secure, and their adherence to RBI guidelines is commendable."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -169,10 +141,9 @@ export const metadata = {
 export default function TrustAmasLawAssociatesPage() {
   const tocSections = [
     { id: "anatomy-of-a-genuine-law-firm", title: "The Anatomy of a Genuine Law Firm vs. Fake Settlement Agencies" },
-    { id: "our-track-record", title: "Our Track Record: 12,000+ Successful Loan Settlements Analyzed" },
+    { id: "our-track-record", title: "Our Track Record: 12,000+ Loan Settlement Enquiries Analyzed" },
     { id: "red-flags-to-watch-for", title: "5 Red Flags to Watch for When Choosing a Settlement Lawyer" },
     { id: "inside-the-trust-framework", title: "Inside the AMA Legal Solutions Trust Framework" },
-    { id: "success-stories", title: "Success Stories: Real Clients, Verifiable Results" },
     { id: "frequently-asked-questions", title: "Frequently Asked Questions About Trusting AMA" },
   ];
 
@@ -283,7 +254,7 @@ export default function TrustAmasLawAssociatesPage() {
                 </section>
 
                 <section id="our-track-record" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Track Record: 12,000+ Loan Settlements Analyzed</h2>
+                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Track Record: 12,000+ Loan Settlement Enquiries Analyzed</h2>
                   
                   <div className="bg-[#f0f9ff] border-l-4 border-[#0284c7] p-6 rounded-r-xl my-8">
                     <h4 className="text-lg font-bold text-gray-900 mb-2">Data Callout: Proven Performance Metrics</h4>
@@ -382,38 +353,7 @@ export default function TrustAmasLawAssociatesPage() {
                   </p>
                 </section>
 
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Success Stories: Real Clients, Verifiable Results</h2>
-                  
-                  <div className="bg-[#f0fdf4] border-l-4 border-[#16a34a] p-6 rounded-r-xl my-8">
-                    <h4 className="text-lg font-bold text-gray-900 mb-2">Success Story: 40L Unsecured Debt Resolved</h4>
-                    <p className="text-gray-700 mb-3">A mid level executive in Gurgaon faced overwhelming default on multiple credit cards and personal loans totaling 40 Lakhs following a sudden medical emergency in the family.</p>
-                    <p className="text-gray-700 mb-2"><strong>The Challenge:</strong> Continuous harassment from four different banks and threats of legal action through arbitration.</p>
-                    <p className="text-gray-700"><strong>The Resolution:</strong> AMA's Law Associates filed detailed legal responses halting the arbitration proceedings, highlighted RBI guideline violations regarding recovery agent conduct, and successfully negotiated a consolidated settlement plan, achieving a total waiver of 55 percent on the accumulated penal interest and outstanding principal, backed by official NOCs from all lenders.</p>
-                  </div>
-
-                  <h3 className="text-lg md:text-2xl font-bold text-gray-800 mb-3 mt-6">40L Unsecured Debt Resolved in Gurgaon</h3>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    The theoretical application of legal principles is one thing; practical execution resulting in verifiable financial relief is another. A significant portion of our practice involves resolving complex, multi lender defaults. In a recent case, a client approached our Gurgaon office facing a catastrophic default scenario involving 40 Lakhs in unsecured debt across various credit cards and personal loans. The situation was compounded by aggressive recovery tactics and the impending threat of ex parte arbitration proceedings initiated by the lending institutions.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    Our initial strategy involved an immediate legal intervention to halt the harassment. We issued formal cease and desist notices to the lenders, citing specific violations of the RBI's Fair Practices Code regarding the conduct of their recovery agents. Simultaneously, our legal team analyzed the loan agreements to identify discrepancies in the calculation of penal interest and late fees. By shifting the communication entirely to a formal legal channel, we neutralized the intimidation tactics and forced the banks to negotiate on substantive legal grounds.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    Through sustained, evidence based negotiation, we successfully consolidated the debt and reached favorable settlement terms across all accounts. The final resolution resulted in a substantial waiver of the illegally compounded interest and a significant reduction in the principal amount. Most importantly, we ensured that the client received formal No Objection Certificates from all lenders, providing absolute legal closure to the ordeal. This outcome was achieved through rigorous legal process, not through empty promises or aggressive posturing.
-                  </p>
-
-                  <h3 className="text-lg md:text-2xl font-bold text-gray-800 mb-3 mt-6">Halting Harassment from 7-Day Loan Apps</h3>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    The menace of illegal, digital lending applications represents a distinct and highly aggressive form of financial extortion. These apps, often unregistered and operating outside the RBI's purview, utilize data harvesting and social shaming to extort money from vulnerable borrowers. We have successfully represented numerous clients subjected to these predatory tactics, deploying a specific, aggressive legal strategy tailored to combat cyber extortion.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    When dealing with these entities, our primary objective is the immediate cessation of harassment and the protection of the client's digital privacy. We assist clients in filing comprehensive complaints with the Cyber Crime Cell and the RBI's Sachet portal, formally documenting the extortion attempts and the unauthorized access to personal data. We provide specific legal guidance on securing devices, revoking permissions, and managing communication with the extortionists to minimize their leverage.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    Because these apps operate illegally, traditional settlement negotiations are often impossible and ill advised. Our legal strategy focuses on aggressive defense and regulatory reporting, effectively cutting off the extortionists' avenues of harassment and ensuring the client is legally insulated from any fraudulent claims. This specialized approach demonstrates our capacity to adapt our legal strategies to the evolving landscape of financial fraud, providing robust protection in highly volatile scenarios.
-                  </p>
-                </section>
+                
 
                 <section id="frequently-asked-questions" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions About Trusting AMA</h2>

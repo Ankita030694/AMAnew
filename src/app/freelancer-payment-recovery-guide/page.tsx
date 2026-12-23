@@ -115,21 +115,7 @@ export default function FreelancerPaymentRecoveryGuidePage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Freelancer Payment Recovery Advisory",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rohan D." },
-        "reviewBody": "Recovered my design agency's dues within 15 days of sending the advocate-backed notice. Highly professional support.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Tanvi K." },
-        "reviewBody": "Got my contract payments back after the client went silent. The MSME Samadhaan strategy recommended by AMA worked perfectly.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (

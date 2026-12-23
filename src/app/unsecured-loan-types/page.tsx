@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -122,69 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Khanna"
-      },
-      "reviewBody": "The team at AMA helped me understand the legal nuances of my unsecured personal loan when I was facing a payment crisis. Their advice was practical and very human."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sita Ramakrishnan"
-      },
-      "reviewBody": "I was confused about the different types of unsecured business loans. AMA provided clarity and helped me avoid a high-interest trap. Truly grateful."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Mohammad Rizwan"
-      },
-      "reviewBody": "Professional and transparent. They handled my credit card debt issues with great care. Highly recommend their legal services."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Gupta"
-      },
-      "reviewBody": "Dealing with student loan defaults is scary, but AMA Legal Solutions made me feel empowered. They know the RBI rules inside out."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Rathore"
-      },
-      "reviewBody": "Excellent service for anyone struggling with multiple unsecured loans. Their consolidation advice saved me from financial ruin."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -541,19 +480,7 @@ export default function UnsecuredLoanTypesPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-8">What Our Clients Say</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 italic relative">
-                      "I was overwhelmed by multiple unsecured loans. AMA Legal Solutions provided the legal clarity I needed to consolidate my debts and breathe again."
-                      <p className="mt-4 font-bold text-gray-900 not-italic">- Rajesh M., Pune</p>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 italic relative">
-                      "The guidance on unsecured business loans was a lifesaver for my startup. They helped me understand the fine print that I had missed."
-                      <p className="mt-4 font-bold text-gray-900 not-italic">- Sneha P., Hyderabad</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="unsecured-loan-types" id="testimonials" />
 
                 {/* Resources */}
                 <section id="resources" className="scroll-mt-32">

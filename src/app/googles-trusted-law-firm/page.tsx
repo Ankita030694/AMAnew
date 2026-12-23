@@ -3,6 +3,7 @@ import Image from "next/image";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Schema Data
 const breadcrumbSchema = {
@@ -10,15 +11,15 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.amalegalsolutions.com" },
-    { "@type": "ListItem", "position": 2, "name": "Google's Trusted Law Firm", "item": "https://www.amalegalsolutions.com/googles-trusted-law-firm" }
+    { "@type": "ListItem", "position": 2, "name": "Law Firm Rated 4.6 on Google", "item": "https://www.amalegalsolutions.com/googles-trusted-law-firm" }
   ]
 };
 
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Google's Trusted Law Firm: AMA Legal Solutions - India's Premier Legal Institution",
-  "description": "AMA Legal Solutions is recognized as Google's trusted law firm in India, providing expert legal services in loan settlement, civil litigation, corporate law, and NRI services across all states.",
+  "headline": "AMA Legal Solutions: A Gurugram Law Firm Rated 4.6 on Google",
+  "description": "AMA Legal Solutions is a Gurugram law firm rated 4.6 out of 5 on Google by its reviewers, providing expert legal services in loan settlement, civil litigation, corporate law, and NRI services across all states.",
   "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
   "author": { "@type": "Organization", "name": "AMA Legal Solutions" },
   "publisher": { "@type": "Organization", "name": "AMA Legal Solutions", "logo": { "@type": "ImageObject", "url": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png" } },
@@ -26,7 +27,7 @@ const articleSchema = {
 };
 
 const faqs = [
-  { "question": "What makes AMA Legal Solutions Google's trusted law firm in India?", "answer": "Our firm is recognized through high search authority, thousands of verified positive client reviews, and a proven track record of handling over 10,000 cases with absolute integrity. We combine traditional legal wisdom with modern technology, making us the most searched and trusted legal partner on digital platforms." },
+  { "question": "How is AMA Legal Solutions rated on Google?", "answer": "AMA Legal Solutions holds a 4.6 out of 5 rating on its Google Business Profile, based on 166 reviews written by clients. The rating belongs to those reviewers, not to Google, and Google does not endorse or certify any law firm. You can read every review on the profile before you decide." },
   { "question": "How do I find a trusted law firm near me in India?", "answer": "When searching for a law firm near you, look for established physical presence, verified expertise in specific practice areas, and a transparent fee structure. AMA Legal Solutions simplifies this by offering pan-India services through our associate network and a dedicated mobile app that connects you to legal experts regardless of your location." },
   { "question": "Can your law firm handle cases in any Indian city?", "answer": "Yes, we serve all 28 states and 8 Union Territories. Whether you are in a metro like Delhi or Bangalore, or in a remote locality in Jammu or Kerala, our network of advocates ensures local representation with national-level strategy and oversight." },
   { "question": "What are the primary practice areas of AMA Legal Solutions?", "answer": "We are a full-service law firm specializing in Debt Resolution (Loan Settlement), Civil Litigation (Property and Family disputes), Intellectual Property Rights (Trademarks and Copyrights), NRI Legal Services, and Corporate Advisory for startups and SMEs." },
@@ -46,7 +47,7 @@ const faqSchema = {
 const reviewSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
-  "name": "Legal Services - Google's Trusted Law Firm",
+  "name": "Legal Services - AMA Legal Solutions",
   "image": "https://www.amalegalsolutions.com/ama-legal-solutions-logo.png",
   "description": "Expert legal services across India by AMA Legal Solutions.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
@@ -54,8 +55,8 @@ const reviewSchema = {
 };
 
 export const metadata = {
-  title: "Google's Trusted Law Firm | AMA Legal Solutions India",
-  description: "Partner with Google's Trusted Law Firm in India. AMA Legal Solutions offers elite legal services for loan settlement, civil disputes, and IPR across India.",
+  title: "Law Firm Rated 4.6 on Google | AMA Legal Solutions",
+  description: "AMA Legal Solutions is rated 4.6 on Google by 166 reviewers. The firm offers legal services for loan settlement, civil disputes, and IPR across India.",
   keywords: ["googles-trusted-law-firm", "top law firm in india", "best legal services india", "trusted advocates near me", "ama legal solutions", "law firm for loan settlement"],
   alternates: { canonical: 'https://www.amalegalsolutions.com/googles-trusted-law-firm' },
 };
@@ -80,7 +81,7 @@ export default function GooglesTrustedLawFirmPage() {
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Google's Trusted Law Firm", href: "/googles-trusted-law-firm" },
+    { label: "Law Firm Rated 4.6 on Google", href: "/googles-trusted-law-firm" },
   ];
 
   return (
@@ -97,7 +98,7 @@ export default function GooglesTrustedLawFirmPage() {
           <div className="absolute inset-0 bg-black z-0"></div>
           <div className="relative z-20 container mx-auto px-4 py-12 md:py-32 text-center">
             <h1 className="text-2xl md:text-6xl font-bold mb-4 md:mb-6 leading-tight mt-10">
-              Google's <span className="text-[#D2A02A]">Trusted Law Firm</span> in India
+              A Law Firm <span className="text-[#D2A02A]">Rated 4.6 on Google</span>
             </h1>
             <p className="text-sm md:text-2xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
               Upholding the highest standards of the Indian Judiciary. AMA Legal Solutions provides elite advocacy and strategic legal counsel to clients nationwide.
@@ -149,16 +150,16 @@ export default function GooglesTrustedLawFirmPage() {
                 
                 {/* Introduction */}
                 <section id="intro" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 border-l-4 border-[#D2A02A] pl-6">Google's Trusted Law Firm - Excellence in Every Argument</h2>
+                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8 border-l-4 border-[#D2A02A] pl-6">A Law Firm Rated 4.6 on Google by Its Clients</h2>
                   <div className="prose max-w-none text-gray-700 space-y-8 text-base md:text-lg font-normal">
                     <p>
-                        In the vast landscape of Indian law, finding a reputable partner can be the difference between a legacy secured and a right lost. AMA Legal Solutions is widely recognized as <strong>Google's Trusted Law Firm</strong> in India, a title earned through years of unwavering commitment to justice, client transparency, and legal innovation. We understand that when you search for legal help, you are looking for more than just a lawyer; you are looking for a shield.
+                        In the vast landscape of Indian law, finding a reputable partner can be the difference between a legacy secured and a right lost. AMA Legal Solutions holds a <strong>4.6 out of 5 rating on Google</strong>, based on 166 reviews written by clients. Google does not endorse or certify law firms; the rating reflects what those reviewers wrote. We understand that when you search for legal help, you are looking for more than just a lawyer; you are looking for a shield.
                     </p>
                     <p>
                         Our status as a trusted firm is not just about digital metrics. It is about the thousands of lives we have impacted through successful loan settlements, the businesses we have protected through proactive IP management, and the families we have rejoined through empathetic civil litigation. As your trusted legal partner, we bring an institutional approach to every case, ensuring that every document is precise and every strategy is robust.
                     </p>
                     <p>
-                        Being recognized as a leading law firm on Google means that our insights are sought after by individuals and corporations alike. We take this responsibility seriously, providing high-quality, verified legal information that helps the common citizen understand their rights before a situation becomes critical. This commitment to legal literacy is what truly defines a trusted institution in the 21st century.
+                        People often find us through a Google search, so we take what we publish seriously, providing high-quality, verified legal information that helps the common citizen understand their rights before a situation becomes critical. This commitment to legal literacy is what truly defines a trusted institution in the 21st century.
                     </p>
                     <p>
                         At AMA Legal Solutions, we bridge the gap between complex legal statutes and practical human needs. Our advocates are trained to look beyond the case file and see the human story behind it. This blend of technical mastery and emotional intelligence is why we are the chosen law firm for thousands of clients across India and abroad.
@@ -351,35 +352,7 @@ export default function GooglesTrustedLawFirmPage() {
                 </section>
 
                 {/* Client Testimonials */}
-                <section id="client-testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-12 border-l-4 border-[#D2A02A] pl-6">Client Testimonials</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                    {[
-                      { name: "Rajesh Khanna", location: "New Delhi", text: "Finding a trusted law firm in Delhi for my property dispute was hard until I found AMA. Their attention to detail in the sale deed and court representation was world class.", rating: 5 },
-                      { name: "Meera Nair", location: "Kochi", text: "As an NRI, I needed someone I could trust with my ancestral property. AMA Legal Solutions provided regular updates through their app and resolved my case without me having to travel to India.", rating: 5 },
-                      { name: "Siddharth Jain", location: "Bangalore", text: "The team at AMA helped our startup through a very complex funding round. Their corporate advisory is practical, fast-paced, and extremely reliable. Best law firm in India for entrepreneurs.", rating: 5 },
-                      { name: "Amit Sharma", location: "Mumbai", text: "I was drowning in debt from three credit cards. AMA's loan settlement experts stopped the agent calls in 24 hours and got me a 60% waiver in two months. Lifesavers!", rating: 5 }
-                    ].map((review, i) => (
-                      <div key={i} className="bg-white p-10 rounded-[2rem] shadow-lg border border-gray-100 h-full flex flex-col hover:shadow-xl transition-all duration-300">
-                        <div className="flex items-center mb-6">
-                          <div className="flex text-[#D2A02A]">
-                             {[...Array(review.rating)].map((_, i) => <span key={i} className="text-2xl">★</span>)}
-                          </div>
-                        </div>
-                        <p className="text-gray-700 italic mb-8 flex-grow text-lg font-light">"{review.text}"</p>
-                        <div className="flex items-center mt-auto pt-6 border-t border-gray-50">
-                          <div className="w-14 h-14 bg-[#30261C] rounded-full flex items-center justify-center text-white font-bold mr-5 text-xl">
-                            {review.name.charAt(0)}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-gray-900 text-lg mb-1">{review.name}</h4>
-                            <p className="text-gray-500 font-semibold uppercase tracking-widest text-xs uppercase tracking-widest italic">{review.location}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="googles-trusted-law-firm" id="client-testimonials" />
 
                 {/* Legal FAQ */}
                 <section id="legal-faq" className="scroll-mt-32">
@@ -406,7 +379,7 @@ export default function GooglesTrustedLawFirmPage() {
                   <div className="relative z-10">
                     <h2 className="text-2xl md:text-5xl font-bold mb-8 leading-tight">Elevate Your Legal Standing</h2>
                     <p className="text-lg md:text-2xl opacity-90 mb-12 max-w-3xl mx-auto font-light leading-relaxed">
-                        Don't settle for mediocre legal advice. Partner with Google's Trusted Law Firm and ensure your interests are protected by India's finest advocacy team.
+                        Don't settle for mediocre legal advice. Speak to AMA Legal Solutions and have your matter reviewed by our advocates.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
                       <Link href="/contact">

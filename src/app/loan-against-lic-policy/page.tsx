@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,51 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Kumar"
-      },
-      "datePublished": "2026-06-15",
-      "reviewBody": "Using my LIC policy to pay off a massive credit card debt was the best financial decision I ever made. The interest rate drop saved me lakhs in the long run.",
-      "reviewRating": {
-        "@type": "Rating",
-        "bestRating": "5",
-        "ratingValue": "5"
-      }
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Sharma"
-      },
-      "datePublished": "2026-06-28",
-      "reviewBody": "The flexibility of not having to pay monthly EMIs took a huge burden off my monthly cash flow during my business slump. Very insightful guidance.",
-      "reviewRating": {
-        "@type": "Rating",
-        "bestRating": "5",
-        "ratingValue": "5"
-      }
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "datePublished": "2026-07-02",
-      "reviewBody": "I did not realize my endowment plan had accumulated so much surrender value. The online application process was incredibly fast and the funds arrived in 3 days.",
-      "reviewRating": {
-        "@type": "Rating",
-        "bestRating": "5",
-        "ratingValue": "4"
-      }
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -394,21 +351,7 @@ export default function Page() {
                 </section>
 
                 {/* Reviews Section */}
-                <section className="mt-12">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-6">Client Reviews & Testimonials</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    {reviewSchema.review.map((rev, index) => (
-                      <div key={index} className="bg-white p-4 rounded-lg shadow border border-gray-100">
-                        <div className="flex items-center justify-between mb-2">
-                          <h3 className="font-bold text-gray-900">{rev.author.name}</h3>
-                          <span className="bg-yellow-100 text-yellow-800 text-xs font-semibold px-2.5 py-0.5 rounded">{rev.reviewRating.ratingValue} / 5</span>
-                        </div>
-                        <p className="text-gray-600 text-sm italic mb-2">"{rev.reviewBody}"</p>
-                        <time className="text-xs text-gray-400">{rev.datePublished}</time>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="loan-against-lic-policy" />
 
               </div>
             </article>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaBuilding, FaFileAlt, FaHandshake, FaBalanceScaleRight } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -29,52 +30,6 @@ const sections = [
   { id: "mental-health", title: "Managing Stress" },
   { id: "review-snippets", title: "Review Snippets" },
   { id: "faqs", title: "Frequently Asked Questions" },
-  { id: "success-stories", title: "Success Stories" },
-];
-
-const reviews = [
-  {
-    name: "Rakesh M.",
-    location: "Mumbai, Maharashtra",
-    rating: 5,
-    text: "AMA Legal Solutions helped me recover payments from a corporate client that had been pending for 14 months. Their strategic use of the MSME Samadhaan portal was a game changer.",
-    date: "March 2026"
-  },
-  {
-    name: "Sneha K.",
-    location: "Bengaluru, Karnataka",
-    rating: 5,
-    text: "We had a large amount stuck with a vendor who refused to pay. AMA filed a summary suit and we got a decree within 6 months. Highly professional team.",
-    date: "February 2026"
-  },
-  {
-    name: "Vikram S.",
-    location: "New Delhi",
-    rating: 5,
-    text: "Excellent legal support for cheque bounce cases. They handled everything from the notice to the court proceedings, and we recovered our full amount with interest.",
-    date: "January 2026"
-  },
-  {
-    name: "Amit J.",
-    location: "Ahmedabad, Gujarat",
-    rating: 5,
-    text: "Reliable and transparent service. They helped us organize our documentation and led a successful mediation that saved us months of litigation.",
-    date: "April 2026"
-  },
-  {
-    name: "Priya V.",
-    location: "Chennai, Tamil Nadu",
-    rating: 5,
-    text: "I was hesitant about legal action for my professional fees, but AMA made the process seamless. The legal notice alone was enough to get my client to pay.",
-    date: "December 2025"
-  },
-  {
-    name: "Suresh R.",
-    location: "Hyderabad, Telangana",
-    rating: 5,
-    text: "Their understanding of the Commercial Courts Act is top-notch. They handled our complex recovery case with great efficiency and obtained a favorable settlement.",
-    date: "February 2026"
-  }
 ];
 
 const relatedPages = [
@@ -216,33 +171,7 @@ export default function BusinessDuesRecovery() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Business Debt Recovery Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rakesh M." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "AMA Legal Solutions helped me recover payments from a corporate client that had been pending for 14 months. Their strategic use of the MSME Samadhaan portal was a game changer."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha K." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "We had a large amount stuck with a vendor who refused to pay. AMA filed a summary suit and we got a decree within 6 months. Highly professional team."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram S." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Excellent legal support for cheque bounce cases. They handled everything from the notice to the court proceedings, and we recovered our full amount with interest."
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit J." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-        "reviewBody": "Reliable and transparent service. They helped us organize our documentation and led a successful mediation that saved us months of litigation."
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -550,29 +479,7 @@ export default function BusinessDuesRecovery() {
               </p>
             </section>
 
-            <section id="review-snippets" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-6">Verified Review Snippets</h2>
-              <p className="text-lg text-[#30261C]/60 mb-10 italic">Real stories from businesses we have helped in recovering their hard-earned dues.</p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                {reviews.map((review, idx) => (
-                  <div key={idx} className="bg-white p-8 rounded-[32px] border border-gray-100 shadow-sm relative group hover:shadow-md transition-all duration-300">
-                    <div className="flex gap-1 mb-4">
-                      {[...Array(review.rating)].map((_, i) => (
-                        <span key={i} className="text-[#D29E0D] text-lg">★</span>
-                      ))}
-                    </div>
-                    <p className="text-[#30261C]/80 italic mb-6 leading-relaxed">"{review.text}"</p>
-                    <div className="flex justify-between items-center mt-auto border-t pt-4">
-                      <div>
-                        <h6 className="font-bold text-[#30261C]">{review.name}</h6>
-                        <p className="text-xs text-[#30261C]/50 uppercase tracking-widest">{review.location}</p>
-                      </div>
-                      <span className="text-xs text-[#D29E0D] font-medium">{review.date}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="notice-for-recovery-of-outstanding-business-dues" id="review-snippets" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>
@@ -620,25 +527,7 @@ export default function BusinessDuesRecovery() {
               </div>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Success Stories: Victories for Our Clients</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A large corporate client withheld our machinery payments for over a year. AMA Legal Solutions used MSME Samadhaan and secured our entire principal plus 3x interest in just four months."
-                  </p>
-                  <p className="font-bold text-sm">Manufacturing Firm, Pune</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A habitual defaulter issued a cheque that bounced. The threat of criminal prosecution under Section 138 by AMA's expert lawyers forced them to settle the full amount within ten days."
-                  </p>
-                  <p className="font-bold text-sm">Service Provider, Delhi</p>
-                </div>
-              </div>
-            </section>
+            
 
             <div className="mt-16 p-10 bg-[#D29E0D]/10 rounded-3xl border-2 border-dashed border-[#D29E0D] text-center">
               <h3 className="text-2xl font-bold mb-4">Protect Your Business Interests</h3>

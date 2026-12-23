@@ -7,6 +7,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUniversity, FaGavel, FaBalanceScale, FaUserTie, FaPhoneSlash } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -100,21 +101,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Verma"
-      },
-      "reviewBody": "I had a huge credit card debt with Yes Bank. AMA Legal Solutions helped me settle it for 40% of the amount. Very professional."
-    }
-  ]
+  }
 };
 
 export default function YesBankLoanSettlementPage() {
@@ -645,41 +632,7 @@ export default function YesBankLoanSettlementPage() {
           </div>
 
           {/* Testimonials Section */}
-          <div id="testimonials" className="container mx-auto px-4 py-20 max-w-6xl scroll-mt-32">
-            <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Success Stories</h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-blue-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "I had a personal loan of 8 Lakhs with Yes Bank and lost my job. The recovery agents were calling my relatives. AMA Legal Solutions took over, stopped the calls, and settled the loan for 3.5 Lakhs. I am forever grateful."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                    V
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Vikram Singh</p>
-                    <p className="text-sm text-gray-500">Software Engineer, Pune</p>
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-blue-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "My credit card bill had ballooned to 4 Lakhs due to interest. I was paying minimum due but the principal never decreased. AMA negotiated a one-time payment of 1.2 Lakhs. Professional and transparent service."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                    A
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Anjali Mehta</p>
-                    <p className="text-sm text-gray-500">Small Business Owner, Mumbai</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <GoogleReviews topic="debt" seed="services-loan-settlement-yes-bank" id="testimonials" />
 
           <SettlementLetterGuide bank="Yes Bank" domains={["yesbank.in"]} note="If your loan has been assigned to an asset reconstruction company, the settlement letter comes from that company and not from Yes Bank, so check it against the assignment notice you received." />
 

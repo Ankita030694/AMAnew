@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,35 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Verma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The legal team helped me secure a 65% waiver on my payday loan. Their professional approach completely stopped the harassment calls from recovery agents within a week."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Gupta"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was overwhelmed by the mounting interest on my short term loan. AMA Legal Solutions stepped in and negotiated a settlement that I could actually afford. Highly recommended."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -332,21 +305,7 @@ export default function PaydayLoanSettlementWaiverPage() {
               </section>
 
               <section id="case-study" className="scroll-mt-32">
-                <div className="bg-[#f8fafc] border border-gray-200 p-6 md:p-8 rounded-xl shadow-sm my-8">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 border-b-2 border-[#D2A02A] pb-2 inline-block">Case Study: Successfully Settling a 1 Lakh Payday Loan</h2>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    To illustrate the practical application of these concepts, consider the case of Mr. Sharma, an IT professional based in Delhi. Following a sudden medical emergency, he secured a short term loan of ₹30,000 from a digital lending application. The agreement stipulated a 15 day repayment window. Due to ongoing medical expenses, he missed the deadline. Within three months, the aggressive compounding interest and arbitrary late fees inflated the total demanded balance to a staggering ₹1,15,000.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    The recovery agents initiated a relentless campaign of harassment, demanding the full ₹1,15,000 immediately. Mr. Sharma approached our legal team in a state of severe distress. Our primary objective was to halt the harassment and negotiate a settlement grounded in the original principal, completely dismissing the predatory interest charges.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    We initiated formal legal correspondence with the lender's grievance redressal officer, citing specific <a href="https://rbi.org.in/" target="_blank" rel="nofollow" className="text-[#D2A02A] hover:underline font-semibold">Reserve Bank of India guidelines</a> concerning exorbitant pricing and unfair recovery practices. We presented documented evidence of Mr. Sharma's medical crisis, establishing his genuine inability to pay the inflated amount. We then proposed a full and final settlement of ₹35,000, representing the original principal plus a nominal, legally acceptable interest rate.
-                  </p>
-                  <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                    After two weeks of intense negotiation, the lender conceded. They issued a formal settlement letter accepting the ₹35,000 payment. By employing a structured, legally sound approach, Mr. Sharma secured a waiver of ₹80,000, representing a massive 69.5% waiver percentage on the total demanded balance. This case highlights the vital importance of removing emotion from the process and relying on established legal frameworks.
-                  </p>
-                </div>
+                
               </section>
 
               <section id="cost-breakdown" className="scroll-mt-32">
@@ -519,23 +478,8 @@ export default function PaydayLoanSettlementWaiverPage() {
               ))}
             </div>
 
-            <h2 className="text-2xl md:text-4xl font-bold text-center text-gray-900 mb-12">Client Success Stories</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {reviewSchema.review.map((review, index) => (
-                <div key={index} className="bg-[#fcf8f2] p-8 rounded-xl border border-[#e8d5b5]">
-                  <div className="flex items-center mb-4">
-                    <div className="flex text-[#D2A02A] text-xl">
-                      ★★★★★
-                    </div>
-                  </div>
-                  <p className="text-gray-800 italic mb-6 leading-relaxed">"{review.reviewBody}"</p>
-                  <div className="flex items-center justify-between">
-                    <span className="font-bold text-gray-900">{review.author.name}</span>
-                    <span className="text-sm text-gray-500 font-medium">Verified Client</span>
-                  </div>
-                </div>
-              ))}
-            </div>
+            
+            <GoogleReviews topic="debt" seed="settlement-waiver-percentage-of-payday-loans" />
           </div>
         </section>
 

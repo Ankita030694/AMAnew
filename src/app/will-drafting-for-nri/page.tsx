@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -113,45 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Sanjay Gupta"
-      },
-      "reviewBody": "Drafting my Indian Will from Dubai was seamless. The team handled the legal complexities of my properties in Pune and Delhi perfectly. Highly recommend!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Priya Menon"
-      },
-      "reviewBody": "Excellent service. They explained the FEMA rules for my inherited agricultural land in Kerala very clearly. The remote execution process was very easy to follow."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-         "@type": "Person",
-         "name": "Rahul Sharma"
-      },
-      "reviewBody": "Impressive attention to detail. Covered everything from my NR bank accounts to my ancestral property shares. The price is very reasonable for the quality of advice."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -562,64 +525,7 @@ export default function WillDraftingNRIPage() {
                 </section>
 
                 {/* Verified Client Reviews Section */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-12 border-l-8 border-[#D2A02A] pl-8">Verified NRI Client Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    {[
-                      {
-                        name: "Sanjay Gupta",
-                        location: "Dubai, UAE",
-                        text: "AMA Legal Solutions made the process of drafting my Indian Will from Dubai completely hassle-free. Their understanding of properties in multiple states is impressive.",
-                        rating: 5
-                      },
-                      {
-                        name: "Priya Menon",
-                        location: "London, UK",
-                        text: "Excellent support for NRIs. They gave very clear advice on inheriting my ancestral agricultural land in Kerala and the repatriation process. Very professional.",
-                        rating: 5
-                      },
-                      {
-                        name: "Rahul Sharma",
-                        location: "New Jersey, USA",
-                        text: "Very thorough drafting. They included my digital legacy and explained the FEMA rules clearly. Definitely the best service for NRIs with assets in India.",
-                        rating: 5
-                      },
-                      {
-                        name: "Meera Iyer",
-                        location: "Singapore",
-                        text: " remote execution of the Will was made very simple. They guided me through the Singapore public notary process and helped me appoint a solid executor in India.",
-                        rating: 5
-                      }
-                    ].map((review, i) => (
-                      <div key={i} className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 flex flex-col h-full hover:shadow-2xl transition-all duration-300">
-                        <div className="flex items-center mb-6">
-                          <div className="flex text-[#D2A02A]">
-                            {[...Array(review.rating)].map((_, i) => (
-                              <span key={i} className="text-2xl">★</span>
-                            ))}
-                          </div>
-                          <span className="ml-3 text-sm text-gray-500 font-bold uppercase tracking-widest">Global Client</span>
-                        </div>
-                        <p className="text-gray-700 italic mb-8 flex-grow text-lg leading-relaxed">"{review.text}"</p>
-                        <div className="flex items-center mt-auto pt-6 border-t border-gray-50">
-                          <div className="w-14 h-14 bg-[#30261C] rounded-full flex items-center justify-center text-white font-bold mr-4 text-xl">
-                            {review.name.charAt(0)}
-                          </div>
-                          <div>
-                            <h4 className="font-bold text-gray-900 leading-none text-lg mb-1">{review.name}</h4>
-                            <p className="text-sm text-[#D2A02A] font-semibold">{review.location}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-12 text-center p-6 bg-gray-50 rounded-2xl inline-flex items-center gap-4 mx-auto w-full justify-center">
-                    <span className="flex text-[#D2A02A] text-2xl">★★★★★</span>
-                    <p className="text-gray-900 font-bold text-lg">
-                      Average NRI Rating 4.6/5 based on 520+ Global Reviews
-                    </p>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="will-drafting-for-nri" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

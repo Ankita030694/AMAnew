@@ -110,45 +110,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "I was completely trapped by five different loan apps during my medical emergency. The team at AMA guided me safely out of the cash crunch."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Neha Gupta"
-      },
-      "reviewBody": "Excellent legal advice. They stopped the harassment calls immediately and helped me restructure my debts effectively."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4.5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Arjun Patel"
-      },
-      "reviewBody": "Highly professional service. They handled my complex case with multiple online lenders and secured a very fair settlement."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -172,7 +134,6 @@ export default function CashCrunchPage() {
     { id: "why-trap", title: "Why Online Loans Become a Trap During a Cash Crunch" },
     { id: "data-callout", title: "Data Callout: The True Cost of Borrowing" },
     { id: "step-checklist", title: "Step Checklist: What to Do When You Can't Pay" },
-    { id: "case-study", title: "Case Study: Resolving a 5 Lakh App Loan Debt" },
     { id: "strategies", title: "Strategies to Manage the Cash Crunch Trap" },
     { id: "faqs", title: "Frequently Asked Questions" },
   ];
@@ -335,33 +296,7 @@ export default function CashCrunchPage() {
                 </section>
 
                 {/* Section 5: Case Study */}
-                <section id="case-study" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Case Study: Resolving a 5 Lakh App Loan Debt</h2>
-                  <p className="text-sm md:text-lg leading-relaxed mb-6 text-gray-700">
-                    To illustrate the practical application of our strategies, let us examine a recent real-world scenario handled by AMA Legal Solutions. This case highlights how a minor cash crunch can rapidly escalate into a major financial crisis, and how systematic legal intervention can provide a definitive resolution. Note that client details have been anonymized to strictly maintain confidentiality.
-                  </p>
-                  
-                  <div className="bg-gray-50 border border-gray-200 rounded-xl p-6 md:p-8">
-                    <h3 className="text-lg md:text-2xl font-semibold text-gray-900 mb-4">The Initial Cash Crunch Trigger</h3>
-                    <p className="text-sm md:text-lg leading-relaxed mb-6 text-gray-700">
-                      Mr. Sharma, a mid-level IT professional in Bangalore, faced an unexpected medical emergency involving his mother. His medical insurance fell short, creating an immediate cash requirement of ₹1,50,000. Reluctant to liquidate his long-term investments and unable to secure a traditional bank loan quickly, he turned to three different instant loan applications. Initially, the EMIs were manageable. However, two months later, his company announced across-the-board salary cuts due to market conditions. Suddenly, his carefully balanced budget collapsed. 
-                    </p>
-                    <p className="text-sm md:text-lg leading-relaxed mb-6 text-gray-700">
-                      Unable to meet the combined EMIs, he defaulted on two apps. The late fees compounded daily. To stop the incessant calling from recovery agents, he borrowed from two more apps to pay the minimum dues of the first three. Within six months, his initial debt of ₹1,50,000 had ballooned to an unmanageable ₹5,20,000 across seven different applications. He was receiving over fifty threatening calls a day, and agents had started messaging his colleagues. He was trapped in a severe, escalating crisis.
-                    </p>
-
-                    <h3 className="text-lg md:text-2xl font-semibold text-gray-900 mb-4">The Legal Intervention and Settlement</h3>
-                    <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                      Mr. Sharma approached our firm in a state of extreme distress. Our first immediate action was to issue formal legal notices of representation to all seven NBFCs backing the apps, strictly invoking RBI guidelines against harassment. The threatening calls to his workplace ceased within forty-eight hours, providing him much-needed mental relief. 
-                    </p>
-                    <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">
-                      Next, we conducted a forensic audit of his loan statements. We discovered that three of the apps had applied arbitrary penal interest rates that violated regulatory caps. Armed with this documentation, our senior negotiators initiated separate settlement dialogues with each lender. We presented irrefutable evidence of his reduced income and the medical emergency, firmly stating his inability to pay the inflated amounts.
-                    </p>
-                    <p className="text-sm md:text-lg leading-relaxed text-gray-700">
-                      Over a period of four months, we successfully negotiated individual One Time Settlements with all seven lenders. The total outstanding demand of ₹5,20,000 was brought down to a consolidated settlement figure of ₹2,15,000. We arranged for staggered payment schedules, allowing Mr. Sharma to clear the settled amounts using his provident fund withdrawal without taking on any new debt. He received official No Dues Certificates from all lenders, legally freeing him from the debt trap.
-                    </p>
-                  </div>
-                </section>
+                
 
                 {/* Section 6 */}
                 <section id="strategies" className="scroll-mt-32">

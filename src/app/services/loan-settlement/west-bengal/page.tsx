@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Loan Settlement in West Bengal | AMA Legal",
@@ -97,33 +98,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amitava Das"
-      },
-      "reviewBody": "I was in deep debt with multiple credit cards. The lawyers at AMA Legal Solutions in Kolkata helped me settle everything through Lok Adalat. Very professional service."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Soma Banerjee"
-      },
-      "reviewBody": "They stopped the harassment from recovery agents immediately. I settled my personal loan for 40% of the amount. Highly recommend their services in West Bengal."
-    }
-  ]
+  }
 };
 
 export default function WestBengalLoanSettlementPage() {
@@ -490,37 +465,7 @@ export default function WestBengalLoanSettlementPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from West Bengal</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was in deep debt with multiple credit cards. The lawyers at AMA Legal Solutions in Kolkata helped me settle everything through Lok Adalat. Very professional service."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Amitava Das</p>
-                          <p className="text-sm text-gray-500">Kolkata</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "They stopped the harassment from recovery agents immediately. I settled my personal loan for 40% of the amount. Highly recommend their services in West Bengal."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Soma Banerjee</p>
-                          <p className="text-sm text-gray-500">Howrah</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-settlement-west-bengal" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

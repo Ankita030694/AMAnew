@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -127,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "I lost my job in the IT layoffs and had a huge personal loan. The bank was threatening me daily. AMA Legal Solutions took over my case, stopped the calls, and settled the loan for 40% of the amount. Lifesavers!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Joshi"
-      },
-      "reviewBody": "Extremely professional team. They understood my situation with empathy. Being unemployed is stressful enough, but they handled the legal stress for me. Highly recommended."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -550,19 +525,7 @@ export default function JobLostLoanSettlementPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="success-stories" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-6">Real Stories of Relief</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl relative">
-                      <p className="text-gray-700 italic mb-4">"After 10 years in software, I was laid off overnight. The credit card bills were huge. I was scared to pick up the phone. AMA Legal stepped in, handled the bank, and settled the debt. I could finally focus on interviews and landed a new job last month."</p>
-                      <p className="font-bold text-gray-900">- Ankit M., Pune</p>
-                    </div>
-                    <div className="bg-gray-50 p-6 rounded-xl relative">
-                      <p className="text-gray-700 italic mb-4">"I had a personal loan and no savings when my company shut down. The harassment was unbearable. AMA Legal not only stopped the calls but got me a 60% waiver on the interest. I am debt-free today."</p>
-                      <p className="font-bold text-gray-900">- Sarah J., Mumbai</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="job-lost-loan-settlement" id="success-stories" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

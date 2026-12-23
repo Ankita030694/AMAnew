@@ -3,6 +3,7 @@ import Script from "next/script";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -153,33 +154,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ramesh Reddy"
-      },
-      "reviewBody": "AMA Legal Solutions helped me resolve a long-standing land dispute in Ranga Reddy district. Their knowledge of the Dharani portal issues and revenue laws is exceptional. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Srinivas Rao"
-      },
-      "reviewBody": "Excellent lawyers for High Court matters in Hyderabad. They handled our company's writ petition with great professionalism and secured a favorable order. Very transparent and effective."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -507,7 +482,7 @@ export default function TelanganaLitigationPage() {
                     <div className="bg-gray-50 p-6 rounded-xl border border-gray-200">
                       <h4 className="font-bold text-lg mb-2 text-[#D2A02A]">Telangana PD Act, 1986</h4>
                       <p className="text-sm text-gray-600">
-                        A stringent law used to detain 'Goondas', 'Land Grabbers', and other offenders without trial for up to a year. We have a high success rate in quashing PD Act detention orders in the High Court.
+                        A stringent law used to detain 'Goondas', 'Land Grabbers', and other offenders without trial for up to a year. We have experience in quashing PD Act detention orders in the High Court.
                       </p>
                     </div>
                     <div className="bg-gray-50 p-6 rounded-xl border border-gray-200">
@@ -611,37 +586,7 @@ export default function TelanganaLitigationPage() {
                 </section>
 
                 {/* Client Success Stories */}
-                <section id="client-success" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was facing a severe land grabbing issue in Nizamabad. The local police were not helping. AMA Legal Solutions filed a Writ Petition in the High Court and got an order for police protection and survey. They saved my ancestral property."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Krishna Rao</p>
-                          <p className="text-sm text-gray-500">Farmer, Nizamabad</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Our company had a major dispute with a vendor who defaulted on payments. The team at AMA initiated a commercial suit and secured an attachment before judgment order, which forced the vendor to settle. Highly professional team."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anitha Reddy</p>
-                          <p className="text-sm text-gray-500">Director, Tech Solutions</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="services-litigation-telangana" id="client-success" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

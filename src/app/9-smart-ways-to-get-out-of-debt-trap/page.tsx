@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Suresh Nair"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was caught in a severe cycle of personal loans and credit cards. AMA Legal Solutions helped me negotiate a fair settlement with three different banks, saving me from bankruptcy."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Neha Kapoor"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Their structured approach to handling my NPA classification and subsequent legal notices was incredibly reassuring. I finally have peace of mind and a clear path out of debt."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ravi Desai"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The team provided a brilliant legal strategy to combat the harassment I faced from illegal app lenders. Highly recommended for anyone feeling overwhelmed by debt collectors."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -473,16 +433,7 @@ export default function DebtTrapPage() {
                     Finally, the most dangerous red flag is borrowing to service existing debt. If you are taking cash advances from one credit card to pay the EMI of another, or downloading instant loan apps to clear overdue payments, you have already crossed the threshold. This behavior exponentially accelerates the accumulation of liabilities and demands immediate structural intervention through consolidation or formal legal settlement.
                   </p>
 
-                  <div className="bg-white border border-gray-200 shadow-sm p-6 rounded-xl my-8">
-                    <h4 className="text-lg font-bold text-gray-900 mb-2 border-b border-gray-100 pb-2">Success Story: Reclaiming Financial Control</h4>
-                    <p className="text-sm md:text-base text-gray-700 leading-relaxed italic">
-                      "Two years ago, a medical emergency forced me to max out three credit cards and take a high-interest personal loan. Within six months, the compounding interest pushed my total EMIs above my actual salary. I began receiving harassing calls at my workplace, which was utterly humiliating.
-                    </p>
-                    <p className="text-sm md:text-base text-gray-700 leading-relaxed italic mt-2">
-                      I felt completely trapped until I sought professional legal guidance from AMA Legal Solutions. Their team immediately stepped in, invoked RBI guidelines to halt the recovery agent harassment, and initiated formal negotiations with my banks. Over a period of four months, we successfully executed One Time Settlements across all four accounts, reducing my total payable amount by nearly 55 percent. The process required discipline, and my CIBIL took a hit, but the relief of waking up without the crushing anxiety of debt was indescribable. Today, I am entirely debt-free and steadily rebuilding my credit score."
-                    </p>
-                    <p className="text-xs text-gray-500 mt-3 font-semibold text-right">A Verified Client of AMA Legal Solutions</p>
-                  </div>
+                  
                 </section>
 
                 <section id="faqs" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
@@ -497,29 +448,7 @@ export default function DebtTrapPage() {
                   </div>
                 </section>
 
-                <section id="reviews" className="mt-12 scroll-mt-32 border-t border-gray-100 pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Client Testimonials</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {reviewSchema.review.map((rev, index) => (
-                      <div key={index} className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm transition-shadow hover:shadow-md flex flex-col justify-between">
-                        <div>
-                          <div className="flex items-center mb-4">
-                            <div className="w-10 h-10 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold text-lg mr-3 shrink-0">
-                              {rev.author.name.charAt(0)}
-                            </div>
-                            <div>
-                              <h4 className="font-bold text-gray-900 leading-tight">{rev.author.name}</h4>
-                              <div className="flex text-yellow-400 text-sm mt-1">
-                                {"★".repeat(parseInt(rev.reviewRating.ratingValue))}{"☆".repeat(5 - parseInt(rev.reviewRating.ratingValue))}
-                              </div>
-                            </div>
-                          </div>
-                          <p className="text-gray-600 italic leading-relaxed text-sm md:text-base">"{rev.reviewBody}"</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="9-smart-ways-to-get-out-of-debt-trap" id="reviews" />
 
               </div>
             </article>

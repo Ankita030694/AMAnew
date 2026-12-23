@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -130,69 +131,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anil Kulkarni"
-      },
-      "reviewBody": "I was confused if foreclosing my home loan would hurt my score. AMA Legal Solutions provided very clear guidance on the pros and cons. My score actually improved after three months."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Megha Sethi"
-      },
-      "reviewBody": "Great professional help. They helped me get my NOC from a private bank that was delaying the process after I foreclosed my personal loan. Highly professional team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Varma"
-      },
-      "reviewBody": "I had multiple loans and wanted to foreclose the ones with high interest. The advice I got here helped me plan the closures without affecting my CIBIL score much."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Nair"
-      },
-      "reviewBody": "Understanding the difference between settlement and foreclosure was a game changer for me. Thank you AMA for saving my credit future."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ishita Gupta"
-      },
-      "reviewBody": "The best legal consultancy for banking issues. They made the foreclosure process smooth and helped me verify the status in my CIBIL report."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -598,37 +537,7 @@ export default function ForeclosureCibilPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Our Clients</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I wanted to pay off my personal loan early to be debt free before my wedding. I was worried about my CIBIL score dropping. The team at AMA explained the technical details and helped me get my NOC on time. My score dropped by 8 points initially but went up by 30 points after four months!"
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Anil Kulkarni</p>
-                          <p className="text-sm text-gray-500">Software Engineer, Pune</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "A private bank was refusing to release my house papers even after I paid the full foreclosure amount. They kept citing 'internal processes'. AMA Legal Solutions sent a formal legal notice, and I got my papers within a week. Highly recommend them for any banking disputes."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Megha Sethi</p>
-                          <p className="text-sm text-gray-500">Business Owner, Gurgaon</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="does-foreclosure-of-loan-affect-cibil" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

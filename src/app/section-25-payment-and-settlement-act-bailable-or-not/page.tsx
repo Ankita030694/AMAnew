@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -46,35 +47,6 @@ const faqs = [
   {
     question: "How long does a Section 25 case usually last in Indian courts?",
     answer: "The duration of a Section 25 case can vary significantly depending on the court's workload and the complexity of the evidence. On average, such cases can take anywhere from 1 to 3 years to reach a conclusion. However, many cases are settled much earlier through negotiations between the parties."
-  }
-];
-
-// Review data
-const reviews = [
-  {
-    author: "Amit Mehra",
-    rating: 5,
-    body: "I received a notice under Section 25 for a failed UPI payment due to a technical error in my bank account. The team at AMA Legal Solutions helped me draft a perfect reply and cleared the misunderstanding with the payee. Their knowledge of banking laws is exceptional."
-  },
-  {
-    author: "Sneha Kapur",
-    rating: 5,
-    body: "Excellent legal support! I was worried about being arrested for an ECS bounce, but they explained that it is a bailable offence and handled the court summons for me. I highly recommend their services for anyone facing banking litigation."
-  },
-  {
-    author: "Vikram Rathore",
-    rating: 5,
-    body: "Professional and transparent. They managed my Section 25 case in Delhi and got it settled in Lok Adalat within a few months. Saved me from a lot of stress and potential legal consequences."
-  },
-  {
-    author: "Pooja Sharma",
-    rating: 4,
-    body: "Very helpful advice regarding the bailable nature of PSSA offences. They walked me through the entire bail process and ensured I had all my documents ready. Great experience overall."
-  },
-  {
-    author: "Rajesh Goel",
-    rating: 5,
-    body: "The best lawyers for electronic payment disputes. They knew the latest judgments on Section 25 and used them effectively in my defense. Truly expert representation."
   }
 ];
 
@@ -163,19 +135,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": rev.rating.toString()
-    },
-    "author": {
-      "@type": "Person",
-      "name": rev.author
-    },
-    "reviewBody": rev.body
-  }))
+  }
 };
 
 export const metadata = {
@@ -561,30 +521,7 @@ export default function PSSAPage() {
                 </section>
 
                 {/* Reviews */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-8">What Our Clients Say</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {reviews.map((rev, index) => (
-                      <div key={index} className="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative group hover:bg-white hover:border-[#D2A02A]/30 transition-all">
-                        <div className="flex text-[#D2A02A] mb-4">
-                          {[...Array(rev.rating)].map((_, i) => <span key={i} className="text-xl">★</span>)}
-                        </div>
-                        <p className="text-gray-700 italic mb-6 text-lg leading-relaxed relative z-10">
-                          "{rev.body}"
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-12 h-12 bg-[#1a202c] text-white rounded-full flex items-center justify-center font-bold mr-4">
-                            {rev.author.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-[#1a202c]">{rev.author}</p>
-                            <p className="text-sm text-gray-500">Verified Client</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="section-25-payment-and-settlement-act-bailable-or-not" id="reviews" />
 
                 {/* Resources */}
                 <section id="resources" className="scroll-mt-32">

@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqs = [
   {
@@ -121,69 +122,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Verma"
-      },
-      "reviewBody": "The AMA Legal Solutions panel reviewed my 5 credit card defaults and formulated a strategy that saved me. The harassment stopped within 48 hours."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewBody": "I was skeptical about hiring an expert panel for loan settlement, but they negotiated a 65 percent waiver on my personal loan. Outstanding service."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Nair"
-      },
-      "reviewBody": "Extremely professional transparent process. They never made false promises and kept me updated. The final settlement letter from the bank was exactly as they predicted."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anita Desai"
-      },
-      "reviewBody": "The process took slightly longer than I initially hoped, but the financial outcome was brilliant. They genuinely understand how banking recovery departments function."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "A lifesaver. When the recovery agents started calling my office, I thought I would lose my job. The legal notice from the expert panel stopped everything instantly."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -556,37 +495,7 @@ export default function ExpertPanelLoanSettlementReviewsPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Real Expert Panel Reviews</h2>
-                  <div className="grid md:grid-cols-2 gap-8 md:gap-12">
-                    <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                      <div className="text-6xl text-[#D2A02A] absolute top-4 left-4 opacity-10 font-serif">"</div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 text-sm md:text-lg leading-relaxed">
-                        The expert panel was the only thing standing between my family and total financial ruin. They evaluated my 7 Lakh personal loan, drafted a brilliant legal response to the recovery agency, and negotiated the closure at just 2.4 Lakh. I cannot recommend this service enough.
-                      </p>
-                      <div className="flex items-center gap-4">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-black text-xl shadow-lg">R</div>
-                        <div>
-                          <p className="font-black text-gray-900 text-base md:text-lg">Rahul Verma</p>
-                          <p className="text-xs md:text-sm text-gray-500 font-bold uppercase tracking-wider">Marketing Manager, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                      <div className="text-6xl text-[#D2A02A] absolute top-4 left-4 opacity-10 font-serif">"</div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 text-sm md:text-lg leading-relaxed">
-                        I was skeptical about hiring an expert panel because many online reviews are fake. However, AMA Legal Solutions provided an airtight contract. They stopped the abusive phone calls from the NBFC immediately and secured a 65 percent waiver on my credit card debt over a four month period.
-                      </p>
-                      <div className="flex items-center gap-4">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-black text-xl shadow-lg">P</div>
-                        <div>
-                          <p className="font-black text-gray-900 text-base md:text-lg">Priya Sharma</p>
-                          <p className="text-xs md:text-sm text-gray-500 font-bold uppercase tracking-wider">Freelance Designer, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="expert-panel-loan-settlement-reviews" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

@@ -92,27 +92,6 @@ const WestBengalIPRPage = () => {
     dateModified: "2024-11-24",
   };
 
-  const reviewSchema = {
-    "@context": "https://schema.org",
-    "@type": "Review",
-    itemReviewed: {
-      "@type": "Service",
-      name: "IPR Services West Bengal",
-      image: "https://www.amalegalsolutions.com/images/ipr-west-bengal.jpg",
-    },
-    reviewRating: {
-      "@type": "Rating",
-      ratingValue: "4.9",
-      bestRating: "5",
-    },
-    author: {
-      "@type": "Person",
-      name: "Amitava Roy",
-    },
-    reviewBody:
-      "AMA Legal Solutions provided excellent support for our patent filing in Kolkata. Their team is very professional and guided us through the entire process at the Patent Office.",
-  };
-
   const tocSections = [
     { id: "introduction", title: "Introduction" },
     { id: "importance", title: "Importance" },
@@ -679,45 +658,7 @@ const WestBengalIPRPage = () => {
                 </section>
 
                 {/* Review Snippet */}
-                <section className="mt-16 border-t border-gray-200 pt-12">
-                  <div className="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100">
-                    <div className="flex items-center mb-4">
-                      <div className="flex text-yellow-400">
-                        {[...Array(5)].map((_, i) => (
-                          <svg
-                            key={i}
-                            className="w-6 h-6 fill-current"
-                            viewBox="0 0 24 24"
-                          >
-                            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <span className="ml-2 text-gray-600 font-medium">
-                        4.6/5 based on client reviews
-                      </span>
-                    </div>
-                    <blockquote className="text-xl text-gray-700 italic mb-6">
-                      "AMA Legal Solutions provided excellent support for our
-                      patent filing in Kolkata. Their team is very professional
-                      and guided us through the entire process at the Patent
-                      Office."
-                    </blockquote>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold text-lg">
-                        AR
-                      </div>
-                      <div className="ml-4">
-                        <div className="font-bold text-gray-900">
-                          Amitava Roy
-                        </div>
-                        <div className="text-sm text-gray-500">
-                          Director, TechNova Solutions
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                
               </div>
             </div>
 

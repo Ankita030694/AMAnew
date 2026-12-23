@@ -121,21 +121,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Mehta"
-      },
-      "reviewBody": "Excellent guidance on word marks versus design marks. AMA Legal Solutions helped us draft a comprehensive registration strategy that covers all our brand assets."
-    }
-  ]
+  }
 };
 
 export const metadata = {

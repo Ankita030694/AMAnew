@@ -560,7 +560,7 @@ export default function TrademarkInfringementPage() {
                   <h4 className="text-[7px] font-black uppercase tracking-widest text-[#D2A02A] mb-1">Litigation HQ</h4>
                   <h3 className="text-[10px] font-bold mb-1 leading-tight italic">Secure Your Legacy</h3>
                   <p className="text-[7px] text-gray-500 mb-3 font-light leading-[1.2]">
-                    Over 500+ successful injunctions for unregistered brands in Indian High Courts.
+                    We act in passing off matters for unregistered brands before Indian High Courts.
                   </p>
                   <Link href="/contact" className="block w-full bg-[#D2A02A] text-gray-900 text-center py-1.5 rounded font-black text-[8px] uppercase tracking-tighter">
                     Request Senior Lawyer

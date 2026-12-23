@@ -7,6 +7,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -79,34 +80,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Srinivas Rao",
-      },
-      reviewBody:
-        "AMA Legal Solutions helped us navigate the complex NBFC registration process in Hyderabad. Their understanding of the local ROC and RBI requirements is exceptional.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Kavitha Reddy",
-      },
-      reviewBody:
-        "As a fintech startup in T-Hub, we needed precise legal advice on digital lending. AMA Legal provided clear, actionable guidance that kept us compliant.",
-    },
-  ],
 };
 
 export default function TelanganaBankingClient() {
@@ -501,37 +474,7 @@ export default function TelanganaBankingClient() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Success Stories from Telangana</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "AMA Legal Solutions helped us navigate the complex NBFC registration process in Hyderabad. Their understanding of the local ROC and RBI requirements is exceptional."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Srinivas Rao</p>
-                          <p className="text-sm text-gray-500">Banjara Hills, Hyderabad</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "As a fintech startup in T-Hub, we needed precise legal advice on digital lending. AMA Legal provided clear, actionable guidance that kept us compliant."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">K</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Kavitha Reddy</p>
-                          <p className="text-sm text-gray-500">Hitech City, Hyderabad</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-banking-and-finance-telangana" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />
@@ -556,7 +499,7 @@ export default function TelanganaBankingClient() {
                       </a>
                     </div>
                     <p className="mt-8 text-sm opacity-70">
-                      Trusted by 500+ Businesses • Hyderabad & Telangana
+                      Rated 4.6 on Google • Hyderabad & Telangana
                     </p>
                   </div>
                 </section>

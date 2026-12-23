@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -119,27 +120,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Rahul Mehra" },
-      "reviewBody": "As an NRI in Dubai for 15 years: I were always worried about my properties in Gurgaon. AMA Legal Solutions helped me draft separate Wills for my UAE and Indian assets. The process was professional and completely stress-free."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Priyanka Sharma" },
-      "reviewBody": "Highly recommended for families in the UAE. They explained the importance of guardianship clauses in our DIFC Will and handled our Indian property registration remotely. Truly experts in cross-border law."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Sethi" },
-      "reviewBody": "Excellent service. Their understanding of the interface between UAE Non-Muslim Wills and the Indian Succession Act is unmatched. They saved my family from potential legal complications."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -492,37 +473,7 @@ export default function WillDraftingDubaiPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Voices of Trust: Our Clients in the UAE</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "Drafting our Wills with AMA was a revelation. Their understanding of both Dubai and Indian laws gave us the peace of mind we've been seeking for a decade. The remote registration for our Indian property was seamless."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rahul Mehra</p>
-                          <p className="text-sm text-gray-500">Entrepreneur, Dubai Marina</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "The team at AMA Legal Solutions are true professionals. They explained the complexities of Sharia law and the new civil reforms in a way that empowered our family. Truly the gold standard for NRI estate planning."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Priyanka Sharma</p>
-                          <p className="text-sm text-gray-500">Finance Manager, Business Bay</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="legal" seed="will-drafting-for-indians-living-in-dubai" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32 pt-10">

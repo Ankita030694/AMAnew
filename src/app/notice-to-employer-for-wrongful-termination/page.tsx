@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie, FaFileAlt, FaHandshake } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -164,37 +165,7 @@ export default function WrongfulTerminationGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Employment Dispute Legal Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Rahul Sharma" },
-        "datePublished": "2026-03-15",
-        "reviewBody": "I was terminated without notice. AMA Legal Solutions helped me send a strong legal notice and I got my full settlement within 15 days.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Verma" },
-        "datePublished": "2026-02-10",
-        "reviewBody": "Excellent service. They handled my wrongful termination case with great professionalism. Highly recommended for employment disputes.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Amit Patel" },
-        "datePublished": "2026-01-20",
-        "reviewBody": "Very knowledgeable lawyers. They explained my rights under the Industrial Disputes Act clearly and helped me get my back wages.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sneha Reddy" },
-        "datePublished": "2025-12-05",
-        "reviewBody": "I was facing constructive dismissal. The legal notice from AMA stopped the harassment immediately. Truly grateful for their help.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -515,43 +486,7 @@ export default function WrongfulTerminationGuide() {
               </p>
             </section>
 
-            <section id="reviews" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Client Reviews & Success Stories</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm transition-all hover:shadow-md">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was fired overnight from my IT job after five years of service. They didn't even give me my notice pay. AMA Legal Solutions sent a notice that cited the Shops and Establishments Act perfectly. The company called me within three days to settle. I got my three months' salary and my FNF cleared immediately."
-                  </p>
-                  <p className="font-bold text-sm text-[#30261C]">Vikram R., Bengaluru</p>
-                  <p className="text-[10px] text-gray-400 uppercase tracking-widest mt-1">Verified Review</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm transition-all hover:shadow-md">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Being fired while on maternity leave was the most stressful experience of my life. I felt powerless against a large corporation. The lawyers at AMA were so supportive. They filed a complaint with the Labour Commissioner and within two months, the company was forced to pay me full compensation for the entire maternity period plus damages."
-                  </p>
-                  <p className="font-bold text-sm text-[#30261C]">Anjali S., Gurgaon</p>
-                  <p className="text-[10px] text-gray-400 uppercase tracking-widest mt-1">Verified Review</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm transition-all hover:shadow-md">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "My employer tried to force me to resign by making my work environment toxic. They called it 'performance issues' but never gave me a PIP. AMA recognized it as constructive dismissal. Their legal notice was so strong that the HR department immediately backed down and offered me a graceful exit with six months of severance pay."
-                  </p>
-                  <p className="font-bold text-sm text-[#30261C]">Karan M., Mumbai</p>
-                  <p className="text-[10px] text-gray-400 uppercase tracking-widest mt-1">Verified Review</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm transition-all hover:shadow-md">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I am a senior manager and was terminated in violation of my contract clauses. I thought a legal battle would take years. AMA's strategic negotiation avoided a long court case. They secured a settlement that included my stock options and a generous bonus that the company was trying to withhold. Truly experts in employment law."
-                  </p>
-                  <p className="font-bold text-sm text-[#30261C]">Rajiv G., Hyderabad</p>
-                  <p className="text-[10px] text-gray-400 uppercase tracking-widest mt-1">Verified Review</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="notice-to-employer-for-wrongful-termination" id="reviews" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

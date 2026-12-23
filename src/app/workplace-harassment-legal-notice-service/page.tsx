@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -130,33 +131,7 @@ const reviewSchema = {
     "bestRating": "5",
     "worstRating": "1",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "name": "Excellent legal support",
-      "author": { "@type": "Person", "name": "Priya Sharma" },
-      "reviewRating": { 
-        "@type": "Rating", 
-        "ratingValue": "5",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "reviewBody": "AMA Legal Solutions provided me with a safe space to discuss my ordeal. Their legal notice was clear, firm, and resulted in a favorable settlement from my former employer within 10 days."
-    },
-    {
-      "@type": "Review",
-      "name": "Highly professional experts",
-      "author": { "@type": "Person", "name": "Rahul Mehta" },
-      "reviewRating": { 
-        "@type": "Rating", 
-        "ratingValue": "5",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "reviewBody": "Dealing with mental harassment at work was breaking me. The team at AMA helped me understand that I had rights beyond just sexual harassment laws. Highly professional experts."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -532,39 +507,7 @@ export default function WorkplaceHarassmentPage() {
                 </section>
 
                 {/* Review Snippets */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-4xl font-extrabold text-gray-900 mb-10 text-center">Voices of Empowerment: Client Feedback</h2>
-                  <div className="grid md:grid-cols-2 gap-10">
-                    <div className="bg-gray-50 p-10 rounded-3xl border border-gray-100 relative shadow-md">
-                      <div className="text-5xl text-[#D2A02A] absolute top-6 left-6 opacity-20 italic">"</div>
-                      <p className="text-xl text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                        "I was being gaslit by my manager for months. AMA Legal Solutions didn't just draft a notice; they gave me my confidence back. The company HR, which ignored my emails for weeks, responded within 24 hours of receiving the notice."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-bold mr-4">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-lg">Priya Sharma</p>
-                          <p className="text-sm text-gray-500 font-medium tracking-wide">IT Professional, Gurgaon</p>
-                        </div>
-                        <div className="ml-auto flex text-yellow-400">★★★★★</div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-10 rounded-3xl border border-gray-100 relative shadow-md">
-                      <div className="text-5xl text-[#D2A02A] absolute top-6 left-6 opacity-20 italic">"</div>
-                      <p className="text-xl text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                        "As a man, I didn't think I could do anything about the mental harassment I was facing. The experts at AMA showed me how labor laws protected me. Their notice forced my company to re-assign me to a better department."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-12 h-12 bg-[#1a202c] rounded-full flex items-center justify-center text-white font-bold mr-4">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-lg">Amit Verma</p>
-                          <p className="text-sm text-gray-500 font-medium tracking-wide">Senior Analyst, Mumbai</p>
-                        </div>
-                        <div className="ml-auto flex text-yellow-400">★★★★★</div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="workplace-harassment-legal-notice-service" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

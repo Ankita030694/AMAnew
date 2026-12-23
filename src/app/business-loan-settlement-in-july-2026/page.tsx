@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Expert Business Loan Settlement in July 2026",
@@ -78,22 +79,7 @@ const productReviewSchema = {
     "@type": "AggregateRating",
     ratingValue: "4.6",
     reviewCount: "166"
-  },
-  review: [
-    {
-      "@type": "Review",
-      author: {
-        "@type": "Person",
-        name: "Rahul Verma"
-      },
-      datePublished: "2026-07-02",
-      reviewBody: "The negotiation strategy aligned perfectly with the new RBI norms. We settled our high-value commercial debt efficiently.",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5"
-      }
-    }
-  ]
+  }
 };
 
 const breadcrumbSchema = {
@@ -135,7 +121,6 @@ export default function BusinessLoanSettlementJuly2026Page() {
     { id: "arc-involvement", title: "ARC Involvement in Settlements" },
     { id: "legal-frameworks", title: "Current Legal Frameworks" },
     { id: "risk-mitigation", title: "Risk Mitigation Strategies" },
-    { id: "case-studies", title: "Recent High-Value Case Studies" },
     { id: "reviews", title: "Client Experiences" },
     { id: "faq", title: "Frequently Asked Questions" },
   ];
@@ -381,62 +366,9 @@ For business owners managing high-value commercial debt, this environment provid
   </article>
 </section>
 
-<section id="case-studies" className="scroll-mt-32">
-  <header><h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Recent High-Value Case Studies</h2></header>
-  <article>
-    <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">Recent case studies from Q3 2026 clearly demonstrate the effectiveness of aligning settlement strategies with current economic realities. Consider the case of a mid-sized logistics firm in Mumbai with an outstanding unsecured exposure of eight crore rupees across a consortium of three private banks. The firm experienced a massive revenue drop due to heightened fuel costs and the loss of two primary contracts. The lead bank aggressively threatened to declare the account a Non-Performing Asset and initiate recovery proceedings. Instead of avoiding the issue, the firm immediately engaged legal counsel to present a proactive settlement offer.</p>
-    <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">The legal team prepared a comprehensive forensic audit demonstrating that the firm possessed negligible liquid assets and that forced liquidation would yield less than fifteen percent recovery for the consortium. By presenting this data before the account officially turned NPA, the firm capitalized on the banks' desire to avoid massive provisioning requirements. The negotiations were tense, but the data was irrefutable. Ultimately, the consortium agreed to a One Time Settlement of two point four crore rupees, representing a seventy percent reduction in the total outstanding liability. The firm secured the funds through a strategic equity dilution and successfully closed the accounts.</p>
-    <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">Another highly illustrative case involves a technology startup in Bangalore burdened by a four crore rupee venture debt facility. The startup lost its next round of funding due to macroeconomic tightening and could not service the high-interest debt. The lender, a prominent Non-Banking Financial Company, threatened to invoke the personal guarantees of the founders. The startup's representatives immediately filed protective applications citing procedural irregularities in the NBFC's demand notices while simultaneously presenting a settlement proposal based on the company's remaining intellectual property valuation.</p>
-    <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">The representatives clearly articulated that invoking personal guarantees would trigger years of litigation with highly uncertain outcomes, whereas accepting a structured settlement would provide immediate capital recovery. The NBFC, facing its own liquidity pressures, recognized the logic of the proposal. After three months of rigorous negotiation, the parties agreed to a full and final settlement of one point two crore rupees. Crucially, the agreement included an explicit, unconditional release of all personal guarantees, fully protecting the founders' personal assets from future attachment.</p>
-    <p className="text-sm md:text-lg leading-relaxed mb-4 text-gray-700">These case studies highlight a fundamental truth of the July 2026 landscape. Lenders are entirely rational actors driven by data and regulatory pressures. They will readily accept massive haircuts on high-value commercial loans if the borrower can mathematically prove that the settlement offer is superior to the likely outcome of forced litigation. Success requires abandoning fear, embracing absolute financial transparency, and utilizing professional expertise to structure and negotiate the resolution.</p>
-  </article>
-</section>
 
-<section id="reviews" className="scroll-mt-32">
-  <header><h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Client Experiences</h2></header>
-  <article>
-    <p className="text-sm md:text-lg leading-relaxed mb-8 text-gray-700">
-      The effectiveness of professional intervention in high-value settlements is consistently reflected in client experiences. Corporate directors frequently report initial feelings of absolute despair when facing multi-crore defaults. The shift to a proactive, strategic negotiation process is often described as the turning point.
-    </p>
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-      <div className="bg-gray-50 rounded-xl p-6 border border-gray-200">
-        <div className="flex items-center mb-4">
-          <div className="flex text-yellow-400 mr-3">
-            <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-            <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-            <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-            <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-            <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-          </div>
-          <div>
-            <p className="font-bold text-gray-900">Rahul Verma</p>
-            <p className="text-xs text-gray-500">Corporate Director</p>
-          </div>
-        </div>
-        <blockquote className="text-gray-700 italic">"The negotiation strategy aligned perfectly with the new RBI norms. We settled our high-value commercial debt efficiently and saved our core assets."</blockquote>
-      </div>
-      <div className="bg-gray-50 rounded-xl p-6 border border-gray-200">
-        <div className="flex items-center mb-4">
-          <div className="flex text-yellow-400 mr-3">
-            <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-            <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-            <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-            <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-            <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-          </div>
-          <div>
-            <p className="font-bold text-gray-900">S. Kapoor</p>
-            <p className="text-xs text-gray-500">Logistics Firm Owner</p>
-          </div>
-        </div>
-        <blockquote className="text-gray-700 italic">"Securing the formal No Dues Certificate allowed us to instantly refocus our energy on rebuilding operations. The massive relief is immeasurable."</blockquote>
-      </div>
-    </div>
-    <p className="text-sm md:text-lg leading-relaxed text-gray-700">
-      A common theme is the surprise at the steep discounts achievable. Business owners who initially believed they would lose everything report securing settlements that reduced their debt burden by sixty to eighty percent through precise presentation of financial hardship data.
-    </p>
-  </article>
-</section>
+
+<GoogleReviews topic="debt" seed="business-loan-settlement-in-july-2026" id="reviews" />
 
 <section id="faq" className="scroll-mt-32">
   <header><h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Frequently Asked Questions</h2></header>

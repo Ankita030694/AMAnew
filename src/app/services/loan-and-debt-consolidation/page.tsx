@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -127,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Varma"
-      },
-      "reviewBody": "Consolidating 5 different credit cards into one loan saved me from absolute financial ruin. The team at AMA provided exceptional clarity on the legal aspects."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Kapoor"
-      },
-      "reviewBody": "Finally debt-free thanks to the consolidation plan. No more tracking 4 different due dates. Highly professional service."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -876,43 +851,7 @@ export default function DebtConsolidationPage() {
                 </section>
 
                 {/* Testimonials / Review Snippets */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-extrabold text-gray-900 mb-5 md:mb-8 border-b-4 border-[#D2A02A] pb-3 inline-block">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8 md:gap-12">
-                    <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                      <div className="text-6xl text-[#D2A02A] absolute top-4 left-4 opacity-10 font-serif">"</div>
-                      <div className="flex gap-1 mb-4">
-                        {[1, 2, 3, 4, 5].map(i => <span key={i} className="text-[#D2A02A] text-lg">★</span>)}
-                      </div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 text-sm md:text-lg leading-relaxed">
-                        "I was struggling with 5 different credit card EMIs that were eating up 70 percent of my salary. AMA Legal Solutions helped me consolidate everything into one low-interest loan. My monthly outgo reduced by 40 percent. Truly a life-saver."
-                      </p>
-                      <div className="flex items-center gap-4">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-black text-xl shadow-lg">A</div>
-                        <div>
-                          <p className="font-black text-gray-900 text-base md:text-lg">Amit Varma</p>
-                          <p className="text-xs md:text-sm text-gray-500 font-bold uppercase tracking-wider">Marketing Professional, Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow">
-                      <div className="text-6xl text-[#D2A02A] absolute top-4 left-4 opacity-10 font-serif">"</div>
-                      <div className="flex gap-1 mb-4">
-                        {[1, 2, 3, 4, 5].map(i => <span key={i} className="text-[#D2A02A] text-lg">★</span>)}
-                      </div>
-                      <p className="text-gray-700 italic mb-6 relative z-10 text-sm md:text-lg leading-relaxed">
-                        "Managing debt was a nightmare until I found AMA. Their legal team and financial experts provided a clear roadmap for consolidation. The process was transparent and much faster than I expected."
-                      </p>
-                      <div className="flex items-center gap-4">
-                        <div className="w-12 h-12 bg-[#D2A02A] rounded-full flex items-center justify-center text-white font-black text-xl shadow-lg">S</div>
-                        <div>
-                          <p className="font-black text-gray-900 text-base md:text-lg">Sneha Kapoor</p>
-                          <p className="text-xs md:text-sm text-gray-500 font-bold uppercase tracking-wider">Business Owner, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="services-loan-and-debt-consolidation" id="testimonials" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -953,7 +892,7 @@ export default function DebtConsolidationPage() {
                       </a>
                     </div>
                     <p className="mt-10 md:mt-12 text-xs opacity-60 font-medium tracking-widest uppercase">
-                      Trusted by 5000+ Clients • Legal Transparency • Financial Excellence
+                      Rated 4.6 on Google • Legal Transparency • Financial Excellence
                     </p>
                   </div>
                 </section>

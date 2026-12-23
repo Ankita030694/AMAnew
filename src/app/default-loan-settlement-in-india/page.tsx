@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -122,48 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Karan Malhotra"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "My personal loan had defaulted and I was facing immense pressure from recovery agents. AMA Legal Solutions stepped in, invoked arbitration, and negotiated a fantastic settlement. Their expertise is unmatched."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Reddy"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was totally confused about the NPA classification and the legal notices I received. The team explained everything clearly and drafted a strong cease and desist notice that stopped the harassment instantly."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajiv Kapoor"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "4",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent service. They handled my default loan settlement in India with complete professionalism. I highly recommend them to anyone struggling with defaulted debt and aggressive bank recovery tactics."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -206,7 +166,6 @@ export default function DefaultLoanSettlementPage() {
     { id: "ots-policies", title: "Understanding One-Time Settlement (OTS) Policies" },
     { id: "settlement-vs-foreclosure", title: "The Difference Between Settlement and Foreclosure" },
     { id: "legal-process-map", title: "The Legal Process Map: Step-by-Step Recovery Actions" },
-    { id: "case-study", title: "Case Study: Negotiating a Defaulted Personal Loan" },
     { id: "red-flags", title: "Red Flags to Avoid When Approaching Settlement Agencies" },
     { id: "fake-guarantees", title: "Fake Guarantees and Upfront Fees" },
     { id: "unregistered-companies", title: "Unregistered Debt Relief Companies" },
@@ -409,32 +368,7 @@ export default function DefaultLoanSettlementPage() {
                 </div>
               </section>
 
-              <section id="case-study" className="scroll-mt-32">
-                <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Case Study: Negotiating a Defaulted Personal Loan</h2>
-                
-                <div className="bg-[#1a202c] text-white rounded-2xl p-6 md:p-8 shadow-xl my-8 relative overflow-hidden">
-                  <div className="absolute top-0 right-0 p-4 opacity-10 text-9xl font-serif">"</div>
-                  <h4 className="text-2xl font-bold text-[#D2A02A] mb-4">The Scenario: Job Loss and Soaring Unsecured Debt</h4>
-                  
-                  <div className="space-y-4 text-gray-300">
-                    <p className="text-lg leading-relaxed">
-                      <strong>Client Profile:</strong> Mr. Vikram, a software engineer residing in Bengaluru.
-                    </p>
-                    <p className="text-lg leading-relaxed">
-                      <strong>The Debt:</strong> An unsecured personal loan of ₹15,000,000 taken from a prominent private sector bank.
-                    </p>
-                    <p className="text-lg leading-relaxed">
-                      <strong>The Crisis:</strong> Following an unexpected corporate restructuring, Vikram lost his job. Unable to secure comparable employment for eight months, he exhausted his savings and subsequently defaulted on his massive EMI obligations. By the time he approached AMA Legal Solutions, the loan had ballooned to ₹18,500,000 due to compounding penal interest and severe late payment charges. The account was classified as an NPA, and recovery agents were making daily abusive calls to his residence.
-                    </p>
-                    <p className="text-lg leading-relaxed">
-                      <strong>The Strategy:</strong> Our specialized legal team immediately assumed control of all communications. We dispatched a stern Cease and Desist notice to the bank grievance officer, citing RBI guidelines on fair practices and halting the illegal harassment by third party agents. Simultaneously, we gathered meticulous documentation proving Vikram prolonged unemployment and complete depletion of liquid assets.
-                    </p>
-                    <p className="text-lg leading-relaxed text-white font-medium border-l-4 border-[#D2A02A] pl-4 mt-4">
-                      <strong>The Result:</strong> Recognizing the futility of a drawn out civil suit against an insolvent individual, the bank agreed to enter formal mediation. After intense negotiations highlighting the genuine financial distress, AMA Legal Solutions secured a One Time Settlement for ₹6,500,000. This phenomenal resolution represented a waiver of nearly 65% of the total outstanding demand. Vikram received his official No Dues Certificate within fifteen days of the payment, legally freeing him from the crushing debt burden.
-                    </p>
-                  </div>
-                </div>
-              </section>
+              
 
               <section id="red-flags" className="scroll-mt-32">
                 <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Red Flags to Avoid When Approaching Settlement Agencies</h2>
@@ -515,22 +449,7 @@ export default function DefaultLoanSettlementPage() {
               </section>
 
               {/* Reviews Section */}
-              <section className="scroll-mt-32 mt-12 bg-gray-100 p-8 rounded-2xl">
-                <h2 className="text-2xl font-bold text-center text-gray-900 mb-8">Client Success Stories & Reviews</h2>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  {reviewSchema.review.map((rev, index) => (
-                    <div key={index} className="bg-white p-6 rounded-xl shadow-sm">
-                      <div className="flex text-yellow-400 mb-3">
-                        {[...Array(parseInt(rev.reviewRating.ratingValue))].map((_, i) => (
-                          <svg key={i} className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        ))}
-                      </div>
-                      <p className="text-gray-600 italic mb-4">"{rev.reviewBody}"</p>
-                      <p className="font-bold text-gray-900 text-sm">- {rev.author.name}</p>
-                    </div>
-                  ))}
-                </div>
-              </section>
+              <GoogleReviews topic="debt" seed="default-loan-settlement-in-india" />
 
             </article>
 

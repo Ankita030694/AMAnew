@@ -108,21 +108,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Surendra Rao" },
-      "reviewBody": "I can’t thank enough to the team of AMA legal solutions, because of them, my life became easy, and I didn’t have to deal with the harassment calls and certainly helped me to close my loans with a complete legal support and guidance."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vinod Marskole" },
-      "reviewBody": "I’m truly impressed with AMA legal solutions, services. They made the loan settlement process so smooth and stress-free. The team is professional, transparent, and genuinely cares about solving customer issues. Highly recommended!"
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -422,7 +408,7 @@ export default function RecoveryHouseEntryPage() {
               <div className="bg-gradient-to-br from-[#1a202c] to-[#2d3748] p-8 rounded-2xl shadow-2xl text-white">
                 <h3 className="text-2xl font-bold mb-4">Under Pressure?</h3>
                 <p className="text-gray-300 mb-8 text-sm leading-relaxed">
-                  Join 10,000+ borrowers who stopped harassment through AMA Legal Solutions. We represent you from Sector 57.
+                  Stop recovery agent harassment with AMA Legal Solutions. We represent you from Sector 57.
                 </p>
                 <div className="space-y-4">
                     <a href="tel:+918700343611" className="block w-full bg-[#D2A02A] text-white text-center py-4 rounded-xl font-bold hover:bg-[#b88a22] transition-colors shadow-lg">
@@ -434,13 +420,13 @@ export default function RecoveryHouseEntryPage() {
                 </div>
                 <div className="mt-8 pt-8 border-t border-white/10 flex items-center justify-center gap-4">
                     <div className="text-center">
-                        <p className="text-2xl font-bold text-[#D2A02A]">12k+</p>
-                        <p className="text-[10px] uppercase tracking-wider text-gray-400">Cases Won</p>
+                        <p className="text-2xl font-bold text-[#D2A02A]">166</p>
+                        <p className="text-[10px] uppercase tracking-wider text-gray-400">Google Reviews</p>
                     </div>
                     <div className="w-px h-10 bg-white/10"></div>
                     <div className="text-center">
-                        <p className="text-2xl font-bold text-[#D2A02A]">4.9</p>
-                        <p className="text-[10px] uppercase tracking-wider text-gray-400">Rating</p>
+                        <p className="text-2xl font-bold text-[#D2A02A]">4.6</p>
+                        <p className="text-[10px] uppercase tracking-wider text-gray-400">Google Rating</p>
                     </div>
                 </div>
               </div>
@@ -489,7 +475,7 @@ export default function RecoveryHouseEntryPage() {
             <div className="container mx-auto px-4 text-center space-y-6">
                 <h2 className="text-3xl md:text-5xl font-bold text-gray-900">Expert Legal Support at Your Fingertips</h2>
                 <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                    AMA Legal Solutions in Sector 57, Gurugram, is the #1 choice for borrowers facing harassment in India. Led by Anuj Anand Malik.
+                    AMA Legal Solutions in Sector 57, Gurugram, helps borrowers facing harassment in India. Led by Anuj Anand Malik.
                 </p>
                  <div className="flex flex-col sm:flex-row justify-center gap-4">
                   <a href="tel:+918700343611" className="bg-[#D2A02A] text-white px-10 py-5 rounded-full font-black text-2xl shadow-2xl hover:bg-[#b88a22] transition-all">

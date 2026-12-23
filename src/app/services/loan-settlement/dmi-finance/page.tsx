@@ -7,6 +7,7 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaMobileAlt, FaGooglePay, FaFileContract, FaGavel, FaHandHoldingUsd, FaShieldAlt, FaCheckCircle, FaExclamationTriangle } from "react-icons/fa";
 import { MdSmartphone, MdOutlinePayments, MdSecurity } from "react-icons/md";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -113,21 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul M."
-      },
-      "reviewBody": "My Samsung phone was locked because I missed EMIs to DMI Finance. AMA Legal Solutions helped me settle the loan and get my phone unlocked. Very professional."
-    }
-  ]
+  }
 };
 
 export default function DmiFinanceLoanSettlementPage() {
@@ -424,43 +411,7 @@ export default function DmiFinanceLoanSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Real Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
-                  <div className="flex items-center mb-4">
-                    <div className="text-yellow-400 text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Samsung Finance+ Case</span>
-                  </div>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I am a final year student. I bought a Samsung A53 for my online classes. When my father fell sick, we missed 2 EMIs. DMI locked my phone right before my exams. I was panicked. I contacted AMA Legal Solutions. They immediately sent a legal notice to DMI about the exam situation. Within 48 hours, they negotiated a settlement. I paid ₹6,500 against the pending ₹14,000. My phone was unlocked the next morning. These guys are lifesavers."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center font-bold text-red-600 text-xl">R</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Rahul Mishra</h4>
-                      <p className="text-xs text-gray-500">Student, Delhi University</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
-                  <div className="flex items-center mb-4">
-                    <div className="text-yellow-400 text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Google Pay Loan Case</span>
-                  </div>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I took a ₹2 Lakh loan via GPay for my sister's wedding. I lost my job in the tech layoffs. DMI's agents started calling my old office HR and my relatives. It was humiliating. AMA Legal Solutions stepped in and stopped the harassment completely. They handled all the calls. Finally, they settled the loan for ₹85,000. I got my NDC last week. Highly recommended for anyone facing DMI harassment."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600 text-xl">S</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Suresh K.</h4>
-                      <p className="text-xs text-gray-500">Software Engineer, Pune</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-dmi-finance" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

@@ -98,60 +98,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Ravi Shankar Prasad",
-      },
-      reviewBody:
-        "We wanted to register an NBFC in Patna. AMA Legal Solutions guided us through the 'fund flow' documentation and we got our CoR within 5 months.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Amit Kumar",
-      },
-      reviewBody:
-        "Their knowledge of the Bihar Money Lenders Act saved us. They helped us get a license from the Circle Officer in Muzaffarpur, legalizing our business.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Suresh Jha",
-      },
-      reviewBody:
-        "Best lawyers for DRT Patna cases. They handled our SARFAESI matter professionally and helped us recover a bad loan of ₹45 Lakhs.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Md. Aslam",
-      },
-      reviewBody:
-        "We set up a Nidhi Company in Gaya. The AMA team handled everything from RoC incorporation to NDH-4 filing. Very professional service.",
-    },
-  ],
 };
 
 export default function BiharBankingPage() {

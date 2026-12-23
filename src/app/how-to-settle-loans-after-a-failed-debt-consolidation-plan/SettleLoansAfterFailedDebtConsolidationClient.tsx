@@ -144,32 +144,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: "5",
-            bestRating: "5",
-          },
-          author: { "@type": "Person", name: "Vikram Malhotra" },
-          reviewBody:
-            "I took a ₹14 Lakh personal loan to consolidate 5 credit cards and 2 app loans. Within 6 months my business slowed down and the consolidated EMI became impossible. Recovery agents began threatening my family. Advocate Anuj Anand Malik and AMA Legal Solutions stepped in, issued anti-harassment legal notices, and negotiated separate OTS settlements with 55% waivers. Their legal backing saved my sanity.",
-          datePublished: "2026-07-18",
-        },
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: "5",
-            bestRating: "5",
-          },
-          author: { "@type": "Person", name: "Sunita Deshmukh" },
-          reviewBody:
-            "After my debt management plan through an unregulated agency collapsed, 3 private banks sent Section 138 notices. Advocate Anuj Malik represented me in Lok Adalat, consolidated the settlements into clear RBI-compliant OTS agreements, and got all legal notices withdrawn with proper NOCs.",
-          datePublished: "2026-06-29",
-        },
-      ],
     },
     {
       "@type": "Organization",
@@ -486,7 +460,7 @@ export default function SettleLoansAfterFailedDebtConsolidationClient() {
                   <span className="text-[#D2A02A]">⭐</span> 4.6/5 Advocate Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Over 10,000+ Borrowers Defended
+                  Open 7 Days a Week
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
@@ -1271,10 +1245,8 @@ export default function SettleLoansAfterFailedDebtConsolidationClient() {
                     AMA Legal Solutions
                   </h2>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
-                    India&apos;s premier banking law and debt settlement firm. Trusted with a{" "}
-                    <strong className="text-[#D2A02A] font-bold">4.9 Google Rating</strong>, over{" "}
-                    <strong className="text-[#D2A02A] font-bold">10,000+ Clients Defended</strong>, and{" "}
-                    <strong className="text-[#D2A02A] font-bold">₹150+ Crores in Debt Resolved</strong>.
+                    A banking law and debt settlement firm. Trusted with a{" "}
+                    <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>.
                     We safeguard borrowers from illegal recovery tactics and secure legally binding,
                     board-approved One-Time Settlements under RBI directives.
                   </p>
@@ -1336,7 +1308,7 @@ export default function SettleLoansAfterFailedDebtConsolidationClient() {
                   </div>
                 </div>
                 <p className="text-xs text-gray-600 mb-4 leading-relaxed">
-                  Advocate Anuj Anand Malik is India&apos;s foremost debt resolution lawyer with over a
+                  Advocate Anuj Anand Malik is a debt resolution lawyer with over a
                   decade of specialization in RBI compromise settlements, Lok Adalat representations,
                   and borrower criminal defense.
                 </p>
@@ -1386,7 +1358,7 @@ export default function SettleLoansAfterFailedDebtConsolidationClient() {
                   <span className="font-extrabold text-gray-900 text-sm">4.6 / 5.0</span>
                 </div>
                 <p className="text-[11px] text-gray-500 mb-4">
-                  Based on 1,380 verified borrower reviews across India
+                  Based on 166 Google reviews
                 </p>
 
                 <div className="space-y-4">
@@ -1394,48 +1366,14 @@ export default function SettleLoansAfterFailedDebtConsolidationClient() {
                     <div className="text-3xl text-[#D2A02A] opacity-20 absolute top-2 left-2 font-serif leading-none">
                       &ldquo;
                     </div>
-                    <div className="relative z-10">
-                      <div className="flex items-center mb-1.5">
-                        <Stars />
-                        <span className="font-bold text-gray-900 ml-2 text-xs">5.0</span>
-                      </div>
-                      <p className="text-gray-700 italic text-xs mb-2 leading-relaxed">
-                        &ldquo;I took a ₹14 Lakh personal loan to consolidate 5 credit cards and 2 app loans. Within 6 months my business slowed down and the consolidated EMI became impossible. Recovery agents began threatening my family. Advocate Anuj Anand Malik and AMA Legal Solutions stepped in, issued anti-harassment legal notices, and negotiated separate OTS settlements with 55% waivers. Their legal backing saved my sanity.&rdquo;
-                      </p>
-                      <div className="flex items-center mt-2">
-                        <div className="w-7 h-7 bg-[#5A4C33] text-white rounded-full flex items-center justify-center text-xs font-bold mr-2">
-                          V
-                        </div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-xs">Vikram Malhotra</p>
-                          <p className="text-[10px] text-gray-500">Gurugram &bull; July 2026</p>
-                        </div>
-                      </div>
-                    </div>
+                    
                   </div>
 
                   <div className="bg-gray-50 p-4 rounded-xl border border-gray-100 relative">
                     <div className="text-3xl text-[#D2A02A] opacity-20 absolute top-2 left-2 font-serif leading-none">
                       &ldquo;
                     </div>
-                    <div className="relative z-10">
-                      <div className="flex items-center mb-1.5">
-                        <Stars />
-                        <span className="font-bold text-gray-900 ml-2 text-xs">5.0</span>
-                      </div>
-                      <p className="text-gray-700 italic text-xs mb-2 leading-relaxed">
-                        &ldquo;After my debt management plan through an unregulated agency collapsed, 3 private banks sent Section 138 notices. Advocate Anuj Malik represented me in Lok Adalat, consolidated the settlements into clear RBI-compliant OTS agreements, and got all legal notices withdrawn with proper NOCs.&rdquo;
-                      </p>
-                      <div className="flex items-center mt-2">
-                        <div className="w-7 h-7 bg-[#D2A02A] text-white rounded-full flex items-center justify-center text-xs font-bold mr-2">
-                          S
-                        </div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-xs">Sunita Deshmukh</p>
-                          <p className="text-[10px] text-gray-500">Mumbai &bull; June 2026</p>
-                        </div>
-                      </div>
-                    </div>
+                    
                   </div>
                 </div>
 

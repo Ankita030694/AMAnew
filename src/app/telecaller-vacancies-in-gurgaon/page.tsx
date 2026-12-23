@@ -118,23 +118,9 @@ const reviewSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "120"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Neha Sharma"
-      },
-      "reviewBody": "AMA Legal is a fantastic place to start your telecalling career. The training is very helpful and the team is incredibly supportive."
-    }
-  ]
+    "ratingValue": "4.6",
+    "reviewCount": "166"
+  }
 };
 
 export const metadata = {

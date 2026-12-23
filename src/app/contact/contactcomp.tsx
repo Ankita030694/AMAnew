@@ -24,7 +24,6 @@ import {
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
-import { SiTrustpilot } from "react-icons/si";
 import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
 import { markLeadSubmitted } from "@/lib/leadCapturePolicy";
 
@@ -686,7 +685,7 @@ const ContactComp = () => {
                 <div className="w-8 h-8 rounded-full border-2 border-[#FDF8E7] bg-gray-400 overflow-hidden relative"><Image src="/testi2.png" fill alt="Client" className="object-cover" /></div>
                 <div className="w-8 h-8 rounded-full border-2 border-[#FDF8E7] bg-gray-500 overflow-hidden relative"><Image src="/testi3.png" fill alt="Client" className="object-cover" /></div>
              </div>
-             <p className="text-[11px] text-[#30261C] font-medium">Trusted by <span className="text-[#E19100] font-bold">5,000+</span> Clients Across India</p>
+             <p className="text-[11px] text-[#30261C] font-medium">Rated <span className="text-[#E19100] font-bold">4.6</span> on Google by 166 Reviewers</p>
           </div>
 
           {/* Ratings Mobile */}
@@ -695,31 +694,15 @@ const ContactComp = () => {
                <FcGoogle className="w-5 h-5" />
                <div className="flex flex-col">
                   <div className="flex items-center gap-1">
-                    <span className="text-[12px] font-bold text-[#30261C]">4.9</span>
+                    <span className="text-[12px] font-bold text-[#30261C]">4.6</span>
                     <div className="flex gap-0.5">
                       {[...Array(5)].map((_, i) => <Star key={i} className="w-2.5 h-2.5 text-[#E19100] fill-[#E19100]" />)}
                     </div>
                   </div>
-                  <span className="text-[9px] text-[#30261C] font-medium">Google Reviews</span>
+                  <span className="text-[9px] text-[#30261C] font-medium">166 Google Reviews</span>
                </div>
             </div>
-            <div className="w-px h-8 bg-gray-100"></div>
-            <div className="flex items-center gap-1.5">
-               <SiTrustpilot className="w-5 h-5 text-[#00B67A]" />
-               <div className="flex flex-col">
-                  <div className="flex items-center gap-1">
-                    <span className="text-[12px] font-bold text-[#30261C]">4.8</span>
-                    <div className="flex gap-0.5">
-                      {[...Array(5)].map((_, i) => (
-                        <div key={i} className="w-[14px] h-[14px] bg-[#00B67A] flex items-center justify-center rounded-[2px]">
-                          <Star className="w-2.5 h-2.5 text-white fill-white" />
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                  <span className="text-[9px] text-[#30261C] font-medium">Trustpilot</span>
-               </div>
-            </div>
+            
           </div>
 
           {/* App Card Mobile */}
@@ -864,31 +847,16 @@ const ContactComp = () => {
                   <FcGoogle className="w-8 h-8" />
                   <div className="flex flex-col">
                     <div className="flex items-center gap-2">
-                      <span className="font-bold text-[#30261C] text-lg leading-none">4.9</span>
+                      <span className="font-bold text-[#30261C] text-lg leading-none">4.6</span>
                       <div className="flex gap-0.5">
                          {[...Array(5)].map((_, i) => <Star key={i} className="w-3.5 h-3.5 text-[#E19100] fill-[#E19100]" />)}
                       </div>
                     </div>
-                    <span className="text-[11px] text-[#30261C] font-medium mt-0.5">Google Reviews</span>
+                    <span className="text-[11px] text-[#30261C] font-medium mt-0.5">166 Google Reviews</span>
                   </div>
                 </div>
                 
-                <div className="flex items-center gap-3 bg-white px-5 py-3 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
-                  <SiTrustpilot className="w-8 h-8 text-[#00B67A]" />
-                  <div className="flex flex-col">
-                    <div className="flex items-center gap-2">
-                      <span className="font-bold text-[#30261C] text-lg leading-none">4.8</span>
-                      <div className="flex gap-1">
-                         {[...Array(5)].map((_, i) => (
-                           <div key={i} className="w-5 h-5 bg-[#00B67A] flex items-center justify-center rounded-[3px]">
-                             <Star className="w-3.5 h-3.5 text-white fill-white" />
-                           </div>
-                         ))}
-                      </div>
-                    </div>
-                    <span className="text-[11px] text-[#30261C] font-medium mt-0.5">Trustpilot</span>
-                  </div>
-                </div>
+                
               </div>
             </div>
 

@@ -98,60 +98,6 @@ const reviewSchema = {
     ratingValue: "4.6",
     reviewCount: "166",
   },
-  review: [
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Vikram Singh",
-      },
-      reviewBody:
-        "Registering an NBFC in Ranchi was daunting due to the strict RBI norms. AMA Legal Solutions handled the entire COSMOS application and liaison with the regional office. We got our license smoothly.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Anjali Soren",
-      },
-      reviewBody:
-        "We faced huge issues recovering loans in tribal areas due to CNT Act restrictions. Their team helped us restructure our loan agreements and use the JLG model effectively.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Rahul Gupta",
-      },
-      reviewBody:
-        "Excellent support for DRT Ranchi cases. They know the procedures inside out and helped us vacate a stay order on a SARFAESI property in Jamshedpur.",
-    },
-    {
-      "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: "5",
-      },
-      author: {
-        "@type": "Person",
-        name: "Manoj Prasad",
-      },
-      reviewBody:
-        "They helped us get the Money Lenders License in Hazaribagh. The process was transparent and quick. Now we operate without any legal fear.",
-    },
-  ],
 };
 
 export default function JharkhandBankingPage() {

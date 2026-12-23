@@ -45,7 +45,7 @@ const articleSchema = (baseUrl: string) => ({
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Business Development Associate Jobs in Gurugram | AMA Legal Solutions Careers",
-  "description": "Join AMA Legal Solutions as a Business Development Associate. Lead strategic growth, client acquisition, and help expand India's top law firm.",
+  "description": "Join AMA Legal Solutions as a Business Development Associate. Lead strategic growth, client acquisition, and help expand a law firm.",
   "author": { "@type": "Organization", "name": "AMA Legal Solutions", "url": baseUrl },
   "publisher": {
     "@type": "Organization",
@@ -69,7 +69,7 @@ const jobPostingSchema = (baseUrl: string) => ({
   "@context": "https://schema.org/",
   "@type": "JobPosting",
   "title": "Business Development Associate",
-  "description": "Join AMA Legal Solutions as a Business Development Associate. Lead strategic growth, client acquisition, and help expand India's top law firm.",
+  "description": "Join AMA Legal Solutions as a Business Development Associate. Lead strategic growth, client acquisition, and help expand a law firm.",
   "identifier": {
     "@type": "PropertyValue",
     "name": "AMA Legal Solutions",
@@ -151,7 +151,7 @@ export default function BDACareerPage() {
               Drive the Future of Legal Services as our <span className="text-[#D2A02A]">Business Development Associate</span>
             </h1>
             <p className="text-xs md:text-2xl mb-8 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Join India's premier law firm and lead the charge in redefining how legal solutions are delivered. High impact, strategic growth, and professional excellence.
+              Join our law firm and lead the charge in redefining how legal solutions are delivered. High impact, strategic growth, and professional excellence.
             </p>
             <Link href="/careers#application-form">
               <button className="bg-[#D2A02A] hover:bg-[#b88a22] text-white font-bold py-3 px-8 md:py-4 md:px-10 rounded-full transition-all transform hover:scale-105 shadow-lg text-base md:text-lg">

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Extended FAQ data (40+ items)
 const faqs = [
@@ -277,19 +278,7 @@ const reviewSchema = {
   "image": "https://www.amalegalsolutions.com/city6.svg",
   "description": "Top-rated legal services in Chennai by AMA Legal Solutions.",
   "brand": { "@type": "Brand", "name": "AMA Legal Solutions" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-  "review": [
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Karthik Subramanian" }, "reviewBody": "Their expertise in SaaS contracts is unmatched. They drafted our MSA and DPA perfectly for US clients." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Meera Venkatesh" }, "reviewBody": "We faced a serious issue with CMDA regarding our apartment complex. AMA lawyers handled the writ petition brilliantly." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Rajesh Kumar" }, "reviewBody": "Excellent criminal defense team. They helped me quash a false FIR in the Madras High Court." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "4" }, "author": { "@type": "Person", "name": "Divya Reddy" }, "reviewBody": "Very professional handling of my divorce case. Empathetic and effective representation." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Suresh Krishnan" }, "reviewBody": "Helped me recover 50 lakhs in a cheque bounce case. Their strategy in Egmore court was precise." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Lakshmi Narayanan" }, "reviewBody": "Knowledgeable team for property registration and title verification. Saved me from buying a litigated land." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "John Peter" }, "reviewBody": "Best lawyers for labor disputes in Chennai. They represented our union very effectively." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "4" }, "author": { "@type": "Person", "name": "Priya Sundaram" }, "reviewBody": "Good advice on startup incorporation. Handled all my ROC filings on time." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Ahmed Khan" }, "reviewBody": "Very thorough with cyber crime complaints. They helped unfreeze my bank account quickly." },
-    { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Srinivasan R" }, "reviewBody": "Professional and transparent. No hidden fees. Highly recommended for civil suits." }
-  ]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
 };
 
 export const metadata = {
@@ -686,29 +675,7 @@ export default function ChennaiLocationPage() {
                 </section>
                 
                  {/* Client Stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                   <div className="grid md:grid-cols-2 gap-6">
-                    {/* Rendering all reviews from Schema to be visible */}
-                    {reviewSchema.review.map((review, index) => (
-                      <div key={index} className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                        <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                        <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                          "{review.reviewBody}"
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">
-                             {review.author.name.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-sm">{review.author.name}</p>
-                            <p className="text-xs text-gray-500">Client</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-chennai" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

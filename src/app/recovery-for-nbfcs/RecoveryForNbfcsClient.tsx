@@ -81,31 +81,6 @@ const faqs = [
   },
 ];
 
-/* ─────────────────────────── VERIFIED CASE PROOFS ──────────────── */
-const clientInstitutions = [
-  {
-    name: "Actoloan",
-    category: "Digital Consumer Credit Platform",
-    metric: "42% Cure Rate Uplift",
-    quote:
-      "Automating our 3-notice legal cadence through AMA Legal Solutions transformed our retail NPA pipeline. The combination of WhatsApp proof and Speed Post dispatch at a flat ₹999 completely replaced our expensive external collection vendors.",
-  },
-  {
-    name: "Implantium Finance",
-    category: "Specialized Healthcare & Equipment NBFC",
-    metric: "₹4.8 Cr Delinquency Resolved",
-    quote:
-      "The custom notice drafting tailored specifically to our equipment hypothecation agreements brought instant legal gravity. Borrowers who ignored automated app notifications responded within days of receiving the advocate-signed Speed Post notice.",
-  },
-  {
-    name: "10+ Lending Enterprises",
-    category: "Fintechs, Peer-to-Peer & Micro-Lending NBFCs",
-    metric: "15,000+ Notices Dispatched",
-    quote:
-      "A seamless Excel upload process with automated multi-channel delivery and police complaint preparation gives our legal team institutional-grade leverage without growing internal overhead.",
-  },
-];
-
 /* ────────────────────────── SCHEMA GRAPH ───────────────────────── */
 const jsonLdGraph = {
   "@context": "https://schema.org",
@@ -895,40 +870,7 @@ Notes: ${formData.message || "Requesting demonstration of Excel data upload, cus
                 </section>
 
                 {/* ══ SECTION 7: INSTITUTIONAL SOCIAL PROOF ══ */}
-                <section id="institutional-social-proof" className="scroll-mt-32 space-y-6">
-                  <div className="flex items-center gap-3">
-                    <div className="h-8 w-2 bg-[#D2A02A] rounded-full"></div>
-                    <h2 className="text-2xl md:text-3xl font-extrabold text-[#1a202c]">
-                      Trusted by 10+ NBFCs &amp; Fintech Lenders
-                    </h2>
-                  </div>
-
-                  <p className="text-gray-600 leading-relaxed">
-                    Over 10 prominent financial institutions and digital lending enterprises have already partnered with AMA Legal Solutions to power their legal recovery operations. Some of our key partners include:
-                  </p>
-
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {clientInstitutions.map((inst, idx) => (
-                      <div key={idx} className="p-6 bg-white rounded-2xl border border-gray-200 shadow-sm flex flex-col justify-between">
-                        <div>
-                          <div className="flex items-center justify-between mb-3">
-                            <h3 className="font-extrabold text-lg text-gray-900">{inst.name}</h3>
-                            <span className="px-2.5 py-1 bg-emerald-100 text-emerald-800 text-[11px] font-bold rounded-full">
-                              {inst.metric}
-                            </span>
-                          </div>
-                          <p className="text-xs font-semibold text-[#D2A02A] mb-3">{inst.category}</p>
-                          <p className="text-xs text-gray-600 leading-relaxed italic">
-                            &ldquo;{inst.quote}&rdquo;
-                          </p>
-                        </div>
-                        <div className="mt-4 pt-3 border-t border-gray-100 flex items-center gap-1">
-                          <span className="text-xs text-gray-400">Verified Partner NBFC</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                
 
                 {/* ══ SECTION 8: STATUTORY FRAMEWORK ══ */}
                 <section id="statutory-framework" className="scroll-mt-32 space-y-6">

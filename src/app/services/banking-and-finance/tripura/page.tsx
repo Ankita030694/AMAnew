@@ -116,60 +116,6 @@ const page = () => {
       "ratingValue": "4.6",
       "reviewCount": "166",
     },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Subrata Debnath",
-        },
-        "reviewBody":
-          "I wanted to expand my rubber plantation in Udaipur. The bank loan process was stuck on land valuation. AMA Legal Solutions helped clarify the title issues and got the loan sanctioned.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Manish Saha",
-        },
-        "reviewBody":
-          "We are an export house in Agartala. We had a payment dispute with a buyer in Bangladesh. Their team helped us enforce the LC terms and recover our money.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Ratan Das",
-        },
-        "reviewBody":
-          "Applying for the TIIPIS subsidy was complicated. They prepared our project report and handled the single window clearance efficiently.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Bimal Roy",
-        },
-        "reviewBody":
-          "Our SARFAESI case was transferred to DRT Guwahati. Since we couldn't travel often, their local team represented us there and kept us updated.",
-      },
-    ],
   };
 
   return (

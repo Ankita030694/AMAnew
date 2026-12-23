@@ -116,60 +116,6 @@ const page = () => {
       "ratingValue": "4.6",
       "reviewCount": "166",
     },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Rafiqul Islam",
-        },
-        "reviewBody":
-          "We wanted to start a microfinance operation in Barpeta. The new Act was confusing. AMA Legal Solutions helped us register and set up our loan documentation to be fully compliant.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Bipul Baruah",
-        },
-        "reviewBody":
-          "Our tea garden needed working capital restructuring. They handled the legal liaison with the bank consortium and the Tea Board subsidy process efficiently.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Sanjay Agarwal",
-        },
-        "reviewBody":
-          "Setting up an NBFC in Guwahati required a lot of RBI coordination. Their team in Delhi and Guwahati managed it seamlessly. Highly recommended.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Pranab Das",
-        },
-        "reviewBody":
-          "We faced a tough recovery case in DRT Guwahati. Their lawyers are aggressive and knowledgeable. We got our property possession order in record time.",
-      },
-    ],
   };
 
   return (

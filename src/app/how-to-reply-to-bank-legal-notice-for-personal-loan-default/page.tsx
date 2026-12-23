@@ -127,35 +127,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I was terrified when I received an arbitration notice. The team at AMA Legal Solutions drafted an impeccable reply that not only stopped the arbitration but forced the bank to offer a very fair settlement."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Ananya Patel"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The clarity and legal expertise demonstrated in their reply to my bank's demand notice saved me from severe mental harassment. Highly recommend their professional services."
-    }
-  ]
+  }
 };
 
 

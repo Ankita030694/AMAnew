@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -164,33 +165,7 @@ export default function CreditCardHarassmentGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Credit Card Debt Protection Service",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Vikram Singh" },
-        "reviewBody": "The recovery agents were calling my family daily. AMA Legal Solutions sent a notice and the calls stopped the next day. Truly professional service.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Priya Sharma" },
-        "reviewBody": "I was under so much stress. Their team handled everything from the bank complaints to the settlement. Highly recommended for anyone facing harassment.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Anil Mehta" },
-        "reviewBody": "The best legal advice for credit card issues in India. They know the RBI guidelines inside out and don't let the banks bully you.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Suresh Babu" },
-        "reviewBody": "Effective and fast. They stopped the abusive calls to my office which saved my job. Thank you AMA team.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-      }
-    ]
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "166" }
   };
 
   return (
@@ -581,39 +556,7 @@ export default function CreditCardHarassmentGuide() {
               </p>
             </section>
 
-            <section id="success-stories" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Success Stories: Triumphs Over Harassment</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was receiving 50 calls a day. They even called my sister in law and used foul language. AMA Legal Solutions sent a notice and within 48 hours, the calls stopped completely. They later helped me settle the 5 lakh debt for just 1.5 lakhs. They literally saved my family from a breakdown."
-                  </p>
-                  <p className="font-bold text-sm">Arjun R., Bengaluru</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "Agents came to my house and shouted in front of my neighbors. AMA team helped me file a complaint with the RBI Ombudsman. The bank had to issue a formal apology and paid me 50,000 rupees as compensation for mental agony. I am finally living with peace again."
-                  </p>
-                  <p className="font-bold text-sm">Meera J., Hyderabad</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "The agents were calling my office daily, making it impossible for me to work. I was about to lose my job. AMA Legal Solutions stepped in, sent a notice to the bank's HR and legal departments, and the calls stopped immediately. They are the best in the business."
-                  </p>
-                  <p className="font-bold text-sm">Rajesh K., Delhi</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I was trapped in a cycle of high interest and abuse. AMA team negotiated a 70 percent waiver on my credit card dues. The settlement process was smooth and professional. Most importantly, the constant fear is gone. I highly recommend their services."
-                  </p>
-                  <p className="font-bold text-sm">Sanjay P., Pune</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="legal-notice-for-credit-card-recovery-harassment-dues" id="success-stories" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

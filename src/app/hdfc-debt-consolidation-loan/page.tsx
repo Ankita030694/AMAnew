@@ -4,6 +4,7 @@ import Image from "next/image";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -122,69 +123,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Verma"
-      },
-      "reviewBody": "I was struggling with 4 different credit card payments. AMA Legal Solutions guided me on how to approach HDFC for a consolidation loan. My monthly EMI dropped by 15,000 and I am finally seeing my principal balance go down."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Kulkarni"
-      },
-      "reviewBody": "Excellent advice on managing multiple loans. The team at AMA explained the pros and cons of HDFC consolidation versus other options. Very professional and helpful."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh lyer"
-      },
-      "reviewBody": "HDFC's process was fast, but AMA's guidance was what made the difference in my application being approved. They helped me clean up my documentation and explained the FOIR concept clearly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Rawat"
-      },
-      "reviewBody": "I had a complicated debt situation with both secured and unsecured loans. AMA Legal Solutions provided a comprehensive roadmap. Their expertise in Indian banking laws is unmatched."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Sethi"
-      },
-      "reviewBody": "Highly recommend AMA if you are looking for honest financial and legal advice. They saved me from high-interest debt traps by helping me navigate the HDFC consolidation process."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -329,7 +268,7 @@ export default function HDFCDebtConsolidationPage() {
                     </p>
                   </div>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    It is important to clarify a common misconception: HDFC Bank does not typically market a standalone product called 'The Debt Consolidation Loan.' Instead, they utilize their award-winning <strong>Personal Loan</strong> infrastructure to serve this specific need. When you apply for a personal loan from HDFC with the intent of consolidating debt, you are essentially asking the bank to trust you with a larger sum of money based on your income, so that you can close your other active credit lines.
+                    It is important to clarify a common misconception: HDFC Bank does not typically market a standalone product called 'The Debt Consolidation Loan.' Instead, they utilize their <strong>Personal Loan</strong> infrastructure to serve this specific need. When you apply for a personal loan from HDFC with the intent of consolidating debt, you are essentially asking the bank to trust you with a larger sum of money based on your income, so that you can close your other active credit lines.
                   </p>
                   <p className="text-lg leading-relaxed mb-6 text-gray-700">
                     The logic behind this is simple but powerful. Credit cards, for instance, are the most expensive form of debt in India, with annual percentage rates (APR) often exceeding 40%. On the other hand, an HDFC Personal Loan is an unsecured credit product that carries a significantly lower interest rate. By using a 12% interest loan to pay off a 40% interest credit card, you are instantly saving a massive amount on interest costs every single month. This 'interest arbitrage' is the fundamental benefit of the <strong>hdfc debt consolidation loan</strong> strategy.
@@ -652,63 +591,7 @@ export default function HDFCDebtConsolidationPage() {
                 </section>
 
                 {/* Success Stories */}
-                <section id="reviews" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Voices of Success: Real Stories of Financial Recovery</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was managing three credit cards and two personal loans. The different dates were driving me crazy. I consulted AMA, and they helped me organize my papers for an HDFC consolidation loan. My monthly outgo is now 12,000 less, and I only have one date to remember. It's like a weight has been lifted off my shoulders."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#1a202c] rounded-full flex items-center justify-center text-white font-bold mr-3">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Amit Verma</p>
-                          <p className="text-sm text-gray-500">Project Manager, Pune</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "As a young professional, I fell into the credit card trap early. The interest was eating up 50% of my salary. AMA Legal Solutions didn't just give me legal advice; they gave me a financial roadmap. I consolidated my debt through HDFC, and my CIBIL score has improved by 60 points in just 8 months."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#1a202c] rounded-full flex items-center justify-center text-white font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Sneha Kulkarni</p>
-                          <p className="text-sm text-gray-500">Software Engineer, Bangalore</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "I was worried that my home loan would be affected by my mounting credit card debt. The team at AMA showed me how an HDFC personal loan could be used for consolidation without putting my property at risk. Their transparency and legal expertise gave me the confidence I needed."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#1a202c] rounded-full flex items-center justify-center text-white font-bold mr-3">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Rajesh Iyer</p>
-                          <p className="text-sm text-gray-500">Operations Head, Chennai</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative shadow-sm">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "After a business downturn, I had several small loans that were becoming unmanageable. HDFC rejected my initial application, but AMA helped me re-apply with better documentation and a clearer hardship explanation. They literally saved my financial future."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#1a202c] rounded-full flex items-center justify-center text-white font-bold mr-3">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Meera Rawat</p>
-                          <p className="text-sm text-gray-500">Entrepreneur, Delhi</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="hdfc-debt-consolidation-loan" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

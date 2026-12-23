@@ -9,6 +9,7 @@ import { FaCheckCircle, FaShieldAlt, FaHandHoldingUsd, FaFileContract, FaUnivers
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
 import SettlementLetterGuide from "@/components/SettlementLetterGuide";
 import BankSettlementFacts from "@/components/BankSettlementFacts";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -115,21 +116,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Desai"
-      },
-      "reviewBody": "I was overwhelmed by my Bank of Baroda loan. AMA Legal Solutions helped me settle it for 40% of the outstanding amount. Their team is very professional."
-    }
-  ]
+  }
 };
 
 export default function BankOfBarodaLoanSettlementPage() {
@@ -671,41 +658,7 @@ export default function BankOfBarodaLoanSettlementPage() {
           </div>
 
           {/* Testimonials Section */}
-          <div id="testimonials" className="container mx-auto px-4 py-20 max-w-6xl scroll-mt-32">
-            <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Success Stories</h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-orange-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "I had a personal loan with Bank of Baroda and lost my job during the pandemic. The interest kept piling up. AMA Legal Solutions stepped in and negotiated a settlement. I paid only 45% of the total dues and closed the loan. Highly recommended!"
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-orange-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                    A
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Amit Desai</p>
-                    <p className="text-sm text-gray-500">Marketing Executive, Ahmedabad</p>
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 relative">
-                <div className="text-6xl text-orange-100 absolute top-4 left-4">"</div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">
-                  "My credit card dues with Bank of Baroda were out of control. I was receiving legal notices. The team at AMA handled the legal notices and settled the debt for a reasonable amount. They gave me my peace of mind back."
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
-                    P
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900">Priya Sharma</p>
-                    <p className="text-sm text-gray-500">Teacher, Delhi</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <GoogleReviews topic="debt" seed="services-loan-settlement-bank-of-baroda" id="testimonials" />
 
           <SettlementLetterGuide bank="Bank of Baroda" domains={["bankofbaroda.bank.in", "bankofbaroda.com", "bankofbaroda.co.in"]} note="For Bank of Baroda credit cards, the settlement letter comes from BOBCARD Limited and not from the bank, so check the sender against BOBCARD's official contact details." />
 

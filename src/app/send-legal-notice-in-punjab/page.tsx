@@ -4,6 +4,7 @@ import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Footer from "@/newcomp/Footer";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema focused on Punjab
 const faqs = [
@@ -128,45 +129,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Gurbir Singh"
-      },
-      "reviewBody": "Excellent help for my property matter in Ludhiana. The legal notice sent by AMA Legal Solutions was very professional and resolved the tenant issue quickly."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amritpal Kaur"
-      },
-      "reviewBody": "Being an NRI, I was worried about my land in Jalandhar. AMA Legal Solutions provided great guidance and sent a strong notice that stopped the encroachment."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Harprit Singh"
-      },
-      "reviewBody": "Best legal notice service in Mohali for commercial matters. They handled our debt recovery notice with great professionalism and got us results."
-    }
-  ]
+  }
 };
 
 // Organization Schema
@@ -531,50 +494,7 @@ export default function LegalNoticePunjabPage() {
                   </div>
 
                   {/* Testimonials */}
-                  <div className="mt-16">
-                    <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8 border-l-4 border-[#D2A02A] pl-6 text-left">What Our Clients in Punjab Say</h2>
-                    <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
-                      <div className="bg-[#1a202c] p-6 rounded-[30px] text-white relative overflow-hidden group">
-                        <div className="text-3xl text-[#D2A02A] mb-4 opacity-30 text-left">❝</div>
-                        <p className="text-sm italic mb-6 relative z-10 text-left leading-relaxed">
-                          "Excellent help for my property matter in Ludhiana. The legal notice sent by AMA Legal Solutions was very professional and resolved the tenant issue quickly."
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#D2A02A] rounded-xl flex items-center justify-center text-gray-900 font-bold mr-3 text-left font-sans">G</div>
-                          <div className="text-left">
-                            <p className="font-bold text-white text-sm">Gurbir Singh</p>
-                            <p className="text-[10px] text-[#D2A02A]">Property Owner, Ludhiana</p>
-                          </div>
-                        </div>
-                      </div>
-                      <div className="bg-gray-50 p-6 rounded-[30px] border border-gray-100 relative overflow-hidden group">
-                        <div className="text-3xl text-[#1a202c] mb-4 opacity-10 text-left">❝</div>
-                        <p className="text-sm italic mb-6 relative z-10 text-gray-700 text-left leading-relaxed">
-                          "Being an NRI, I was worried about my land in Jalandhar. AMA Legal Solutions provided great guidance and sent a strong notice that stopped the encroachment."
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#1a202c] rounded-xl flex items-center justify-center text-white font-bold mr-3 text-left font-sans">A</div>
-                          <div className="text-left">
-                            <p className="font-bold text-gray-900 text-sm">Amritpal Kaur</p>
-                            <p className="text-[10px] text-gray-500">NRI, UK / Jalandhar</p>
-                          </div>
-                        </div>
-                      </div>
-                      <div className="bg-white p-6 rounded-[30px] border-2 border-[#1a202c] relative overflow-hidden group">
-                        <div className="text-3xl text-[#1a202c] mb-4 opacity-10 text-left">❝</div>
-                        <p className="text-sm italic mb-6 relative z-10 text-gray-800 text-left leading-relaxed">
-                          "Best legal notice service in Mohali for commercial matters. They handled our debt recovery notice with great professionalism and got us results."
-                        </p>
-                        <div className="flex items-center">
-                          <div className="w-10 h-10 bg-[#1a202c] rounded-xl flex items-center justify-center text-white font-bold mr-3 text-left font-sans">H</div>
-                          <div className="text-left">
-                            <p className="font-bold text-gray-900 text-sm">Harprit Singh</p>
-                            <p className="text-[10px] text-gray-500">Entrepreneur, Mohali</p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                  <GoogleReviews topic="legal" seed="send-legal-notice-in-punjab" />
                 </section>
 
                 {/* FAQs */}
@@ -670,12 +590,12 @@ export default function LegalNoticePunjabPage() {
                   <h4 className="text-xl font-bold mb-6">Service Stats</h4>
                   <div className="space-y-6">
                     <div className="flex justify-between items-center border-b border-gray-50 pb-4">
-                      <span className="text-gray-500 font-medium whitespace-nowrap">Resolution Rate</span>
-                      <span className="font-black text-[#D2A02A]">72%</span>
+                      <span className="text-gray-500 font-medium whitespace-nowrap">Google Rating</span>
+                      <span className="font-black text-[#D2A02A]">4.6 / 5</span>
                     </div>
                     <div className="flex justify-between items-center border-b border-gray-50 pb-4">
-                      <span className="text-gray-500 font-medium whitespace-nowrap">NRI Client Base</span>
-                      <span className="font-black text-gray-900">4500+</span>
+                      <span className="text-gray-500 font-medium whitespace-nowrap">Google Reviews</span>
+                      <span className="font-black text-gray-900">166</span>
                     </div>
                     <div className="flex justify-between items-center border-b border-gray-50 pb-4">
                       <span className="text-gray-500 font-medium whitespace-nowrap">Court Coverage</span>

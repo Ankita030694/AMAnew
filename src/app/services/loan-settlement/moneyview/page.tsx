@@ -8,6 +8,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaMobileAlt, FaHandHoldingUsd, FaShieldAlt, FaPhoneAlt, FaBalanceScale, FaExclamationTriangle, FaUserTie, FaRegCheckCircle, FaBook, FaLandmark, FaMoneyBillWave, FaGavel, FaUserSecret } from "react-icons/fa";
 import { MdAppShortcut, MdMoneyOff } from "react-icons/md";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -114,21 +115,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karan Malhotra"
-      },
-      "reviewBody": "Moneyview agents were threatening me with arbitration. AMA Legal Solutions handled the case professionally and settled the loan for 45% of the amount. Highly recommended."
-    }
-  ]
+  }
 };
 
 export default function MoneyviewSettlementPage() {
@@ -502,45 +489,7 @@ export default function MoneyviewSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Real Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#2E7D32]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#2E7D32] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Settled Moneyview Loan</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-3">Arbitration Threat Stopped</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I received an email about an online arbitration hearing from Moneyview. I was scared I would lose the case. AMA Legal Solutions represented me in the online hearing. They challenged the interest charges and negotiated a settlement of ₹45,000 against a demand of ₹90,000. They saved me from a court order."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">K</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Karan Malhotra</h4>
-                      <p className="text-xs text-gray-500">Sales Executive, Mumbai</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#2E7D32]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#2E7D32] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Stopped Harassment</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-3">Peace of Mind Restored</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "Recovery agents were calling my school and harassing the staff. It was humiliating. I contacted AMA Legal Solutions, and they sent a strong legal notice to Moneyview about the privacy violation. The calls to my workplace stopped immediately, and we settled the loan peacefully."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">S</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Sneha Gupta</h4>
-                      <p className="text-xs text-gray-500">Teacher, Delhi</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-moneyview" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

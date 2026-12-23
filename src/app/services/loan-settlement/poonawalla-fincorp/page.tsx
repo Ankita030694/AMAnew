@@ -26,6 +26,7 @@ import {
   FaPhoneSlash,
   FaEnvelopeOpenText
 } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -132,21 +133,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Dr. Rajesh Verma"
-      },
-      "reviewBody": "I had a professional loan with Poonawalla Fincorp. The digital notices were incessant. AMA Legal Solutions handled the settlement professionally without damaging my reputation."
-    }
-  ]
+  }
 };
 
 export default function PoonawallaFincorpLoanSettlementPage() {
@@ -624,42 +611,14 @@ export default function PoonawallaFincorpLoanSettlementPage() {
                 </div>
                 <div className="p-6 border rounded-xl hover:shadow-xl transition-all">
                   <FaFileContract className="text-5xl text-[#E31E24] mx-auto mb-4" />
-                  <h3 className="text-xl font-bold mb-2">Guaranteed Closure</h3>
-                  <p className="text-gray-600">We ensure you get the NDC. No loose ends. No future claims.</p>
+                  <h3 className="text-xl font-bold mb-2">Closure in Writing</h3>
+                  <p className="text-gray-600">We insist on a written settlement letter and follow up for the No Dues Certificate after you pay.</p>
                 </div>
               </div>
             </div>
 
             {/* Testimonials */}
-            <div id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Client Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I took a professional loan for my clinic. When I fell ill, the digital notices were scary. AMA Legal Solutions handled everything via email. I settled without any agents visiting my clinic."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-[#E31E24] rounded-full flex items-center justify-center text-white font-bold text-xl">R</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Dr. Rajesh Verma</h4>
-                      <p className="text-xs text-gray-500">Dentist, Mumbai</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I had a loan from KreditBee which was actually Poonawalla. I was confused who to pay. AMA Legal Solutions clarified it, negotiated with Poonawalla directly, and got me a 40% waiver."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-black rounded-full flex items-center justify-center text-white font-bold text-xl">S</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Sneha Patil</h4>
-                      <p className="text-xs text-gray-500">IT Professional, Pune</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-poonawalla-fincorp" id="testimonials" />
 
             {/* FAQ Section */}
             <div id="faqs" className="mb-16 scroll-mt-32">

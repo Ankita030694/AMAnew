@@ -116,60 +116,6 @@ const JammuKashmirBankingPage = () => {
       "ratingValue": "4.6",
       "reviewCount": "166",
     },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Fayaz Ahmed",
-        },
-        "reviewBody":
-          "We wanted to convert our apple orchard to high-density. The bank loan process was stuck due to revenue record errors. AMA Legal Solutions got the records corrected with the Patwari and facilitated the loan.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Rajesh Gupta",
-        },
-        "reviewBody":
-          "Starting a manufacturing unit in Samba required navigating the new industrial policy. They helped us prepare the DPR and get the 30% capital subsidy approved.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Ghulam Nabi",
-        },
-        "reviewBody":
-          "Our hotel in Pahalgam was facing auction under SARFAESI. Their team represented us in DRT Chandigarh and secured a stay, giving us time to restructure our debt.",
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Vikram Singh",
-        },
-        "reviewBody":
-          "Registering an NBFC in Jammu was tough due to strict RBI checks. Their professional guidance through the documentation and interview process was invaluable.",
-      },
-    ],
   };
 
   return (

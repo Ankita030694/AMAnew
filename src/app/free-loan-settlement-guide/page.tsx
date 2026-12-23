@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -127,33 +128,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Verma"
-      },
-      "reviewBody": "This guide helped me understand that I don't have to suffer from agent harassment. The legal steps provided are clear and helped me settle my ICICI bank loan for 40% of the value."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Iyer"
-      },
-      "reviewBody": "I was skeptical about debt settlement but the technical depth in this guide about RBI rules gave me confidence. AMA Legal Solutions is the best for debt relief."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -903,57 +878,7 @@ export default function FreeLoanSettlementGuidePage() {
                     </section>
 
                     {/* Visual Review Snippets Section */}
-                    <section id="reviews" className="scroll-mt-32">
-                        <h2 className="text-3xl font-bold text-gray-900 mb-10">Real Success Stories: What Borrowers Say</h2>
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                            {[
-                                {
-                                    name: "Rahul Sharma",
-                                    location: "Delhi",
-                                    review: "I was drowning in credit card debt. This guide gave me the exact legal clauses to use. Settled 12 Lakhs for just 4.5 Lakhs!",
-                                    rating: 5,
-                                    date: "Jan 2025"
-                                },
-                                {
-                                    name: "Anjali Gupta",
-                                    location: "Mumbai",
-                                    review: "Highly professional advice. The section on SARFAESI saved my home from auction. AMA Legal is the ultimate shield.",
-                                    rating: 5,
-                                    date: "Dec 2024"
-                                },
-                                {
-                                    name: "Vikram Singh",
-                                    location: "Bangalore",
-                                    review: "The technical depth here is unmatched. Finally a guide that talks about actual RBI rules and not just generic advice.",
-                                    rating: 5,
-                                    date: "Feb 2025"
-                                },
-                                {
-                                    name: "Priya Menon",
-                                    location: "Chennai",
-                                    review: "Stopped years of agent harassment within a week of following the steps. My CIBIL is already recovering.",
-                                    rating: 5,
-                                    date: "Jan 2025"
-                                }
-                            ].map((rev, i) => (
-                                <div key={i} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                                    <div className="flex items-center gap-1 mb-4">
-                                        {[...Array(rev.rating)].map((_, i) => (
-                                            <span key={i} className="text-yellow-400 text-xl">★</span>
-                                        ))}
-                                    </div>
-                                    <p className="text-gray-700 italic mb-6">"{rev.review}"</p>
-                                    <div className="flex items-center justify-between border-t border-gray-50 pt-4">
-                                        <div>
-                                            <p className="font-bold text-gray-900">{rev.name}</p>
-                                            <p className="text-xs text-gray-500">{rev.location}</p>
-                                        </div>
-                                        <p className="text-xs text-gray-400 font-medium">{rev.date}</p>
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
-                    </section>
+                    <GoogleReviews topic="debt" seed="free-loan-settlement-guide" id="reviews" />
 
                     {/* FAQs */}
                     <section id="faqs" className="scroll-mt-32">
@@ -1048,7 +973,7 @@ export default function FreeLoanSettlementGuidePage() {
                                   Founder & Managing Partner, AMA Legal Solutions | Enrolled with Bar Council of Delhi & Delhi High Court Bar Association
                                 </p>
                                 <p className="text-gray-700 text-xs md:text-sm leading-relaxed">
-                                  Advocate Anuj Anand Malik is an authority in Indian debt resolution, banking litigation, and consumer protection. He has guided over 10,000 borrowers across India through legal compromise settlements, halting illegal recovery agent harassment, quashing false Section 138/25 notices, and securing lawful No Dues Certificates under RBI guidelines.
+                                  Advocate Anuj Anand Malik is an authority in Indian debt resolution, banking litigation, and consumer protection. He guides borrowers across India through legal compromise settlements, halting illegal recovery agent harassment, quashing false Section 138/25 notices, and securing lawful No Dues Certificates under RBI guidelines.
                                 </p>
                                 <div className="flex flex-wrap gap-4 pt-1 text-xs font-bold">
                                   <a 
@@ -1146,7 +1071,7 @@ export default function FreeLoanSettlementGuidePage() {
         <div className="bg-[#D2A02A]/5 border-y border-[#D2A02A]/10 py-12">
             <div className="container mx-auto px-4 text-center">
                 <div className="flex flex-wrap justify-center gap-12 items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
-                    <p className="text-gray-400 font-bold tracking-widest uppercase text-xs">Trusted by over 10,000+ borrowers across India</p>
+                    <p className="text-gray-400 font-bold tracking-widest uppercase text-xs">Rated 4.6 on Google</p>
                 </div>
             </div>
         </div>

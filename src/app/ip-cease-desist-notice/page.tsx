@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
 import { FaPhone, FaWhatsapp, FaShieldAlt, FaGavel, FaCheckCircle, FaExclamationTriangle, FaUserSecret, FaLock, FaUserShield, FaBalanceScale, FaEyeSlash, FaUserTie } from "react-icons/fa";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   alternates: {
@@ -440,25 +441,7 @@ export default function IPCeaseDesistGuide() {
               </div>
             </section>
 
-            <section id="case-studies" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-[#30261C] mb-10">Case Studies: Real Victories in IP Enforcement</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "A competitor in Bangalore started using a name nearly identical to our registered brand. Within 48 hours of hiring AMA, they sent a notice that included a trap purchase receipt. The competitor rebranded within a week. The precision of the notice saved us a year of litigation."
-                  </p>
-                  <p className="font-bold text-sm">Vikram S., Tech Founder</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <div className="flex text-[#D29E0D] mb-4 text-xl">★★★★★</div>
-                  <p className="text-sm italic text-gray-600 mb-6">
-                    "I received a threatening notice from a giant corporation for a common word. AMA Legal Solutions identified it as a 'groundless threat' and sent a powerful reply. The corporation backed off immediately and even apologized. I felt truly protected."
-                  </p>
-                  <p className="font-bold text-sm">Anjali P., E-commerce Seller</p>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="legal" seed="ip-cease-desist-notice" id="case-studies" />
 
             <section id="faqs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-[#30261C] mb-10">Frequently Asked Questions</h2>

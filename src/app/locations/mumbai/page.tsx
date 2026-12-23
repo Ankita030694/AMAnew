@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -161,61 +162,11 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Mehta"
-      },
-      "reviewBody": "Excellent guidance on our SRA redevelopment dispute. They helped us get our rightful rent arrears from the builder."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sanya Kapoor"
-      },
-      "reviewBody": "As a startup founder, I needed solid contracts. AMA's team in Mumbai was quick, efficient, and very professional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Desai"
-      },
-      "reviewBody": "Highly recommended for NCLT matters. Their understanding of the IBC and corporate insolvency is impressive."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewBody": "They handled my mutual divorce case at Bandra Family Court with great sensitivity. Very grateful for their support."
-    }
-  ]
+  }
 };
 
 export const metadata = {
-  title: "Lawyers in Mumbai | #1 Law Firm for High Court & Corporate",
+  title: "Lawyers in Mumbai | Law Firm for High Court & Corporate",
   description:
     "Expert Lawyers in Mumbai for Bombay High Court, NCLT, Family Court. Best specialized advocates for Property Redevelopment, SRA, Divorce, Media Law &.",
   keywords: [
@@ -654,66 +605,7 @@ export default function MumbaiLocationPage() {
                 </section>
                 
                 {/* Client Stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Excellent guidance on our SRA redevelopment dispute. They helped us get our rightful rent arrears from the builder which were pending for 2 years."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">R</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Rajesh Mehta</p>
-                          <p className="text-xs text-gray-500">Secretary, CHS Mumbai</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "As a startup founder in Powai, I needed solid contracts. AMA's team in Mumbai was quick, efficient, and very professional with our Series A paperwork."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Sanya Kapoor</p>
-                          <p className="text-xs text-gray-500">Founder, Fintech Startup</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Highly recommended for NCLT matters. Their understanding of the IBC and corporate insolvency is impressive. They saved my company from liquidation."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">A</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Amit Desai</p>
-                          <p className="text-xs text-gray-500">Director, Manufacturing Co.</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "They handled my mutual divorce case at Bandra Family Court with great sensitivity. The entire process was smooth and dignified. Very grateful."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">P</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Priya Sharma</p>
-                          <p className="text-xs text-gray-500">HR Professional</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-mumbai" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -818,16 +710,7 @@ export default function MumbaiLocationPage() {
                 </div>
                 
                  {/* Testimonial Snippet */}
-                <div className="bg-[#1a202c] p-6 rounded-2xl text-white shadow-lg relative overflow-hidden">
-                   <div className="text-6xl text-[#D2A02A] absolute -top-4 -left-2 opacity-20">"</div>
-                   <p className="relative z-10 italic text-sm text-gray-300 mb-4">
-                     "Highly recommended for NCLT matters. Their understanding of the IBC and corporate insolvency is impressive."
-                   </p>
-                   <div className="flex items-center">
-                     <div className="w-8 h-8 rounded-full bg-[#D2A02A] flex items-center justify-center font-bold text-xs">A</div>
-                     <span className="ml-3 font-bold text-sm">Amit Desai, Director</span>
-                   </div>
-                </div>
+                
             </div>
           </div>
         </div>

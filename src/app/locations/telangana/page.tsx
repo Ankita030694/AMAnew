@@ -2,6 +2,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -153,69 +154,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Reddy"
-      },
-      "reviewBody": "I was facing severe harassment from recovery agents for a personal loan. AMA Legal Solutions helped me settle the loan through the Hyderabad Lok Adalat. Professional and very effective."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Srinivas Rao"
-      },
-      "reviewBody": "Best trademark lawyers in Hyderabad. They handled my objection hearing and got my brand registered within months. Highly recommended for startups in Hitech City."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Deepa Krishnan"
-      },
-      "reviewBody": "Their advice on property dispute in Secunderabad was spot on. They are very knowledgeable about Telangana land laws and helped us avoid a costly litigation."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Mohd. Azhar"
-      },
-      "reviewBody": "I approached them for a cheque bounce case. The team fought my case in the Nampally court with great dedication and we won. Very transparent with fees."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karthik Nair"
-      },
-      "reviewBody": "Great service for company registration and compliance. They act as a one-stop shop for all legal needs for my software company in Gachibowli."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -617,66 +556,7 @@ export default function TelanganaLocationPage() {
                 </section>
                 
                 {/* Client Stories */}
-                <section id="client-stories" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8 border-l-8 border-[#D2A02A] pl-4">What Our Clients Say</h2>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I was facing severe harassment from recovery agents for a personal loan. AMA Legal Solutions helped me settle the loan through the Hyderabad Lok Adalat. Professional and very effective."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Vikram Reddy</p>
-                          <p className="text-xs text-gray-500">IT Professional, Hitech City</p>
-                        </div>
-                      </div>
-                    </div>
-                    
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Best trademark lawyers in Hyderabad. They handled my objection hearing and got my brand registered within months. Highly recommended for startups."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Srinivas Rao</p>
-                          <p className="text-xs text-gray-500">Founder, Tech Startup</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "Their advice on property dispute in Secunderabad was spot on. They are very knowledgeable about Telangana land laws and helped us avoid a costly litigation."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">D</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Deepa Krishnan</p>
-                          <p className="text-xs text-gray-500">Home Maker</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10 text-sm">
-                        "I approached them for a cheque bounce case. The team fought my case in the Nampally court with great dedication and we won. Very transparent with fees."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3 text-xs">M</div>
-                        <div>
-                          <p className="font-bold text-gray-900 text-sm">Mohd. Azhar</p>
-                          <p className="text-xs text-gray-500">Business Owner</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="locations-telangana" id="client-stories" />
 
                  {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -701,7 +581,7 @@ export default function TelanganaLocationPage() {
                   <div className="relative z-10">
                     <h2 className="text-xl md:text-5xl font-bold mb-4 md:mb-6">Expert Legal Help in Telangana</h2>
                     <p className="text-sm md:text-xl opacity-90 mb-6 md:mb-10 max-w-2xl mx-auto text-gray-100">
-                      Navigate the legal complexities with Telangana's most trusted advocates. Secure your future today.
+                      Navigate the legal complexities with our advocates. Secure your future today.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
                       <Link href="/contact">

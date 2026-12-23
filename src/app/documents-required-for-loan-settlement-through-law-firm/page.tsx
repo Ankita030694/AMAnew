@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -71,27 +72,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Karan Mehta"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-      "reviewBody": "They explained exactly which documents I needed. The checklist was perfect and saved my case."
-    },
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Sonia Varma"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-      "reviewBody": "Providing my medical records and bank statements as advised helped reduce my loan by fifty percent."
-    },
-    {
-      "@type": "Review",
-      "author": {"@type": "Person", "name": "Rajiv Nanda"},
-      "reviewRating": {"@type": "Rating", "ratingValue": "4", "bestRating": "5"},
-      "reviewBody": "Professional advice. Finding all old notices was hard but the legal team guided me thoroughly."
-    }
-  ]
+  }
 };
 
 const articleSchema = {
@@ -417,35 +398,7 @@ export default function DocumentsForLoanSettlementPage() {
                   </div>
                 </section>
 
-                <section id="reviews" className="scroll-mt-32 border-t pt-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Client Success Reviews</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div className="bg-gray-50 p-4 rounded-lg border border-gray-200 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-2 left-2 opacity-20">"</div>
-                      <div className="flex items-center mb-2 relative z-10 pl-6">
-                        <div className="text-yellow-400">★★★★★</div>
-                      </div>
-                      <p className="text-gray-700 text-sm mb-4 relative z-10 pl-6">"They explained exactly which documents I needed. The checklist was perfect and saved my case."</p>
-                      <p className="text-gray-900 font-bold text-sm relative z-10 pl-6">- Karan Mehta</p>
-                    </div>
-                    <div className="bg-gray-50 p-4 rounded-lg border border-gray-200 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-2 left-2 opacity-20">"</div>
-                      <div className="flex items-center mb-2 relative z-10 pl-6">
-                        <div className="text-yellow-400">★★★★★</div>
-                      </div>
-                      <p className="text-gray-700 text-sm mb-4 relative z-10 pl-6">"Providing my medical records and bank statements as advised helped reduce my loan by fifty percent."</p>
-                      <p className="text-gray-900 font-bold text-sm relative z-10 pl-6">- Sonia Varma</p>
-                    </div>
-                    <div className="bg-gray-50 p-4 rounded-lg border border-gray-200 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-2 left-2 opacity-20">"</div>
-                      <div className="flex items-center mb-2 relative z-10 pl-6">
-                        <div className="text-yellow-400">★★★★☆</div>
-                      </div>
-                      <p className="text-gray-700 text-sm mb-4 relative z-10 pl-6">"Professional advice. Finding all old notices was hard but the legal team guided me thoroughly."</p>
-                      <p className="text-gray-900 font-bold text-sm relative z-10 pl-6">- Rajiv Nanda</p>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="documents-required-for-loan-settlement-through-law-firm" id="reviews" />
 
                 {/* Author Bio Box */}
                 <section className="bg-[#f9f5e8] p-6 md:p-8 rounded-2xl border border-amber-200 mt-12 flex flex-col md:flex-row gap-6 items-center">
@@ -577,13 +530,13 @@ export default function DocumentsForLoanSettlementPage() {
                 <h3 className="text-lg font-bold text-gray-900 mb-4">Firm Trust Signals</h3>
                 <div className="space-y-4">
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">1800+</p>
-                    <p className="text-gray-500 text-xs">Settlements Resolved Successfully</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">4.6</p>
+                    <p className="text-gray-500 text-xs">Google Rating (out of 5)</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">
-                    <p className="text-3xl font-bold text-[#D2A02A]">40%</p>
-                    <p className="text-gray-500 text-xs">Average Debt Reduction Achieved</p>
+                    <p className="text-3xl font-bold text-[#D2A02A]">166</p>
+                    <p className="text-gray-500 text-xs">Reviews on Google</p>
                   </div>
                   <hr className="border-gray-100" />
                   <div className="text-center">

@@ -87,19 +87,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Amit Sharma" },
-      "reviewBody": "I was trapped in 15 different apps and the harassment was unbearable. AMA Legal Solutions stopped the calls within 48 hours and settled all my loans at 50 percent. They gave me my life back."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Priya Deshmukh" },
-      "reviewBody": "The best legal advice for app loan issues. They handled the banks and NBFCs professionally. No more threatening messages to my family. Highly recommended for anyone facing debt traps."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -136,7 +124,6 @@ export default function AppLoanSettlementPage() {
     { id: 'legal-remedies', title: 'Cybercrime & Police Action' },
     { id: 'mental-health-impact', title: 'Mental Health & Legal Recourse' },
     { id: 'privacy-protection', title: 'Protecting Your Contacts' },
-    { id: 'case-studies-detailed', title: 'Comprehensive Case Studies' },
     { id: 'negotiation-strategy', title: 'Winning Negotiation Tactics' },
     { id: 'regional-breakdown', title: 'Regional Settlement Trends' },
     { id: 'life-after-debt', title: 'Starting Fresh' },
@@ -586,34 +573,7 @@ export default function AppLoanSettlementPage() {
                 </section>
 
                 {/* Case Study Section with More Reviews */}
-                <section id="case-studies-detailed" className="scroll-mt-32">
-                    <h2 className="text-xl md:text-3xl font-bold text-gray-900 mb-4 md:mb-6">Comprehensive Success Stories and Review Snippets</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm col-span-1 md:col-span-2 text-justify">
-                            <h4 className="text-xl font-bold text-[#D2A02A] mb-4 text-left">The Multi-App Debt Trap (Bengaluru)</h4>
-                            <p className="text-gray-700 mb-4">
-                                A software engineer in Bengaluru took a 10,000 rupee loan for an emergency. To pay that back, he took another loan from a second app. Within six months, he was trapped in 22 different apps with a total 'shown' debt of 8 Lakhs. The harassment was extreme; images were sent to his HR department. AMA Legal Solutions took over. We analyzed each app, identified the 14 illegal ones, and handled the 8 regulated ones. We filed a consolidated Cybercrime complaint. Result: All illegal apps stopped calling within a week. The regulated apps were settled at a total of 1.8 Lakhs (65 percent waiver on principal and interest). He is now debt-free and rebuilding his career.
-                            </p>
-                        </div>
-                        {/* More Review Snippets */}
-                        <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 italic">
-                            <p className="text-sm text-gray-600 mb-4">"I was literally at the edge. The calls were coming every 5 minutes. AMA team stepped in and within 2 days, the calls stopped completely. They settled my KreditBee and MoneyView loans for half the amount. Professional and life-saving."</p>
-                            <p className="text-xs font-bold text-gray-900 not-italic uppercase tracking-widest">Rahul V., Pune</p>
-                        </div>
-                        <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 italic">
-                            <p className="text-sm text-gray-600 mb-4">"The app recovery agents were threatening my parents in Gorakhpur. AMA Legal Solutions issued a notice to the NBFC and filed a complaint with RBI. The bank called me to apologize and offered an OTS of 40 percent. God bless them."</p>
-                            <p className="text-xs font-bold text-gray-900 not-italic uppercase tracking-widest">Deepak S., Lucknow</p>
-                        </div>
-                        <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 italic">
-                            <p className="text-sm text-gray-600 mb-4">"Trapped in 7-day apps like Candy Loan. I was being blackmailed with my contacts. AMA team guided me on digital security and issued legal warnings to the payment gateways. I am now out of the trap without paying those extortionists a single rupee extra."</p>
-                            <p className="text-xs font-bold text-gray-900 not-italic uppercase tracking-widest">Sneha M., Mumbai</p>
-                        </div>
-                        <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 italic">
-                            <p className="text-sm text-gray-600 mb-4">"Their expertise in cyber law is amazing. They didn't just 'talk' to the apps, they used the law. My mPokket and Kissht debts are settled and my dignity is restored. Thank you for your support during my darkest time."</p>
-                            <p className="text-xs font-bold text-gray-900 not-italic uppercase tracking-widest">Arun K., Chennai</p>
-                        </div>
-                    </div>
-                </section>
+                
 
                 {/* Negotiation Strategy */}
                 <section id="negotiation-strategy" className="scroll-mt-32">

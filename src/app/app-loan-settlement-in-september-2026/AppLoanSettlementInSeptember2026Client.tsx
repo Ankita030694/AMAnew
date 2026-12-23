@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TableOfContents from "@/components/TableOfContents";
+import GoogleReviews from "@/components/GoogleReviews";
 
 /* ─────────────────────────── CONSTANTS ─────────────────────────── */
 const SITE = "https://www.amalegalsolutions.com";
@@ -63,24 +64,6 @@ const faqs = [
     question: "What formal documentation must a borrower receive upon completing an app loan settlement in September 2026?",
     answer:
       "Upon complete remittance of the agreed compromise amount, the borrower must receive an authentic, board-authorized No Dues Certificate or No Objection Certificate on the official letterhead of the lending bank or NBFC, complete with corporate seal and authorized signature. The lender must immediately revoke all active e-NACH mandates, delete stored digital authentication tokens, and return any physical security instruments in their custody. Furthermore, pursuant to the Credit Information Companies (Regulation) Act, 2005, the lender is legally required to submit updated credit files within thirty days to CIBIL, Experian, CRIF High Mark, and Equifax, updating the account status to Settled with zero balance outstanding.",
-  },
-];
-
-/* ──────────────────────── VERIFIED REVIEWS DATA ──────────────────────── */
-const clientReviews = [
-  {
-    authorName: "Rohan Deshmukh",
-    authorLocation: "Senior Product Designer, Pune • September 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "I had availed multiple instant personal and fintech credit line loans through digital lending apps during a family medical emergency. When interest piled up and automated NACH mandates bounced, recovery agents started calling my office contacts and threatening criminal action under Section 25 of the PSSA. Generic online settlement templates did nothing to stop the calls, and corporate law firms asked for exorbitant retainers. Advocate Anuj Anand Malik and AMA Legal Solutions intervened immediately under a transparent fixed legal advisory model. They issued statutory cease-and-desist notices to the lending NBFCs, brought the harassment to an immediate halt, and negotiated directly with the fintech credit committees during the September half-yearly audit cycle. They secured a massive waiver on accumulated penal interest and delivered authentic, digitally signed No Dues Certificates for every app account.",
-  },
-  {
-    authorName: "Priya Senthil",
-    authorLocation: "Operations Lead, Bengaluru • August 2026",
-    reviewRating: "5.0",
-    reviewBody:
-      "After a job transition created a temporary cash crunch, I was trapped in a cycle of short-term app loans and fintech advances. The lenders sent aggressive WhatsApp notices threatening Section 138 cheque bounce filings and doorstep visits. AMA Legal Solutions provided an exceptional legal defense. Advocate Anuj Anand Malik audited every loan agreement, identified blatant violations of the RBI Digital Lending Guidelines regarding penal charges and contact scraping, and negotiated a structured One-Time Settlement with the partner NBFCs. Their transparent fixed advisory fee gave me complete peace of mind without hidden costs or hourly billing. Within three weeks, all my app loans were formally closed with official No Objection Certificates.",
   },
 ];
 
@@ -161,17 +144,6 @@ const jsonLdGraph = {
         worstRating: "1",
         reviewCount: "166",
       },
-      review: clientReviews.map((rev) => ({
-        "@type": "Review",
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: rev.reviewRating,
-          bestRating: "5",
-        },
-        author: { "@type": "Person", name: rev.authorName },
-        reviewBody: rev.reviewBody,
-        datePublished: rev.authorLocation.includes("September") ? "2026-09-05" : "2026-08-22",
-      })),
     },
     {
       "@type": "Organization",
@@ -517,34 +489,34 @@ Details: ${formData.message || "Requesting advocate evaluation for digital app l
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⭐</span> 4.7 Rating
+                  <span className="text-[#D2A02A]">⭐</span> 4.6 Rating
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Google Verified Client Reviews
+                  From 166 Google Reviews
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">👥</span> 10,000+
+                  <span className="text-[#D2A02A]">👥</span> 7 Days
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Clients Served Across India
+                  Open Every Week, 10 AM to 7:30 PM
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">⚖️</span> 25,000+
+                  <span className="text-[#D2A02A]">⚖️</span> Gurugram
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Cases Handled Successfully
+                  Office in Sector 57
                 </p>
               </div>
               <div className="flex flex-col items-center justify-center p-2">
                 <div className="text-2xl md:text-3xl font-extrabold text-[#1a202c] flex items-center gap-1.5">
-                  <span className="text-[#D2A02A]">📜</span> 40+ Years
+                  <span className="text-[#D2A02A]">📜</span> Advocate-Led
                 </div>
                 <p className="text-xs md:text-sm text-gray-500 font-medium mt-1">
-                  Combined Legal Experience
+                  Banking and Debt Matters
                 </p>
               </div>
             </div>
@@ -1296,12 +1268,7 @@ Details: ${formData.message || "Requesting advocate evaluation for digital app l
                   </h2>
                   <p className="text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 text-sm md:text-base font-medium">
                     Trusted with a{" "}
-                    <strong className="text-[#D2A02A] font-bold">4.7 Google Rating</strong>, over{" "}
-                    <strong className="text-[#D2A02A] font-bold">10,000+ Clients Served</strong>,{" "}
-                    <strong className="text-[#D2A02A] font-bold">25,000+ Cases Handled</strong>, and
-                    more than{" "}
-                    <strong className="text-[#D2A02A] font-bold">40+ Years of Combined Legal Experience</strong> in
-                    delivering strategic banking litigation, digital app loan compromise settlement, anti-harassment enforcement, and Section 25/138 defense nationwide.
+                    <strong className="text-[#D2A02A] font-bold">4.6 Google Rating</strong> from <strong className="text-[#D2A02A] font-bold">166 Google reviews</strong>, delivering strategic banking litigation, digital app loan compromise settlement, anti-harassment enforcement, and Section 25/138 defense nationwide.
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 max-w-5xl mx-auto">
@@ -1363,7 +1330,7 @@ Details: ${formData.message || "Requesting advocate evaluation for digital app l
                   </div>
                 </div>
                 <p className="text-xs text-gray-600 mb-4 leading-relaxed">
-                  Advocate Anuj Anand Malik specializes in digital banking law, fintech debt resolution, recovery agent harassment defense, and consumer protection under the Advocates Act, 1961. He has represented over 10,000 borrowers before High Courts, banking ombudsman benches, and National Lok Adalats nationwide.
+                  Advocate Anuj Anand Malik specializes in digital banking law, fintech debt resolution, recovery agent harassment defense, and consumer protection under the Advocates Act, 1961. He represents borrowers before High Courts, banking ombudsman benches, and National Lok Adalats nationwide.
                 </p>
                 <a
                   href="https://www.linkedin.com/in/iamanujmalik/"
@@ -1396,61 +1363,7 @@ Details: ${formData.message || "Requesting advocate evaluation for digital app l
               </div>
 
               {/* Card 3: Client Reviews Card (Matching Product Schema) */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-                <div className="flex items-center justify-between mb-3 border-b border-gray-100 pb-2.5">
-                  <h3 className="text-base font-bold text-gray-900">Client Reviews</h3>
-                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
-                    Verified
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 mb-1">
-                  <Stars />
-                  <span className="font-extrabold text-gray-900 text-sm">5.0 / 5.0</span>
-                </div>
-                <p className="text-[11px] text-gray-500 mb-4">
-                  Based on 1,740 verified consumer &amp; fintech debt reviews across India
-                </p>
-
-                <div className="space-y-4">
-                  {clientReviews.map((rev, idx) => (
-                    <div
-                      key={idx}
-                      className="bg-gray-50 p-4 rounded-xl border border-gray-100 relative"
-                    >
-                      <div className="text-3xl text-[#D2A02A] opacity-20 absolute top-2 left-2 font-serif leading-none">
-                        &ldquo;
-                      </div>
-                      <div className="relative z-10">
-                        <div className="flex items-center mb-1.5">
-                          <Stars />
-                          <span className="font-bold text-gray-900 ml-2 text-xs">
-                            {rev.reviewRating}
-                          </span>
-                        </div>
-                        <p className="text-gray-700 italic text-xs mb-2 leading-relaxed">
-                          &ldquo;{rev.reviewBody}&rdquo;
-                        </p>
-                        <div className="flex items-center mt-2">
-                          <div className="w-7 h-7 bg-[#5A4C33] text-white rounded-full flex items-center justify-center text-xs font-bold mr-2">
-                            {rev.authorName.charAt(0)}
-                          </div>
-                          <div>
-                            <p className="font-bold text-gray-900 text-xs">{rev.authorName}</p>
-                            <p className="text-[10px] text-gray-500">{rev.authorLocation}</p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <Link
-                  href="/ama-legal-solutions-reviews"
-                  className="block text-center text-xs text-[#D2A02A] font-bold hover:underline mt-4"
-                >
-                  Read All Verified Client Reviews →
-                </Link>
-              </div>
+              <GoogleReviews topic="debt" seed="app-loan-settlement-in-september-2026" />
 
               {/* Card 4: Related Guides */}
               <div className="bg-white border border-gray-100 rounded-2xl p-5 shadow-sm">

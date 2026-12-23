@@ -87,19 +87,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Ramesh Yadav" },
-      "reviewBody": "Recovery agents from a major two-wheeler financier were repeatedly harassing my family and threatening to pull my bike away on the street. AMA Legal Solutions intervened, sent a strict legal notice that stopped the agents immediately, and negotiated an OTS at a 55% discount. Got my NOC and Form 35 smoothly."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Deepak Kulkarni" },
-      "reviewBody": "I had defaulted on my bike loan after losing my delivery job. The bank had piled on huge penal interest and bounce charges. AMA's advocates represented me and settled the loan for just the principal balance. Truly life-saving legal help."
-    }
-  ]
+  }
 };
 
 export const metadata = {

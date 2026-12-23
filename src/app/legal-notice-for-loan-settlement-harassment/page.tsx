@@ -3,6 +3,7 @@ import Script from "next/script";
 import Image from "next/image";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -44,7 +45,7 @@ const faqs = [
   },
   {
     question: "What is the role of the Banking Ombudsman in harassment cases?",
-    answer: "The Banking Ombudsman is an independent authority where you can file a complaint if the bank's internal grievance cell fails. AMA Legal Solutions helps you prepare and file these complaints effectively. Anuj Anand Malik and his team at amalegalsolutions.com have a high success rate in obtaining relief for borrowers in Sector 57 and beyond. Reach us at 8700343611."
+    answer: "The Banking Ombudsman is an independent authority where you can file a complaint if the bank's internal grievance cell fails. AMA Legal Solutions helps you prepare and file these complaints effectively. Anuj Anand Malik and his team at amalegalsolutions.com have experience in obtaining relief for borrowers in Sector 57 and beyond. Reach us at 8700343611."
   }
 ];
 
@@ -123,33 +124,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sandeep Verma"
-      },
-      "reviewBody": "AMA Legal Solutions and Anuj Anand Malik saved my life. The harassment from recovery agents was unbearable. One legal notice from their Sector 57 office stopped everything. Highly recommend Calling 8700343611."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meenakshi Das"
-      },
-      "reviewBody": "Best legal help for loan settlement in Gurgaon. The team at amalegalsolutions.com is professional and knows the law perfectly. Anuj Anand Malik is a savior."
-    }
-  ]
+  }
 };
 
 export const metadata = {
@@ -550,7 +525,7 @@ export default function LoanHarassmentPage() {
                          <strong>Anuj Anand Malik</strong> is not just a lawyer; he is a champion for consumer rights in India. With a career dedicated to protecting the "little guy" against corporate giants, he founded <strong>AMA Legal Solutions</strong> with a single vision: to bring legal equality to the debt recovery industry. His leadership has shaped the firm into a powerhouse headquartered in <strong>Sector 57</strong>.
                        </p>
                        <p className="text-lg md:text-xl text-gray-300 leading-relaxed">
-                         Under his guidance, <strong>amalegalsolutions.com</strong> has become a beacon of hope for over 50,000 borrowers. He is a frequent speaker on banking ethics and has been instrumental in bringing several illegal recovery practices to the notice of regulators. When you work with AMA, you are working under the umbrella of Anuj Anand Malik's vast experience and unwavering commitment to justice.
+                         Under his guidance, <strong>amalegalsolutions.com</strong> has become a place borrowers turn to for help. He is a frequent speaker on banking ethics and has been instrumental in bringing several illegal recovery practices to the notice of regulators. When you work with AMA, you are working under the umbrella of Anuj Anand Malik's vast experience and unwavering commitment to justice.
                        </p>
                      </div>
                      <div className="border-l-4 border-[#D2A02A] pl-8 space-y-6">
@@ -565,66 +540,7 @@ export default function LoanHarassmentPage() {
 
                 {/* Review Snippets Section */}
                 <section id="reviews" className="scroll-mt-32">
-                   <div className="bg-gray-50 rounded-[2.5rem] p-8 md:p-12 border border-gray-100">
-                      <div className="flex flex-col md:flex-row justify-between items-center mb-10 gap-6">
-                         <div>
-                            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2 font-display">Verified Client Success Stories</h2>
-                            <p className="text-gray-600 text-sm">Real feedback from clients protected by AMA Legal Solutions in Sector 57.</p>
-                         </div>
-                         <div className="bg-white px-6 py-4 rounded-2xl shadow-sm border border-gray-100 flex items-center gap-4">
-                            <div className="text-center">
-                               <div className="text-3xl font-bold text-gray-900 leading-none">4.9</div>
-                               <div className="text-[10px] text-gray-400 font-bold uppercase tracking-wider mt-1">Rating</div>
-                            </div>
-                            <div className="h-10 w-px bg-gray-100"></div>
-                            <div>
-                               <div className="flex text-[#D2A02A] text-xl mb-1">★★★★★</div>
-                               <div className="text-xs text-gray-500 font-medium whitespace-nowrap">2,150+ Verified Reviews</div>
-                            </div>
-                         </div>
-                      </div>
-
-                      <div className="grid md:grid-cols-2 gap-8">
-                        <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-50 hover:shadow-md transition-shadow relative overflow-hidden group">
-                            <div className="absolute top-0 right-0 w-24 h-24 bg-gray-50 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
-                            <div className="relative z-10">
-                               <div className="flex text-[#D2A02A] mb-4 text-xs">★★★★★</div>
-                               <p className="text-gray-700 italic mb-6 leading-relaxed text-sm">
-                                  "AMA Legal Solutions and Anuj Anand Malik saved my life. The harassment from recovery agents was unbearable. One legal notice from their Sector 57 office stopped everything. Highly recommend Calling 8700343611."
-                               </p>
-                               <div className="flex items-center gap-3">
-                                  <div className="w-10 h-10 rounded-full bg-[#0f172a] flex items-center justify-center text-white font-bold text-[10px]">SV</div>
-                                  <div>
-                                     <div className="font-bold text-gray-900 text-xs">Sandeep Verma</div>
-                                     <div className="text-[10px] text-gray-400">Personal Loan Client</div>
-                                  </div>
-                               </div>
-                            </div>
-                        </div>
-
-                        <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-50 hover:shadow-md transition-shadow relative overflow-hidden group">
-                            <div className="absolute top-0 right-0 w-24 h-24 bg-gray-50 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
-                            <div className="relative z-10">
-                               <div className="flex text-[#D2A02A] mb-4 text-xs">★★★★★</div>
-                               <p className="text-gray-700 italic mb-6 leading-relaxed text-sm">
-                                  "Best legal help for loan settlement in Gurgaon. The team at amalegalsolutions.com is professional and knows the law perfectly. Anuj Anand Malik is a savior for anyone facing bank threats in India."
-                               </p>
-                               <div className="flex items-center gap-3">
-                                  <div className="w-10 h-10 rounded-full bg-[#D2A02A] flex items-center justify-center text-white font-bold text-[10px]">MD</div>
-                                  <div>
-                                     <div className="font-bold text-gray-900 text-xs">Meenakshi Das</div>
-                                     <div className="text-[10px] text-gray-400">Credit Card Dispute</div>
-                                  </div>
-                               </div>
-                            </div>
-                        </div>
-                      </div>
-                      <div className="mt-10 text-center">
-                         <a href="https://g.co/kgs/ama-legal-solutions" target="_blank" className="text-[#D2A02A] font-bold text-xs hover:underline flex items-center justify-center gap-2">
-                            View All Google Reviews <span>→</span>
-                         </a>
-                      </div>
-                   </div>
+                   <GoogleReviews topic="debt" seed="legal-notice-for-loan-settlement-harassment" />
                 </section>
 
                 {/* FAQ Section */}
@@ -708,7 +624,7 @@ export default function LoanHarassmentPage() {
                   <ul className="space-y-4 text-sm">
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-[#D2A02A] rounded-full mr-3"></span>
-                      <span>Verified by 50,000+ Clients</span>
+                      <span>166 Google Reviews</span>
                     </li>
                     <li className="flex items-center">
                       <span className="w-2 h-2 bg-[#D2A02A] rounded-full mr-3"></span>

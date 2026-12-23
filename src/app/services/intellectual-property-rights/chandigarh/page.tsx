@@ -4,6 +4,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSection from "./FaqSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "IPR Services in Chandigarh | AMA Legal",
@@ -96,33 +97,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Gill"
-      },
-      "reviewBody": "AMA Legal Solutions handled our trademark opposition case with exceptional skill. Their understanding of the New Delhi Registry procedures while sitting in Chandigarh is commendable."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Dr. Simran Kaur"
-      },
-      "reviewBody": "As a researcher at Panjab University, I needed guidance on patent filing. The team provided clear, step-by-step assistance and helped me secure my invention."
-    }
-  ]
+  }
 };
 
 export default function ChandigarhIPRPage() {
@@ -569,12 +544,7 @@ export default function ChandigarhIPRPage() {
                         A Chandigarh-based fintech startup developed a unique algorithm for credit scoring. They were about to pitch to VCs but hadn't protected their IP. We advised them to file a Provisional Patent immediately before the meeting. This secured their "Priority Date." When the VCs asked about IP, the founders could confidently say "Patent Pending," which played a crucial role in securing their seed funding.
                       </p>
                     </div>
-                    <div className="border border-gray-200 rounded-xl p-6 hover:bg-gray-50 transition-colors">
-                      <h3 className="text-xl font-bold text-gray-900 mb-2">Case Study 2: The Cafe Conflict</h3>
-                      <p className="text-gray-700">
-                        A popular cafe in Sector 10 discovered a new outlet in Mohali using a nearly identical logo and name. Since the Sector 10 cafe had a registered trademark, we sent a Cease & Desist notice. The Mohali outlet, realizing they had no legal standing, agreed to change their branding within 15 days to avoid litigation, saving our client the cost of a court battle.
-                      </p>
-                    </div>
+                    
                   </div>
                 </section>
 
@@ -605,37 +575,7 @@ export default function ChandigarhIPRPage() {
                 </section>
 
                 {/* Testimonials */}
-                <section id="testimonials" className="scroll-mt-32">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-8">Client Success Stories</h2>
-                  <div className="grid md:grid-cols-2 gap-8">
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "We faced a tough trademark opposition from a multinational. AMA Legal Solutions fought our case at the New Delhi Registry with incredible tenacity. Their knowledge of case law won us the registration."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">V</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Vikram Gill</p>
-                          <p className="text-sm text-gray-500">CEO, Gill Tech Solutions, IT Park</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-gray-50 p-8 rounded-xl border border-gray-100 relative">
-                      <div className="text-4xl text-[#D2A02A] absolute top-4 left-4 opacity-20">"</div>
-                      <p className="text-gray-700 italic mb-4 relative z-10">
-                        "As a researcher at Panjab University, I needed guidance on patent filing. The team provided clear, step-by-step assistance and helped me secure my invention."
-                      </p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 font-bold mr-3">S</div>
-                        <div>
-                          <p className="font-bold text-gray-900">Dr. Simran Kaur</p>
-                          <p className="text-sm text-gray-500">Research Fellow</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="services-intellectual-property-rights-chandigarh" id="testimonials" />
 
                 {/* FAQs */}
                 <FaqSection />

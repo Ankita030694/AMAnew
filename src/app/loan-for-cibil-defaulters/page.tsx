@@ -140,40 +140,12 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "ratingCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Kumar"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I thought I would never get a loan after my previous default. The consultation helped me secure an NBFC loan quickly and efficiently."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "Excellent guidance on how to secure a loan with a low CIBIL score. The advice was clear and the legal support was exceptional."
-    }
-  ]
+  }
 };
 
 export const metadata = {
   title: "Loan for CIBIL Defaulters: Quick Approval Options",
-  description: "Struggling with a low CIBIL score? Discover the best loan options for CIBIL defaulters, eligibility criteria, and expert tips to secure guaranteed approval.",
+  description: "Struggling with a low CIBIL score? Discover the best loan options for CIBIL defaulters, eligibility criteria, and expert tips to improve your chances of approval.",
   robots: {
     index: true,
     follow: true,
@@ -237,7 +209,7 @@ export default function LoanForCibilDefaultersPage() {
               <span className="text-[#D2A02A]">Loan for CIBIL Defaulters</span> in India: Secure Funds & Rebuild Credit
             </h1>
             <p className="text-sm md:text-xl mb-6 md:mb-10 max-w-3xl mx-auto text-gray-200">
-              Struggling with a low CIBIL score? Discover the best loan options, alternative lenders, and expert strategies to secure guaranteed approval and rebuild your financial identity.
+              Struggling with a low CIBIL score? Discover the best loan options, alternative lenders, and expert strategies to improve your chances of approval and rebuild your financial identity.
             </p>
             <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
               <Link href="/contact">
@@ -538,21 +510,7 @@ export default function LoanForCibilDefaultersPage() {
 
             {/* Right Sidebar - Author Bio */}
             <aside className="hidden lg:block sticky top-24">
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 mb-6">
-                <h4 className="text-lg font-bold text-gray-900 mb-4">Client Reviews</h4>
-                <div className="space-y-4">
-                  <div className="border-b border-gray-100 pb-4">
-                    <div className="flex text-[#D2A02A] mb-1">★★★★★</div>
-                    <p className="text-sm text-gray-700 italic mb-2">"I thought I would never get a loan after my previous default. The consultation helped me secure an NBFC loan quickly and efficiently."</p>
-                    <p className="text-xs font-bold text-gray-900">— Rajesh Kumar</p>
-                  </div>
-                  <div>
-                    <div className="flex text-[#D2A02A] mb-1">★★★★★</div>
-                    <p className="text-sm text-gray-700 italic mb-2">"Excellent guidance on how to secure a loan with a low CIBIL score. The advice was clear and the legal support was exceptional."</p>
-                    <p className="text-xs font-bold text-gray-900">— Priya Sharma</p>
-                  </div>
-                </div>
-              </div>
+              
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
                 <div className="flex items-center space-x-4 mb-4">
                   <Image 

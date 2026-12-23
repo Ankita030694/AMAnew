@@ -7,6 +7,7 @@ import { faqs } from "./faqs";
 import GenericStatesGrid from "@/components/GenericStatesGrid";
 import { FaHome, FaBuilding, FaHandHoldingUsd, FaGavel, FaFileContract, FaChartLine, FaShieldAlt, FaPhoneAlt, FaBalanceScale, FaExclamationTriangle, FaUserTie, FaRegCheckCircle, FaBook, FaLandmark, FaMoneyBillWave } from "react-icons/fa";
 import { MdRealEstateAgent, MdBusinessCenter, MdMoneyOff, MdTimeline, MdWarning } from "react-icons/md";
+import GoogleReviews from "@/components/GoogleReviews";
 
 // Metadata
 export const metadata = {
@@ -113,21 +114,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Singh"
-      },
-      "reviewBody": "I was facing a SARFAESI notice for my home loan from Piramal. AMA Legal Solutions intervened and helped me restructure and settle the dues. Saved my home."
-    }
-  ]
+  }
 };
 
 export default function PiramalFinanceLoanSettlementPage() {
@@ -639,45 +626,7 @@ export default function PiramalFinanceLoanSettlementPage() {
             </section>
 
             {/* Testimonials */}
-            <section id="testimonials" className="mb-16 scroll-mt-32">
-              <h2 className="text-3xl font-bold text-gray-900 mb-10">Real Client Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#D84315]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#D84315] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Business Loan Case</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-2">Saved Factory from Auction</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "I run a small packaging unit in Ahmedabad. I took a ₹25 Lakh loan from Piramal (originally DHFL) for expansion. During the lockdown, my factory was shut for 8 months. I defaulted. They sent a legal notice and threatened to file a cheque bounce case. I was suicidal. I found AMA Legal Solutions online. They took over the communication. They attended the arbitration dates on my behalf. Finally, they negotiated a settlement for ₹12 Lakhs. I paid it by selling some old machinery. Today, my business is running again, and I am debt-free."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">R</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Rajesh Gupta</h4>
-                      <p className="text-xs text-gray-500">Business Owner, Ahmedabad</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#D84315]">
-                  <div className="flex items-center mb-4">
-                    <div className="text-[#D84315] text-xl mr-2">★★★★★</div>
-                    <span className="text-sm text-gray-500">Housing Loan Case</span>
-                  </div>
-                  <h4 className="font-bold text-lg mb-2">Stopped SARFAESI Possession</h4>
-                  <p className="text-gray-600 italic mb-6 leading-relaxed">
-                    "My home loan was in default for 6 months due to a medical emergency in the family. I received a Section 13(2) notice under SARFAESI. I was terrified of losing my house. The bank agents were pasting notices on my wall. AMA Legal Solutions intervened immediately. They filed a strong objection to the notice. They negotiated with the regional manager. We agreed on a settlement where I paid the principal amount plus 10% interest, and they waived all the penalties. They saved my home."
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-600 text-xl">V</div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Vikram Singh</h4>
-                      <p className="text-xs text-gray-500">Service, Delhi</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
+            <GoogleReviews topic="debt" seed="services-loan-settlement-piramal-finance" id="testimonials" />
 
             {/* FAQ */}
             <section id="faqs" className="mb-16 scroll-mt-32">

@@ -4,6 +4,7 @@ import Link from "next/link";
 import Script from "next/script";
 import TableOfContents from "../../components/TableOfContents";
 import Breadcrumbs from "../../components/Breadcrumbs";
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata = {
   title: "Unsecured Loan Settlement Firms in India | AMA Legal",
@@ -103,21 +104,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit V."
-      },
-      "reviewBody": "My credit card debt was ₹8 Lakhs. Recovery agents were visiting my home. AMA Legal took over, stopped the visits, and settled it for ₹2.5 Lakhs. True specialists."
-    }
-  ]
+  }
 };
 
 export default function UnsecuredSettlementPage() {
@@ -433,52 +420,7 @@ export default function UnsecuredSettlementPage() {
                 </section>
 
                 {/* Client Reviews */}
-                <section id="client-reviews" className="scroll-mt-32">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Real Client Stories: Escaping the Debt Trap</h2>
-                  <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                    See how specialized legal intervention helped these clients settle their unsecured loans.
-                  </p>
-                  
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center mb-4">
-                        <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                        <span className="ml-2 text-gray-600 font-bold text-sm">5.0/5</span>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"I had 5 credit cards with ₹12 Lakhs total due. The harassment was unbearable. AMA Legal sent notices to all banks, visited the police station for me, and settled everything for ₹3.5 Lakhs."</p>
-                      <div className="flex items-center">
-                         <div className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-700 font-bold text-sm">AV</div>
-                         <div className="ml-3">
-                            <p className="font-bold text-gray-900 text-sm">Amit V.</p>
-                            <p className="text-xs text-gray-500">Mumbai • Saved ₹8.5 Lakhs</p>
-                         </div>
-                      </div>
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
-                      <div className="flex items-center mb-4">
-                         <div className="flex text-[#D2A02A]">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                          ))}
-                        </div>
-                        <span className="ml-2 text-gray-600 font-bold text-sm">5.0/5</span>
-                      </div>
-                      <p className="text-gray-700 italic mb-4">"My personal loan from HDFC was haunting me. I was threatened with a Section 138 case. AMA Legal's lawyer represented me, got the case quashed, and settled the loan."</p>
-                      <div className="flex items-center">
-                         <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-700 font-bold text-sm">RK</div>
-                         <div className="ml-3">
-                            <p className="font-bold text-gray-900 text-sm">Rahul K.</p>
-                            <p className="text-xs text-gray-500">Delhi • Saved ₹4 Lakhs</p>
-                         </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
+                <GoogleReviews topic="debt" seed="which-firms-specialize-in-negotiating-settlements-for-unsecured-loans" id="client-reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">

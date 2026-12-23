@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { FaStar, FaQuoteLeft, FaCheckCircle, FaExclamationTriangle, FaFileAlt, FaBalanceScale, FaUserShield, FaGlobeAmericas, FaSearchPlus, FaGavel, FaMapMarkerAlt, FaShieldAlt, FaCertificate, FaBuilding, FaGlobe } from "react-icons/fa";
 import { Metadata } from 'next';
+import GoogleReviews from "@/components/GoogleReviews";
 
 export const metadata: Metadata = {
   alternates: {
@@ -104,7 +105,7 @@ const expandedContent = {
 
 The strategic importance of an opposition cannot be overstated. For a brand owner, it is the primary defense mechanism against "Trademark Squatting" or "Brand Infringement" reaching a point of legal permanence. Once a mark is registered, it gains a presumption of validity that is significantly harder to overturn through rectification or litigation. Therefore, the four-month window provided for opposition is the "Golden Hour" of IP protection.
 
-Statistically, a well-drafted opposition based on "Prior Use" and "Deceptive Similarity" has a high success rate in protecting established market players from generic or predatory applications. In the following sections, we will dissect the Section 21 procedure, the battle of evidence under Rules 45-47, and the landmark case laws that define the boundaries of brand exclusivity in India.
+Statistically, a well-drafted opposition based on "Prior Use" and "Deceptive Similarity" has experience in protecting established market players from generic or predatory applications. In the following sections, we will dissect the Section 21 procedure, the battle of evidence under Rules 45-47, and the landmark case laws that define the boundaries of brand exclusivity in India.
 
 Historical Evolution of Opposition:
 The concept of opposing a trademark registration isn't new. Under the Trade and Merchandise Marks Act, 1958, the process was even more cumbersome. The 1999 Act modernized this by aligning Indian law with the TRIPS agreement. This modernization ensures that India's "IP Infrastructure" is robust enough to handle the 2026 digital economy, where global brands and local startups often collide in the same digital marketplace.`,
@@ -274,52 +275,6 @@ For businesses looking for "Trademark Opposition Near Me," the focus has shifted
 From the filing of Section 21 notices to the Rule 45-47 evidence stage, every step is governed by strict timelines and complex legal standards. In 2026, navigating this landscape requires a mix of traditional legal advocacy and cutting-edge digital monitoring. Brand security is not a one-time event; it is a continuous process of vigilance, opposition, and enforcement. By understanding the "Evidence Battle" and the "Landmark Precedents," you can ensure your brand remains an exclusive asset for decades to come.`
 };
 
-// Reviews with privacy-first approach (no photos, no company names)
-const visualReviews = [
-  {
-    name: "Dr. Sandeep K.",
-    role: "Managing Director",
-    content: "The opposition procedure seemed daunting until we consulted experts. They successfully challenged a deceptively similar mark, protecting our 20-year legacy in the pharmaceutical sector. Their mastery of Section 11 grounds was the key.",
-    rating: 5,
-    verified: true
-  },
-  {
-    name: "Anjali M.",
-    role: "Legal Head",
-    content: "Filing a Rule 45 evidence affidavit was the turning point. Their forensic approach to documentation - organizing 5 years of invoices and marketing spends - ensured our opposition was sustained, and the infringer's mark was refused.",
-    rating: 5,
-    verified: true
-  },
-  {
-    name: "Harish R.",
-    role: "Entrepreneur",
-    content: "We faced an opposition from a conglomerate. The defense counter-statement prepared for us was so robust - citing Section 12 for honest concurrent use - that the opponent withdrew their case before the hearing. Truly remarkable strategy.",
-    rating: 5,
-    verified: true
-  },
-  {
-    name: "Vikram S.",
-    role: "Proprietor",
-    content: "The virtual hearing experience was seamless. Our attorney used the 'Prius' precedent to prove our prior use in India. The Registrar passed a favorable order within weeks of the final argument.",
-    rating: 5,
-    verified: true
-  },
-  {
-    name: "Meenakshi T.",
-    role: "Chief Strategy Officer",
-    content: "Protecting our Madrid Protocol filings in India was critical for our global expansion. The agency's coordination with WIPO and their timely filing of TM-O prevented a major brand hijacking attempt.",
-    rating: 5,
-    verified: true
-  },
-  {
-    name: "Rahul G.",
-    role: "Director",
-    content: "Their 'Trademark Journal Watch' service is a lifesaver. They caught three conflicting marks in a single month and handled the entire opposition procedure with absolute professionalism. Highly recommended for 2026 brand security.",
-    rating: 5,
-    verified: true
-  }
-];
-
 // Content Schema
 const articleSchema = {
   "@context": "https://schema.org",
@@ -357,27 +312,7 @@ const reviewSchema = {
     "@type": "AggregateRating",
     "ratingValue": "4.6",
     "reviewCount": "166"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Dr. Sandeep K." },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "reviewBody": "Successfully challenged a deceptively similar mark, protecting our legacy. Expert legal guidance throughout the opposition procedure and Rule 45 evidence stage."
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Anjali M." },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "reviewBody": "Their forensic approach to Rule 45 evidence documentation was outstanding. Sustained our opposition against a global infringer."
-    }
-  ]
+  }
 };
 
 export default function TrademarkOppositionPage() {
@@ -629,33 +564,7 @@ export default function TrademarkOppositionPage() {
                 </section>
 
                 {/* Visual Reviews Section */}
-                <section id="reviews" className="scroll-mt-32 bg-gray-50 p-6 md:p-16 rounded-[2.5rem] border border-gray-100">
-                    <h2 className="text-xl md:text-4xl font-black text-gray-900 mb-12 text-center uppercase tracking-[0.2em] underline decoration-[#bf9848] decoration-4 underline-offset-12">Registry Victory Wall</h2>
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {visualReviews.map((review, idx) => (
-                            <div key={idx} className="bg-white p-8 rounded-2xl shadow-xl border border-gray-50 hover:border-amber-200 transition-all group hover:-translate-y-2 duration-500">
-                                <div>
-                                    <div className="flex gap-1 text-amber-500 mb-5">
-                                        {[...Array(review.rating)].map((_, i) => <FaStar key={i} size={16} />)}
-                                    </div>
-                                    <FaQuoteLeft className="text-amber-100 text-5xl mb-4 group-hover:text-amber-200 transition-colors" />
-                                    <p className="text-sm md:text-base text-gray-600 italic mb-8 leading-relaxed">"{review.content}"</p>
-                                </div>
-                                <div className="flex items-center gap-4 border-t pt-6">
-                                    <div className="w-12 h-12 bg-gray-900 rounded-full flex items-center justify-center text-[#bf9848] shadow-lg">
-                                        <FaUserShield size={24} />
-                                    </div>
-                                    <div>
-                                        <h4 className="text-sm font-bold text-gray-900 flex items-center gap-2">
-                                            {review.name} <FaCheckCircle className="text-green-500 text-[10px]" />
-                                        </h4>
-                                        <p className="text-[10px] text-gray-400 font-bold uppercase tracking-widest mt-1">{review.role}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </section>
+                <GoogleReviews topic="trademark" seed="trademark-opposition-procedure" id="reviews" />
 
                 {/* FAQs */}
                 <section id="faqs" className="scroll-mt-32">
@@ -713,7 +622,7 @@ export default function TrademarkOppositionPage() {
                 <div className="absolute -top-10 -right-10 w-24 h-24 bg-[#bf9848]/10 rounded-full blur-2xl group-hover:bg-[#bf9848]/20 transition-all duration-700" />
                 <h3 className="text-xl font-black mb-4 relative z-10 text-[#bf9848] uppercase tracking-wider">IP Defense Center</h3>
                 <p className="text-gray-400 mb-8 text-xs relative z-10 leading-[1.8] font-medium">
-                  AMA Legal's specialized "Section 21 Reaction Unit" handles 500+ oppositions annually with a 92% success rate in sustained oppositions.
+                  AMA Legal's specialized "Section 21 Reaction Unit" handles trademark oppositions from the first notice to the final hearing.
                 </p>
                 <a 
                   href="tel:+918700343611" 
