@@ -5,6 +5,7 @@ import { track } from "@vercel/analytics";
 import { usePathname } from "next/navigation";
 import InteractiveLeadFunnel, { FunnelPreset, getLenderFromPath } from "./InteractiveLeadFunnel";
 import { canAutoPrompt, markAutoPromptDismissed, markAutoPromptShown, markLeadFormEngaged } from "@/lib/leadCapturePolicy";
+import { trackClarityEvent } from "@/lib/clarity";
 
 interface ModalEventDetail {
   preset?: FunnelPreset;
@@ -393,6 +394,7 @@ export default function InteractiveLeadModal() {
       setAutoOpened(true);
       setIsOpen(true);
       track("lead_prompt_auto_open", { trigger, preset: routePreset });
+      trackClarityEvent("lead_prompt_auto_open");
     };
 
     const check = () => {

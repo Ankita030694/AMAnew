@@ -26,6 +26,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
 import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
 import { markLeadSubmitted } from "@/lib/leadCapturePolicy";
+import { trackClarityEvent, trackLeadFormStarted, trackLeadSubmitted } from "@/lib/clarity";
 
 import Navbar from "@/newcomp/Navbar";
 import Footer from "@/newcomp/Footer";
@@ -296,6 +297,7 @@ const ContactComp = () => {
       const data = await response.json();
       if (response.status === 409 && data.error === "DUPLICATE_LEAD") {
         setIsDuplicate(true);
+        trackClarityEvent("contact_duplicate_lead");
         markLeadSubmitted(formState.phone);
         clearDraft();
         return;
@@ -304,10 +306,12 @@ const ContactComp = () => {
 
       setOtp("");
       setOtpSent(true);
+      trackClarityEvent(isResend ? "contact_otp_resent" : "contact_otp_sent");
       setPendingId(data.pendingId);
       setResendIn(RESEND_WAIT_SECONDS);
     } catch (error) {
       console.error("Error sending OTP:", error);
+      trackClarityEvent("contact_otp_send_failed");
       const reason = error instanceof Error ? error.message : "";
       const text =
         !reason || reason === "Internal server error" || reason === "Failed to fetch"
@@ -322,6 +326,7 @@ const ContactComp = () => {
 
   // Back to the form to correct the phone number
   const changeNumber = () => {
+    trackClarityEvent("contact_change_number");
     setOtpSent(false);
     setOtp("");
     setOtpError("");
@@ -335,6 +340,7 @@ const ContactComp = () => {
     if (!otpSent) {
       const firstInvalid = validateForm();
       if (firstInvalid) {
+        trackClarityEvent("contact_form_invalid");
         focusField(form, firstInvalid);
         return;
       }
@@ -360,10 +366,12 @@ const ContactComp = () => {
       if (!response.ok) throw new Error(data.error || "");
 
       setSubmitted(true);
+      trackLeadSubmitted("contact", "Contact Page");
       markLeadSubmitted(formState.phone);
       clearDraft();
     } catch (error) {
       console.error("Error verifying OTP:", error);
+      trackClarityEvent("contact_otp_wrong");
       const reason = error instanceof Error ? error.message : "";
       setOtpError(
         reason === "Invalid OTP"
@@ -621,7 +629,7 @@ const ContactComp = () => {
                   <button onClick={() => setIsDuplicate(false)} className="px-6 py-2 bg-gray-100 rounded-lg text-sm font-semibold">Close</button>
                 </div>
               ) : (
-                <form className="space-y-3 relative z-10">
+                <form className="space-y-3 relative z-10" onFocusCapture={() => trackLeadFormStarted("contact")}>
                   {renderFormInputs(true)}
                 </form>
               )}
@@ -928,7 +936,7 @@ const ContactComp = () => {
                   <button onClick={() => setIsDuplicate(false)} className="px-6 py-2 bg-gray-100 rounded-lg text-sm font-semibold">Close</button>
                 </div>
               ) : (
-                <form className="space-y-4">
+                <form className="space-y-4" onFocusCapture={() => trackLeadFormStarted("contact")}>
                   {renderFormInputs(false)}
                 </form>
               )}

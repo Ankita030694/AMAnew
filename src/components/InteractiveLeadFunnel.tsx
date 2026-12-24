@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import PriorityCallbackOffer from "./PriorityCallbackOffer";
 import { getRecentLead, markLeadFormEngaged, markLeadSubmitted } from "@/lib/leadCapturePolicy";
+import { trackClarityEvent, trackLeadFormStarted, trackLeadSubmitted } from "@/lib/clarity";
 
 export type FunnelPreset = 
   | "homepage" 
@@ -508,6 +509,8 @@ export default function InteractiveLeadFunnel({
       }
     : baseConfig;
   const storageKey = `ama_lead_draft_${preset}`;
+  // Name used in Clarity events: the popup and the in-page form are reported separately
+  const clarityForm = isModal ? "popup" : "funnel";
 
   // Progressive Step State: 1 | 2 | 3 (Start directly on Step 3 when calculator result data is already provided)
   const hasCalculatorContext = Boolean(calculatorData?.loanAmount);
@@ -579,6 +582,8 @@ export default function InteractiveLeadFunnel({
   const handleStep1Select = (val: string) => {
     setStep1Value(val);
     saveDraft({ step1: val });
+    trackLeadFormStarted(clarityForm);
+    trackClarityEvent(`${clarityForm}_step2`);
     // Auto-advance to Step 2 smoothly
     setTimeout(() => {
       setCurrentStep(2);
@@ -588,6 +593,8 @@ export default function InteractiveLeadFunnel({
   const handleStep2Select = (val: string) => {
     setStep2Value(val);
     saveDraft({ step2: val });
+    trackLeadFormStarted(clarityForm);
+    trackClarityEvent(`${clarityForm}_step3`);
     // Auto-advance to Step 3 smoothly
     setTimeout(() => {
       setCurrentStep(3);
@@ -622,11 +629,13 @@ export default function InteractiveLeadFunnel({
 
     if (!name.trim()) {
       setErrorMsg("Please enter your legal name");
+      trackClarityEvent(`${clarityForm}_form_invalid`);
       return;
     }
 
     if (!phone || phone.length !== 10) {
       setErrorMsg("Please enter a valid 10-digit mobile number");
+      trackClarityEvent(`${clarityForm}_form_invalid`);
       return;
     }
 
@@ -687,6 +696,7 @@ export default function InteractiveLeadFunnel({
       } catch {}
 
       markLeadSubmitted(payload.phone);
+      trackLeadSubmitted(clarityForm, config.source);
       setSubmitted(true);
     } catch (err: unknown) {
       const message = err instanceof Error ? err.message : "Something went wrong. Please connect with our registry directly.";
@@ -786,7 +796,7 @@ export default function InteractiveLeadFunnel({
             </div>
           </div>
 
-          <form id="lead-funnel-form" name="lead-funnel-form" data-lead-funnel={isModal ? "modal" : "inline"} onSubmit={handleSubmit} onFocusCapture={markLeadFormEngaged} className="space-y-4 sm:space-y-6">
+          <form id="lead-funnel-form" name="lead-funnel-form" data-lead-funnel={isModal ? "modal" : "inline"} onSubmit={handleSubmit} onFocusCapture={() => { markLeadFormEngaged(); trackLeadFormStarted(clarityForm); }} className="space-y-4 sm:space-y-6">
             {/* Step 1 View */}
             {currentStep === 1 && (
               <div className="space-y-2.5 sm:space-y-3 animate-fadeIn">

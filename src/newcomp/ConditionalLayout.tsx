@@ -7,6 +7,7 @@ import Navbar from "./Navbar";
 import { isUtilityPath } from '@/components/InteractiveLeadModal';
 import { track } from '@vercel/analytics';
 import { WHATSAPP_NUMBER, LEGACY_WHATSAPP_NUMBER, pageTag } from '@/lib/whatsapp';
+import { trackClarityEvent } from '@/lib/clarity';
 
 const Footer = dynamic(() => import("./Footer"), { ssr: false });
 const WhatsAppWidget = dynamic(() => import("./WhatsAppWidget"), { ssr: false });
@@ -41,6 +42,10 @@ export default function ConditionalLayout({ children }: { children: React.ReactN
       } catch {
         return;
       }
+      if (url.protocol === 'tel:') {
+        trackClarityEvent('call_click');
+        return;
+      }
       const ours = (n: string | null) => {
         const digits = (n || '').replace(/\D/g, '');
         return digits === WHATSAPP_NUMBER || digits === LEGACY_WHATSAPP_NUMBER;
@@ -51,6 +56,7 @@ export default function ConditionalLayout({ children }: { children: React.ReactN
 
       const page = window.location.pathname;
       track('whatsapp_click', { page });
+      trackClarityEvent('whatsapp_click');
       const text = url.searchParams.get('text') || 'I want legal help';
       // The floating button stays mounted across pages, so replace any earlier page tag
       const base = text.replace(/\n?\(Ref: amalegalsolutions\.com[^)]*\)$/, '');

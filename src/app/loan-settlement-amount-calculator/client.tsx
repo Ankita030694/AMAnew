@@ -10,6 +10,7 @@ import GenericStatesGrid from "@/components/GenericStatesGrid";
 import InteractiveLeadFunnel from "@/components/InteractiveLeadFunnel";
 import CalculatorLeadCard from "@/components/CalculatorLeadCard";
 import { track } from "@vercel/analytics";
+import { trackClarityEvent } from "@/lib/clarity";
 import GoogleReviews from "@/components/GoogleReviews";
 
 // FAQ data
@@ -242,6 +243,7 @@ export default function LoanSettlementCalculatorClient() {
     });
 
     track("calculator_calculated", { loanType, defaultStage, lenderType });
+    trackClarityEvent("calculator_calculated");
 
     // Smooth scroll to result
     setTimeout(() => {

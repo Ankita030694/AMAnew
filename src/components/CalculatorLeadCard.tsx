@@ -5,6 +5,7 @@ import { track } from "@vercel/analytics";
 import { ArrowRight, AlertTriangle, CheckCircle2, ChevronDown, MessageCircle, Phone } from "lucide-react";
 import PriorityCallbackOffer from "./PriorityCallbackOffer";
 import { getRecentLead, markLeadFormEngaged, markLeadSubmitted } from "@/lib/leadCapturePolicy";
+import { trackClarityEvent, trackLeadFormStarted, trackLeadSubmitted } from "@/lib/clarity";
 import { WHATSAPP_NUMBER, pageTag } from "@/lib/whatsapp";
 
 const SOURCE = "Calculator Result";
@@ -102,6 +103,7 @@ export default function CalculatorLeadCard({
     if (name.trim().length < 2) nextErrors.name = "Please enter your name";
     if (nextErrors.phone || nextErrors.name) {
       setErrors(nextErrors);
+      trackClarityEvent("calculator_form_invalid");
       form.querySelector<HTMLElement>(nextErrors.phone ? "#calc-lead-phone" : "#calc-lead-name")?.focus();
       return;
     }
@@ -132,6 +134,7 @@ export default function CalculatorLeadCard({
       if (!res.ok) throw new Error("save failed");
       markLeadSubmitted(phone);
       track("calculator_lead_submit", { lender: lender || "none" });
+      trackLeadSubmitted("calculator", SOURCE);
       setSubmitted(true);
     } catch {
       setErrors({ form: "We could not send your request. Please try again, or use the WhatsApp button above." });
@@ -149,7 +152,10 @@ export default function CalculatorLeadCard({
       href={whatsappHref}
       target="_blank"
       rel="noopener noreferrer"
-      onClick={() => track("calculator_whatsapp_click", { lender: lender || "none" })}
+      onClick={() => {
+        track("calculator_whatsapp_click", { lender: lender || "none" });
+        trackClarityEvent("calculator_whatsapp_click");
+      }}
       className="w-full min-h-12 rounded-full bg-[#25D366] hover:bg-[#1fbd5a] text-[#0B2A17] font-bold py-3 px-3 flex items-center justify-center gap-2 text-[15px] md:text-base"
     >
       <MessageCircle className="w-5 h-5 shrink-0" /> Send this on WhatsApp
@@ -208,7 +214,10 @@ export default function CalculatorLeadCard({
 
       <form
         onSubmit={handleSubmit}
-        onFocusCapture={markLeadFormEngaged}
+        onFocusCapture={() => {
+          markLeadFormEngaged();
+          trackLeadFormStarted("calculator");
+        }}
         noValidate
         className="space-y-3"
         data-lead-funnel="inline"
@@ -303,7 +312,10 @@ export default function CalculatorLeadCard({
         We call back every day, 10 am to 7:30 pm. To talk now:{" "}
         <a
           href={OFFICE_PHONE_HREF}
-          onClick={() => track("calculator_call_click")}
+          onClick={() => {
+            track("calculator_call_click");
+            trackClarityEvent("calculator_call_click");
+          }}
           className="inline-flex items-center gap-1.5 font-semibold text-white underline whitespace-nowrap"
         >
           <Phone className="w-3.5 h-3.5 text-[#D2A02A]" /> {OFFICE_PHONE_TEXT}

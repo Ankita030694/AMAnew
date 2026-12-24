@@ -5,6 +5,7 @@ import Image from "next/image";
 import { track } from "@vercel/analytics";
 import { CheckCircle2, Clock, ShieldCheck, Lock, Check } from "lucide-react";
 import payu from "../../public/payu.png";
+import { trackClarityEvent } from "@/lib/clarity";
 
 export const PRIORITY_CALLBACK_PAYMENT_URL = "https://pmny.in/DIMRKGkGQz6L";
 const PRIORITY_FEE = 99;
@@ -54,7 +55,10 @@ export default function PriorityCallbackOffer({ phone, source, theme = "light", 
 
   useEffect(() => {
     setCallbackPromise(getCallbackPromise());
-    if (!queued) track("priority_callback_shown", { source, variant });
+    if (!queued) {
+      track("priority_callback_shown", { source, variant });
+      trackClarityEvent("priority_callback_shown");
+    }
   }, [source, queued, variant]);
 
   if (skipped) {
@@ -117,7 +121,10 @@ export default function PriorityCallbackOffer({ phone, source, theme = "light", 
       <div className="space-y-2.5">
         <a
           href={PRIORITY_CALLBACK_PAYMENT_URL}
-          onClick={() => track("priority_callback_pay_click", { source, variant })}
+          onClick={() => {
+            track("priority_callback_pay_click", { source, variant });
+            trackClarityEvent("priority_callback_pay_click");
+          }}
           className="w-full inline-flex items-center justify-center gap-2 rounded-[18px] bg-[#E19100] hover:bg-[#d08600] text-[#30261C] font-semibold px-6 py-3 text-sm sm:text-base transition-colors shadow-md"
         >
           <Lock className="w-4 h-4 shrink-0" />
@@ -131,6 +138,7 @@ export default function PriorityCallbackOffer({ phone, source, theme = "light", 
         <button
           onClick={() => {
             track("priority_callback_skip", { source, variant });
+            trackClarityEvent("priority_callback_skip");
             setSkipped(true);
           }}
           className={`text-xs underline-offset-2 hover:underline ${muted}`}

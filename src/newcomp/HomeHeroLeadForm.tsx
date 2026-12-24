@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2, MessageCircle, Phone } from "lucide-react";
 import PriorityCallbackOffer from "@/components/PriorityCallbackOffer";
 import { getRecentLead, markLeadFormEngaged, markLeadSubmitted } from "@/lib/leadCapturePolicy";
 import { WHATSAPP_NUMBER, pageTag } from "@/lib/whatsapp";
+import { trackClarityEvent, trackLeadFormStarted, trackLeadSubmitted } from "@/lib/clarity";
 
 const SOURCE = "Homepage Hero Form";
 const OFFICE_PHONE_HREF = "tel:+918700343611";
@@ -64,6 +65,7 @@ export default function HomeHeroLeadForm() {
     if (!/^[6-9]\d{9}$/.test(phone)) nextErrors.phone = "Enter your 10-digit mobile number";
     if (nextErrors.name || nextErrors.phone) {
       setErrors(nextErrors);
+      trackClarityEvent("home_hero_form_invalid");
       form.querySelector<HTMLElement>(nextErrors.name ? "#home-lead-name" : "#home-lead-phone")?.focus();
       return;
     }
@@ -95,6 +97,7 @@ export default function HomeHeroLeadForm() {
       if (!res.ok) throw new Error("save failed");
       markLeadSubmitted(phone);
       track("home_hero_lead_submit", { help: chosen ? chosen.label : "none" });
+      trackLeadSubmitted("home_hero", SOURCE);
       setSubmitted(true);
     } catch {
       setErrors({ form: `We could not send your request. Please try again, or call us at ${OFFICE_PHONE_TEXT}.` });
@@ -163,7 +166,10 @@ export default function HomeHeroLeadForm() {
 
       <form
         onSubmit={handleSubmit}
-        onFocusCapture={markLeadFormEngaged}
+        onFocusCapture={() => {
+          markLeadFormEngaged();
+          trackLeadFormStarted("home_hero");
+        }}
         noValidate
         data-lead-funnel="inline"
         className="grid grid-cols-1 md:grid-cols-[1fr_1fr_1.15fr_auto] gap-2.5 md:gap-3 md:items-start"
@@ -272,7 +278,10 @@ export default function HomeHeroLeadForm() {
       <div className="mt-3 md:mt-4 grid grid-cols-2 gap-2.5 md:flex md:items-center md:gap-6">
         <a
           href={OFFICE_PHONE_HREF}
-          onClick={() => track("home_hero_call_click")}
+          onClick={() => {
+            track("home_hero_call_click");
+            trackClarityEvent("home_hero_call_click");
+          }}
           className="h-11 md:h-auto rounded-xl md:rounded-none border md:border-0 border-[#30261C]/20 text-[#30261C] font-semibold text-sm flex items-center justify-center gap-2 md:hover:underline"
         >
           <Phone className="w-4 h-4 text-[#D29E0D]" />
@@ -283,7 +292,10 @@ export default function HomeHeroLeadForm() {
           href={whatsappHref}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => track("home_hero_whatsapp_click")}
+          onClick={() => {
+            track("home_hero_whatsapp_click");
+            trackClarityEvent("home_hero_whatsapp_click");
+          }}
           className="h-11 md:h-auto rounded-xl md:rounded-none border md:border-0 border-[#25D366]/60 text-[#128C4B] font-semibold text-sm flex items-center justify-center gap-2 md:hover:underline"
         >
           <MessageCircle className="w-4 h-4" />

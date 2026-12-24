@@ -1,11 +1,16 @@
 "use client";
-import React from "react";
+import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import Navbar from "@/newcomp/Navbar";
 import Footer from "@/newcomp/Footer";
+import { trackClarityEvent } from "@/lib/clarity";
 
 const FailurePage = () => {
+  useEffect(() => {
+    trackClarityEvent("payment_failure");
+  }, []);
+
   return (
     <div className="min-h-screen bg-[#F8F5EC] flex flex-col font-[family-name:var(--font-polysans)]">
       <head>
