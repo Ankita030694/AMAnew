@@ -129,6 +129,15 @@ export default function Home() {
                 "duration": "PT1M55S",
                 "contentUrl": "https://www.amalegalsolutions.com/newAssets/testivid/testivid4.mp4",
                 "embedUrl": "https://www.youtube.com/embed/testivid4"
+              },
+              {
+                "@type": "VideoObject",
+                "name": "AMA Legal Solutions Client Testimonial 5",
+                "description": "AMA Legal Solutions client success story and review.",
+                "thumbnailUrl": "https://www.amalegalsolutions.com/newAssets/testivid/posters/testivid5.jpg",
+                "uploadDate": "2026-12-24T12:00:00+05:30",
+                "duration": "PT1M3S",
+                "contentUrl": "https://www.amalegalsolutions.com/newAssets/testivid/testivid5.mp4"
               }
             ]
           })

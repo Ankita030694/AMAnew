@@ -8,6 +8,7 @@ const videos = [
   { id: 2, src: "/newAssets/testivid/testivid2.mp4", poster: "/newAssets/testivid/posters/testivid2.jpg" },
   { id: 3, src: "/newAssets/testivid/testivid3.mp4", poster: "/newAssets/testivid/posters/testivid3.jpg" },
   { id: 4, src: "/newAssets/testivid/testivid4.mp4", poster: "/newAssets/testivid/posters/testivid4.jpg" },
+  { id: 5, src: "/newAssets/testivid/testivid5.mp4", poster: "/newAssets/testivid/posters/testivid5.jpg" },
 ];
 
 export default function VideoTestimonials() {
@@ -90,7 +91,7 @@ export default function VideoTestimonials() {
 
         <div 
           ref={scrollRef}
-          className="flex md:grid md:grid-cols-2 lg:grid-cols-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory md:snap-none gap-4 md:gap-6 hide-scrollbar"
+          className="flex md:grid md:grid-cols-3 lg:grid-cols-5 overflow-x-auto md:overflow-visible snap-x snap-mandatory md:snap-none gap-4 md:gap-6 hide-scrollbar"
           style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
         >
           {videos.map((video) => (
