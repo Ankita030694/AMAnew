@@ -523,6 +523,8 @@ export default function InteractiveLeadFunnel({
   const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
   const [submitted, setSubmitted] = useState<boolean>(false);
   const [errorMsg, setErrorMsg] = useState<string>("");
+  // In-page form only: messages shown under the field they belong to
+  const [fieldErrors, setFieldErrors] = useState<{ name?: string; phone?: string }>({});
   // Visitor already sent a request recently: show a short confirmation instead of the full form
   const [recentLead, setRecentLead] = useState<{ phoneLast4: string | null } | null>(null);
   const urgency = URGENCY[preset] || URGENCY.homepage;
@@ -616,11 +618,23 @@ export default function InteractiveLeadFunnel({
     }
 
     setPhone(digits);
+    setFieldErrors((prev) => ({ ...prev, phone: undefined }));
     saveDraft({ phone: digits });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (!isModal) {
+      const nextErrors: { name?: string; phone?: string } = {};
+      if (!/^[6-9]\d{9}$/.test(phone)) nextErrors.phone = "Enter your 10-digit mobile number";
+      if (name.trim().length < 2) nextErrors.name = "Please enter your name";
+      setFieldErrors(nextErrors);
+      if (nextErrors.phone || nextErrors.name) {
+        trackClarityEvent("funnel_form_invalid");
+        e.currentTarget.querySelector<HTMLElement>(nextErrors.phone ? "#lead-funnel-phone" : "#lead-funnel-name")?.focus();
+        return;
+      }
+    }
     submitLead();
   };
 
@@ -671,7 +685,8 @@ export default function InteractiveLeadFunnel({
 
       const payload = {
         name: name.trim(),
-        email: email.trim(),
+        // The in-page form no longer asks for an email, so never send one left over from an old draft
+        email: isModal ? email.trim() : "",
         phone: phone.trim(),
         serviceRequired: config.serviceRequired,
         source: config.source,
@@ -784,7 +799,7 @@ export default function InteractiveLeadFunnel({
               <span>
                 {currentStep === 1 && config.step1Label}
                 {currentStep === 2 && config.step2Label}
-                {currentStep === 3 && config.step3Label}
+                {currentStep === 3 && (isModal ? config.step3Label : "03. Contact Details")}
               </span>
               <span className="text-[11px] opacity-80">Step {currentStep} of 3</span>
             </div>
@@ -796,7 +811,7 @@ export default function InteractiveLeadFunnel({
             </div>
           </div>
 
-          <form id="lead-funnel-form" name="lead-funnel-form" data-lead-funnel={isModal ? "modal" : "inline"} onSubmit={handleSubmit} onFocusCapture={() => { markLeadFormEngaged(); trackLeadFormStarted(clarityForm); }} className="space-y-4 sm:space-y-6">
+          <form id="lead-funnel-form" name="lead-funnel-form" data-lead-funnel={isModal ? "modal" : "inline"} noValidate={!isModal} onSubmit={handleSubmit} onFocusCapture={() => { markLeadFormEngaged(); trackLeadFormStarted(clarityForm); }} className="space-y-4 sm:space-y-6">
             {/* Step 1 View */}
             {currentStep === 1 && (
               <div className="space-y-2.5 sm:space-y-3 animate-fadeIn">
@@ -884,8 +899,118 @@ export default function InteractiveLeadFunnel({
               </div>
             )}
 
-            {/* Step 3 View: Direct Contact Inputs */}
-            {currentStep === 3 && (
+            {/* Step 3 View, in-page form: number, name and one button. Kept short on purpose: in Clarity
+                (24-26 Dec 2026) 27 sessions reached the longer version of this step and 8 sent it. */}
+            {currentStep === 3 && !isModal && (
+              <div className="space-y-3 sm:space-y-4 animate-fadeIn" data-funnel-contact="short">
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <p className={`text-base sm:text-lg font-medium leading-snug ${isDark ? "text-white" : "text-[#30261C]"}`}>
+                      Where should we call you?
+                    </p>
+                    <p className={`text-[13px] sm:text-sm mt-0.5 ${isDark ? "text-gray-300" : "text-[#554E45]"}`}>
+                      An associate calls back every day, 10 am to 7:30 pm.
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setCurrentStep(2)}
+                    className={`inline-flex items-center gap-1 py-1 text-xs hover:underline shrink-0 cursor-pointer ${isDark ? "text-[#D29E0D]" : "text-[#8A6508]"}`}
+                  >
+                    <ArrowLeft className="w-3 h-3" /> Back
+                  </button>
+                </div>
+
+                {/* 16px field text on phones stops iOS from zooming the page when a field is tapped */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:items-start">
+                  <div>
+                    <div className="relative">
+                      <label htmlFor="lead-funnel-phone" className="sr-only">10-digit mobile number</label>
+                      <span className={`absolute left-4 top-1/2 -translate-y-1/2 text-sm font-semibold pointer-events-none ${isDark ? "text-[#D29E0D]" : "text-[#8A6508]"}`}>+91</span>
+                      <input
+                        type="tel"
+                        id="lead-funnel-phone"
+                        name="phone"
+                        autoComplete="tel"
+                        inputMode="numeric"
+                        placeholder="Mobile number"
+                        aria-invalid={Boolean(fieldErrors.phone)}
+                        aria-describedby={fieldErrors.phone ? "lead-funnel-phone-error" : undefined}
+                        value={phone}
+                        onChange={handlePhoneChange}
+                        className={`w-full h-12 rounded-[14px] pl-14 pr-4 text-base md:text-sm outline-none transition-colors border focus:border-[#D29E0D] ${
+                          isDark ? "bg-[#181512] text-white placeholder-gray-400" : "bg-white text-[#30261C] placeholder-[#30261C]/55"
+                        } ${fieldErrors.phone ? "border-rose-500" : isDark ? "border-white/20" : "border-[#30261C]/20"}`}
+                      />
+                    </div>
+                    {fieldErrors.phone && (
+                      <p id="lead-funnel-phone-error" role="alert" className={`text-xs pl-1 mt-1 ${isDark ? "text-rose-300" : "text-rose-600"}`}>
+                        {fieldErrors.phone}
+                      </p>
+                    )}
+                  </div>
+
+                  <div>
+                    <label htmlFor="lead-funnel-name" className="sr-only">Your name</label>
+                    <input
+                      type="text"
+                      id="lead-funnel-name"
+                      name="name"
+                      autoComplete="name"
+                      autoCapitalize="words"
+                      spellCheck="false"
+                      maxLength={80}
+                      placeholder="Your name"
+                      aria-invalid={Boolean(fieldErrors.name)}
+                      aria-describedby={fieldErrors.name ? "lead-funnel-name-error" : undefined}
+                      value={name}
+                      onChange={(e) => {
+                        setName(e.target.value);
+                        setFieldErrors((prev) => ({ ...prev, name: undefined }));
+                        saveDraft({ name: e.target.value });
+                      }}
+                      className={`w-full h-12 rounded-[14px] px-4 text-base md:text-sm outline-none transition-colors border focus:border-[#D29E0D] ${
+                        isDark ? "bg-[#181512] text-white placeholder-gray-400" : "bg-white text-[#30261C] placeholder-[#30261C]/55"
+                      } ${fieldErrors.name ? "border-rose-500" : isDark ? "border-white/20" : "border-[#30261C]/20"}`}
+                    />
+                    {fieldErrors.name && (
+                      <p id="lead-funnel-name-error" role="alert" className={`text-xs pl-1 mt-1 ${isDark ? "text-rose-300" : "text-rose-600"}`}>
+                        {fieldErrors.name}
+                      </p>
+                    )}
+                  </div>
+                </div>
+
+                {errorMsg && (
+                  <div role="alert" className="flex items-center gap-2 text-rose-600 text-xs bg-rose-50 p-2.5 rounded-[12px] border border-rose-200">
+                    <AlertTriangle className="w-3.5 h-3.5 shrink-0 text-rose-600" />
+                    <span>{errorMsg}</span>
+                  </div>
+                )}
+
+                <button
+                  type="submit"
+                  disabled={isSubmitting}
+                  className="w-full min-h-12 rounded-full border-2 border-[#D29E0D] bg-[#30261C] hover:bg-[#231F1B] text-white font-semibold py-3 px-5 transition-colors shadow-md flex items-center justify-center gap-2 text-[15px] cursor-pointer disabled:opacity-60"
+                >
+                  {isSubmitting ? (
+                    <span>Sending...</span>
+                  ) : (
+                    <>
+                      <span>Request a free call back</span>
+                      <ArrowRight className="w-4 h-4 text-[#D29E0D]" />
+                    </>
+                  )}
+                </button>
+
+                <p className={`text-xs text-center ${isDark ? "text-gray-300" : "text-[#554E45]"}`}>
+                  Confidential. We never share your case with your bank or employer.
+                </p>
+              </div>
+            )}
+
+            {/* Step 3 View, popup: Direct Contact Inputs */}
+            {currentStep === 3 && isModal && (
               <div className="space-y-3 sm:space-y-4 animate-fadeIn">
                 <div className="flex items-center justify-between">
                   <p className={`text-xs sm:text-sm font-medium ${isDark ? "text-gray-200" : "text-[#30261C]"}`}>
